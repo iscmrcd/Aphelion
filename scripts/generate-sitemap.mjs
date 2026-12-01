@@ -64,23 +64,58 @@ function readRoutes() {
     .sort();
 }
 
+/**
+ * Each page yields two <url> entries, one per language, carrying the same
+ * reciprocal hreflang set (self included), as Google requires. The root is
+ * normalized to "https://aphelion.mx/" ("…mx?lang=en" and "…mx/?lang=en" are
+ * the same URL), and Spanish owns the bare URL while English adds ?lang=en,
+ * matching the canonical tags in src/lib/seo.ts.
+ */
 function entry(path, { priority, lastmod, changefreq }) {
-  const base = `${SITE_URL}${path === "/" ? "/" : path}`;
-  const lines = [
-    "  <url>",
-    `    <loc>${base}</loc>`,
-    `    <xhtml:link rel="alternate" hreflang="es-MX" href="${base}" />`,
-    `    <xhtml:link rel="alternate" hreflang="en" href="${base}?lang=en" />`,
-    `    <xhtml:link rel="alternate" hreflang="x-default" href="${base}" />`,
+  const es = `${SITE_URL}${path === "/" ? "/" : path}`;
+  const en = `${es}?lang=en`;
+  const alternates = [
+    `    <xhtml:link rel="alternate" hreflang="es-MX" href="${es}" />`,
+    `    <xhtml:link rel="alternate" hreflang="en" href="${en}" />`,
+    `    <xhtml:link rel="alternate" hreflang="x-default" href="${es}" />`,
   ];
-  // <lastmod> is emitted only when it comes from a page-specific date (a post's
-  // own publication/update date). A value taken from the clock at generation
-  // time says nothing about the page, and Google stops trusting lastmod that is
-  // stamped on everything.
-  if (lastmod) lines.push(`    <lastmod>${lastmod}</lastmod>`);
-  if (changefreq) lines.push(`    <changefreq>${changefreq}</changefreq>`);
-  lines.push(`    <priority>${priority}</priority>`, "  </url>");
-  return lines.join("\n");
+  return [es, en].map((loc) => {
+    const lines = ["  <url>", `    <loc>${loc.replace(/&/g, "&amp;")}</loc>`, ...alternates];
+    // <lastmod> is emitted only when it comes from a page-specific date (a post's
+    // own publication/update date), never the clock at generation time.
+    if (lastmod) lines.push(`    <lastmod>${lastmod}</lastmod>`);
+    if (changefreq) lines.push(`    <changefreq>${changefreq}</changefreq>`);
+    lines.push(`    <priority>${priority}</priority>`, "  </url>");
+    return lines.join("\n");
+  });
+}
+
+/**
+ * Structural check of the generated sitemap: unique <loc>s, every page has both
+ * language members, each member lists the identical reciprocal set including
+ * itself, and every alternate href exists as a <loc>. Fails the build otherwise.
+ */
+export function validateSitemap(xml) {
+  const errors = [];
+  const blocks = [...xml.matchAll(/<url>([\s\S]*?)<\/url>/g)].map((m) => m[1]);
+  const byLoc = new Map();
+  for (const b of blocks) {
+    const loc = b.match(/<loc>([^<]+)<\/loc>/)?.[1];
+    if (!loc) { errors.push("url without loc"); continue; }
+    if (byLoc.has(loc)) errors.push(`duplicate loc ${loc}`);
+    const alts = [...b.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => `${m[1]}=${m[2]}`);
+    byLoc.set(loc, alts.sort().join("|"));
+  }
+  for (const [loc, set] of byLoc) {
+    if (/[?&]lang=es\b/.test(loc)) errors.push(`?lang=es loc ${loc}`);
+    const hrefs = set.split("|").map((a) => a.slice(a.indexOf("=") + 1));
+    if (!hrefs.includes(loc)) errors.push(`no self reference ${loc}`);
+    const pair = loc.endsWith("?lang=en") ? loc.slice(0, -"?lang=en".length) : `${loc}?lang=en`;
+    if (!byLoc.has(pair)) errors.push(`missing language pair for ${loc}`);
+    else if (byLoc.get(pair) !== set) errors.push(`non-reciprocal alternates ${loc}`);
+    for (const h of hrefs) if (!byLoc.has(h)) errors.push(`alternate not in sitemap: ${h} (from ${loc})`);
+  }
+  return { errors, count: byLoc.size };
 }
 
 const posts = readPosts();
@@ -170,11 +205,17 @@ const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset
   xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${urls.join("\n")}
+${urls.flat().join("\n")}
 </urlset>
 `;
 
+const check = validateSitemap(xml);
+const pages = urls.length;
+if (check.errors.length || check.count !== pages * 2) {
+  console.error("Sitemap check failed:\n  " + [...check.errors, `expected ${pages * 2} locs, got ${check.count}`].join("\n  "));
+  process.exit(1);
+}
 writeFileSync(join(root, "public/sitemap.xml"), xml);
 console.log(
-  `sitemap.xml: ${urls.length} URLs (${routes.length} routes + ${verticales.length} diagnostics + ${posts.length} posts)`,
+  `sitemap.xml: ${check.count} URLs = ${pages} pages x 2 languages (${routes.length} routes + ${verticales.length} diagnostics + ${posts.length} posts); hreflang pairs reciprocal`,
 );

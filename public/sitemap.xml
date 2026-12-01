@@ -11,7 +11,23 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/agencia-marketing-digital-ensenada</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/agencia-marketing-digital-ensenada" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/agencia-marketing-digital-ensenada?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/agencia-marketing-digital-ensenada" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/agencia-marketing-digital-ensenada?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/agencia-marketing-digital-ensenada" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/agencia-marketing-digital-ensenada?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/agencia-marketing-digital-ensenada" />
@@ -27,7 +43,23 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/agencia-marketing-digital-rosarito?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/agencia-marketing-digital-rosarito" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/agencia-marketing-digital-rosarito?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/agencia-marketing-digital-rosarito" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/agencia-marketing-digital-san-quintin</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/agencia-marketing-digital-san-quintin" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/agencia-marketing-digital-san-quintin?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/agencia-marketing-digital-san-quintin" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/agencia-marketing-digital-san-quintin?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/agencia-marketing-digital-san-quintin" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/agencia-marketing-digital-san-quintin?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/agencia-marketing-digital-san-quintin" />
@@ -43,7 +75,23 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/agencia-marketing-digital-tijuana?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/agencia-marketing-digital-tijuana" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/agencia-marketing-digital-tijuana?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/agencia-marketing-digital-tijuana" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/branding</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/branding" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/branding?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/branding" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/branding?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/branding" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/branding?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/branding" />
@@ -59,7 +107,23 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/busqueda-con-dron?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/busqueda-con-dron" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/busqueda-con-dron?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/busqueda-con-dron" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/chatgpt-ads</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/chatgpt-ads" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/chatgpt-ads?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/chatgpt-ads" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/chatgpt-ads?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/chatgpt-ads" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/chatgpt-ads?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/chatgpt-ads" />
@@ -75,7 +139,23 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/contacto?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/contacto" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/contacto?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/contacto" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/diseno-web-ensenada</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/diseno-web-ensenada" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/diseno-web-ensenada?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/diseno-web-ensenada" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/diseno-web-ensenada?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/diseno-web-ensenada" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/diseno-web-ensenada?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/diseno-web-ensenada" />
@@ -91,7 +171,23 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/diseno-web-tijuana?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/diseno-web-tijuana" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/diseno-web-tijuana?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/diseno-web-tijuana" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/ecommerce</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/ecommerce" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/ecommerce?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/ecommerce" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/ecommerce?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/ecommerce" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/ecommerce?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/ecommerce" />
@@ -107,7 +203,23 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/google-ads?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/google-ads" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/google-ads?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/google-ads" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/google-ads-ensenada</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/google-ads-ensenada" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/google-ads-ensenada?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/google-ads-ensenada" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/google-ads-ensenada?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/google-ads-ensenada" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/google-ads-ensenada?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/google-ads-ensenada" />
@@ -123,7 +235,23 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/google-ads-tijuana?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/google-ads-tijuana" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/google-ads-tijuana?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/google-ads-tijuana" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/marketing-medicos</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/marketing-medicos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/marketing-medicos?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/marketing-medicos" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/marketing-medicos?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/marketing-medicos" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/marketing-medicos?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/marketing-medicos" />
@@ -139,7 +267,23 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/meta-ads?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/meta-ads" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/meta-ads?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/meta-ads" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/meta-ads-ensenada</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/meta-ads-ensenada" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/meta-ads-ensenada?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/meta-ads-ensenada" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/meta-ads-ensenada?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/meta-ads-ensenada" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/meta-ads-ensenada?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/meta-ads-ensenada" />
@@ -155,7 +299,23 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/meta-ads-tijuana?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/meta-ads-tijuana" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/meta-ads-tijuana?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/meta-ads-tijuana" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/precios</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/precios" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/precios?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/precios" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/precios?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/precios" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/precios?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/precios" />
@@ -171,7 +331,23 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/recursos/diagnostico?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/recursos/diagnostico" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/recursos/diagnostico?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/recursos/diagnostico" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/seo</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/seo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/seo?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/seo" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/seo?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/seo" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/seo?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/seo" />
@@ -187,7 +363,23 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/seo-ensenada?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/seo-ensenada" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/seo-ensenada?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/seo-ensenada" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/seo-tijuana</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/seo-tijuana" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/seo-tijuana?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/seo-tijuana" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/seo-tijuana?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/seo-tijuana" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/seo-tijuana?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/seo-tijuana" />
@@ -203,7 +395,23 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/servicios?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/servicios" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/servicios?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/servicios" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/servicios/agente-ia</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/servicios/agente-ia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/servicios/agente-ia?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/servicios/agente-ia" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/servicios/agente-ia?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/servicios/agente-ia" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/servicios/agente-ia?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/servicios/agente-ia" />
@@ -219,7 +427,23 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/servicios/automatizacion?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/servicios/automatizacion" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/servicios/automatizacion?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/servicios/automatizacion" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/servicios/marketing</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/servicios/marketing" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/servicios/marketing?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/servicios/marketing" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/servicios/marketing?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/servicios/marketing" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/servicios/marketing?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/servicios/marketing" />
@@ -235,7 +459,23 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/servicios/produccion?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/servicios/produccion" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/servicios/produccion?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/servicios/produccion" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/servicios/video-con-dron</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/servicios/video-con-dron" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/servicios/video-con-dron?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/servicios/video-con-dron" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/servicios/video-con-dron?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/servicios/video-con-dron" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/servicios/video-con-dron?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/servicios/video-con-dron" />
@@ -251,7 +491,23 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/servicios/websites?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/servicios/websites" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/servicios/websites?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/servicios/websites" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/trabajo</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/trabajo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/trabajo?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/trabajo" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/trabajo?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/trabajo" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/trabajo?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/trabajo" />
@@ -267,7 +523,23 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/video-con-dron-ensenada?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/video-con-dron-ensenada" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/video-con-dron-ensenada?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/video-con-dron-ensenada" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog" />
@@ -283,7 +555,23 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/recursos/diagnostico/clinicas?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/recursos/diagnostico/clinicas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/recursos/diagnostico/clinicas?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/recursos/diagnostico/clinicas" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/recursos/diagnostico/dental</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/recursos/diagnostico/dental" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/recursos/diagnostico/dental?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/recursos/diagnostico/dental" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/recursos/diagnostico/dental?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/recursos/diagnostico/dental" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/recursos/diagnostico/dental?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/recursos/diagnostico/dental" />
@@ -299,7 +587,23 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/recursos/diagnostico/belleza-bienestar?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/recursos/diagnostico/belleza-bienestar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/recursos/diagnostico/belleza-bienestar?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/recursos/diagnostico/belleza-bienestar" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/recursos/diagnostico/construccion</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/recursos/diagnostico/construccion" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/recursos/diagnostico/construccion?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/recursos/diagnostico/construccion" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/recursos/diagnostico/construccion?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/recursos/diagnostico/construccion" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/recursos/diagnostico/construccion?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/recursos/diagnostico/construccion" />
@@ -315,7 +619,23 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/recursos/diagnostico/inmobiliarias?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/recursos/diagnostico/inmobiliarias" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/recursos/diagnostico/inmobiliarias?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/recursos/diagnostico/inmobiliarias" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/recursos/diagnostico/restaurantes</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/recursos/diagnostico/restaurantes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/recursos/diagnostico/restaurantes?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/recursos/diagnostico/restaurantes" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/recursos/diagnostico/restaurantes?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/recursos/diagnostico/restaurantes" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/recursos/diagnostico/restaurantes?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/recursos/diagnostico/restaurantes" />
@@ -331,7 +651,23 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/recursos/diagnostico/hospedaje?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/recursos/diagnostico/hospedaje" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/recursos/diagnostico/hospedaje?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/recursos/diagnostico/hospedaje" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/recursos/diagnostico/turismo</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/recursos/diagnostico/turismo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/recursos/diagnostico/turismo?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/recursos/diagnostico/turismo" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/recursos/diagnostico/turismo?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/recursos/diagnostico/turismo" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/recursos/diagnostico/turismo?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/recursos/diagnostico/turismo" />
@@ -347,7 +683,24 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/recursos/diagnostico/otros?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/recursos/diagnostico/otros" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/recursos/diagnostico/otros?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/recursos/diagnostico/otros" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/cuanto-cuesta-el-seo-en-mexico</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/cuanto-cuesta-el-seo-en-mexico" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/cuanto-cuesta-el-seo-en-mexico?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/cuanto-cuesta-el-seo-en-mexico" />
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/cuanto-cuesta-el-seo-en-mexico?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/cuanto-cuesta-el-seo-en-mexico" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/cuanto-cuesta-el-seo-en-mexico?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/cuanto-cuesta-el-seo-en-mexico" />
@@ -365,7 +718,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/cuanto-cuesta-una-pagina-web-en-mexico?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/cuanto-cuesta-una-pagina-web-en-mexico" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/cuanto-cuesta-una-pagina-web-en-mexico?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/cuanto-cuesta-una-pagina-web-en-mexico" />
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/google-ads-vs-meta-ads</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/google-ads-vs-meta-ads" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/google-ads-vs-meta-ads?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/google-ads-vs-meta-ads" />
+    <lastmod>2026-06-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/google-ads-vs-meta-ads?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/google-ads-vs-meta-ads" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/google-ads-vs-meta-ads?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/google-ads-vs-meta-ads" />
@@ -383,7 +754,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/errores-de-google-ads?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/errores-de-google-ads" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/errores-de-google-ads?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/errores-de-google-ads" />
+    <lastmod>2026-07-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/guia-marketing-inmobiliario</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/guia-marketing-inmobiliario" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/guia-marketing-inmobiliario?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/guia-marketing-inmobiliario" />
+    <lastmod>2026-07-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/guia-marketing-inmobiliario?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/guia-marketing-inmobiliario" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/guia-marketing-inmobiliario?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/guia-marketing-inmobiliario" />
@@ -401,7 +790,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/como-generar-leads-inmobiliarios?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/como-generar-leads-inmobiliarios" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/como-generar-leads-inmobiliarios?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/como-generar-leads-inmobiliarios" />
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/mapa-interactivo-de-lotes</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/mapa-interactivo-de-lotes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/mapa-interactivo-de-lotes?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/mapa-interactivo-de-lotes" />
+    <lastmod>2026-07-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/mapa-interactivo-de-lotes?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/mapa-interactivo-de-lotes" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/mapa-interactivo-de-lotes?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/mapa-interactivo-de-lotes" />
@@ -419,7 +826,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/seguimiento-de-leads-inmobiliarios?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/seguimiento-de-leads-inmobiliarios" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/seguimiento-de-leads-inmobiliarios?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/seguimiento-de-leads-inmobiliarios" />
+    <lastmod>2026-07-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/seo-local-guia</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/seo-local-guia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/seo-local-guia?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/seo-local-guia" />
+    <lastmod>2026-07-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/seo-local-guia?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/seo-local-guia" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/seo-local-guia?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/seo-local-guia" />
@@ -437,7 +862,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/cuanto-invertir-en-facebook-ads?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/cuanto-invertir-en-facebook-ads" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/cuanto-invertir-en-facebook-ads?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/cuanto-invertir-en-facebook-ads" />
+    <lastmod>2026-07-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/errores-de-seo</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/errores-de-seo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/errores-de-seo?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/errores-de-seo" />
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/errores-de-seo?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/errores-de-seo" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/errores-de-seo?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/errores-de-seo" />
@@ -455,7 +898,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/agencia-o-freelancer-marketing?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/agencia-o-freelancer-marketing" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/agencia-o-freelancer-marketing?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/agencia-o-freelancer-marketing" />
+    <lastmod>2026-08-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/cuanto-invertir-en-marketing-inmobiliario</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/cuanto-invertir-en-marketing-inmobiliario" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/cuanto-invertir-en-marketing-inmobiliario?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/cuanto-invertir-en-marketing-inmobiliario" />
+    <lastmod>2026-08-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/cuanto-invertir-en-marketing-inmobiliario?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/cuanto-invertir-en-marketing-inmobiliario" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/cuanto-invertir-en-marketing-inmobiliario?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/cuanto-invertir-en-marketing-inmobiliario" />
@@ -473,7 +934,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/guia-seo?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/guia-seo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/guia-seo?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/guia-seo" />
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/guia-google-ads</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/guia-google-ads" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/guia-google-ads?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/guia-google-ads" />
+    <lastmod>2026-08-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/guia-google-ads?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/guia-google-ads" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/guia-google-ads?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/guia-google-ads" />
@@ -491,7 +970,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/cuanto-cuesta-google-ads-en-mexico?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/cuanto-cuesta-google-ads-en-mexico" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/cuanto-cuesta-google-ads-en-mexico?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/cuanto-cuesta-google-ads-en-mexico" />
+    <lastmod>2026-08-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/cuanto-tarda-el-seo</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/cuanto-tarda-el-seo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/cuanto-tarda-el-seo?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/cuanto-tarda-el-seo" />
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/cuanto-tarda-el-seo?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/cuanto-tarda-el-seo" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/cuanto-tarda-el-seo?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/cuanto-tarda-el-seo" />
@@ -509,7 +1006,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/seo-vs-google-ads?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/seo-vs-google-ads" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/seo-vs-google-ads?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/seo-vs-google-ads" />
+    <lastmod>2026-08-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/guia-marketing-medico</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/guia-marketing-medico" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/guia-marketing-medico?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/guia-marketing-medico" />
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/guia-marketing-medico?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/guia-marketing-medico" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/guia-marketing-medico?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/guia-marketing-medico" />
@@ -527,7 +1042,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/como-atraer-pacientes-de-estados-unidos?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/como-atraer-pacientes-de-estados-unidos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/como-atraer-pacientes-de-estados-unidos?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/como-atraer-pacientes-de-estados-unidos" />
+    <lastmod>2026-08-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/optimizar-google-business-profile</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/optimizar-google-business-profile" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/optimizar-google-business-profile?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/optimizar-google-business-profile" />
+    <lastmod>2026-08-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/optimizar-google-business-profile?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/optimizar-google-business-profile" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/optimizar-google-business-profile?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/optimizar-google-business-profile" />
@@ -545,7 +1078,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/como-medir-conversiones-google-ads?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/como-medir-conversiones-google-ads" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/como-medir-conversiones-google-ads?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/como-medir-conversiones-google-ads" />
+    <lastmod>2026-08-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/cuanto-invertir-en-marketing-digital</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/cuanto-invertir-en-marketing-digital" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/cuanto-invertir-en-marketing-digital?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/cuanto-invertir-en-marketing-digital" />
+    <lastmod>2026-08-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/cuanto-invertir-en-marketing-digital?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/cuanto-invertir-en-marketing-digital" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/cuanto-invertir-en-marketing-digital?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/cuanto-invertir-en-marketing-digital" />
@@ -563,7 +1114,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/landing-page-vs-pagina-web?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/landing-page-vs-pagina-web" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/landing-page-vs-pagina-web?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/landing-page-vs-pagina-web" />
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/guia-meta-ads</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/guia-meta-ads" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/guia-meta-ads?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/guia-meta-ads" />
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/guia-meta-ads?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/guia-meta-ads" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/guia-meta-ads?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/guia-meta-ads" />
@@ -581,7 +1150,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/facebook-ads-o-instagram-ads?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/facebook-ads-o-instagram-ads" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/facebook-ads-o-instagram-ads?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/facebook-ads-o-instagram-ads" />
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/que-es-el-pixel-de-meta</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/que-es-el-pixel-de-meta" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/que-es-el-pixel-de-meta?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/que-es-el-pixel-de-meta" />
+    <lastmod>2026-08-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/que-es-el-pixel-de-meta?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/que-es-el-pixel-de-meta" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/que-es-el-pixel-de-meta?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/que-es-el-pixel-de-meta" />
@@ -599,7 +1186,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/errores-de-facebook-ads?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/errores-de-facebook-ads" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/errores-de-facebook-ads?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/errores-de-facebook-ads" />
+    <lastmod>2026-09-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/guia-video-marketing</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/guia-video-marketing" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/guia-video-marketing?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/guia-video-marketing" />
+    <lastmod>2026-09-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/guia-video-marketing?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/guia-video-marketing" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/guia-video-marketing?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/guia-video-marketing" />
@@ -617,7 +1222,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/cuanto-cuesta-un-video-corporativo?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/cuanto-cuesta-un-video-corporativo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/cuanto-cuesta-un-video-corporativo?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/cuanto-cuesta-un-video-corporativo" />
+    <lastmod>2026-09-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/regulacion-de-drones-en-mexico</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/regulacion-de-drones-en-mexico" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/regulacion-de-drones-en-mexico?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/regulacion-de-drones-en-mexico" />
+    <lastmod>2026-09-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/regulacion-de-drones-en-mexico?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/regulacion-de-drones-en-mexico" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/regulacion-de-drones-en-mexico?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/regulacion-de-drones-en-mexico" />
@@ -635,7 +1258,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/presupuesto-para-google-ads?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/presupuesto-para-google-ads" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/presupuesto-para-google-ads?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/presupuesto-para-google-ads" />
+    <lastmod>2026-09-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/agencia-google-ads-o-hacerlo-yo</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/agencia-google-ads-o-hacerlo-yo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/agencia-google-ads-o-hacerlo-yo?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/agencia-google-ads-o-hacerlo-yo" />
+    <lastmod>2026-09-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/agencia-google-ads-o-hacerlo-yo?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/agencia-google-ads-o-hacerlo-yo" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/agencia-google-ads-o-hacerlo-yo?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/agencia-google-ads-o-hacerlo-yo" />
@@ -653,7 +1294,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/que-es-remarketing?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/que-es-remarketing" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/que-es-remarketing?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/que-es-remarketing" />
+    <lastmod>2026-09-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/guia-diseno-web</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/guia-diseno-web" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/guia-diseno-web?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/guia-diseno-web" />
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/guia-diseno-web?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/guia-diseno-web" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/guia-diseno-web?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/guia-diseno-web" />
@@ -671,7 +1330,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/cuanto-tarda-hacer-una-pagina-web?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/cuanto-tarda-hacer-una-pagina-web" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/cuanto-tarda-hacer-una-pagina-web?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/cuanto-tarda-hacer-una-pagina-web" />
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/wordpress-vs-desarrollo-a-medida</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/wordpress-vs-desarrollo-a-medida" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/wordpress-vs-desarrollo-a-medida?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/wordpress-vs-desarrollo-a-medida" />
+    <lastmod>2026-09-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/wordpress-vs-desarrollo-a-medida?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/wordpress-vs-desarrollo-a-medida" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/wordpress-vs-desarrollo-a-medida?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/wordpress-vs-desarrollo-a-medida" />
@@ -689,7 +1366,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/errores-de-diseno-web?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/errores-de-diseno-web" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/errores-de-diseno-web?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/errores-de-diseno-web" />
+    <lastmod>2026-09-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/checklist-para-lanzar-pagina-web</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/checklist-para-lanzar-pagina-web" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/checklist-para-lanzar-pagina-web?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/checklist-para-lanzar-pagina-web" />
+    <lastmod>2026-09-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/checklist-para-lanzar-pagina-web?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/checklist-para-lanzar-pagina-web" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/checklist-para-lanzar-pagina-web?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/checklist-para-lanzar-pagina-web" />
@@ -707,7 +1402,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/que-debe-incluir-una-pagina-web?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/que-debe-incluir-una-pagina-web" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/que-debe-incluir-una-pagina-web?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/que-debe-incluir-una-pagina-web" />
+    <lastmod>2026-09-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/pagina-web-o-redes-sociales</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/pagina-web-o-redes-sociales" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/pagina-web-o-redes-sociales?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/pagina-web-o-redes-sociales" />
+    <lastmod>2026-09-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/pagina-web-o-redes-sociales?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/pagina-web-o-redes-sociales" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/pagina-web-o-redes-sociales?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/pagina-web-o-redes-sociales" />
@@ -725,7 +1438,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/velocidad-de-carga-pagina-web?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/velocidad-de-carga-pagina-web" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/velocidad-de-carga-pagina-web?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/velocidad-de-carga-pagina-web" />
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/que-es-hosting</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/que-es-hosting" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/que-es-hosting?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/que-es-hosting" />
+    <lastmod>2026-10-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/que-es-hosting?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/que-es-hosting" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/que-es-hosting?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/que-es-hosting" />
@@ -743,7 +1474,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/como-elegir-un-dominio?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/como-elegir-un-dominio" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/como-elegir-un-dominio?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/como-elegir-un-dominio" />
+    <lastmod>2026-10-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/cuando-redisenar-pagina-web</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/cuando-redisenar-pagina-web" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/cuando-redisenar-pagina-web?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/cuando-redisenar-pagina-web" />
+    <lastmod>2026-10-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/cuando-redisenar-pagina-web?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/cuando-redisenar-pagina-web" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/cuando-redisenar-pagina-web?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/cuando-redisenar-pagina-web" />
@@ -761,7 +1510,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/guia-automatizacion-ia?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/guia-automatizacion-ia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/guia-automatizacion-ia?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/guia-automatizacion-ia" />
+    <lastmod>2026-10-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/que-es-un-crm</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/que-es-un-crm" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/que-es-un-crm?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/que-es-un-crm" />
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/que-es-un-crm?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/que-es-un-crm" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/que-es-un-crm?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/que-es-un-crm" />
@@ -779,7 +1546,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/whatsapp-business-api?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/whatsapp-business-api" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/whatsapp-business-api?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/whatsapp-business-api" />
+    <lastmod>2026-10-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/que-automatizar-en-mi-negocio</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/que-automatizar-en-mi-negocio" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/que-automatizar-en-mi-negocio?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/que-automatizar-en-mi-negocio" />
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/que-automatizar-en-mi-negocio?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/que-automatizar-en-mi-negocio" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/que-automatizar-en-mi-negocio?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/que-automatizar-en-mi-negocio" />
@@ -797,7 +1582,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/chatbot-con-ia-para-negocios?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/chatbot-con-ia-para-negocios" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/chatbot-con-ia-para-negocios?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/chatbot-con-ia-para-negocios" />
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/ia-en-marketing</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/ia-en-marketing" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/ia-en-marketing?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/ia-en-marketing" />
+    <lastmod>2026-10-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/ia-en-marketing?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/ia-en-marketing" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/ia-en-marketing?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/ia-en-marketing" />
@@ -815,7 +1618,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/email-marketing-para-pymes?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/email-marketing-para-pymes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/email-marketing-para-pymes?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/email-marketing-para-pymes" />
+    <lastmod>2026-10-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/conectar-formularios-a-crm</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/conectar-formularios-a-crm" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/conectar-formularios-a-crm?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/conectar-formularios-a-crm" />
+    <lastmod>2026-10-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/conectar-formularios-a-crm?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/conectar-formularios-a-crm" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/conectar-formularios-a-crm?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/conectar-formularios-a-crm" />
@@ -833,7 +1654,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/automatizar-seguimiento-de-ventas?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/automatizar-seguimiento-de-ventas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/automatizar-seguimiento-de-ventas?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/automatizar-seguimiento-de-ventas" />
+    <lastmod>2026-11-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/guia-landing-pages</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/guia-landing-pages" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/guia-landing-pages?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/guia-landing-pages" />
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/guia-landing-pages?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/guia-landing-pages" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/guia-landing-pages?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/guia-landing-pages" />
@@ -851,7 +1690,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/como-conseguir-resenas-google-medicos?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/como-conseguir-resenas-google-medicos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/como-conseguir-resenas-google-medicos?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/como-conseguir-resenas-google-medicos" />
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/google-ads-para-medicos-restricciones</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/google-ads-para-medicos-restricciones" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/google-ads-para-medicos-restricciones?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/google-ads-para-medicos-restricciones" />
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/google-ads-para-medicos-restricciones?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/google-ads-para-medicos-restricciones" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/google-ads-para-medicos-restricciones?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/google-ads-para-medicos-restricciones" />
@@ -869,7 +1726,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/eeat-contenido-medico?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/eeat-contenido-medico" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/eeat-contenido-medico?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/eeat-contenido-medico" />
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/sitio-web-para-clinicas</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/sitio-web-para-clinicas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/sitio-web-para-clinicas?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/sitio-web-para-clinicas" />
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/sitio-web-para-clinicas?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/sitio-web-para-clinicas" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/sitio-web-para-clinicas?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/sitio-web-para-clinicas" />
@@ -887,7 +1762,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/whatsapp-para-clinicas?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/whatsapp-para-clinicas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/whatsapp-para-clinicas?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/whatsapp-para-clinicas" />
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/redes-sociales-para-doctores</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/redes-sociales-para-doctores" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/redes-sociales-para-doctores?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/redes-sociales-para-doctores" />
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/redes-sociales-para-doctores?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/redes-sociales-para-doctores" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/redes-sociales-para-doctores?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/redes-sociales-para-doctores" />
@@ -905,7 +1798,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/cuanto-invertir-en-marketing-medico?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/cuanto-invertir-en-marketing-medico" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/cuanto-invertir-en-marketing-medico?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/cuanto-invertir-en-marketing-medico" />
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/errores-marketing-dental</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/errores-marketing-dental" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/errores-marketing-dental?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/errores-marketing-dental" />
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/errores-marketing-dental?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/errores-marketing-dental" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/errores-marketing-dental?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/errores-marketing-dental" />
@@ -923,7 +1834,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/como-evalua-google-a-tu-negocio?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/como-evalua-google-a-tu-negocio" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/como-evalua-google-a-tu-negocio?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/como-evalua-google-a-tu-negocio" />
+    <lastmod>2026-09-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/como-recomienda-chatgpt-a-tu-negocio</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/como-recomienda-chatgpt-a-tu-negocio" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/como-recomienda-chatgpt-a-tu-negocio?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/como-recomienda-chatgpt-a-tu-negocio" />
+    <lastmod>2026-09-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/como-recomienda-chatgpt-a-tu-negocio?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/como-recomienda-chatgpt-a-tu-negocio" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/como-recomienda-chatgpt-a-tu-negocio?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/como-recomienda-chatgpt-a-tu-negocio" />
@@ -941,7 +1870,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/mejor-punto-de-venta-mexico?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/mejor-punto-de-venta-mexico" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/mejor-punto-de-venta-mexico?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/mejor-punto-de-venta-mexico" />
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/negocio-exitoso-necesita-modernizarse</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/negocio-exitoso-necesita-modernizarse" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/negocio-exitoso-necesita-modernizarse?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/negocio-exitoso-necesita-modernizarse" />
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/negocio-exitoso-necesita-modernizarse?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/negocio-exitoso-necesita-modernizarse" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/negocio-exitoso-necesita-modernizarse?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/negocio-exitoso-necesita-modernizarse" />
@@ -959,7 +1906,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/menu-qr-para-restaurante?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/menu-qr-para-restaurante" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/menu-qr-para-restaurante?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/menu-qr-para-restaurante" />
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/reservas-directas-hotel</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/reservas-directas-hotel" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/reservas-directas-hotel?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/reservas-directas-hotel" />
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/reservas-directas-hotel?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/reservas-directas-hotel" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/reservas-directas-hotel?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/reservas-directas-hotel" />
@@ -977,7 +1942,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/reservas-directas-tours?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/reservas-directas-tours" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/reservas-directas-tours?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/reservas-directas-tours" />
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/citas-que-no-llegan-salon</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/citas-que-no-llegan-salon" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/citas-que-no-llegan-salon?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/citas-que-no-llegan-salon" />
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/citas-que-no-llegan-salon?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/citas-que-no-llegan-salon" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/citas-que-no-llegan-salon?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/citas-que-no-llegan-salon" />
@@ -995,7 +1978,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/constructora-cotiza-mucho-cierra-poco?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/constructora-cotiza-mucho-cierra-poco" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/constructora-cotiza-mucho-cierra-poco?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/constructora-cotiza-mucho-cierra-poco" />
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/buen-fin-para-negocios</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/buen-fin-para-negocios" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/buen-fin-para-negocios?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/buen-fin-para-negocios" />
+    <lastmod>2026-10-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/buen-fin-para-negocios?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/buen-fin-para-negocios" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/buen-fin-para-negocios?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/buen-fin-para-negocios" />
@@ -1013,7 +2014,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/apps-de-delivery-comisiones-restaurante?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/apps-de-delivery-comisiones-restaurante" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/apps-de-delivery-comisiones-restaurante?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/apps-de-delivery-comisiones-restaurante" />
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/posadas-y-cenas-de-fin-de-ano-restaurante</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/posadas-y-cenas-de-fin-de-ano-restaurante" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/posadas-y-cenas-de-fin-de-ano-restaurante?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/posadas-y-cenas-de-fin-de-ano-restaurante" />
+    <lastmod>2026-10-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/posadas-y-cenas-de-fin-de-ano-restaurante?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/posadas-y-cenas-de-fin-de-ano-restaurante" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/posadas-y-cenas-de-fin-de-ano-restaurante?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/posadas-y-cenas-de-fin-de-ano-restaurante" />
@@ -1031,7 +2050,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/cuanto-cuesta-un-branding-en-mexico?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/cuanto-cuesta-un-branding-en-mexico" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/cuanto-cuesta-un-branding-en-mexico?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/cuanto-cuesta-un-branding-en-mexico" />
+    <lastmod>2026-10-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/cuanto-cuesta-una-tienda-en-linea-en-mexico</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/cuanto-cuesta-una-tienda-en-linea-en-mexico" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/cuanto-cuesta-una-tienda-en-linea-en-mexico?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/cuanto-cuesta-una-tienda-en-linea-en-mexico" />
+    <lastmod>2026-10-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/cuanto-cuesta-una-tienda-en-linea-en-mexico?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/cuanto-cuesta-una-tienda-en-linea-en-mexico" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/cuanto-cuesta-una-tienda-en-linea-en-mexico?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/cuanto-cuesta-una-tienda-en-linea-en-mexico" />
@@ -1049,7 +2086,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/resenas-google-restaurante?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/resenas-google-restaurante" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/resenas-google-restaurante?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/resenas-google-restaurante" />
+    <lastmod>2026-10-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/marketing-digital-para-broker-inmobiliario</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/marketing-digital-para-broker-inmobiliario" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/marketing-digital-para-broker-inmobiliario?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/marketing-digital-para-broker-inmobiliario" />
+    <lastmod>2026-10-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/marketing-digital-para-broker-inmobiliario?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/marketing-digital-para-broker-inmobiliario" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/marketing-digital-para-broker-inmobiliario?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/marketing-digital-para-broker-inmobiliario" />
@@ -1067,7 +2122,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/anuncios-en-chatgpt?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/anuncios-en-chatgpt" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/anuncios-en-chatgpt?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/anuncios-en-chatgpt" />
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/tiktok-ads-para-negocios</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/tiktok-ads-para-negocios" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/tiktok-ads-para-negocios?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/tiktok-ads-para-negocios" />
+    <lastmod>2026-10-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/tiktok-ads-para-negocios?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/tiktok-ads-para-negocios" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/tiktok-ads-para-negocios?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/tiktok-ads-para-negocios" />
@@ -1085,7 +2158,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/marketing-industrial-tijuana?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/marketing-industrial-tijuana" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/marketing-industrial-tijuana?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/marketing-industrial-tijuana" />
+    <lastmod>2026-10-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/donde-anunciarte-segun-tu-giro</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/donde-anunciarte-segun-tu-giro" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/donde-anunciarte-segun-tu-giro?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/donde-anunciarte-segun-tu-giro" />
+    <lastmod>2026-10-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/donde-anunciarte-segun-tu-giro?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/donde-anunciarte-segun-tu-giro" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/donde-anunciarte-segun-tu-giro?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/donde-anunciarte-segun-tu-giro" />
@@ -1103,7 +2194,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/responder-rapido-a-tus-leads?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/responder-rapido-a-tus-leads" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/responder-rapido-a-tus-leads?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/responder-rapido-a-tus-leads" />
+    <lastmod>2026-10-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/vender-a-compradores-extranjeros-baja-california</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/vender-a-compradores-extranjeros-baja-california" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/vender-a-compradores-extranjeros-baja-california?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/vender-a-compradores-extranjeros-baja-california" />
+    <lastmod>2026-10-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/vender-a-compradores-extranjeros-baja-california?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/vender-a-compradores-extranjeros-baja-california" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/vender-a-compradores-extranjeros-baja-california?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/vender-a-compradores-extranjeros-baja-california" />
@@ -1121,7 +2230,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/mercado-inmobiliario-baja-california-los-cabos?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/mercado-inmobiliario-baja-california-los-cabos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/mercado-inmobiliario-baja-california-los-cabos?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/mercado-inmobiliario-baja-california-los-cabos" />
+    <lastmod>2026-10-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/como-lanzar-una-preventa-inmobiliaria</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/como-lanzar-una-preventa-inmobiliaria" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/como-lanzar-una-preventa-inmobiliaria?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/como-lanzar-una-preventa-inmobiliaria" />
+    <lastmod>2026-10-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/como-lanzar-una-preventa-inmobiliaria?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/como-lanzar-una-preventa-inmobiliaria" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/como-lanzar-una-preventa-inmobiliaria?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/como-lanzar-una-preventa-inmobiliaria" />
@@ -1139,7 +2266,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/como-conseguir-propiedades-en-exclusiva?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/como-conseguir-propiedades-en-exclusiva" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/como-conseguir-propiedades-en-exclusiva?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/como-conseguir-propiedades-en-exclusiva" />
+    <lastmod>2026-10-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/empleos-que-la-ia-puede-reemplazar-mexico</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/empleos-que-la-ia-puede-reemplazar-mexico" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/empleos-que-la-ia-puede-reemplazar-mexico?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/empleos-que-la-ia-puede-reemplazar-mexico" />
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/empleos-que-la-ia-puede-reemplazar-mexico?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/empleos-que-la-ia-puede-reemplazar-mexico" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/empleos-que-la-ia-puede-reemplazar-mexico?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/empleos-que-la-ia-puede-reemplazar-mexico" />
@@ -1157,7 +2302,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/estafas-con-ia-clonacion-de-voz?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/estafas-con-ia-clonacion-de-voz" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/estafas-con-ia-clonacion-de-voz?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/estafas-con-ia-clonacion-de-voz" />
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/chatgpt-gemini-o-claude</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/chatgpt-gemini-o-claude" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/chatgpt-gemini-o-claude?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/chatgpt-gemini-o-claude" />
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/chatgpt-gemini-o-claude?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/chatgpt-gemini-o-claude" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/chatgpt-gemini-o-claude?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/chatgpt-gemini-o-claude" />
@@ -1175,7 +2338,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/es-seguro-usar-chatgpt-con-datos-de-tu-negocio?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/es-seguro-usar-chatgpt-con-datos-de-tu-negocio" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/es-seguro-usar-chatgpt-con-datos-de-tu-negocio?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/es-seguro-usar-chatgpt-con-datos-de-tu-negocio" />
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/que-estudiar-en-la-era-de-la-ia</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/que-estudiar-en-la-era-de-la-ia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/que-estudiar-en-la-era-de-la-ia?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/que-estudiar-en-la-era-de-la-ia" />
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/que-estudiar-en-la-era-de-la-ia?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/que-estudiar-en-la-era-de-la-ia" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/que-estudiar-en-la-era-de-la-ia?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/que-estudiar-en-la-era-de-la-ia" />
@@ -1193,7 +2374,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/como-saber-si-una-imagen-es-ia?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/como-saber-si-una-imagen-es-ia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/como-saber-si-una-imagen-es-ia?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/como-saber-si-una-imagen-es-ia" />
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/agentes-de-ia-para-negocios</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/agentes-de-ia-para-negocios" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/agentes-de-ia-para-negocios?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/agentes-de-ia-para-negocios" />
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/agentes-de-ia-para-negocios?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/agentes-de-ia-para-negocios" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/agentes-de-ia-para-negocios?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/agentes-de-ia-para-negocios" />
@@ -1211,7 +2410,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/chatgpt-dots-que-son?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/chatgpt-dots-que-son" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/chatgpt-dots-que-son?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/chatgpt-dots-que-son" />
+    <lastmod>2026-10-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/claude-duet-que-es</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/claude-duet-que-es" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/claude-duet-que-es?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/claude-duet-que-es" />
+    <lastmod>2026-10-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/claude-duet-que-es?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/claude-duet-que-es" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/claude-duet-que-es?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/claude-duet-que-es" />
@@ -1229,7 +2446,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/meta-muse-que-es?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/meta-muse-que-es" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/meta-muse-que-es?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/meta-muse-que-es" />
+    <lastmod>2026-10-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/seo-avanzado-herramientas-y-auditoria</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/seo-avanzado-herramientas-y-auditoria" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/seo-avanzado-herramientas-y-auditoria?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/seo-avanzado-herramientas-y-auditoria" />
+    <lastmod>2026-11-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/seo-avanzado-herramientas-y-auditoria?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/seo-avanzado-herramientas-y-auditoria" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/seo-avanzado-herramientas-y-auditoria?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/seo-avanzado-herramientas-y-auditoria" />
@@ -1247,7 +2482,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/meta-ads-avanzado-pruebas-ab-reels-embudo?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/meta-ads-avanzado-pruebas-ab-reels-embudo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/meta-ads-avanzado-pruebas-ab-reels-embudo?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/meta-ads-avanzado-pruebas-ab-reels-embudo" />
+    <lastmod>2026-11-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/editar-videos-para-redes-como-pro</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/editar-videos-para-redes-como-pro" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/editar-videos-para-redes-como-pro?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/editar-videos-para-redes-como-pro" />
+    <lastmod>2026-11-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/editar-videos-para-redes-como-pro?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/editar-videos-para-redes-como-pro" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/editar-videos-para-redes-como-pro?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/editar-videos-para-redes-como-pro" />
@@ -1265,7 +2518,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/que-es-google-tag-manager?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/que-es-google-tag-manager" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/que-es-google-tag-manager?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/que-es-google-tag-manager" />
+    <lastmod>2026-11-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/eventos-de-meta-y-etiquetas-de-google</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/eventos-de-meta-y-etiquetas-de-google" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/eventos-de-meta-y-etiquetas-de-google?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/eventos-de-meta-y-etiquetas-de-google" />
+    <lastmod>2026-11-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/eventos-de-meta-y-etiquetas-de-google?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/eventos-de-meta-y-etiquetas-de-google" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/eventos-de-meta-y-etiquetas-de-google?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/eventos-de-meta-y-etiquetas-de-google" />
@@ -1283,7 +2554,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/pinterest-para-negocios?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/pinterest-para-negocios" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/pinterest-para-negocios?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/pinterest-para-negocios" />
+    <lastmod>2026-11-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/whatsapp-cobra-mensajes-de-servicio</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/whatsapp-cobra-mensajes-de-servicio" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/whatsapp-cobra-mensajes-de-servicio?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/whatsapp-cobra-mensajes-de-servicio" />
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/whatsapp-cobra-mensajes-de-servicio?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/whatsapp-cobra-mensajes-de-servicio" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/whatsapp-cobra-mensajes-de-servicio?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/whatsapp-cobra-mensajes-de-servicio" />
@@ -1301,7 +2590,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/google-ai-max-para-busqueda?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/google-ai-max-para-busqueda" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/google-ai-max-para-busqueda?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/google-ai-max-para-busqueda" />
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/plan-de-marketing-2027</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/plan-de-marketing-2027" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/plan-de-marketing-2027?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/plan-de-marketing-2027" />
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/plan-de-marketing-2027?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/plan-de-marketing-2027" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/plan-de-marketing-2027?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/plan-de-marketing-2027" />
@@ -1319,7 +2626,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/punto-de-venta-para-restaurantes?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/punto-de-venta-para-restaurantes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/punto-de-venta-para-restaurantes?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/punto-de-venta-para-restaurantes" />
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/punto-de-venta-para-tienda-de-abarrotes</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/punto-de-venta-para-tienda-de-abarrotes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/punto-de-venta-para-tienda-de-abarrotes?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/punto-de-venta-para-tienda-de-abarrotes" />
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/punto-de-venta-para-tienda-de-abarrotes?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/punto-de-venta-para-tienda-de-abarrotes" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/punto-de-venta-para-tienda-de-abarrotes?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/punto-de-venta-para-tienda-de-abarrotes" />
@@ -1337,7 +2662,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/punto-de-venta-para-cafeterias?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/punto-de-venta-para-cafeterias" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/punto-de-venta-para-cafeterias?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/punto-de-venta-para-cafeterias" />
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/costo-documentar-obra-con-dron</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/costo-documentar-obra-con-dron" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/costo-documentar-obra-con-dron?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/costo-documentar-obra-con-dron" />
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/costo-documentar-obra-con-dron?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/costo-documentar-obra-con-dron" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/costo-documentar-obra-con-dron?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/costo-documentar-obra-con-dron" />
@@ -1355,7 +2698,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/pedidos-por-whatsapp-punto-de-venta-restaurante?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/pedidos-por-whatsapp-punto-de-venta-restaurante" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/pedidos-por-whatsapp-punto-de-venta-restaurante?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/pedidos-por-whatsapp-punto-de-venta-restaurante" />
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/auditoria-google-ads-tijuana</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/auditoria-google-ads-tijuana" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/auditoria-google-ads-tijuana?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/auditoria-google-ads-tijuana" />
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/auditoria-google-ads-tijuana?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/auditoria-google-ads-tijuana" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/auditoria-google-ads-tijuana?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/auditoria-google-ads-tijuana" />
@@ -1373,7 +2734,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/costo-por-cita-meta-ads-whatsapp?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/costo-por-cita-meta-ads-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/costo-por-cita-meta-ads-whatsapp?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/costo-por-cita-meta-ads-whatsapp" />
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/agenda-en-linea-para-clinicas</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/agenda-en-linea-para-clinicas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/agenda-en-linea-para-clinicas?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/agenda-en-linea-para-clinicas" />
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/agenda-en-linea-para-clinicas?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/agenda-en-linea-para-clinicas" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/agenda-en-linea-para-clinicas?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/agenda-en-linea-para-clinicas" />
@@ -1391,7 +2770,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/video-con-dron-hoteles-vinicolas-valle-de-guadalupe?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/video-con-dron-hoteles-vinicolas-valle-de-guadalupe" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/video-con-dron-hoteles-vinicolas-valle-de-guadalupe?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/video-con-dron-hoteles-vinicolas-valle-de-guadalupe" />
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/web-bilingue-proveedor-industrial</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/web-bilingue-proveedor-industrial" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/web-bilingue-proveedor-industrial?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/web-bilingue-proveedor-industrial" />
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/web-bilingue-proveedor-industrial?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/web-bilingue-proveedor-industrial" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/web-bilingue-proveedor-industrial?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/web-bilingue-proveedor-industrial" />
@@ -1409,7 +2806,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/google-maps-no-llaman?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/google-maps-no-llaman" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/google-maps-no-llaman?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/google-maps-no-llaman" />
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/que-es-mcp-model-context-protocol</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/que-es-mcp-model-context-protocol" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/que-es-mcp-model-context-protocol?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/que-es-mcp-model-context-protocol" />
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/que-es-mcp-model-context-protocol?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/que-es-mcp-model-context-protocol" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/que-es-mcp-model-context-protocol?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/que-es-mcp-model-context-protocol" />
@@ -1427,6 +2842,15 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/mcp-vs-api?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/mcp-vs-api" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/mcp-vs-api?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/mcp-vs-api" />
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/conectar-ia-sin-amarrarte-a-un-proveedor</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/conectar-ia-sin-amarrarte-a-un-proveedor" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/conectar-ia-sin-amarrarte-a-un-proveedor?lang=en" />
@@ -1436,7 +2860,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/conectar-ia-sin-amarrarte-a-un-proveedor?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/conectar-ia-sin-amarrarte-a-un-proveedor" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/conectar-ia-sin-amarrarte-a-un-proveedor?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/conectar-ia-sin-amarrarte-a-un-proveedor" />
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/que-necesitas-para-conectar-ia-a-tus-sistemas</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/que-necesitas-para-conectar-ia-a-tus-sistemas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/que-necesitas-para-conectar-ia-a-tus-sistemas?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/que-necesitas-para-conectar-ia-a-tus-sistemas" />
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/que-necesitas-para-conectar-ia-a-tus-sistemas?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/que-necesitas-para-conectar-ia-a-tus-sistemas" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/que-necesitas-para-conectar-ia-a-tus-sistemas?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/que-necesitas-para-conectar-ia-a-tus-sistemas" />
