@@ -1460,4 +1460,13 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://aphelion.mx/blog/mcp-vs-api</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/mcp-vs-api" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/mcp-vs-api?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/mcp-vs-api" />
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

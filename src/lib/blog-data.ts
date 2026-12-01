@@ -22207,6 +22207,248 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
     },
   },
+  {
+    slug: "mcp-vs-api",
+    title: "MCP vs API: What's the Difference and When You Need Each",
+    titleEs: "MCP vs API: cuál es la diferencia y cuándo necesitas cada una",
+    category: "Automation",
+    categoryEs: "Automatización",
+    excerpt: "An API is the door into your system. MCP is the sign that tells an AI the door exists, what is behind it and how to open it. You do not choose between them, and here is why.",
+    excerptEs: "Una API es la puerta a tu sistema. MCP es el letrero que le dice a una IA que la puerta existe, qué hay detrás y cómo se abre. No eliges entre las dos, y aquí está por qué.",
+    readingTime: 8,
+    date: "2026-12-03",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "**They are not competitors and you do not pick one.** An [[API|api]] is how two programs talk to each other, and it has existed for decades. MCP is a layer on top that describes those abilities in a way an AI model can read and choose from on its own. Without an API there is usually nothing for MCP to wrap. Without MCP, a model cannot discover what your API can do unless a developer writes that in by hand, for every model, every time.",
+    ledeEs: "**No son competidores y no eliges una.** Una [[API|api]] es la forma en que dos programas se hablan, y existe desde hace décadas. MCP es una capa encima que describe esas capacidades en un formato que un modelo de IA puede leer y elegir por su cuenta. Sin API normalmente no hay nada que MCP envuelva. Sin MCP, un modelo no puede descubrir qué sabe hacer tu API a menos que un programador se lo escriba a mano, para cada modelo, cada vez.",
+    sections: [
+      {
+        id: "la-diferencia-en-una-frase",
+        heading: "The difference in one sentence",
+        headingEs: "La diferencia en una frase",
+        body: [
+          "An API answers 'how do I do this'. MCP answers 'what can be done here, and should I do it now'.",
+          "Your booking system's API has a function that creates an appointment. It expects a date, a time and a patient. It does exactly that, every time, for whoever calls it correctly. It has no opinion about when it should be called.",
+          "MCP is the catalogue in front of it. It tells the model: there is an action here called create appointment, it needs a date, a time and a name, and it returns a confirmation. The model reads that and decides, in the middle of a conversation it has never seen before, that this is the moment to use it.",
+        ],
+        bodyEs: [
+          "Una API contesta «cómo hago esto». MCP contesta «qué se puede hacer aquí, y debería hacerlo ahora».",
+          "La API de tu sistema de citas tiene una función que crea una cita. Espera una fecha, una hora y un paciente. Hace exactamente eso, siempre, para quien la llame correctamente. No tiene opinión sobre cuándo debería llamarse.",
+          "MCP es el catálogo que va enfrente. Le dice al modelo: aquí hay una acción que se llama crear cita, necesita una fecha, una hora y un nombre, y devuelve una confirmación. El modelo lee eso y decide, en medio de una conversación que nunca había visto, que este es el momento de usarla.",
+        ],
+        diagram: {
+          kind: "table",
+          title: "Same system, two different jobs",
+          titleEs: "El mismo sistema, dos trabajos distintos",
+          columns: [
+            {
+              label: "API",
+              labelEs: "API",
+            },
+            {
+              label: "MCP",
+              labelEs: "MCP",
+            },
+          ],
+          rows: [
+            {
+              label: "What it is",
+              labelEs: "Qué es",
+              cells: [
+                {
+                  text: "A way for two programs to talk",
+                  textEs: "Una forma de que dos programas se hablen",
+                },
+                {
+                  text: "A way to describe those abilities to a model",
+                  textEs: "Una forma de describirle esas capacidades a un modelo",
+                },
+              ],
+            },
+            {
+              label: "Who reads it",
+              labelEs: "Quién la lee",
+              cells: [
+                {
+                  text: "A developer, once, while building",
+                  textEs: "Un programador, una vez, mientras construye",
+                },
+                {
+                  text: "The model, every conversation",
+                  textEs: "El modelo, en cada conversación",
+                },
+              ],
+            },
+            {
+              label: "Who decides when to use it",
+              labelEs: "Quién decide cuándo usarla",
+              cells: [
+                {
+                  text: "Code written in advance",
+                  textEs: "Código escrito por adelantado",
+                },
+                {
+                  text: "The model, reading the situation",
+                  textEs: "El modelo, leyendo la situación",
+                },
+              ],
+            },
+            {
+              label: "If you change assistant",
+              labelEs: "Si cambias de asistente",
+              cells: [
+                {
+                  text: "Rewrite the integration",
+                  textEs: "Reescribes la integración",
+                },
+                {
+                  text: "Reconnect the same connector",
+                  textEs: "Reconectas el mismo conector",
+                },
+              ],
+            },
+          ],
+        },
+      },
+      {
+        id: "por-que-no-basta-la-api",
+        heading: "Why an API alone was not enough",
+        headingEs: "Por qué la API sola no alcanzaba",
+        body: [
+          "APIs were designed for programs that already know what they want. A developer reads the documentation, decides which function to call and writes the code that calls it. The decision happens months before the customer ever types anything.",
+          "A conversation does not work that way. The person writes something you did not anticipate, and the useful answer depends on which of thirty possible actions fits. Writing that decision tree by hand is where integrations used to die: it works for the ten phrasings you thought of and breaks on the eleventh.",
+          "What MCP adds is not new capability. It is a standard way for the system to describe itself, so the choosing can happen at the moment of the conversation instead of in code written last quarter.",
+        ],
+        bodyEs: [
+          "Las API se diseñaron para programas que ya saben qué quieren. Un programador lee la documentación, decide qué función llamar y escribe el código que la llama. La decisión ocurre meses antes de que el cliente escriba nada.",
+          "Una conversación no funciona así. La persona escribe algo que no anticipaste, y la respuesta útil depende de cuál de treinta acciones posibles encaja. Escribir ese árbol de decisiones a mano es donde se morían las integraciones: funciona para las diez formas de preguntar que se te ocurrieron y se rompe en la once.",
+          "Lo que MCP agrega no es capacidad nueva. Es una forma estándar de que el sistema se describa a sí mismo, para que la elección ocurra en el momento de la conversación y no en código escrito el trimestre pasado.",
+        ],
+      },
+      {
+        id: "cuando-necesitas-cada-una",
+        heading: "When you need each one",
+        headingEs: "Cuándo necesitas cada una",
+        body: [
+          "You need an API when two systems have to exchange information on a schedule or on an event, with no conversation involved. Your web form writes into your CRM. Your invoicing system pulls yesterday's orders. Nobody is talking to anything; it just has to happen reliably.",
+          "You need MCP on top when a person is asking in their own words and the answer depends on live data. Whether Thursday is free. Whether that model is in stock. What this customer ordered last time.",
+          "Most businesses end up with both, and in that order. The API is the foundation, the connector is what lets a conversation use it. Building the connector first, on top of a system with no API and no clean data, is the expensive mistake.",
+        ],
+        bodyEs: [
+          "Necesitas una API cuando dos sistemas tienen que intercambiar información por horario o por evento, sin conversación de por medio. Tu formulario web escribe en tu CRM. Tu sistema de facturación jala los pedidos de ayer. Nadie le está hablando a nada, simplemente tiene que ocurrir sin fallar.",
+          "Necesitas MCP encima cuando una persona pregunta con sus propias palabras y la respuesta depende de datos vivos. Si el jueves está libre. Si ese modelo hay en existencia. Qué pidió este cliente la vez pasada.",
+          "La mayoría de los negocios termina con ambas, y en ese orden. La API es el cimiento, el conector es lo que permite que una conversación lo use. Construir el conector primero, encima de un sistema sin API y con datos sucios, es el error caro.",
+        ],
+        diagram: {
+          kind: "funnel",
+          title: "The order that works",
+          titleEs: "El orden que sí funciona",
+          note: "Skipping a step does not save money, it moves the cost to the step after.",
+          noteEs: "Saltarse un paso no ahorra dinero, mueve el costo al paso siguiente.",
+          steps: [
+            {
+              label: "1. The data lives in a system",
+              labelEs: "1. Los datos viven en un sistema",
+              detail: "Not in a notebook, not in WhatsApp screenshots, not in one person's head.",
+              detailEs: "No en un cuaderno, no en capturas de WhatsApp, no en la cabeza de una persona.",
+            },
+            {
+              label: "2. That system has an API",
+              labelEs: "2. Ese sistema tiene API",
+              detail: "Something can read and write to it from outside, with permissions.",
+              detailEs: "Algo puede leerlo y escribirle desde fuera, con permisos.",
+            },
+            {
+              label: "3. A connector describes it",
+              labelEs: "3. Un conector lo describe",
+              detail: "The actions you choose to expose, and only those.",
+              detailEs: "Las acciones que elijas exponer, y solo esas.",
+            },
+            {
+              label: "4. The assistant uses it",
+              labelEs: "4. El asistente lo usa",
+              detail: "In a conversation, with real data, and it says so when it cannot.",
+              detailEs: "En una conversación, con datos reales, y avisa cuando no puede.",
+            },
+          ],
+        },
+      },
+      {
+        id: "y-si-mi-sistema-no-tiene-api",
+        heading: "What if my system has no API?",
+        headingEs: "¿Y si mi sistema no tiene API?",
+        body: [
+          "This is the most common wall in a small business, and it is better to hit it early. A lot of local software, especially older point of sale and clinic systems, has no documented way in from outside.",
+          "Three honest options. Replace the system with one that does have an API, which is the right answer if you were going to replace it anyway. Keep it and have the connector work against a second, lighter system you do control, such as an online booking tool that syncs. Or accept that for now the assistant answers questions and hands off to a person for anything that needs the system.",
+          "The option that is not honest is paying for an integration against software that cannot be integrated, and discovering it after the invoice. Ask the vendor of your current system, in writing, whether it has an API before anyone quotes you an AI project.",
+        ],
+        bodyEs: [
+          "Este es el muro más común en un negocio chico, y conviene toparse con él temprano. Mucho software local, sobre todo puntos de venta y sistemas de consultorio viejos, no tiene forma documentada de entrar desde fuera.",
+          "Tres opciones honestas. Cambiar el sistema por uno que sí tenga API, que es la respuesta correcta si de todas formas ibas a cambiarlo. Dejarlo y que el conector trabaje contra un segundo sistema más ligero que tú sí controles, como una herramienta de agenda en línea que sincronice. O aceptar que por ahora el asistente contesta preguntas y pasa a una persona para todo lo que toque el sistema.",
+          "La opción que no es honesta es pagar una integración contra software que no se puede integrar, y enterarte después de la factura. Pregúntale por escrito al proveedor de tu sistema actual si tiene API antes de que alguien te cotice un proyecto de IA.",
+        ],
+      },
+      {
+        id: "que-preguntar",
+        heading: "What to ask whoever quotes you",
+        headingEs: "Qué preguntarle a quien te cotice",
+        body: [
+          "Four questions, and the answers should be short and specific.",
+          "Which of my systems does this connect to, and does each one have an API? Which exact actions will the connector expose, and which will it refuse? Which specification revision is it written against, and who maintains it when that changes? What is delivered to me, and what happens to it if I stop the service?",
+          "Vague answers to any of those are the signal. 'It integrates with everything' means nobody has checked. 'Full access to the CRM' means nobody has thought about the day something goes wrong.",
+        ],
+        bodyEs: [
+          "Cuatro preguntas, y las respuestas deberían ser cortas y concretas.",
+          "¿A cuáles de mis sistemas se conecta esto, y cada uno tiene API? ¿Qué acciones exactas va a exponer el conector, y cuáles va a rechazar? ¿Contra qué revisión de la especificación está escrito, y quién lo mantiene cuando eso cambie? ¿Qué se me entrega, y qué pasa con eso si doy de baja el servicio?",
+          "Las respuestas vagas a cualquiera de esas son la señal. «Se integra con todo» significa que nadie revisó. «Acceso completo al CRM» significa que nadie pensó en el día que algo salga mal.",
+        ],
+      },
+    ],
+    gradient: "from-slate-800 to-zinc-950",
+    faq: [
+      {
+        q: "¿MCP reemplaza a las API?",
+        qEn: "Does MCP replace APIs?",
+        a: "No. MCP se apoya en ellas. El conector normalmente habla con la API de tu sistema por debajo; lo que agrega es una descripción que un modelo puede leer para decidir cuándo usarla. Si quitas la API, el conector se queda sin nada contra qué trabajar.",
+        aEn: "No. MCP sits on top of them. The connector normally talks to your system's API underneath; what it adds is a description a model can read to decide when to use it. Take the API away and the connector has nothing to work against.",
+      },
+      {
+        q: "¿Puedo conectar una IA a mi sistema sin usar MCP?",
+        qEn: "Can I connect AI to my system without MCP?",
+        a: "Sí, programando la integración a mano para ese asistente en particular. Funciona, y es lo que se hacía antes. El costo aparece cuando cambias de asistente o agregas una herramienta más, porque esa integración no se reutiliza.",
+        aEn: "Yes, by hand-coding the integration for that particular assistant. It works, and it is what people did before. The cost shows up when you switch assistants or add another tool, because that integration does not carry over.",
+      },
+      {
+        q: "¿Cuánto cuesta construir un conector?",
+        qEn: "How much does building a connector cost?",
+        a: "Depende por completo de contra qué sistema va y cuántas acciones expone, así que cualquier número fijo aquí sería inventado. Lo que sí se puede decir: el precio lo mueve la cantidad de acciones y lo limpio que esté el sistema de abajo, no la marca del asistente que vayas a usar.",
+        aEn: "It depends entirely on which system it targets and how many actions it exposes, so any fixed number here would be made up. What can be said: the price is driven by how many actions and how clean the underlying system is, not by which assistant brand you plan to use.",
+      },
+      {
+        q: "¿Un conector es seguro si expone mi CRM?",
+        qEn: "Is a connector safe if it exposes my CRM?",
+        a: "Lo es en la medida en que limites lo que publica. Un conector solo puede hacer lo que se le escribió: leer contactos y agregar una nota es un alcance; borrar y exportar es otro muy distinto. Pide la lista por escrito y deja fuera todo lo que no quieras que ocurra en una conversación.",
+        aEn: "It is, to the degree that you limit what it publishes. A connector can only do what was written into it: read contacts and add a note is one scope; delete and export is a very different one. Ask for the list in writing and leave out anything you do not want happening inside a conversation.",
+      },
+    ],
+    schema: {
+      keywords: [
+        "MCP vs API",
+        "difference between MCP and API",
+        "do I need an API for AI",
+        "AI integration",
+        "model context protocol vs API",
+      ],
+      keywordsEs: [
+        "MCP vs API",
+        "diferencia entre MCP y API",
+        "necesito API para IA",
+        "integración de IA",
+        "model context protocol vs API",
+      ],
+    },
+  },
 ];
 
 export type BlogCategory = { key: string; en: string; es: string };
