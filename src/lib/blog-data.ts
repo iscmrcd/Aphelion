@@ -5969,9 +5969,11 @@ export const BLOG_POSTS: BlogPost[] = [
         headingEs: "Un bot con guion y un agente de IA son productos distintos",
         body: [
           "A menu-style bot answers what is in its tree and fails on anything else, which is fine for hours, address and a price list. An AI agent understands phrasing outside the script. Both are legitimate, and picking the wrong one is expensive in opposite directions: a bot where you needed intelligence frustrates customers, and an agent where a menu would do is overbuilt. We compare them in [AI chatbots for business](/blog/chatbot-con-ia-para-negocios).",
+          "The layer that lets an agent reach your calendar or your CRM now has a standard, and it is worth understanding before you commission anything: [what MCP is and why it changes how you connect AI](/blog/que-es-mcp-model-context-protocol).",
         ],
         bodyEs: [
           "Un bot tipo menú responde lo que está en su árbol y falla en todo lo demás, lo cual está bien para horarios, dirección y una lista de precios. Un agente de IA entiende formulaciones fuera del guion. Ambos son legítimos, y elegir mal sale caro en direcciones opuestas: un bot donde necesitabas inteligencia frustra clientes, y un agente donde bastaba un menú está sobrado. Los comparamos en [chatbots con IA para negocios](/blog/chatbot-con-ia-para-negocios).",
+          "La capa que permite a un agente llegar a tu agenda o a tu CRM ya tiene un estándar, y conviene entenderlo antes de mandar a hacer nada: [qué es MCP y por qué cambia cómo conectas la IA](/blog/que-es-mcp-model-context-protocol).",
         ],
       },
       {
@@ -6497,9 +6499,11 @@ export const BLOG_POSTS: BlogPost[] = [
         headingEs: "Cuándo la IA justifica su costo",
         body: [
           "When the conversation is the qualification. A customer describing a project, a patient describing a symptom, a buyer weighing options: each one arrives differently, and the value comes from understanding them well enough to route or quote. That is not something a decision tree does convincingly.",
+          "If the answer depends on live data, what you are missing is the connection layer, not a better bot: [MCP vs API](/blog/mcp-vs-api).",
         ],
         bodyEs: [
           "Cuando la conversación es la calificación. Un cliente describiendo un proyecto, un paciente describiendo un síntoma, un comprador comparando opciones: cada uno llega distinto, y el valor está en entenderlo lo suficiente para canalizarlo o cotizarlo. Eso no es algo que un árbol de decisiones haga de forma convincente.",
+          "Si la respuesta depende de datos vivos, lo que te falta es la capa de conexión y no un mejor bot: [MCP vs API](/blog/mcp-vs-api).",
         ],
       },
       {
@@ -14318,11 +14322,13 @@ export const BLOG_POSTS: BlogPost[] = [
           "The difference between a business that gets value from AI and one that does not is rarely the assistant it chose; it is whether it defined which tasks to use it for, who reviews the results and which data cannot go in. A team that uses any of the three with a clear process gets further than one that has the “best” and uses it at random.",
           "If you want to go from individual use to automating parts of your business, such as answering customers or following up leads, read our [guide to AI and automation](/blog/guia-automatizacion-ia) and [AI in marketing](/blog/ia-en-marketing).",
           "If you want to bring AI into customer service, see [AI agents for your business](/servicios/agente-ia); and if you are interested in advertising inside ChatGPT, read [ChatGPT ads in Mexico](/blog/anuncios-en-chatgpt).",
+          "That is also why the connection layer matters more than the brand: [connecting AI without locking yourself to one vendor](/blog/conectar-ia-sin-amarrarte-a-un-proveedor).",
         ],
         bodyEs: [
           "La diferencia entre un negocio que le saca provecho a la IA y uno que no casi nunca es el asistente que eligió; es si definió para qué tareas usarlo, quién revisa los resultados y qué datos no pueden entrar. Un equipo que usa cualquiera de los tres con un proceso claro llega más lejos que uno que tiene “el mejor” y lo usa al azar.",
           "Si quieres pasar del uso individual a automatizar partes de tu negocio, como contestar clientes o dar seguimiento a prospectos, lee nuestra [guía de automatización con IA](/blog/guia-automatizacion-ia) e [IA en marketing](/blog/ia-en-marketing).",
           "Si quieres llevar la IA a la atención de tus clientes, revisa [agentes de IA para tu negocio](/servicios/agente-ia); y si te interesa anunciarte dentro de ChatGPT, lee [anuncios en ChatGPT en México](/blog/anuncios-en-chatgpt).",
+          "Por eso también la capa de conexión importa más que la marca: [conectar la IA sin quedar amarrado a un proveedor](/blog/conectar-ia-sin-amarrarte-a-un-proveedor).",
         ],
       },
     ],
@@ -15019,10 +15025,12 @@ export const BLOG_POSTS: BlogPost[] = [
         body: [
           "Ask for a demonstration with your real case, not a generic one: your questions, your calendar, your catalogue. Ask what it does when it does not know the answer, how it hands over to a person, which tools it connects to, where the data is stored and who can see the conversations. If the answer to “what can it do on its own?” is only “answer questions”, it is a chatbot.",
           "We build AI agents for WhatsApp and websites for businesses like yours; see [our AI agent service](/servicios/agente-ia) and [AI chatbots for businesses](/blog/chatbot-con-ia-para-negocios). If you are not sure which process to start with, our [free diagnostic](/recursos/diagnostico) tells you in a few minutes.",
+          "Before you compare quotes, check that your business can actually support the project: [what you need before connecting AI to your systems](/blog/que-necesitas-para-conectar-ia-a-tus-sistemas).",
         ],
         bodyEs: [
           "Pide una demostración con tu caso real, no una genérica: tus preguntas, tu agenda, tu catálogo. Pregunta qué hace cuando no sabe la respuesta, cómo pasa el caso a una persona, a qué herramientas se conecta, dónde se guardan los datos y quién puede ver las conversaciones. Si la respuesta a “¿qué puede hacer solo?” es únicamente “contestar preguntas”, es un chatbot.",
           "Nosotros construimos agentes de IA para WhatsApp y páginas web para negocios como el tuyo; mira [nuestro servicio de agente IA](/servicios/agente-ia) y [chatbots con IA para negocios](/blog/chatbot-con-ia-para-negocios). Si no sabes con qué proceso empezar, nuestro [diagnóstico gratuito](/recursos/diagnostico) te lo dice en unos minutos.",
+          "Antes de comparar cotizaciones, revisa que tu negocio pueda sostener el proyecto: [qué necesitas para conectar la IA a tus sistemas](/blog/que-necesitas-para-conectar-ia-a-tus-sistemas).",
         ],
       },
     ],
