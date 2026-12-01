@@ -194,9 +194,90 @@ export type Database = {
         }
         Relationships: []
       }
+      hubspot_delivery_lock: {
+        Row: {
+          expires_at: string
+          id: boolean
+          token: string
+        }
+        Insert: {
+          expires_at: string
+          id?: boolean
+          token: string
+        }
+        Update: {
+          expires_at?: string
+          id?: boolean
+          token?: string
+        }
+        Relationships: []
+      }
+      hubspot_identity_map: {
+        Row: {
+          ambiguous: boolean
+          contact_id: string
+          identity_hash: string
+        }
+        Insert: {
+          ambiguous?: boolean
+          contact_id: string
+          identity_hash: string
+        }
+        Update: {
+          ambiguous?: boolean
+          contact_id?: string
+          identity_hash?: string
+        }
+        Relationships: []
+      }
+      hubspot_lead_sync: {
+        Row: {
+          attempts: number
+          contact_id: string | null
+          last_error: string | null
+          lead_id: number
+          lock_token: string | null
+          note_id: string | null
+          stage: string
+          status: string
+          updated_at: string
+        }
+        Insert: {
+          attempts?: number
+          contact_id?: string | null
+          last_error?: string | null
+          lead_id: number
+          lock_token?: string | null
+          note_id?: string | null
+          stage?: string
+          status?: string
+          updated_at?: string
+        }
+        Update: {
+          attempts?: number
+          contact_id?: string | null
+          last_error?: string | null
+          lead_id?: number
+          lock_token?: string | null
+          note_id?: string | null
+          stage?: string
+          status?: string
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "hubspot_lead_sync_lead_id_fkey"
+            columns: ["lead_id"]
+            isOneToOne: true
+            referencedRelation: "leads"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       leads: {
         Row: {
           budget: string | null
+          capture_id: string | null
           company: string | null
           created_at: string
           email: string | null
@@ -214,6 +295,7 @@ export type Database = {
         }
         Insert: {
           budget?: string | null
+          capture_id?: string | null
           company?: string | null
           created_at?: string
           email?: string | null
@@ -231,6 +313,7 @@ export type Database = {
         }
         Update: {
           budget?: string | null
+          capture_id?: string | null
           company?: string | null
           created_at?: string
           email?: string | null
@@ -253,7 +336,14 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      [_ in never]: never
+      claim_hubspot_lead: {
+        Args: { p_lead_id: number; p_token: string }
+        Returns: Json
+      }
+      remember_hubspot_identity: {
+        Args: { p_contact_id: string; p_hash: string }
+        Returns: undefined
+      }
     }
     Enums: {
       [_ in never]: never
