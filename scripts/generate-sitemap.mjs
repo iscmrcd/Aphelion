@@ -64,18 +64,23 @@ function readRoutes() {
     .sort();
 }
 
-const today = new Date().toISOString().slice(0, 10);
-
 function entry(path, { priority, lastmod, changefreq }) {
   const base = `${SITE_URL}${path === "/" ? "/" : path}`;
-  return `  <url>
-    <loc>${base}</loc>
-    <xhtml:link rel="alternate" hreflang="es-MX" href="${base}" />
-    <xhtml:link rel="alternate" hreflang="en" href="${base}?lang=en" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="${base}" />
-    <lastmod>${lastmod}</lastmod>${changefreq ? `\n    <changefreq>${changefreq}</changefreq>` : ""}
-    <priority>${priority}</priority>
-  </url>`;
+  const lines = [
+    "  <url>",
+    `    <loc>${base}</loc>`,
+    `    <xhtml:link rel="alternate" hreflang="es-MX" href="${base}" />`,
+    `    <xhtml:link rel="alternate" hreflang="en" href="${base}?lang=en" />`,
+    `    <xhtml:link rel="alternate" hreflang="x-default" href="${base}" />`,
+  ];
+  // <lastmod> is emitted only when it comes from a page-specific date (a post's
+  // own publication/update date). A value taken from the clock at generation
+  // time says nothing about the page, and Google stops trusting lastmod that is
+  // stamped on everything.
+  if (lastmod) lines.push(`    <lastmod>${lastmod}</lastmod>`);
+  if (changefreq) lines.push(`    <changefreq>${changefreq}</changefreq>`);
+  lines.push(`    <priority>${priority}</priority>`, "  </url>");
+  return lines.join("\n");
 }
 
 const posts = readPosts();
@@ -140,21 +145,19 @@ validateInternalLinks();
 const isLocal = (p) => /-tijuana$|-ensenada$|-san-quintin$|tijuana$/.test(p);
 
 const urls = [
-  entry("/", { priority: "1.0", lastmod: today, changefreq: "weekly" }),
+  entry("/", { priority: "1.0", changefreq: "weekly" }),
   ...routes
     .filter((p) => p !== "/")
     .map((p) =>
       entry(p, {
         priority: isLocal(p) ? "0.9" : "0.8",
-        lastmod: today,
         changefreq: "monthly",
       }),
     ),
-  entry("/blog", { priority: "0.8", lastmod: today, changefreq: "weekly" }),
+  entry("/blog", { priority: "0.8", changefreq: "weekly" }),
   ...verticales.map((v) =>
     entry(`/recursos/diagnostico/${v}`, {
       priority: "0.8",
-      lastmod: today,
       changefreq: "monthly",
     }),
   ),
