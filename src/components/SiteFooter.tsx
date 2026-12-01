@@ -96,6 +96,11 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
+              <Link to="/busqueda-con-dron" className="transition hover:text-white">
+                {t("Drone search support", "Búsqueda con dron")}
+              </Link>
+            </li>
+            <li>
               <Link to="/seo" className="transition hover:text-white">
                 SEO
               </Link>
@@ -194,6 +199,11 @@ export function SiteFooter() {
             <li>
               <Link to="/agencia-marketing-digital-rosarito" className="transition hover:text-white">
                 {t("Marketing agency in Rosarito", "Agencia de marketing en Rosarito")}
+              </Link>
+            </li>
+            <li>
+              <Link to="/agencia-marketing-digital-san-quintin" className="transition hover:text-white">
+                {t("Marketing agency in San Quintín", "Agencia de marketing en San Quintín")}
               </Link>
             </li>
           </ul>

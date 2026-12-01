@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useState, type ReactNode } from "react";
-import { ArrowRight, Plus, MapPin } from "lucide-react";
+import { ArrowRight, Plus, MapPin, Phone } from "lucide-react";
 import { CTAFooter } from "@/components/servicios/CTAFooter";
 import { BlogTeaserSection } from "@/components/blog/BlogTeaserSection";
 import { useT, useLang } from "@/lib/i18n";
@@ -24,6 +24,12 @@ export function LocalServicePage({
   const { lang } = useLang();
   const [open, setOpen] = useState<number | null>(0);
   const related = page.related.map(getLocalPage).filter((p): p is LocalPage => Boolean(p));
+  const city = cityOf(page);
+  const contact = page.contact;
+  const waText = contact
+    ? t(contact.whatsappText, contact.whatsappTextEs)
+    : `Hola Aphelion, escribo desde ${city}.`;
+  const waHref = `https://wa.me/526461293352?text=${encodeURIComponent(waText)}`;
 
   return (
     <main>
@@ -40,21 +46,46 @@ export function LocalServicePage({
             {t(page.intro, page.introEs)}
           </p>
           <div className="mt-10 flex flex-wrap gap-3">
-            <Link
-              to="/contacto"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-medium text-neutral-950 transition hover:bg-neutral-200"
-            >
-              {t("Book a diagnostic call", "Agendar llamada de diagnóstico")}
-              <ArrowRight className="h-3.5 w-3.5" />
-            </Link>
-            <a
-              href="https://wa.me/526461293352?text=Hola%20Aphelion%2C%20escribo%20desde%20Tijuana."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center rounded-full border border-white/20 px-6 py-3 text-sm font-medium text-white transition hover:border-white"
-            >
-              WhatsApp
-            </a>
+            {contact ? (
+              <>
+                <a
+                  href={waHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-medium text-neutral-950 transition hover:bg-neutral-200"
+                >
+                  {t("Message us on WhatsApp", "Escríbenos por WhatsApp")}
+                  <ArrowRight className="h-3.5 w-3.5" />
+                </a>
+                {contact.phone && (
+                  <a
+                    href={`tel:${contact.phone.replace(/[^+\d]/g, "")}`}
+                    className="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 px-6 py-3 text-sm font-medium text-white transition hover:border-white"
+                  >
+                    <Phone className="h-3.5 w-3.5" />
+                    {contact.phone}
+                  </a>
+                )}
+              </>
+            ) : (
+              <>
+                <Link
+                  to="/contacto"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-medium text-neutral-950 transition hover:bg-neutral-200"
+                >
+                  {t("Book a diagnostic call", "Agendar llamada de diagnóstico")}
+                  <ArrowRight className="h-3.5 w-3.5" />
+                </Link>
+                <a
+                  href={waHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center rounded-full border border-white/20 px-6 py-3 text-sm font-medium text-white transition hover:border-white"
+                >
+                  WhatsApp
+                </a>
+              </>
+            )}
           </div>
         </div>
       </section>
@@ -140,7 +171,9 @@ export function LocalServicePage({
         <section className="border-t border-neutral-200 px-5 py-20 sm:py-24">
           <div className="mx-auto max-w-5xl">
             <h2 className="mb-8 text-2xl font-medium tracking-[-0.02em] text-neutral-950 sm:text-3xl">
-              {t("More in Tijuana", "Más en Tijuana")}
+              {related.every((r) => cityOf(r) === city)
+                ? t(`More in ${city}`, `Más en ${city}`)
+                : t("More in Baja California", "Más en Baja California")}
             </h2>
             <div className="grid gap-4 sm:grid-cols-3">
               {related.map((r) => (
@@ -150,7 +183,7 @@ export function LocalServicePage({
                   className="group rounded-2xl border border-neutral-200 p-6 transition hover:border-neutral-950"
                 >
                   <p className="text-xs font-medium tracking-[0.08em] text-neutral-500 uppercase">
-                    Tijuana
+                    {cityOf(r)}
                   </p>
                   <p className="mt-2 text-lg font-medium text-neutral-950">
                     {t(r.service, r.serviceEs)}
@@ -163,17 +196,34 @@ export function LocalServicePage({
         </section>
       )}
 
-      <BlogTeaserSection
-        categories={blogCategories}
-        count={2}
-        lang={lang}
-        title="Related reading"
-        titleEs="Lecturas relacionadas"
-      />
+      {!contact?.quiet && (
+        <>
+          <BlogTeaserSection
+            categories={blogCategories}
+            count={2}
+            lang={lang}
+            title="Related reading"
+            titleEs="Lecturas relacionadas"
+          />
 
-      <CTAFooter />
+          <CTAFooter />
+        </>
+      )}
     </main>
   );
+}
+
+const CITY_BY_SUFFIX: [RegExp, string][] = [
+  [/-san-quintin$/, "San Quintín"],
+  [/-ensenada$/, "Ensenada"],
+  [/-rosarito$/, "Rosarito"],
+  [/-tijuana$/, "Tijuana"],
+];
+
+/** The city a page belongs to, from its explicit field or its URL suffix. */
+function cityOf(page: LocalPage): string {
+  if (page.city) return page.city;
+  return CITY_BY_SUFFIX.find(([re]) => re.test(page.path))?.[1] ?? "Baja California";
 }
 
 /** [label](/path) inside a city-page paragraph becomes an internal link. */

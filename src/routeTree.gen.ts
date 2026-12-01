@@ -12,8 +12,10 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AgenciaMarketingDigitalEnsenadaRouteImport } from './routes/agencia-marketing-digital-ensenada'
 import { Route as AgenciaMarketingDigitalRosaritoRouteImport } from './routes/agencia-marketing-digital-rosarito'
+import { Route as AgenciaMarketingDigitalSanQuintinRouteImport } from './routes/agencia-marketing-digital-san-quintin'
 import { Route as AgenciaMarketingDigitalTijuanaRouteImport } from './routes/agencia-marketing-digital-tijuana'
 import { Route as BrandingRouteImport } from './routes/branding'
+import { Route as BusquedaConDronRouteImport } from './routes/busqueda-con-dron'
 import { Route as ChatgptAdsRouteImport } from './routes/chatgpt-ads'
 import { Route as ContactoRouteImport } from './routes/contacto'
 import { Route as DisenoWebEnsenadaRouteImport } from './routes/diseno-web-ensenada'
@@ -65,6 +67,12 @@ const AgenciaMarketingDigitalRosaritoRoute =
     path: '/agencia-marketing-digital-rosarito',
     getParentRoute: () => rootRouteImport,
   } as any)
+const AgenciaMarketingDigitalSanQuintinRoute =
+  AgenciaMarketingDigitalSanQuintinRouteImport.update({
+    id: '/agencia-marketing-digital-san-quintin',
+    path: '/agencia-marketing-digital-san-quintin',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const AgenciaMarketingDigitalTijuanaRoute =
   AgenciaMarketingDigitalTijuanaRouteImport.update({
     id: '/agencia-marketing-digital-tijuana',
@@ -74,6 +82,11 @@ const AgenciaMarketingDigitalTijuanaRoute =
 const BrandingRoute = BrandingRouteImport.update({
   id: '/branding',
   path: '/branding',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BusquedaConDronRoute = BusquedaConDronRouteImport.update({
+  id: '/busqueda-con-dron',
+  path: '/busqueda-con-dron',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ChatgptAdsRoute = ChatgptAdsRouteImport.update({
@@ -248,8 +261,10 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/agencia-marketing-digital-ensenada': typeof AgenciaMarketingDigitalEnsenadaRoute
   '/agencia-marketing-digital-rosarito': typeof AgenciaMarketingDigitalRosaritoRoute
+  '/agencia-marketing-digital-san-quintin': typeof AgenciaMarketingDigitalSanQuintinRoute
   '/agencia-marketing-digital-tijuana': typeof AgenciaMarketingDigitalTijuanaRoute
   '/branding': typeof BrandingRoute
+  '/busqueda-con-dron': typeof BusquedaConDronRoute
   '/chatgpt-ads': typeof ChatgptAdsRoute
   '/contacto': typeof ContactoRoute
   '/diseno-web-ensenada': typeof DisenoWebEnsenadaRoute
@@ -288,8 +303,10 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/agencia-marketing-digital-ensenada': typeof AgenciaMarketingDigitalEnsenadaRoute
   '/agencia-marketing-digital-rosarito': typeof AgenciaMarketingDigitalRosaritoRoute
+  '/agencia-marketing-digital-san-quintin': typeof AgenciaMarketingDigitalSanQuintinRoute
   '/agencia-marketing-digital-tijuana': typeof AgenciaMarketingDigitalTijuanaRoute
   '/branding': typeof BrandingRoute
+  '/busqueda-con-dron': typeof BusquedaConDronRoute
   '/chatgpt-ads': typeof ChatgptAdsRoute
   '/contacto': typeof ContactoRoute
   '/diseno-web-ensenada': typeof DisenoWebEnsenadaRoute
@@ -328,8 +345,10 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/agencia-marketing-digital-ensenada': typeof AgenciaMarketingDigitalEnsenadaRoute
   '/agencia-marketing-digital-rosarito': typeof AgenciaMarketingDigitalRosaritoRoute
+  '/agencia-marketing-digital-san-quintin': typeof AgenciaMarketingDigitalSanQuintinRoute
   '/agencia-marketing-digital-tijuana': typeof AgenciaMarketingDigitalTijuanaRoute
   '/branding': typeof BrandingRoute
+  '/busqueda-con-dron': typeof BusquedaConDronRoute
   '/chatgpt-ads': typeof ChatgptAdsRoute
   '/contacto': typeof ContactoRoute
   '/diseno-web-ensenada': typeof DisenoWebEnsenadaRoute
@@ -370,8 +389,10 @@ export interface FileRouteTypes {
     | '/'
     | '/agencia-marketing-digital-ensenada'
     | '/agencia-marketing-digital-rosarito'
+    | '/agencia-marketing-digital-san-quintin'
     | '/agencia-marketing-digital-tijuana'
     | '/branding'
+    | '/busqueda-con-dron'
     | '/chatgpt-ads'
     | '/contacto'
     | '/diseno-web-ensenada'
@@ -410,8 +431,10 @@ export interface FileRouteTypes {
     | '/'
     | '/agencia-marketing-digital-ensenada'
     | '/agencia-marketing-digital-rosarito'
+    | '/agencia-marketing-digital-san-quintin'
     | '/agencia-marketing-digital-tijuana'
     | '/branding'
+    | '/busqueda-con-dron'
     | '/chatgpt-ads'
     | '/contacto'
     | '/diseno-web-ensenada'
@@ -449,8 +472,10 @@ export interface FileRouteTypes {
     | '/'
     | '/agencia-marketing-digital-ensenada'
     | '/agencia-marketing-digital-rosarito'
+    | '/agencia-marketing-digital-san-quintin'
     | '/agencia-marketing-digital-tijuana'
     | '/branding'
+    | '/busqueda-con-dron'
     | '/chatgpt-ads'
     | '/contacto'
     | '/diseno-web-ensenada'
@@ -490,8 +515,10 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AgenciaMarketingDigitalEnsenadaRoute: typeof AgenciaMarketingDigitalEnsenadaRoute
   AgenciaMarketingDigitalRosaritoRoute: typeof AgenciaMarketingDigitalRosaritoRoute
+  AgenciaMarketingDigitalSanQuintinRoute: typeof AgenciaMarketingDigitalSanQuintinRoute
   AgenciaMarketingDigitalTijuanaRoute: typeof AgenciaMarketingDigitalTijuanaRoute
   BrandingRoute: typeof BrandingRoute
+  BusquedaConDronRoute: typeof BusquedaConDronRoute
   ChatgptAdsRoute: typeof ChatgptAdsRoute
   ContactoRoute: typeof ContactoRoute
   DisenoWebEnsenadaRoute: typeof DisenoWebEnsenadaRoute
@@ -542,6 +569,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AgenciaMarketingDigitalRosaritoRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/agencia-marketing-digital-san-quintin': {
+      id: '/agencia-marketing-digital-san-quintin'
+      path: '/agencia-marketing-digital-san-quintin'
+      fullPath: '/agencia-marketing-digital-san-quintin'
+      preLoaderRoute: typeof AgenciaMarketingDigitalSanQuintinRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/agencia-marketing-digital-tijuana': {
       id: '/agencia-marketing-digital-tijuana'
       path: '/agencia-marketing-digital-tijuana'
@@ -554,6 +588,13 @@ declare module '@tanstack/react-router' {
       path: '/branding'
       fullPath: '/branding'
       preLoaderRoute: typeof BrandingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/busqueda-con-dron': {
+      id: '/busqueda-con-dron'
+      path: '/busqueda-con-dron'
+      fullPath: '/busqueda-con-dron'
+      preLoaderRoute: typeof BusquedaConDronRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/chatgpt-ads': {
@@ -820,8 +861,11 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AgenciaMarketingDigitalEnsenadaRoute: AgenciaMarketingDigitalEnsenadaRoute,
   AgenciaMarketingDigitalRosaritoRoute: AgenciaMarketingDigitalRosaritoRoute,
+  AgenciaMarketingDigitalSanQuintinRoute:
+    AgenciaMarketingDigitalSanQuintinRoute,
   AgenciaMarketingDigitalTijuanaRoute: AgenciaMarketingDigitalTijuanaRoute,
   BrandingRoute: BrandingRoute,
+  BusquedaConDronRoute: BusquedaConDronRoute,
   ChatgptAdsRoute: ChatgptAdsRoute,
   ContactoRoute: ContactoRoute,
   DisenoWebEnsenadaRoute: DisenoWebEnsenadaRoute,

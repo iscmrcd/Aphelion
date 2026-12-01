@@ -1,5 +1,5 @@
 /**
- * Content for the city pages (Tijuana, Ensenada and Rosarito).
+ * Content for the city pages (Tijuana, Ensenada, Rosarito and San Quintín).
  *
  * Every page carries its own copy. City pages that share templated prose with
  * the city name swapped are doorway pages, which Google treats as spam, so the
@@ -49,6 +49,18 @@ export type LocalPage = {
   parentPath?: string;
   parentLabel?: string;
   parentLabelEs?: string;
+  /** City label for the related-pages block. Defaults to the kicker's first part. */
+  city?: string;
+  /**
+   * Pages that are not sales pages (the search service) lead with WhatsApp and a
+   * phone call instead of a diagnostic call, and drop the marketing footer.
+   */
+  contact?: {
+    whatsappText: string;
+    whatsappTextEs: string;
+    phone?: string;
+    quiet?: boolean;
+  };
 };
 
 export const TIJUANA_HUB: LocalPage = {
@@ -1374,6 +1386,138 @@ export const ROSARITO_HUB: LocalPage = {
   related: ["/agencia-marketing-digital-tijuana", "/agencia-marketing-digital-ensenada", "/diseno-web-tijuana"],
 };
 
+/* ------------------------------------------------------------------ */
+/* San Quintín                                                         */
+/* ------------------------------------------------------------------ */
+
+/**
+ * One page, same rule as Rosarito. The valley's economy is not Tijuana's or
+ * Ensenada's: it exports produce, it hires in seasons, and it sits on the
+ * road everyone takes south. The copy is built on that, not on a swapped city
+ * name. Add service pages only once there is San Quintín work to talk about.
+ */
+export const SAN_QUINTIN_HUB: LocalPage = {
+  path: "/agencia-marketing-digital-san-quintin",
+  city: "San Quintín",
+  service: "Digital marketing",
+  serviceEs: "Marketing digital",
+  h1: "Digital Marketing Agency in San Quintín",
+  h1Es: "Agencia de marketing digital en San Quintín",
+  kicker: "San Quintín, Vicente Guerrero, Camalú and Lázaro Cárdenas",
+  kickerEs: "San Quintín, Vicente Guerrero, Camalú y Lázaro Cárdenas",
+  intro:
+    "Websites, campaigns and aerial video for growers, packers and local businesses in the San Quintín valley. We are three hours north, in Ensenada, and we plan every trip so a single visit covers everything that needs to be shot or reviewed on site.",
+  introEs:
+    "Páginas web, campañas y video aéreo para productores, empacadoras y negocios del valle de San Quintín. Estamos a tres horas, en Ensenada, y planeamos cada viaje para que una sola visita cubra todo lo que hay que grabar o revisar en sitio.",
+  seoTitle: "Digital Marketing Agency in San Quintín, Baja California | Aphelion",
+  seoTitleEs: "Agencia de Marketing Digital en San Quintín, B.C. | Aphelion",
+  seoDescription:
+    "Digital marketing in San Quintín: English websites for produce exporters, hiring campaigns for the season, Google Maps for local businesses and drone video of fields and packing plants.",
+  seoDescriptionEs:
+    "Marketing digital en San Quintín: páginas en inglés para exportadores, campañas de contratación para la temporada, Google Maps para negocios locales y video con dron de campos y empaques.",
+  serviceType: "Digital marketing agency services",
+  sections: [
+    {
+      id: "el-valle",
+      heading: "A valley that sells abroad and hires at home",
+      headingEs: "Un valle que vende afuera y contrata aquí",
+      body: [
+        "Most of what San Quintín grows, strawberries, blueberries, raspberries and tomatoes, is sold to buyers in the United States and Canada who will never drive down the Transpeninsular. They meet the company on a screen first: the website, the certifications, how fast someone answers in English.",
+        "At the same time the valley competes for people. In season, for a lot of ranches the hard problem is not selling, it is hiring, and that conversation happens on Facebook and WhatsApp, in Spanish, on a phone.",
+        "And it is one of the newest municipalities in Baja California, with commerce, services and tourism growing around the bay and along the highway. Those businesses are found the same way as anywhere else: on Google Maps.",
+      ],
+      bodyEs: [
+        "La mayor parte de lo que se cultiva en San Quintín, fresa, arándano, frambuesa y tomate, se le vende a compradores en Estados Unidos y Canadá que nunca van a manejar por la Transpeninsular. Conocen a la empresa primero en una pantalla: la página, las certificaciones, qué tan rápido alguien contesta en inglés.",
+        "Al mismo tiempo, el valle compite por gente. En temporada, para muchos ranchos el problema difícil no es vender, es contratar, y esa conversación pasa en Facebook y WhatsApp, en español, desde un celular.",
+        "Y es uno de los municipios más nuevos de Baja California, con comercio, servicios y turismo creciendo alrededor de la bahía y a lo largo de la carretera. Esos negocios se encuentran como en cualquier otro lugar: en Google Maps.",
+      ],
+    },
+    {
+      id: "exportadores",
+      heading: "For growers and packers: a website a buyer trusts",
+      headingEs: "Para productores y empacadoras: una página en la que confíe un comprador",
+      body: [
+        "A broker or a buyer from a chain in the United States checks three things before replying to an email: that the company is real, that it holds the certifications they require, and that they can reach someone. A one-page site in Spanish with a contact form answers none of them.",
+        "What works is a website in English that shows the operation as it is: fields, greenhouses, the packing plant and the cold chain, the crops and the season calendar, the certifications, and a direct contact who answers. Aerial footage does a lot of that work, because it shows scale in a way a photo from the ground cannot.",
+        "How we build sites is in [websites](/servicios/websites).",
+      ],
+      bodyEs: [
+        "Un bróker o un comprador de una cadena en Estados Unidos revisa tres cosas antes de contestar un correo: que la empresa es real, que tiene las certificaciones que ellos piden y que puede hablar con alguien. Una página de una sola sección en español con un formulario no responde ninguna.",
+        "Lo que funciona es una página en inglés que muestre la operación como es: los campos, los invernaderos, el empaque y la cadena de frío, los cultivos y el calendario de temporada, las certificaciones y un contacto directo que conteste. El video aéreo hace buena parte de ese trabajo, porque muestra la escala como no la muestra una foto desde el piso.",
+        "Cómo construimos páginas está en [páginas web](/servicios/websites).",
+      ],
+    },
+    {
+      id: "contratacion",
+      heading: "Hiring for the season",
+      headingEs: "Contratar para la temporada",
+      body: [
+        "Hiring campaigns on Facebook and Instagram, aimed at the valley and the towns people actually come from, with the information a worker asks before anything else: pay, schedule, transport, housing and when it starts.",
+        "Behind the ad, a WhatsApp line that answers those questions at any hour and passes the serious candidates to whoever is recruiting, so nobody has to repeat the same reply two hundred times a week. More on how we run paid social in [Meta Ads](/meta-ads).",
+      ],
+      bodyEs: [
+        "Campañas de contratación en Facebook e Instagram, dirigidas al valle y a los lugares de donde realmente viene la gente, con la información que un trabajador pregunta antes que nada: pago, horario, transporte, vivienda y cuándo empieza.",
+        "Detrás del anuncio, una línea de WhatsApp que responde esas preguntas a cualquier hora y le pasa los candidatos serios a quien recluta, para que nadie tenga que repetir la misma respuesta doscientas veces a la semana. Más sobre cómo trabajamos las campañas en [Meta Ads](/meta-ads).",
+      ],
+    },
+    {
+      id: "dron-en-el-valle",
+      heading: "Drone video in the valley",
+      headingEs: "Video con dron en el valle",
+      body: [
+        "Fields, greenhouses, packing plants, the bay, the oyster farms and the volcanoes. We shoot for the use the footage will have: a presentation for a buyer, the website, a hiring campaign or a hotel listing.",
+        "What we do not do: crop health analysis. That needs a multispectral camera, and we would rather say so than sell it. What we do is video and visual inspection.",
+        "Travel to San Quintín is added to the package (it is listed on [drone video](/servicios/video-con-dron)). If two or three businesses in the valley book the same week, each one pays a share of a single trip.",
+      ],
+      bodyEs: [
+        "Campos, invernaderos, empaques, la bahía, los cultivos de ostión y los volcanes. Grabamos pensando en el uso que va a tener el material: una presentación para un comprador, la página, una campaña de contratación o el anuncio de un hotel.",
+        "Lo que no hacemos: análisis de salud del cultivo. Eso necesita una cámara multiespectral, y preferimos decirlo a venderlo. Lo que sí hacemos es video e inspección visual.",
+        "El traslado a San Quintín se suma al paquete (está en [video con dron](/servicios/video-con-dron)). Si dos o tres negocios del valle agendan la misma semana, cada uno paga una parte de un solo viaje.",
+      ],
+    },
+    {
+      id: "negocios-locales",
+      heading: "Local businesses and tourism",
+      headingEs: "Negocios locales y turismo",
+      body: [
+        "Restaurants, hotels, workshops, pharmacies and suppliers: for them the first and often only thing a customer checks is the Google Business Profile. Correct category, real photos, hours that are right and recent reviews do more than any campaign.",
+        "Tourism is a second market. People heading south on the highway, surfers, campers and the visitors who come for the oysters decide on their phone, often in English, often that same day.",
+      ],
+      bodyEs: [
+        "Restaurantes, hoteles, talleres, farmacias y proveedores: para ellos lo primero, y muchas veces lo único, que revisa un cliente es el Perfil de Empresa de Google. Una categoría correcta, fotos reales, horarios que coinciden y reseñas recientes hacen más que cualquier campaña.",
+        "El turismo es un segundo mercado. La gente que va al sur por la carretera, los surfistas, los que acampan y los que vienen por el ostión deciden desde el celular, muchas veces en inglés y muchas veces ese mismo día.",
+      ],
+    },
+  ],
+  faq: [
+    {
+      q: "Do you travel to San Quintín?",
+      qEs: "¿Van hasta San Quintín?",
+      a: "Yes. We are in Ensenada, about three hours away. Meetings can be by video call, and we travel for shoots and on-site work, planned so one visit covers everything.",
+      aEs: "Sí. Estamos en Ensenada, a unas tres horas. Las reuniones pueden ser por videollamada, y viajamos para grabar y para lo que se tenga que ver en sitio, planeado para que una visita cubra todo.",
+    },
+    {
+      q: "Can you build our website in English for buyers?",
+      qEs: "¿Pueden hacer nuestra página en inglés para compradores?",
+      a: "Yes, and for an exporter it should be the main version: written for a buyer in the United States or Canada, not translated from the Spanish.",
+      aEs: "Sí, y para un exportador debería ser la versión principal: escrita para un comprador en Estados Unidos o Canadá, no traducida del español.",
+    },
+    {
+      q: "Do you analyse crops with the drone?",
+      qEs: "¿Analizan cultivos con el dron?",
+      a: "No. Crop health analysis needs a multispectral camera that we do not use. We do aerial video, photography and visual inspection.",
+      aEs: "No. El análisis de salud del cultivo necesita una cámara multiespectral que no usamos. Hacemos video, fotografía aérea e inspección visual.",
+    },
+    {
+      q: "How much does it cost?",
+      qEs: "¿Cuánto cuesta?",
+      a: "We quote after a short diagnostic. Websites have a fixed scope, campaigns have a management fee separate from ad spend, and drone packages and travel are on pricing.",
+      aEs: "Cotizamos después de un diagnóstico corto. Las páginas tienen un alcance fijo, las campañas una cuota de gestión separada de la inversión, y los paquetes de dron y el traslado están en precios.",
+    },
+  ],
+  related: ["/agencia-marketing-digital-ensenada", "/video-con-dron-ensenada", "/diseno-web-ensenada"],
+};
+
 export const LOCAL_PAGES: LocalPage[] = [
   TIJUANA_HUB,
   ENSENADA_HUB,
@@ -1387,6 +1531,7 @@ export const LOCAL_PAGES: LocalPage[] = [
   META_ADS_ENSENADA,
   DRON_ENSENADA,
   ROSARITO_HUB,
+  SAN_QUINTIN_HUB,
 ];
 
 export const getLocalPage = (path: string) => LOCAL_PAGES.find((p) => p.path === path);

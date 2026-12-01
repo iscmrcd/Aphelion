@@ -123,6 +123,7 @@ export const AREAS_SERVED = [
   "Tecate",
   "Mexicali",
   "Ensenada",
+  "San Quintín",
   "Baja California",
 ] as const;
 

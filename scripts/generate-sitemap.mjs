@@ -137,7 +137,7 @@ validateInternalLinks();
 
 // Local city pages outrank generic service pages for the queries that convert,
 // so they carry the highest priority after the homepage.
-const isLocal = (p) => /-tijuana$|-ensenada$|tijuana$/.test(p);
+const isLocal = (p) => /-tijuana$|-ensenada$|-san-quintin$|tijuana$/.test(p);
 
 const urls = [
   entry("/", { priority: "1.0", lastmod: today, changefreq: "weekly" }),
