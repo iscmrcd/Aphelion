@@ -22658,6 +22658,291 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
     },
   },
+  {
+    slug: "que-necesitas-para-conectar-ia-a-tus-sistemas",
+    title: "What Your Business Needs Before Connecting AI to Its Systems",
+    titleEs: "Qué necesita tu negocio para conectar la IA a sus sistemas",
+    category: "Automation",
+    categoryEs: "Automatización",
+    excerpt: "Six things that have to be true before an AI assistant can answer with your real data. Most of the cost of these projects comes from discovering one of them is missing after signing.",
+    excerptEs: "Seis cosas que tienen que ser ciertas antes de que un asistente de IA pueda contestar con tus datos reales. La mayor parte del costo de estos proyectos viene de descubrir que falta una después de firmar.",
+    readingTime: 8,
+    date: "2026-12-08",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "**The assistant is the last piece, not the first.** Before a model can tell a customer whether Thursday at nine is free, that information has to exist somewhere a program can read, in a system someone can reach from outside, with an owner who can grant permission. When one of those is missing, the quote you were given stops being the real price. Here is the checklist, in the order it actually blocks you.",
+    ledeEs: "**El asistente es la última pieza, no la primera.** Antes de que un modelo pueda decirle a un cliente si el jueves a las nueve está libre, esa información tiene que existir en algún lado que un programa pueda leer, en un sistema al que se pueda llegar desde fuera, con un dueño que pueda dar permiso. Cuando falta una de esas, la cotización que te dieron deja de ser el precio real. Aquí está la lista, en el orden en que de verdad te detiene.",
+    sections: [
+      {
+        id: "1-los-datos-existen",
+        heading: "1. The information exists outside someone's head",
+        headingEs: "1. La información existe fuera de la cabeza de alguien",
+        body: [
+          "This is the one that stops the most projects and the one nobody checks first. If your appointments live in a paper book, or in a WhatsApp thread, or in the memory of the person at the front desk, there is nothing to connect.",
+          "The test is blunt: could a new employee answer the question correctly on their first day, by looking something up, without asking anyone? If the answer is no, the problem is not that you lack AI.",
+          "This is not an argument for buying expensive software. A shared calendar counts. A spreadsheet that one person maintains counts, barely. What does not count is information that only exists as a habit.",
+        ],
+        bodyEs: [
+          "Esta es la que detiene más proyectos y la que nadie revisa primero. Si tus citas viven en una libreta, o en un hilo de WhatsApp, o en la memoria de la persona de recepción, no hay nada que conectar.",
+          "La prueba es directa: ¿un empleado nuevo podría contestar bien esa pregunta en su primer día, consultando algo, sin preguntarle a nadie? Si la respuesta es no, el problema no es que te falte IA.",
+          "Esto no es un argumento para comprar software caro. Un calendario compartido cuenta. Una hoja de cálculo que una persona mantiene cuenta, apenas. Lo que no cuenta es información que solo existe como costumbre.",
+        ],
+      },
+      {
+        id: "2-se-puede-entrar",
+        heading: "2. Something can reach that system from outside",
+        headingEs: "2. Algo puede entrar a ese sistema desde fuera",
+        body: [
+          "A system can hold perfect data and still be a closed box. Plenty of local point of sale and clinic software has no documented way in, which means no connector can be built against it at any price.",
+          "Ask your current provider one question in writing, before anyone quotes you: does this system have an [[API|api]], and is it available on my plan? The second half matters, because some vendors sell it as an upgrade.",
+          "If the answer is no, you have three honest paths and we go through them in [MCP vs API](/blog/mcp-vs-api). What you should not do is pay for an integration against software that cannot be integrated.",
+        ],
+        bodyEs: [
+          "Un sistema puede tener datos perfectos y seguir siendo una caja cerrada. Mucho software local de punto de venta y de consultorio no tiene forma documentada de entrar, lo que significa que no se puede construir un conector contra él a ningún precio.",
+          "Hazle una pregunta por escrito a tu proveedor actual, antes de que alguien te cotice: ¿este sistema tiene [[API|api]], y está disponible en mi plan? La segunda mitad importa, porque algunos proveedores la venden como un paquete aparte.",
+          "Si la respuesta es no, tienes tres caminos honestos y los recorremos en [MCP vs API](/blog/mcp-vs-api). Lo que no deberías hacer es pagar una integración contra software que no se puede integrar.",
+        ],
+      },
+      {
+        id: "3-las-cuentas-son-tuyas",
+        heading: "3. The accounts are in your name",
+        headingEs: "3. Las cuentas están a tu nombre",
+        body: [
+          "Your booking system, your [[WhatsApp Business API|whatsapp-api]] number, your [[CRM|crm]]. If any of them is registered to a former agency or an ex-employee, that gets resolved before anything is built, not during.",
+          "This sounds administrative and it is the thing that most often delays these projects by weeks. Recovering a WhatsApp number from a provider who is not answering emails is not a technical problem and no developer can solve it for you.",
+          "Make the list today: for each system, who is the account owner, and do you have administrator access with your own credentials. Not a shared login, your own.",
+        ],
+        bodyEs: [
+          "Tu sistema de citas, tu número de [[WhatsApp Business API|whatsapp-api]], tu [[CRM|crm]]. Si alguno está registrado a nombre de una agencia anterior o de un ex empleado, eso se resuelve antes de construir nada, no durante.",
+          "Suena administrativo y es lo que más seguido atrasa estos proyectos por semanas. Recuperar un número de WhatsApp de un proveedor que no contesta correos no es un problema técnico y ningún programador te lo va a resolver.",
+          "Haz la lista hoy: por cada sistema, quién es el titular de la cuenta, y si tienes acceso de administrador con credenciales propias. No un usuario compartido, uno tuyo.",
+        ],
+        diagram: {
+          kind: "table",
+          title: "The inventory to fill in before asking for quotes",
+          titleEs: "El inventario que conviene llenar antes de pedir cotizaciones",
+          note: "If a row has blanks, that row is the next thing to resolve, not the AI project.",
+          noteEs: "Si un renglón tiene huecos, ese renglón es lo siguiente a resolver, no el proyecto de IA.",
+          columns: [
+            {
+              label: "Account owner",
+              labelEs: "Titular de la cuenta",
+            },
+            {
+              label: "Has an API?",
+              labelEs: "¿Tiene API?",
+            },
+            {
+              label: "Do you have admin?",
+              labelEs: "¿Tienes administrador?",
+            },
+          ],
+          rows: [
+            {
+              label: "Booking / calendar",
+              labelEs: "Agenda o calendario",
+              cells: [
+                {
+                  text: "",
+                  textEs: "",
+                },
+                {
+                  text: "",
+                  textEs: "",
+                },
+                {
+                  text: "",
+                  textEs: "",
+                },
+              ],
+            },
+            {
+              label: "CRM or client list",
+              labelEs: "CRM o lista de clientes",
+              cells: [
+                {
+                  text: "",
+                  textEs: "",
+                },
+                {
+                  text: "",
+                  textEs: "",
+                },
+                {
+                  text: "",
+                  textEs: "",
+                },
+              ],
+            },
+            {
+              label: "WhatsApp number",
+              labelEs: "Número de WhatsApp",
+              cells: [
+                {
+                  text: "",
+                  textEs: "",
+                },
+                {
+                  text: "",
+                  textEs: "",
+                },
+                {
+                  text: "",
+                  textEs: "",
+                },
+              ],
+            },
+            {
+              label: "Point of sale / inventory",
+              labelEs: "Punto de venta o inventario",
+              cells: [
+                {
+                  text: "",
+                  textEs: "",
+                },
+                {
+                  text: "",
+                  textEs: "",
+                },
+                {
+                  text: "",
+                  textEs: "",
+                },
+              ],
+            },
+            {
+              label: "Website",
+              labelEs: "Sitio web",
+              cells: [
+                {
+                  text: "",
+                  textEs: "",
+                },
+                {
+                  text: "",
+                  textEs: "",
+                },
+                {
+                  text: "",
+                  textEs: "",
+                },
+              ],
+            },
+          ],
+        },
+      },
+      {
+        id: "4-sabes-que-preguntan",
+        heading: "4. You know which five questions you actually get",
+        headingEs: "4. Sabes cuáles cinco preguntas te hacen de verdad",
+        body: [
+          "Not which ones you imagine. The real ones, from this week, in the words customers used.",
+          "Spend twenty minutes scrolling your WhatsApp and write down the five that repeat. Then mark each as fixed or live. Fixed means the answer is always the same: where are you, what time do you open, do you take cards. Live means it depends on data right now: is Thursday free, do you have it in stock, where is my order.",
+          "If four of the five are fixed, you need a well-written [[chatbot|chatbot]] and your money is better spent there. The connection layer earns its cost when the live ones dominate.",
+        ],
+        bodyEs: [
+          "No las que te imaginas. Las reales, de esta semana, con las palabras que usaron los clientes.",
+          "Dedica veinte minutos a bajar por tu WhatsApp y anota las cinco que se repiten. Luego marca cada una como fija o viva. Fija significa que la respuesta siempre es la misma: dónde están, a qué hora abren, si aceptan tarjeta. Viva significa que depende de datos de este momento: si el jueves hay lugar, si hay existencia, en qué va mi pedido.",
+          "Si cuatro de las cinco son fijas, lo que necesitas es un [[chatbot|chatbot]] bien escrito y tu dinero rinde más ahí. La capa de conexión se gana su costo cuando dominan las vivas.",
+        ],
+      },
+      {
+        id: "5-decidiste-los-limites",
+        heading: "5. You have decided what it must never do",
+        headingEs: "5. Ya decidiste qué nunca debe hacer",
+        body: [
+          "Before anyone writes code, write the refusal list. Which actions the assistant may take on its own, which ones require a person, and which it must never attempt.",
+          "The defaults we would argue for: reading availability and creating an appointment, yes. Cancelling or rescheduling, with confirmation. Charging a card, no. Anything clinical, legal or financial, no, and it hands off to a person immediately along with anything that sounds urgent.",
+          "This document is also your protection when something goes wrong, because it is the difference between a system that behaved as specified and a system nobody had specified. A model can produce a confident wrong answer, what the industry calls a [[hallucination|alucinacion]], and the defence against that is narrow permissions, not optimism.",
+        ],
+        bodyEs: [
+          "Antes de que alguien escriba código, escribe la lista de lo que debe rechazar. Qué acciones puede tomar el asistente por su cuenta, cuáles requieren una persona, y cuáles nunca debe intentar.",
+          "Los límites que defenderíamos: leer disponibilidad y crear una cita, sí. Cancelar o reagendar, con confirmación. Cobrar una tarjeta, no. Cualquier cosa clínica, legal o financiera, no, y pasa a una persona de inmediato junto con todo lo que suene urgente.",
+          "Ese documento también es tu protección cuando algo salga mal, porque es la diferencia entre un sistema que se comportó como se especificó y un sistema que nadie especificó. Un modelo puede producir una respuesta equivocada con toda seguridad, lo que en la industria se llama una [[alucinación|alucinacion]], y la defensa contra eso son permisos estrechos, no optimismo.",
+        ],
+      },
+      {
+        id: "6-datos-personales",
+        heading: "6. Your privacy notice reflects what you are about to do",
+        headingEs: "6. Tu aviso de privacidad refleja lo que vas a hacer",
+        body: [
+          "If the assistant will read customer data, that belongs in your [[privacy notice|aviso-de-privacidad]], and the obligations are not the same for every business. Health data is sensitive personal data under Mexican law and carries stricter duties than a restaurant booking.",
+          "This is not a reason to stop. It is a reason to ask the question before launch rather than after a complaint, and to keep a record of which data the connector can read.",
+          "We are not lawyers and this is not legal advice. For anything involving patient records or financial data, have someone qualified review the scope before it goes live.",
+        ],
+        bodyEs: [
+          "Si el asistente va a leer datos de clientes, eso pertenece a tu [[aviso de privacidad|aviso-de-privacidad]], y las obligaciones no son iguales para todos los negocios. Los datos de salud son datos personales sensibles conforme a la ley mexicana y traen deberes más estrictos que una reserva de restaurante.",
+          "Esto no es razón para detenerse. Es razón para hacer la pregunta antes de salir y no después de una queja, y para llevar registro de qué datos puede leer el conector.",
+          "No somos abogados y esto no es asesoría legal. Para cualquier cosa que toque expedientes de pacientes o datos financieros, haz que alguien calificado revise el alcance antes de que salga a producción.",
+        ],
+      },
+      {
+        id: "si-fallan-varias",
+        heading: "If three or more are missing",
+        headingEs: "Si te faltan tres o más",
+        body: [
+          "Then the AI project is not your next move, and anyone who sells it to you anyway is selling you the invoice rather than the result.",
+          "The order that works is the boring one: get the information into a system, confirm the system can be reached, put the accounts in your name. Each of those is useful on its own even if you never connect an assistant, which is the test of whether a step is worth doing.",
+          "If you want a structured read on where your business stands, the [two minute check](/recursos/diagnostico/clinicas) walks through it and gives you a short list in order of what to fix first.",
+        ],
+        bodyEs: [
+          "Entonces el proyecto de IA no es tu siguiente movimiento, y quien te lo venda de todos modos te está vendiendo la factura, no el resultado.",
+          "El orden que funciona es el aburrido: meter la información a un sistema, confirmar que al sistema se puede llegar, poner las cuentas a tu nombre. Cada una de esas sirve por sí sola aunque nunca conectes un asistente, que es la prueba de si un paso vale la pena.",
+          "Si quieres una lectura ordenada de cómo está tu negocio, la [revisión de dos minutos](/recursos/diagnostico/clinicas) te la da y te deja una lista corta de qué arreglar primero.",
+        ],
+      },
+    ],
+    gradient: "from-slate-800 to-zinc-950",
+    faq: [
+      {
+        q: "¿Puedo empezar aunque me falte alguno de los seis?",
+        qEn: "Can I start even if one of the six is missing?",
+        a: "Depende de cuál. Si falta el aviso de privacidad, se resuelve en paralelo. Si falta que los datos existan en un sistema, no: no hay nada que conectar y cualquier cosa que te construyan va a contestar con información inventada o con nada.",
+        aEn: "It depends which one. If the privacy notice is missing, that gets handled in parallel. If the data does not exist in a system, no: there is nothing to connect and whatever gets built for you will answer with made-up information or with nothing.",
+      },
+      {
+        q: "¿Cuánto tarda arreglar los prerrequisitos?",
+        qEn: "How long does fixing the prerequisites take?",
+        a: "Lo técnico suele ser lo rápido. Lo que marca el calendario es recuperar cuentas que están a nombre de alguien más y decidir internamente qué puede hacer el asistente. Por eso conviene empezar esas dos cosas antes de contratar a nadie.",
+        aEn: "The technical part is usually the fast part. What sets the calendar is recovering accounts that are in someone else's name and deciding internally what the assistant may do. That is why it is worth starting those two before hiring anyone.",
+      },
+      {
+        q: "¿Y si mi sistema no tiene API pero no quiero cambiarlo?",
+        qEn: "What if my system has no API but I do not want to replace it?",
+        a: "Es una decisión legítima. En ese caso el asistente contesta las preguntas fijas y pasa a una persona todo lo que necesite consultar el sistema. Rinde menos, cuesta menos, y es honesto decirlo desde la cotización en lugar de prometer una integración que no existe.",
+        aEn: "That is a legitimate choice. In that case the assistant answers the fixed questions and hands off to a person for anything that needs the system. It delivers less, costs less, and the honest move is to say so in the quote instead of promising an integration that does not exist.",
+      },
+      {
+        q: "¿Necesito un CRM antes de esto?",
+        qEn: "Do I need a CRM before this?",
+        a: "Necesitas que la información viva en algo que un programa pueda leer, y un CRM es la forma común de lograrlo, no la única. Un calendario compartido alcanza para agenda. Lo que no alcanza es una libreta o un hilo de WhatsApp.",
+        aEn: "You need the information to live in something a program can read, and a CRM is the common way to get there, not the only one. A shared calendar is enough for scheduling. What is not enough is a notebook or a WhatsApp thread.",
+      },
+      {
+        q: "¿Esto aplica igual para una clínica que para un restaurante?",
+        qEn: "Does this apply the same to a clinic and a restaurant?",
+        a: "Los seis puntos aplican igual. Lo que cambia es el punto seis: los datos de salud son datos personales sensibles en México y traen obligaciones más estrictas, así que una clínica necesita revisión de alcance antes de salir y un restaurante normalmente no.",
+        aEn: "All six apply the same. What changes is point six: health data is sensitive personal data in Mexico and carries stricter obligations, so a clinic needs a scope review before launch and a restaurant usually does not.",
+      },
+    ],
+    schema: {
+      keywords: [
+        "requirements to connect AI",
+        "AI readiness checklist",
+        "before hiring AI automation",
+        "does my system have an API",
+        "AI for small business prerequisites",
+      ],
+      keywordsEs: [
+        "qué necesito para conectar IA",
+        "lista para automatizar con IA",
+        "antes de contratar automatización",
+        "mi sistema tiene API",
+        "requisitos IA para pymes",
+      ],
+    },
+  },
 ];
 
 export type BlogCategory = { key: string; en: string; es: string };
