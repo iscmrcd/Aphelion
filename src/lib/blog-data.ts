@@ -4051,10 +4051,10 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Real costs, roughly",
         headingEs: "Costos reales, a grandes rasgos",
         body: [
-          "A single-location drone session runs a few thousand pesos for a few hours of work. A full corporate video production, with scripting, multiple locations, and post-production, runs considerably more and takes weeks rather than days. Photography sits somewhere in between, priced mostly by time on site and number of final images delivered. As concrete reference points from our own pricing: a single-location aerial shoot starts at **$2,990 MXN (up to one hour**, one edited video plus 10 photos), event coverage runs $4,990 MXN (up to 4 hours), and an ongoing multi-visit project like construction progress runs $8,890 MXN for a 4-visit package.",
+          "A single-location drone session runs a few thousand pesos for a few hours of work. A full corporate video production, with scripting, multiple locations, and post-production, runs considerably more and takes weeks rather than days. Photography sits somewhere in between, priced mostly by time on site and number of final images delivered. As concrete reference points from our own pricing: a single-location aerial shoot starts at **$4,500 MXN (up to one hour**, one edited video plus 10 photos), event coverage runs $7,500 MXN (up to 4 hours), and an ongoing multi-visit project like construction progress runs $14,900 MXN for a 4-visit package.",
         ],
         bodyEs: [
-          "Una sesión de dron en una sola locación cuesta unos cuantos miles de pesos por unas horas de trabajo. Una producción de video corporativo completa, con guion, varias locaciones y postproducción, cuesta considerablemente más y toma semanas en vez de días. La fotografía queda en un punto intermedio, con precio definido sobre todo por el tiempo en sitio y el número de imágenes finales entregadas. Como referencia concreta de nuestros propios precios: una sesión aérea de una sola locación arranca en **$2,990 MXN (hasta una hora**, un video editado más 10 fotos), la cobertura de evento cuesta $4,990 MXN (hasta 4 horas), y un proyecto continuo de varias visitas como el avance de una obra cuesta $8,890 MXN por un paquete de 4 visitas.",
+          "Una sesión de dron en una sola locación cuesta unos cuantos miles de pesos por unas horas de trabajo. Una producción de video corporativo completa, con guion, varias locaciones y postproducción, cuesta considerablemente más y toma semanas en vez de días. La fotografía queda en un punto intermedio, con precio definido sobre todo por el tiempo en sitio y el número de imágenes finales entregadas. Como referencia concreta de nuestros propios precios: una sesión aérea de una sola locación arranca en **$4,500 MXN (hasta una hora**, un video editado más 10 fotos), la cobertura de evento cuesta $7,500 MXN (hasta 4 horas), y un proyecto continuo de varias visitas como el avance de una obra cuesta $14,900 MXN por un paquete de 4 visitas.",
         ],
       },
       {
@@ -4149,17 +4149,17 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Video & Drone",
     categoryEs: "Video y Drone",
     excerpt:
-      "Real 2026 prices: a single-location corporate video with drone starts around $2,990 MXN. Multi-location productions with script and full post run into the tens of thousands.",
+      "Real 2026 prices: a single-location corporate video with drone starts around $4,500 MXN. Multi-location productions with script and full post run into the tens of thousands.",
     excerptEs:
-      "Precios reales 2026: un video corporativo de una sola locación con dron arranca alrededor de $2,990 MXN. Producciones multi-locación con guion y postproducción completa suben a decenas de miles de pesos.",
+      "Precios reales 2026: un video corporativo de una sola locación con dron arranca alrededor de $4,500 MXN. Producciones multi-locación con guion y postproducción completa suben a decenas de miles de pesos.",
     readingTime: 6,
     date: "2026-09-06",
     author: "Isaac",
     authorRole: "Creative Director, Aphelion",
     authorRoleEs: "Director Creativo, Aphelion",
-    lede: "A single-location corporate video with basic drone coverage runs from **$2,990 MXN (up to one hour on site**, one edited 30-45 second cut plus a vertical version, 10 selected aerial photos). A multi-visit production, like ongoing coverage of a construction project, runs $8,890 MXN for a 4-visit package. A fully scripted, multi-location brand documentary with a dedicated crew moves well past that, usually landing between $25,000 and $60,000 MXN depending on shoot days and post-production complexity.",
+    lede: "A single-location corporate video with basic drone coverage runs from **$4,500 MXN (up to one hour on site**, one edited 30-45 second cut plus a vertical version, 10 selected aerial photos). A multi-visit production, like ongoing coverage of a construction project, runs $14,900 MXN for a 4-visit package. A fully scripted, multi-location brand documentary with a dedicated crew moves well past that, usually landing between $25,000 and $60,000 MXN depending on shoot days and post-production complexity.",
     ledeEs:
-      "Un video corporativo de una sola locación con cobertura básica de dron arranca en **$2,990 MXN (hasta una hora en sitio**, un video editado de 30 a 45 segundos más versión vertical, 10 fotografías aéreas seleccionadas). Una producción de varias visitas, como el seguimiento continuo de una obra, cuesta $8,890 MXN por un paquete de 4 visitas. Un documental de marca guionizado y multi-locación con equipo dedicado sube bastante más de ahí, normalmente entre $25,000 y $60,000 MXN según los días de grabación y la complejidad de postproducción.",
+      "Un video corporativo de una sola locación con cobertura básica de dron arranca en **$4,500 MXN (hasta una hora en sitio**, un video editado de 30 a 45 segundos más versión vertical, 10 fotografías aéreas seleccionadas). Una producción de varias visitas, como el seguimiento continuo de una obra, cuesta $14,900 MXN por un paquete de 4 visitas. Un documental de marca guionizado y multi-locación con equipo dedicado sube bastante más de ahí, normalmente entre $25,000 y $60,000 MXN según los días de grabación y la complejidad de postproducción.",
     sections: [
       {
         id: "que-determina-el-precio",
@@ -4177,10 +4177,10 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Real price tiers",
         headingEs: "Rangos reales de precio",
         body: [
-          "A single-location shoot with an edited video and basic drone coverage starts at $2,990 MXN, matching our own Captura package: up to one hour on site, one 30-45 second edited video plus a vertical cut, 10 selected aerial photos, and delivery in 5 business days. An event-coverage shoot (activations, openings, weddings) with up to 4 continuous hours runs **$4,990 MXN**. A multi-visit project, like documenting a construction site or vineyard over time, runs $8,890 MXN for a 4-visit package with one edited clip per visit plus a final summary video.",
+          "A single-location shoot with an edited video and basic drone coverage starts at $4,500 MXN, matching our own Captura package: up to one hour on site, one 30-45 second edited video plus a vertical cut, 10 selected aerial photos, and delivery in 5 business days. An event-coverage shoot (activations, openings, weddings) with up to 4 continuous hours runs **$7,500 MXN**. A multi-visit project, like documenting a construction site or vineyard over time, runs $14,900 MXN for a 4-visit package with one edited clip per visit plus a final summary video.",
         ],
         bodyEs: [
-          "Una grabación de una sola locación con video editado y cobertura básica de dron arranca en $2,990 MXN, el mismo precio de nuestro paquete Captura: hasta una hora en sitio, un video editado de 30 a 45 segundos más versión vertical, 10 fotografías aéreas seleccionadas, y entrega en 5 días hábiles. Una cobertura de evento (activaciones, inauguraciones, bodas) de hasta 4 horas continuas cuesta **$4,990 MXN**. Un proyecto de varias visitas, como documentar una obra o un viñedo con el tiempo, cuesta $8,890 MXN por un paquete de 4 visitas con un clip editado por visita más un video resumen final.",
+          "Una grabación de una sola locación con video editado y cobertura básica de dron arranca en $4,500 MXN, el mismo precio de nuestro paquete Captura: hasta una hora en sitio, un video editado de 30 a 45 segundos más versión vertical, 10 fotografías aéreas seleccionadas, y entrega en 5 días hábiles. Una cobertura de evento (activaciones, inauguraciones, bodas) de hasta 4 horas continuas cuesta **$7,500 MXN**. Un proyecto de varias visitas, como documentar una obra o un viñedo con el tiempo, cuesta $14,900 MXN por un paquete de 4 visitas con un clip editado por visita más un video resumen final.",
         ],
       },
       {
@@ -4224,8 +4224,8 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         q: "¿Cuánto cuesta un video corporativo básico?",
         qEn: "How much does a basic corporate video cost?",
-        a: "Un video de una sola locación con cobertura de dron básica arranca en $2,990 MXN, incluyendo hasta una hora en sitio, un video editado y 10 fotografías aéreas. Es nuestro paquete Captura.",
-        aEn: "A single-location video with basic drone coverage starts at $2,990 MXN, including up to one hour on site, one edited video, and 10 aerial photos. That's our Captura package.",
+        a: "Un video de una sola locación con cobertura de dron básica arranca en $4,500 MXN, incluyendo hasta una hora en sitio, un video editado y 10 fotografías aéreas. Es nuestro paquete Captura.",
+        aEn: "A single-location video with basic drone coverage starts at $4,500 MXN, including up to one hour on site, one edited video, and 10 aerial photos. That's our Captura package.",
       },
       {
         q: "¿Cuánto cuesta un video corporativo con varias locaciones?",
@@ -5288,10 +5288,10 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "A clear services or products section",
         headingEs: "Una sección clara de servicios o productos",
         body: [
-          'Whatever the business offers needs its own dedicated space, described in terms of what the visitor gets, not just a feature list. Pricing information, even as a range, tends to reduce friction rather than scare visitors away, since ambiguity about cost is a common reason people leave without contacting. Even a stated range, like "desde $2,990 MXN" instead of no number at all, measurably reduces the number of people who leave to "compare prices" elsewhere without ever reaching out.',
+          'Whatever the business offers needs its own dedicated space, described in terms of what the visitor gets, not just a feature list. Pricing information, even as a range, tends to reduce friction rather than scare visitors away, since ambiguity about cost is a common reason people leave without contacting. Even a stated range, like "desde $4,500 MXN" instead of no number at all, measurably reduces the number of people who leave to "compare prices" elsewhere without ever reaching out.',
         ],
         bodyEs: [
-          'Lo que sea que ofrezca el negocio necesita su propio espacio dedicado, descrito en términos de lo que recibe el visitante, no solo como una lista de características. La información de precio, aunque sea un rango, tiende a reducir la fricción en vez de espantar visitantes, ya que la ambigüedad sobre el costo es una razón común por la que la gente se va sin contactar. Incluso un rango declarado, como "desde $2,990 MXN" en vez de ningún número, reduce de forma medible cuánta gente se va a "comparar precios" a otro lado sin llegar a contactar.',
+          'Lo que sea que ofrezca el negocio necesita su propio espacio dedicado, descrito en términos de lo que recibe el visitante, no solo como una lista de características. La información de precio, aunque sea un rango, tiende a reducir la fricción en vez de espantar visitantes, ya que la ambigüedad sobre el costo es una razón común por la que la gente se va sin contactar. Incluso un rango declarado, como "desde $4,500 MXN" en vez de ningún número, reduce de forma medible cuánta gente se va a "comparar precios" a otro lado sin llegar a contactar.',
         ],
       },
       {
@@ -20031,13 +20031,13 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "One visit or tracking: what you are buying",
         headingEs: "Una visita o un seguimiento: qué estás comprando",
         body: [
-          "**A single visit** captures one moment: groundbreaking, handover, a shot for the presale. At Aphelion that is the **Captura package: $2,990 MXN**, up to one hour on site, one edited video of 30 to 45 seconds with a vertical version and 10 aerial photographs, delivered in 5 business days.",
-          "**Tracking** is something else: going back to the same place several times, from the same angles, so the progress shows. That is the **Seguimiento package: $8,890 MXN for 4 visits** on the schedule we agree, up to 2 hours per visit, one edited clip per visit delivered within 72 hours, a final 90-second summary video and all the footage organised in the cloud. Each additional visit costs $2,490 MXN.",
+          "**A single visit** captures one moment: groundbreaking, handover, a shot for the presale. At Aphelion that is the **Captura package: $4,500 MXN**, up to one hour on site, one edited video of 30 to 45 seconds with a vertical version and 10 aerial photographs, delivered in 5 business days.",
+          "**Tracking** is something else: going back to the same place several times, from the same angles, so the progress shows. That is the **Seguimiento package: $14,900 MXN for 4 visits** on the schedule we agree, up to 2 hours per visit, one edited clip per visit delivered within 72 hours, a final 90-second summary video and all the footage organised in the cloud. Each additional visit costs $3,900 MXN.",
           "The difference is not only the price. Four separate visits are four unrelated shoots; tracking is planned from day one so that visit 4 can be compared with visit 1.",
         ],
         bodyEs: [
-          "**Una visita suelta** registra un momento: el arranque, la entrega, una toma para la preventa. En Aphelion es el **paquete Captura: $2,990 MXN**, hasta una hora en sitio, un video editado de 30 a 45 segundos con versión vertical y 10 fotografías aéreas, entregado en 5 días hábiles.",
-          "**Un seguimiento** es otra cosa: volver al mismo lugar varias veces, desde los mismos ángulos, para que el avance se note. Es el **paquete Seguimiento: $8,890 MXN por 4 visitas** con la cadencia que acordemos, hasta 2 horas por visita, un clip editado de cada visita entregado en 72 horas, un video resumen final de 90 segundos y todo el material organizado en la nube. Cada visita adicional cuesta $2,490 MXN.",
+          "**Una visita suelta** registra un momento: el arranque, la entrega, una toma para la preventa. En Aphelion es el **paquete Captura: $4,500 MXN**, hasta una hora en sitio, un video editado de 30 a 45 segundos con versión vertical y 10 fotografías aéreas, entregado en 5 días hábiles.",
+          "**Un seguimiento** es otra cosa: volver al mismo lugar varias veces, desde los mismos ángulos, para que el avance se note. Es el **paquete Seguimiento: $14,900 MXN por 4 visitas** con la cadencia que acordemos, hasta 2 horas por visita, un clip editado de cada visita entregado en 72 horas, un video resumen final de 90 segundos y todo el material organizado en la nube. Cada visita adicional cuesta $3,900 MXN.",
           "La diferencia no es solo de precio. Cuatro visitas sueltas son cuatro sesiones sin relación entre sí; un seguimiento se planea desde el primer día para que la visita 4 se pueda comparar con la visita 1.",
         ],
         chart: {
@@ -20046,9 +20046,9 @@ export const BLOG_POSTS: BlogPost[] = [
           source: "Aphelion list prices in November 2026, in Mexican pesos, for sites in Ensenada and Valle de Guadalupe, where travel is included.",
           sourceEs: "Precios de lista de Aphelion en noviembre de 2026, en pesos, para obras en Ensenada y Valle de Guadalupe, donde el traslado está incluido.",
           bars: [
-            { label: "4 separate Captura visits", labelEs: "4 visitas sueltas (Captura)", value: 11960, display: "$11,960", displayEs: "$11,960" },
-            { label: "Seguimiento package, 4 visits", labelEs: "Paquete Seguimiento, 4 visitas", value: 8890, display: "$8,890", displayEs: "$8,890" },
-            { label: "Seguimiento plus 2 extra visits (6)", labelEs: "Seguimiento más 2 visitas extra (6)", value: 13870, display: "$13,870", displayEs: "$13,870" },
+            { label: "4 separate Captura visits", labelEs: "4 visitas sueltas (Captura)", value: 18000, display: "$18,000", displayEs: "$18,000" },
+            { label: "Seguimiento package, 4 visits", labelEs: "Paquete Seguimiento, 4 visitas", value: 14900, display: "$14,900", displayEs: "$14,900" },
+            { label: "Seguimiento plus 2 extra visits (6)", labelEs: "Seguimiento más 2 visitas extra (6)", value: 22700, display: "$22,700", displayEs: "$22,700" },
           ],
         },
       },
@@ -20057,12 +20057,12 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "What moves the price: distance, time on site and extras",
         headingEs: "Lo que mueve el precio: distancia, tiempo en sitio y extras",
         body: [
-          "**Travel.** From Ensenada and Valle de Guadalupe there is no travel charge. Rosarito or Tecate add $1,200 MXN; Tijuana, $1,499; San Quintín, $1,900; and Mexicali, $2,700. Outside Baja California we quote with travel expenses. In a tracking project every visit is a trip, so count on your zone's charge for each one; we confirm it in the quote.",
+          "**Travel.** From Ensenada and Valle de Guadalupe there is no travel charge. Rosarito or Tecate add $1,200 MXN; Tijuana, $1,900; San Quintín, $2,900; and Mexicali, $3,900. Outside Baja California we quote with travel expenses. In a tracking project every visit is a trip, so count on your zone's charge for each one; we confirm it in the quote.",
           "**Time on site.** If the site is large or we have to wait for machinery to move, extra time is charged in 30-minute blocks at $499. Waiting time counts as contracted time, so it pays to have someone on site who opens the gate and knows what needs to be filmed.",
           "**The extras most often requested for construction:** the original files (RAW) for $999 MXN, useful if your builder or architecture firm edits its own material; rush delivery, in under 72 hours, at 25% on top of the package; and handling the flight permit when the site is in a restricted zone, for $999 MXN.",
         ],
         bodyEs: [
-          "**El traslado.** Desde Ensenada y Valle de Guadalupe no se cobra. A Rosarito o Tecate se suman $1,200 MXN; a Tijuana, $1,499; a San Quintín, $1,900; y a Mexicali, $2,700. Fuera de Baja California se cotiza con viáticos. En un seguimiento cada visita es un viaje, así que cuenta con el cargo de tu zona en cada una; te lo confirmamos en la cotización.",
+          "**El traslado.** Desde Ensenada y Valle de Guadalupe no se cobra. A Rosarito o Tecate se suman $1,200 MXN; a Tijuana, $1,900; a San Quintín, $2,900; y a Mexicali, $3,900. Fuera de Baja California se cotiza con viáticos. En un seguimiento cada visita es un viaje, así que cuenta con el cargo de tu zona en cada una; te lo confirmamos en la cotización.",
           "**El tiempo en sitio.** Si la obra es grande o hay que esperar a que se mueva la maquinaria, el tiempo extra se cobra en bloques de 30 minutos a $499. El tiempo de espera cuenta como tiempo contratado, así que conviene tener en obra a alguien que abra el acceso y sepa qué hay que grabar.",
           "**Los extras que más se piden en obra:** los archivos originales (RAW) por $999 MXN, útiles si tu constructora o tu despacho de arquitectura edita su propio material; la entrega urgente, en menos de 72 horas, con 25% sobre el paquete; y la gestión del permiso de vuelo cuando la obra está en zona restringida, por $999 MXN.",
         ],
@@ -20080,16 +20080,16 @@ export const BLOG_POSTS: BlogPost[] = [
           rows: [
             { label: "Ensenada and Valle de Guadalupe", labelEs: "Ensenada y Valle de Guadalupe", cells: [
               { text: "Included", textEs: "Incluido" },
-              { text: "$8,890", textEs: "$8,890" } ] },
+              { text: "$14,900", textEs: "$14,900" } ] },
             { label: "Rosarito or Tecate", labelEs: "Rosarito o Tecate", cells: [
               { text: "$1,200", textEs: "$1,200" },
-              { text: "$13,690", textEs: "$13,690" } ] },
+              { text: "$19,700", textEs: "$19,700" } ] },
             { label: "Tijuana", labelEs: "Tijuana", cells: [
-              { text: "$1,499", textEs: "$1,499" },
-              { text: "$14,886", textEs: "$14,886" } ] },
+              { text: "$1,900", textEs: "$1,900" },
+              { text: "$22,500", textEs: "$22,500" } ] },
             { label: "Mexicali", labelEs: "Mexicali", cells: [
-              { text: "$2,700", textEs: "$2,700" },
-              { text: "$19,690", textEs: "$19,690" } ] },
+              { text: "$3,900", textEs: "$3,900" },
+              { text: "$30,500", textEs: "$30,500" } ] },
           ],
         },
       },
@@ -20209,8 +20209,8 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         q: "¿Cuánto cuesta documentar una obra con dron en Baja California?",
         qEn: "How much does it cost to document a construction site with a drone in Baja California?",
-        a: "Con precios de Aphelion de noviembre de 2026: una visita suelta (Captura) cuesta $2,990 MXN y el seguimiento de 4 visitas $8,890 MXN; cada visita adicional, $2,490. Desde Ensenada y Valle de Guadalupe el traslado está incluido; a Tijuana se suman $1,499 y a Mexicali $2,700.",
-        aEn: "With Aphelion prices from November 2026: a single visit (Captura) costs $2,990 MXN and 4-visit tracking $8,890 MXN; each additional visit, $2,490. From Ensenada and Valle de Guadalupe travel is included; Tijuana adds $1,499 and Mexicali $2,700.",
+        a: "Con precios de Aphelion de noviembre de 2026: una visita suelta (Captura) cuesta $4,500 MXN y el seguimiento de 4 visitas $14,900 MXN; cada visita adicional, $3,900. Desde Ensenada y Valle de Guadalupe el traslado está incluido; a Tijuana se suman $1,900 y a Mexicali $3,900.",
+        aEn: "With Aphelion prices from November 2026: a single visit (Captura) costs $4,500 MXN and 4-visit tracking $14,900 MXN; each additional visit, $3,900. From Ensenada and Valle de Guadalupe travel is included; Tijuana adds $1,900 and Mexicali $3,900.",
       },
       {
         q: "¿Cada cuánto conviene volar un dron sobre una obra?",
@@ -21406,11 +21406,11 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "What it costs and what it includes",
         headingEs: "Cuánto cuesta y qué incluye",
         body: [
-          "At Aphelion, a **Captura** session costs **$2,990 MXN**: up to one hour on site, one edited video of 30 to 45 seconds with a vertical version and 10 aerial photographs, delivered in 5 business days. For an event, such as a wedding or a harvest dinner, the **Cobertura** package costs **$4,990 MXN**: up to 4 continuous hours, a 60 to 90 second video with a vertical version and 20 aerial photos. In Ensenada and Valle de Guadalupe travel is included.",
+          "At Aphelion, a **Captura** session costs **$4,500 MXN**: up to one hour on site, one edited video of 30 to 45 seconds with a vertical version and 10 aerial photographs, delivered in 5 business days. For an event, such as a wedding or a harvest dinner, the **Cobertura** package costs **$7,500 MXN**: up to 4 continuous hours, a 60 to 90 second video with a vertical version and 20 aerial photos. In Ensenada and Valle de Guadalupe travel is included.",
           "If the footage is going into ads, the advanced edit, from $3,500 MXN, adds motion graphics, cuts for paid media and sound design. The material includes a usage licence for your own ads, and the original files can be added for $999 MXN.",
         ],
         bodyEs: [
-          "En Aphelion, una sesión **Captura** cuesta **$2,990 MXN**: hasta una hora en sitio, un video editado de 30 a 45 segundos con versión vertical y 10 fotografías aéreas, entregado en 5 días hábiles. Para un evento, como una boda o una cena de vendimia, el paquete **Cobertura** cuesta **$4,990 MXN**: hasta 4 horas continuas, un video de 60 a 90 segundos con versión vertical y 20 fotos aéreas. En Ensenada y el Valle de Guadalupe el traslado está incluido.",
+          "En Aphelion, una sesión **Captura** cuesta **$4,500 MXN**: hasta una hora en sitio, un video editado de 30 a 45 segundos con versión vertical y 10 fotografías aéreas, entregado en 5 días hábiles. Para un evento, como una boda o una cena de vendimia, el paquete **Cobertura** cuesta **$7,500 MXN**: hasta 4 horas continuas, un video de 60 a 90 segundos con versión vertical y 20 fotos aéreas. En Ensenada y el Valle de Guadalupe el traslado está incluido.",
           "Si el material va a anuncios, la edición avanzada, desde $3,500 MXN, agrega motion graphics, cortes para pauta y diseño de sonido. El material incluye licencia de uso para tus propios anuncios, y los archivos originales se pueden agregar por $999 MXN.",
         ],
       },
@@ -21441,8 +21441,8 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         q: "¿Cuánto cuesta un video con dron para un hotel en el Valle de Guadalupe?",
         qEn: "How much does a drone video for a hotel in Valle de Guadalupe cost?",
-        a: "En Aphelion, una sesión Captura cuesta $2,990 MXN, con un video de 30 a 45 segundos, versión vertical y 10 fotos aéreas. Para eventos, el paquete Cobertura cuesta $4,990 MXN. En Ensenada y el Valle el traslado está incluido; la edición avanzada para anuncios va desde $3,500 MXN.",
-        aEn: "At Aphelion, a Captura session costs $2,990 MXN, with a 30 to 45 second video, a vertical version and 10 aerial photos. For events, the Cobertura package costs $4,990 MXN. In Ensenada and the Valle travel is included; the advanced edit for ads starts at $3,500 MXN.",
+        a: "En Aphelion, una sesión Captura cuesta $4,500 MXN, con un video de 30 a 45 segundos, versión vertical y 10 fotos aéreas. Para eventos, el paquete Cobertura cuesta $7,500 MXN. En Ensenada y el Valle el traslado está incluido; la edición avanzada para anuncios va desde $3,500 MXN.",
+        aEn: "At Aphelion, a Captura session costs $4,500 MXN, with a 30 to 45 second video, a vertical version and 10 aerial photos. For events, the Cobertura package costs $7,500 MXN. In Ensenada and the Valle travel is included; the advanced edit for ads starts at $3,500 MXN.",
       },
       {
         q: "¿Qué fotos aéreas sirven para Booking o Airbnb?",

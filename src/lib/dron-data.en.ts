@@ -7,7 +7,7 @@ export const DRONE_PACKAGES_EN: DronePackage[] = [
     name: "Capture",
     tagline: "Aerial footage of a single location — restaurants, properties, hotels, businesses",
     duration: "Up to 1 hour on site",
-    price: 2990,
+    price: 4500,
     ideal: ["Restaurants", "Hotels", "Real estate", "Local businesses"],
     features: [
       "Shot planning",
@@ -24,7 +24,7 @@ export const DRONE_PACKAGES_EN: DronePackage[] = [
     name: "Coverage",
     tagline: "Aerial documentation of an event — activations, openings, weddings",
     duration: "Up to 4 continuous hours",
-    price: 4990,
+    price: 7500,
     ideal: ["Weddings", "Openings", "Brand activations"],
     features: [
       "Everything in Capture",
@@ -40,7 +40,7 @@ export const DRONE_PACKAGES_EN: DronePackage[] = [
     name: "Progress Tracking",
     tagline: "Aerial record of an ongoing process — construction, development, vineyard growth",
     duration: "Package of 4 visits, agreed cadence",
-    price: 8890,
+    price: 14900,
     ideal: ["Construction firms", "Real estate developments", "Vineyards"],
     features: [
       "Before the first visit, we confirm the exact location: most areas can be flown freely, but some (like the radius near an airport) require special AFAC permit management. We'll flag it at the quote stage if your project applies.",
@@ -48,7 +48,7 @@ export const DRONE_PACKAGES_EN: DronePackage[] = [
       "1 edited clip per visit, delivered within 72 hrs",
       "1 final summary video (90 sec), 2 rounds of revisions",
       "Cloud-organized material",
-      "Extra visit outside the package: $2,490 MXN",
+      "Extra visit outside the package: $3,900 MXN",
     ],
   },
 ];
@@ -65,9 +65,9 @@ export const DRONE_EXTRAS_EN: string[] = [
 export const DRONE_ZONES_EN: DroneZone[] = [
   { zone: "Ensenada and Valle de Guadalupe", charge: "Included" },
   { zone: "Rosarito / Tecate", charge: "+$1,200 MXN" },
-  { zone: "Tijuana", charge: "+$1,499 MXN" },
-  { zone: "San Quintín", charge: "+$1,900 MXN" },
-  { zone: "Mexicali", charge: "+$2,700 MXN" },
+  { zone: "Tijuana", charge: "+$1,900 MXN" },
+  { zone: "San Quintín", charge: "+$2,900 MXN" },
+  { zone: "Mexicali", charge: "+$3,900 MXN" },
   { zone: "Outside Baja California", charge: "Quote with travel expenses" },
 ];
 
