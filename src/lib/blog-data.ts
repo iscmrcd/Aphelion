@@ -22449,6 +22449,215 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
     },
   },
+  {
+    slug: "conectar-ia-sin-amarrarte-a-un-proveedor",
+    title: "Connecting AI Without Locking Yourself to One Vendor",
+    titleEs: "Conectar la IA a tu negocio sin quedar amarrado a un proveedor",
+    category: "Automation",
+    categoryEs: "Automatización",
+    excerpt: "Picking an assistant is a decision you will change. Building the connection layer so that change costs you a reconnection instead of a rebuild is the part worth getting right.",
+    excerptEs: "Elegir asistente es una decisión que vas a cambiar. Construir la capa de conexión para que ese cambio te cueste una reconexión y no una reconstrucción es la parte que vale la pena hacer bien.",
+    readingTime: 7,
+    date: "2026-12-05",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "**The assistant you pick today is the part most likely to change, and the part that matters least.** Which model answers best is a question with a different answer every few months. Where your connectors live, who owns them and whether they survive a switch is a question you answer once, and it is the one that decides whether changing your mind later costs a reconnection or a rebuild.",
+    ledeEs: "**El asistente que elijas hoy es la pieza que más probablemente va a cambiar, y la que menos importa.** Cuál modelo contesta mejor es una pregunta con respuesta distinta cada pocos meses. Dónde viven tus conectores, de quién son y si sobreviven a un cambio es una pregunta que contestas una vez, y es la que decide si cambiar de opinión después te cuesta una reconexión o una reconstrucción.",
+    sections: [
+      {
+        id: "la-decision-que-si-pesa",
+        heading: "The decision that actually carries weight",
+        headingEs: "La decisión que sí pesa",
+        body: [
+          "If you are trying to choose between assistants, that is a separate question and we wrote about it in [choosing between ChatGPT, Gemini and Claude](/blog/chatgpt-gemini-o-claude). This article is about the layer underneath, which outlives whichever one you pick.",
+          "Think of it the way you would think about a phone number. Which phone you buy matters for a couple of years. Whether the number is yours or belongs to the company that sold you the phone matters for as long as you are in business.",
+          "Connectors are the number. Built on a standard and owned by you, they move with you. Built as a bespoke integration inside one vendor's platform, they do not.",
+        ],
+        bodyEs: [
+          "Si lo que estás tratando de decidir es entre asistentes, esa es otra pregunta y la escribimos en [cuál usar entre ChatGPT, Gemini y Claude](/blog/chatgpt-gemini-o-claude). Este artículo es sobre la capa de abajo, que sobrevive a cualquiera que elijas.",
+          "Piénsalo como piensas un número de teléfono. Qué aparato compras importa un par de años. Si el número es tuyo o es de la empresa que te vendió el aparato importa todo el tiempo que estés en el negocio.",
+          "Los conectores son el número. Construidos sobre un estándar y a tu nombre, se mueven contigo. Construidos como una integración a la medida dentro de la plataforma de un proveedor, no.",
+        ],
+      },
+      {
+        id: "por-que-esto-cambio",
+        heading: "Why this got easier in the last year",
+        headingEs: "Por qué esto se volvió más fácil en el último año",
+        body: [
+          "Until recently the honest objection to MCP was that it belonged to Anthropic, and standardising on it meant trusting one company's roadmap.",
+          "On 9 December 2025 Anthropic donated the protocol to the Agentic AI Foundation, a directed fund under the Linux Foundation co-founded with Block and OpenAI, with support from Google, Microsoft and AWS. The company that competes most directly with the one that invented it helped set up the body that now governs it.",
+          "That does not make it permanent and it does not make it free of risk. What it does is remove the specific risk of a single vendor deciding to close it, which was the strongest argument against building on it.",
+        ],
+        bodyEs: [
+          "Hasta hace poco la objeción honesta a MCP era que pertenecía a Anthropic, y estandarizarte en él significaba confiar en la hoja de ruta de una sola empresa.",
+          "El 9 de diciembre de 2025 Anthropic donó el protocolo a la Agentic AI Foundation, un fondo dirigido bajo la Linux Foundation que cofundó con Block y OpenAI, con respaldo de Google, Microsoft y AWS. La empresa que compite más directamente con la que lo inventó ayudó a montar el organismo que ahora lo gobierna.",
+          "Eso no lo vuelve permanente ni lo deja libre de riesgo. Lo que hace es quitar el riesgo concreto de que un solo proveedor decida cerrarlo, que era el argumento más fuerte en contra de construir encima.",
+        ],
+      },
+      {
+        id: "donde-se-amarra-la-gente",
+        heading: "Where businesses actually get locked in",
+        headingEs: "Dónde se amarra la gente en la práctica",
+        body: [
+          "Rarely at the model. Almost always at everything around it.",
+          "The conversation history lives in a platform you cannot export. The connector was built inside a vendor's visual builder and does not exist as something you can take. The phone number belongs to the agency. The accounts are in the agency's name. Your customer data sits in a system you have no admin access to.",
+          "None of those are about AI. They are the same ownership questions that decide whether a website is an asset or a rental, and they have the same answer: get it in writing before you start, not when you want to leave.",
+        ],
+        bodyEs: [
+          "Casi nunca en el modelo. Casi siempre en todo lo que lo rodea.",
+          "El historial de conversaciones vive en una plataforma de la que no puedes exportarlo. El conector se armó dentro del constructor visual de un proveedor y no existe como algo que puedas llevarte. El número de teléfono es de la agencia. Las cuentas están a nombre de la agencia. Los datos de tus clientes están en un sistema del que no tienes acceso de administrador.",
+          "Nada de eso es sobre IA. Son las mismas preguntas de propiedad que deciden si un sitio web es un activo o una renta, y tienen la misma respuesta: déjalo por escrito antes de empezar, no cuando te quieras ir.",
+        ],
+        diagram: {
+          kind: "table",
+          title: "Four questions to settle before you start",
+          titleEs: "Cuatro preguntas que conviene dejar cerradas antes de empezar",
+          columns: [
+            {
+              label: "Answer that keeps you free",
+              labelEs: "Respuesta que te deja libre",
+            },
+            {
+              label: "Answer that should worry you",
+              labelEs: "Respuesta que debería preocuparte",
+            },
+          ],
+          rows: [
+            {
+              label: "Whose accounts are these?",
+              labelEs: "¿A nombre de quién están las cuentas?",
+              cells: [
+                {
+                  text: "Yours, agency has access",
+                  textEs: "Mías, la agencia tiene acceso",
+                },
+                {
+                  text: "The agency's, you have a login",
+                  textEs: "De la agencia, tú tienes un usuario",
+                },
+              ],
+            },
+            {
+              label: "Where does the connector live?",
+              labelEs: "¿Dónde vive el conector?",
+              cells: [
+                {
+                  text: "A repository you can be given",
+                  textEs: "Un repositorio que te pueden entregar",
+                },
+                {
+                  text: "Inside a platform, not exportable",
+                  textEs: "Dentro de una plataforma, no exportable",
+                },
+              ],
+            },
+            {
+              label: "Where is the conversation data?",
+              labelEs: "¿Dónde están los datos de conversación?",
+              cells: [
+                {
+                  text: "Exportable, you know the format",
+                  textEs: "Exportables, sabes el formato",
+                },
+                {
+                  text: "Nobody has asked",
+                  textEs: "Nadie lo ha preguntado",
+                },
+              ],
+            },
+            {
+              label: "If you stop the service?",
+              labelEs: "¿Si das de baja el servicio?",
+              cells: [
+                {
+                  text: "Written down before signing",
+                  textEs: "Por escrito antes de firmar",
+                },
+                {
+                  text: "We will figure it out",
+                  textEs: "Ya lo vemos en su momento",
+                },
+              ],
+            },
+          ],
+        },
+      },
+      {
+        id: "que-si-es-reutilizable",
+        heading: "What actually carries over, and what does not",
+        headingEs: "Qué sí se reutiliza, y qué no",
+        body: [
+          "Carries over: the connector itself, if it is built against the standard and you own it. The system underneath. Your data. The written rules about what the assistant may and may not do.",
+          "Does not carry over: the prompt tuning done for one specific model, the conversation history inside a closed platform, and anything built with a vendor's proprietary extensions.",
+          "That split is worth knowing because it tells you where to spend care. The connector and the ownership paperwork are the durable part. The wording that makes one particular model behave is not, and it is fine that it is not, as long as nobody charges you as if it were.",
+        ],
+        bodyEs: [
+          "Se reutiliza: el conector mismo, si está construido contra el estándar y es tuyo. El sistema de abajo. Tus datos. Las reglas escritas de qué puede y qué no puede hacer el asistente.",
+          "No se reutiliza: el afinado de instrucciones hecho para un modelo en particular, el historial de conversaciones dentro de una plataforma cerrada, y cualquier cosa construida con extensiones propietarias de un proveedor.",
+          "Vale la pena conocer esa división porque te dice dónde poner el cuidado. El conector y los papeles de propiedad son la parte durable. La redacción que hace que un modelo específico se porte bien no lo es, y está bien que no lo sea, mientras nadie te cobre como si lo fuera.",
+        ],
+      },
+      {
+        id: "como-empezar-sin-apostar",
+        heading: "How to start without betting the business",
+        headingEs: "Cómo empezar sin apostar el negocio",
+        body: [
+          "Start with one connector against one system, for the single question your customers ask most. Availability is usually the right first one, because it is high volume, low risk and easy to check.",
+          "Run it for a month and measure one thing: how many of those questions got answered without a person. That number tells you whether to build the second connector. If it is low, the problem is upstream and a second connector will not fix it.",
+          "Keep the written scope from day one. Which actions it exposes, which it refuses, where it hands off to a person. That document is worth more a year from now than whatever model you chose this week.",
+        ],
+        bodyEs: [
+          "Empieza con un conector contra un sistema, para la única pregunta que más te hacen tus clientes. Disponibilidad suele ser la primera correcta, porque es de alto volumen, bajo riesgo y fácil de comprobar.",
+          "Déjalo correr un mes y mide una sola cosa: cuántas de esas preguntas se contestaron sin una persona. Ese número te dice si construir el segundo conector. Si sale bajo, el problema está más arriba y un segundo conector no lo va a arreglar.",
+          "Conserva el alcance por escrito desde el primer día. Qué acciones expone, cuáles rechaza, dónde pasa a una persona. Ese documento va a valer más dentro de un año que el modelo que hayas elegido esta semana.",
+        ],
+      },
+    ],
+    gradient: "from-slate-800 to-zinc-950",
+    faq: [
+      {
+        q: "¿Entonces da igual qué asistente use?",
+        qEn: "So does it not matter which assistant I use?",
+        a: "Importa para la calidad de las respuestas y para el costo, y eso lo comparamos en otro artículo. Lo que decimos aquí es que esa decisión es reversible si la capa de conexión está bien hecha, y muy cara si no. Elige el asistente que quieras, pero no construyas de forma que cambiarlo signifique empezar de cero.",
+        aEn: "It matters for answer quality and for cost, and we compare that in another article. What we are saying here is that the decision is reversible if the connection layer is built well, and very expensive if it is not. Pick whichever assistant you like, just do not build so that switching means starting over.",
+      },
+      {
+        q: "¿Tengo que ser técnico para exigir esto?",
+        qEn: "Do I need to be technical to ask for this?",
+        a: "No. Son cuatro preguntas de propiedad y ninguna requiere saber programar: a nombre de quién están las cuentas, dónde vive el conector, dónde están los datos de conversación y qué pasa si das de baja. Si las respuestas son vagas, eso ya te dijo lo que necesitabas saber.",
+        aEn: "No. They are four ownership questions and none of them require knowing how to code: whose name the accounts are in, where the connector lives, where the conversation data sits, and what happens if you cancel. If the answers are vague, that has already told you what you needed to know.",
+      },
+      {
+        q: "¿Esto aplica si solo quiero un bot en WhatsApp?",
+        qEn: "Does this apply if I just want a WhatsApp bot?",
+        a: "Aplica sobre todo ahí, porque es donde más amarres hay. El número, la cuenta de WhatsApp y el historial son tres cosas distintas y las tres pueden quedar a nombre de alguien más. Pregunta por las tres antes de firmar.",
+        aEn: "It applies there most of all, because that is where the most lock-in happens. The number, the WhatsApp account and the conversation history are three separate things and all three can end up in someone else's name. Ask about all three before you sign.",
+      },
+      {
+        q: "¿Un estándar abierto significa que es gratis?",
+        qEn: "Does an open standard mean it is free?",
+        a: "No. Significa que nadie cobra por usar el protocolo ni puede cerrarlo unilateralmente. Construir y mantener un conector sigue costando trabajo, igual que el HTML es abierto y aun así pagas por una página web.",
+        aEn: "No. It means nobody charges for using the protocol and nobody can close it unilaterally. Building and maintaining a connector still costs work, the same way HTML is open and you still pay for a website.",
+      },
+    ],
+    schema: {
+      keywords: [
+        "vendor lock-in AI",
+        "who owns my AI integration",
+        "open standard AI agents",
+        "switching AI assistant",
+        "MCP vendor neutral",
+      ],
+      keywordsEs: [
+        "no amarrarse a un proveedor de IA",
+        "de quién es mi integración de IA",
+        "estándar abierto agentes IA",
+        "cambiar de asistente de IA",
+        "MCP neutral",
+      ],
+    },
+  },
 ];
 
 export type BlogCategory = { key: string; en: string; es: string };
