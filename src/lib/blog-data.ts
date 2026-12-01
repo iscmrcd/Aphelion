@@ -21956,6 +21956,257 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
     },
   },
+  {
+    slug: "que-es-mcp-model-context-protocol",
+    title: "What Is MCP (Model Context Protocol) and Why It Changes How You Connect AI",
+    titleEs: "Qué es MCP (Model Context Protocol) y por qué cambia cómo conectas la IA",
+    category: "Automation",
+    categoryEs: "Automatización",
+    excerpt: "MCP is the standard that lets an AI assistant reach your calendar, your CRM and your inventory without a custom integration per assistant. What it is, who governs it, and what it means for a business owner.",
+    excerptEs: "MCP es el estándar que permite a un asistente de IA llegar a tu agenda, tu CRM y tu inventario sin una integración distinta por cada asistente. Qué es, quién lo gobierna y qué significa para un dueño de negocio.",
+    readingTime: 9,
+    date: "2026-12-01",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "**MCP (Model Context Protocol) is a standard for connecting AI assistants to the systems a business already runs.** Before it, every assistant needed its own integration with every tool: five assistants and six tools meant thirty pieces of custom plumbing. MCP turns that into one connector per tool, usable by any assistant that speaks the protocol. Anthropic created it in November 2024 and donated it in December 2025 to a Linux Foundation fund co-founded with OpenAI and Block, so it is no longer one vendor's property.",
+    ledeEs: "**MCP (Model Context Protocol) es un estándar para conectar asistentes de IA a los sistemas que tu negocio ya usa.** Antes de él, cada asistente necesitaba su propia integración con cada herramienta: cinco asistentes y seis herramientas significaban treinta conexiones hechas a mano. MCP lo convierte en un conector por herramienta, que sirve para cualquier asistente que hable el protocolo. Anthropic lo creó en noviembre de 2024 y lo donó en diciembre de 2025 a un fondo de la Linux Foundation que cofundó con OpenAI y Block, así que ya no es propiedad de un solo proveedor.",
+    sections: [
+      {
+        id: "el-problema-que-resuelve",
+        heading: "The problem it solves, in plain numbers",
+        headingEs: "El problema que resuelve, en números simples",
+        body: [
+          "An AI assistant on its own can write and reason, but it cannot see your appointment book. To do anything useful for your business it has to reach your systems: the calendar, the [[CRM|crm]], the inventory, the payment processor.",
+          "Each of those connections used to be built by hand, and built again for every assistant. Four tools and three assistants is twelve integrations. Add one more tool and you are at fifteen. The cost does not grow in a line, it grows by multiplication, which is why most small businesses never got past a chatbot that could only answer questions.",
+          "MCP changes the arithmetic. You build one connector per tool and any assistant that speaks MCP can use it. Four tools and three assistants becomes four connectors, not twelve.",
+        ],
+        bodyEs: [
+          "Un asistente de IA por sí solo puede escribir y razonar, pero no puede ver tu agenda. Para hacer algo útil por tu negocio tiene que llegar a tus sistemas: el calendario, el [[CRM|crm]], el inventario, la pasarela de cobro.",
+          "Cada una de esas conexiones se construía a mano, y se volvía a construir para cada asistente. Cuatro herramientas y tres asistentes son doce integraciones. Agrega una herramienta más y vas en quince. El costo no crece en línea recta, crece multiplicándose, y por eso la mayoría de los negocios chicos nunca pasó de un chatbot que solo contestaba preguntas.",
+          "MCP cambia la aritmética. Construyes un conector por herramienta y cualquier asistente que hable MCP puede usarlo. Cuatro herramientas y tres asistentes se vuelven cuatro conectores, no doce.",
+        ],
+        diagram: {
+          kind: "table",
+          title: "The same six systems, before and after",
+          titleEs: "Los mismos seis sistemas, antes y después",
+          note: "Illustrative arithmetic, not a benchmark: the point is that one growth curve multiplies and the other adds.",
+          noteEs: "Aritmética ilustrativa, no una medición: el punto es que una curva se multiplica y la otra se suma.",
+          columns: [
+            {
+              label: "Without a standard",
+              labelEs: "Sin un estándar",
+            },
+            {
+              label: "With MCP",
+              labelEs: "Con MCP",
+            },
+          ],
+          rows: [
+            {
+              label: "2 assistants, 3 tools",
+              labelEs: "2 asistentes, 3 herramientas",
+              cells: [
+                {
+                  text: "6 integrations",
+                  textEs: "6 integraciones",
+                },
+                {
+                  text: "3 connectors",
+                  textEs: "3 conectores",
+                },
+              ],
+            },
+            {
+              label: "3 assistants, 6 tools",
+              labelEs: "3 asistentes, 6 herramientas",
+              cells: [
+                {
+                  text: "18 integrations",
+                  textEs: "18 integraciones",
+                },
+                {
+                  text: "6 connectors",
+                  textEs: "6 conectores",
+                },
+              ],
+            },
+            {
+              label: "Changing assistant",
+              labelEs: "Cambiar de asistente",
+              cells: [
+                {
+                  text: "Rebuild everything",
+                  textEs: "Reconstruir todo",
+                },
+                {
+                  text: "Reconnect, keep the connectors",
+                  textEs: "Reconectar, los conectores siguen",
+                },
+              ],
+            },
+          ],
+        },
+      },
+      {
+        id: "como-funciona",
+        heading: "How it works, without the engineering",
+        headingEs: "Cómo funciona, sin la ingeniería",
+        body: [
+          "Three pieces. The **host** is the app you talk to: a desktop assistant, a chat window on your site, an internal tool. The **server** is the connector that sits in front of one of your systems and describes, in a way a model can read, what that system can do. The **client** is the part of the host that holds the conversation between the two.",
+          "The connector publishes a short catalogue. It might say: I can list appointments for a date, I can book one, I can cancel one. Each entry names what it needs and what it returns. The model reads that catalogue and decides which entry fits what the person asked for.",
+          "That last sentence is the whole idea. Nobody hard-codes a script that says 'if the customer writes the word book, call this function'. The connector describes its own abilities and the model chooses. That is what makes it work for conversations you did not anticipate.",
+        ],
+        bodyEs: [
+          "Tres piezas. El **host** es la aplicación con la que hablas: un asistente de escritorio, una ventana de chat en tu sitio, una herramienta interna. El **servidor** es el conector que se para frente a uno de tus sistemas y describe, en un formato que un modelo puede leer, qué sabe hacer ese sistema. El **cliente** es la parte del host que sostiene la conversación entre ambos.",
+          "El conector publica un catálogo corto. Puede decir: sé listar citas de una fecha, sé agendar una, sé cancelar una. Cada entrada declara qué necesita y qué devuelve. El modelo lee ese catálogo y decide cuál entrada corresponde a lo que la persona pidió.",
+          "Esa última frase es toda la idea. Nadie programa un guion que diga «si el cliente escribe la palabra agendar, llama a esta función». El conector describe sus propias capacidades y el modelo elige. Eso es lo que lo hace servir para conversaciones que no anticipaste.",
+        ],
+        diagram: {
+          kind: "flow",
+          title: "What happens when a patient writes at eleven at night",
+          titleEs: "Qué pasa cuando un paciente escribe a las once de la noche",
+          steps: [
+            {
+              label: "The person asks",
+              labelEs: "La persona pregunta",
+              detail: "«Do you have anything Thursday morning?»",
+              detailEs: "«¿Tienes algo el jueves en la mañana?»",
+            },
+            {
+              label: "The model reads the catalogue",
+              labelEs: "El modelo lee el catálogo",
+              detail: "It sees that the calendar connector can list availability for a date.",
+              detailEs: "Ve que el conector de agenda sabe listar disponibilidad de una fecha.",
+            },
+            {
+              label: "It calls the connector",
+              labelEs: "Llama al conector",
+              detail: "The connector queries your real calendar and returns the open slots.",
+              detailEs: "El conector consulta tu agenda real y devuelve los horarios libres.",
+            },
+            {
+              label: "It answers with your data",
+              labelEs: "Responde con tus datos",
+              detail: "Two real times, not an invented one. If it cannot read the calendar, it says so.",
+              detailEs: "Dos horarios reales, no uno inventado. Si no puede leer la agenda, lo dice.",
+            },
+          ],
+        },
+      },
+      {
+        id: "quien-lo-gobierna",
+        heading: "Who owns it now, and why that matters to you",
+        headingEs: "Quién lo gobierna ahora, y por qué te importa",
+        body: [
+          "Anthropic published MCP in November 2024. The reasonable worry at the time was that adopting it meant betting your plumbing on one company.",
+          "That changed on 9 December 2025, when Anthropic donated the protocol to the Agentic AI Foundation, a directed fund under the Linux Foundation co-founded with Block and OpenAI, with support from Google, Microsoft and AWS. MCP joined as a founding project alongside Block's goose and OpenAI's AGENTS.md.",
+          "For a business owner the practical reading is narrow and useful: the company that invented the standard no longer controls it alone, and the company that competes most directly with them helped set up the body that does. A connector you pay for today is less likely to become a dead end because of a commercial decision made by one vendor.",
+        ],
+        bodyEs: [
+          "Anthropic publicó MCP en noviembre de 2024. La preocupación razonable en ese momento era que adoptarlo significaba apostar tu plomería a una sola empresa.",
+          "Eso cambió el 9 de diciembre de 2025, cuando Anthropic donó el protocolo a la Agentic AI Foundation, un fondo dirigido bajo la Linux Foundation que cofundó con Block y OpenAI, con respaldo de Google, Microsoft y AWS. MCP entró como proyecto fundador junto a goose, de Block, y AGENTS.md, de OpenAI.",
+          "Para un dueño de negocio la lectura práctica es corta y útil: la empresa que inventó el estándar ya no lo controla sola, y la que compite más directamente con ella ayudó a montar el organismo que lo gobierna. Un conector que pagas hoy tiene menos probabilidad de volverse callejón sin salida por una decisión comercial de un solo proveedor.",
+        ],
+      },
+      {
+        id: "que-puede-tocar",
+        heading: "What a connector should be allowed to touch",
+        headingEs: "Qué debería poder tocar un conector",
+        body: [
+          "A connector is not all-or-nothing access to a system. It exposes exactly the actions you write into it, and nothing else. A calendar connector that only knows how to read availability and create an appointment cannot delete a patient record, because that ability was never published.",
+          "That is the control worth insisting on when you hire this. Ask which actions the connector exposes, in writing, before it goes live. 'It connects to the CRM' is not an answer. 'It can read contacts and add a note, and it cannot delete or export' is.",
+          "The same applies to what the model is allowed to decide on its own. Reading availability is safe. Charging a card is not something to leave to a conversation, and neither is anything clinical, legal or financial. Those should stop and hand off to a person by design, not by hoping the model behaves.",
+        ],
+        bodyEs: [
+          "Un conector no es acceso de todo o nada a un sistema. Expone exactamente las acciones que le escribes, y ninguna otra. Un conector de agenda que solo sabe leer disponibilidad y crear una cita no puede borrar un expediente, porque esa capacidad nunca se publicó.",
+          "Ese es el control que vale la pena exigir cuando contratas esto. Pregunta qué acciones expone el conector, por escrito, antes de que salga a producción. «Se conecta al CRM» no es una respuesta. «Puede leer contactos y agregar una nota, y no puede borrar ni exportar» sí lo es.",
+          "Lo mismo aplica a lo que el modelo puede decidir solo. Leer disponibilidad es seguro. Cobrar una tarjeta no es algo que dejes a una conversación, y tampoco nada clínico, legal o financiero. Eso debe detenerse y pasar a una persona por diseño, no por confiar en que el modelo se porte bien.",
+        ],
+      },
+      {
+        id: "en-que-esta-hoy",
+        heading: "Where the standard is today",
+        headingEs: "En qué va el estándar hoy",
+        body: [
+          "The current specification is dated 28 July 2026 and replaced the previous one from 25 November 2025. It was the largest revision since authorisation was added, and the maintainers published it with breaking changes, meaning connectors written against the older version may need work.",
+          "That is worth knowing before you commission anything: ask which revision a connector targets and who maintains it when the spec moves. A connector is not a one-time purchase, it is a small piece of software with a maintenance cost, the same as a website.",
+          "We are not going to quote server counts or download figures here. The numbers circulating come from third-party trackers that contradict each other by an order of magnitude, and a figure you cannot verify is worse than no figure.",
+        ],
+        bodyEs: [
+          "La especificación vigente lleva fecha del 28 de julio de 2026 y reemplazó a la anterior, del 25 de noviembre de 2025. Fue la revisión más grande desde que se agregó la autorización, y quienes la mantienen la publicaron con cambios que rompen compatibilidad, o sea que conectores escritos contra la versión anterior pueden necesitar trabajo.",
+          "Eso conviene saberlo antes de mandar a hacer algo: pregunta contra qué revisión está escrito un conector y quién lo mantiene cuando la especificación se mueva. Un conector no es una compra de una sola vez, es una pieza de software con costo de mantenimiento, igual que un sitio web.",
+          "Aquí no vamos a citar conteos de servidores ni cifras de descargas. Los números que circulan vienen de rastreadores de terceros que se contradicen entre sí por un orden de magnitud, y un dato que no puedes verificar es peor que ningún dato.",
+        ],
+      },
+      {
+        id: "necesitas-esto",
+        heading: "Do you actually need this?",
+        headingEs: "¿De verdad necesitas esto?",
+        body: [
+          "Not every business does, and the honest filter is short. If what you need is an assistant that answers hours, prices and location, you do not need MCP. A well-written [[chatbot|chatbot]] with your information loaded into it covers that, and it costs less.",
+          "You need this when the answer depends on data that changes: whether Thursday at nine is free, whether that part is in stock, what the customer ordered last time. Those answers cannot be written into a script in advance, because they are different every hour.",
+          "The practical test: write down the five questions your customers ask most. If three of them can only be answered by looking something up in a system, the connection layer is what you are missing, not a better chatbot.",
+        ],
+        bodyEs: [
+          "No todos los negocios lo necesitan, y el filtro honesto es corto. Si lo que necesitas es un asistente que conteste horarios, precios y ubicación, no necesitas MCP. Un [[chatbot|chatbot]] bien escrito con tu información cargada cubre eso, y cuesta menos.",
+          "Lo necesitas cuando la respuesta depende de datos que cambian: si el jueves a las nueve está libre, si esa pieza está en existencia, qué pidió ese cliente la vez pasada. Esas respuestas no se pueden escribir en un guion por adelantado, porque son distintas cada hora.",
+          "La prueba práctica: escribe las cinco preguntas que más te hacen tus clientes. Si tres de ellas solo se contestan consultando algo en un sistema, lo que te falta es la capa de conexión, no un mejor chatbot.",
+        ],
+      },
+    ],
+    gradient: "from-slate-800 to-zinc-950",
+    faq: [
+      {
+        q: "¿MCP reemplaza a mi página web o a mi sistema actual?",
+        qEn: "Does MCP replace my website or my current system?",
+        a: "No. MCP es una capa de conexión, no un sistema. Tu agenda sigue siendo tu agenda y tu CRM sigue siendo tu CRM. Lo que hace el conector es describirle a un modelo qué sabe hacer ese sistema para que pueda usarlo en una conversación. Si no tienes el sistema debajo, no hay nada que conectar.",
+        aEn: "No. MCP is a connection layer, not a system. Your calendar stays your calendar and your CRM stays your CRM. What the connector does is describe to a model what that system can do so it can use it in a conversation. If there is no system underneath, there is nothing to connect.",
+      },
+      {
+        q: "¿Necesito MCP si ya tengo un chatbot en WhatsApp?",
+        qEn: "Do I need MCP if I already have a WhatsApp chatbot?",
+        a: "Depende de qué conteste tu bot. Si responde horarios, precios y ubicación con información fija, no. Si quieres que conteste si hay lugar el jueves o en qué va un pedido, sí necesitas que llegue a un sistema, y MCP es una de las formas de lograrlo.",
+        aEn: "It depends on what your bot answers. If it replies with fixed information like hours, prices and location, no. If you want it to answer whether Thursday is open or where an order stands, it has to reach a system, and MCP is one way to get there.",
+      },
+      {
+        q: "¿Es seguro darle a una IA acceso a mis sistemas?",
+        qEn: "Is it safe to give an AI access to my systems?",
+        a: "Depende por completo de qué acciones expongas. Un conector solo puede hacer lo que se le programó explícitamente: si solo publica leer disponibilidad y crear cita, no puede borrar nada aunque alguien se lo pida. Exige por escrito la lista de acciones antes de que salga a producción, y deja fuera cobros y cualquier cosa clínica o legal.",
+        aEn: "It depends entirely on which actions you expose. A connector can only do what was explicitly built into it: if it only publishes read availability and create appointment, it cannot delete anything even if someone asks. Demand the list of actions in writing before it goes live, and keep payments and anything clinical or legal out of it.",
+      },
+      {
+        q: "¿Quién es dueño del conector que me construyan?",
+        qEn: "Who owns the connector that gets built for me?",
+        a: "Pregúntalo antes de firmar y pídelo por escrito. Es la misma pregunta que aplica a un sitio web: qué se entrega, bajo qué condiciones puedes llevártelo, y qué pasa si terminas el servicio. Un conector es software y la respuesta no debería ser ambigua.",
+        aEn: "Ask before you sign and get it in writing. It is the same question that applies to a website: what gets delivered, under what terms you can take it with you, and what happens if you end the service. A connector is software and the answer should not be vague.",
+      },
+      {
+        q: "¿Esto va a quedar obsoleto en seis meses?",
+        qEn: "Will this be obsolete in six months?",
+        a: "El estándar se mueve: la especificación de julio de 2026 trajo cambios que rompen compatibilidad con la anterior. Eso no lo hace desechable, lo hace software con mantenimiento. Lo que sí cambió a favor es la gobernanza: desde diciembre de 2025 lo administra un fondo de la Linux Foundation con Anthropic, OpenAI y Block, no una sola empresa.",
+        aEn: "The standard moves: the July 2026 specification introduced breaking changes against the previous one. That does not make it disposable, it makes it software with a maintenance cost. What did change in its favour is governance: since December 2025 it is run by a Linux Foundation fund with Anthropic, OpenAI and Block, not a single company.",
+      },
+    ],
+    schema: {
+      keywords: [
+        "what is MCP",
+        "model context protocol",
+        "MCP explained",
+        "connect AI to business systems",
+        "MCP for business",
+        "AI integrations",
+      ],
+      keywordsEs: [
+        "qué es MCP",
+        "model context protocol",
+        "MCP español",
+        "conectar IA a mis sistemas",
+        "MCP para negocios",
+        "integraciones de IA",
+      ],
+    },
+  },
 ];
 
 export type BlogCategory = { key: string; en: string; es: string };

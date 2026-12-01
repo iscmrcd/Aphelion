@@ -1451,4 +1451,13 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://aphelion.mx/blog/que-es-mcp-model-context-protocol</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/que-es-mcp-model-context-protocol" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/que-es-mcp-model-context-protocol?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/que-es-mcp-model-context-protocol" />
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
