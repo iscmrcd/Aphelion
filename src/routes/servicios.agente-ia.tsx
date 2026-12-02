@@ -267,7 +267,6 @@ function AgenteIAPage() {
             </p>
           </div>
 
-          {/* PENDIENTE: agregar precios cuando Isaac los defina */}
           <div className="grid gap-5 sm:grid-cols-2">
             <QuoteCard
               eyebrow={t("Automated", "Automatizado")}
@@ -488,7 +487,6 @@ function QuoteCard({
       <span className="text-xs font-medium uppercase tracking-[0.14em] text-neutral-500">
         {eyebrow}
       </span>
-      {/* PENDIENTE: agregar precios cuando Isaac los defina */}
       <p className="mt-4 text-2xl font-medium tracking-[-0.02em] text-neutral-950">{label}</p>
       <p className="mt-2.5 flex-1 text-sm leading-relaxed text-neutral-500">{note}</p>
       <Link

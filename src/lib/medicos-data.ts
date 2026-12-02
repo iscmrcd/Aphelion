@@ -12,8 +12,8 @@ export const MEDICOS_FAQ = [
   {
     q: "Are you telling me to leave Doctoralia?",
     qEs: "¿Me están diciendo que me salga de Doctoralia?",
-    a: "No. We register our own clients there and we would tell you to take the free profile, along with Google, Instagram and any directory that sends patients. Appear wherever your patients look. The argument is about where you invest to build something that stays yours, not about which platforms to abandon.",
-    aEs: "No. Damos de alta ahí a nuestros propios clientes y te diríamos que tomes el perfil gratuito, junto con Google, Instagram y cualquier directorio que te mande pacientes. Aparece donde te buscan. El argumento es sobre dónde inviertes para construir algo que se quede tuyo, no sobre qué plataformas abandonar.",
+    a: "No. We register our own clients there and we would tell you to take the free profile, along with Google, Instagram and any directory that sends patients. Appear wherever your patients look. The argument is about where you invest to build something that stays yours, not about which platforms to abandon. We lay out both sides in [is Doctoralia worth it](/blog/doctoralia-vale-la-pena).",
+    aEs: "No. Damos de alta ahí a nuestros propios clientes y te diríamos que tomes el perfil gratuito, junto con Google, Instagram y cualquier directorio que te mande pacientes. Aparece donde te buscan. El argumento es sobre dónde inviertes para construir algo que se quede tuyo, no sobre qué plataformas abandonar. Lo desglosamos con las dos caras en [¿Doctoralia vale la pena?](/blog/doctoralia-vale-la-pena).",
   },
   {
     q: "Is the paid plan a waste of money then?",

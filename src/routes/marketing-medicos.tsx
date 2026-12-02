@@ -52,7 +52,7 @@ export const Route = createFileRoute("/marketing-medicos")({
           mainEntity: MEDICOS_FAQ.map((f) => ({
             "@type": "Question",
             name: lang === "es" ? f.qEs : f.q,
-            acceptedAnswer: { "@type": "Answer", text: lang === "es" ? f.aEs : f.a },
+            acceptedAnswer: { "@type": "Answer", text: faqPlain(lang === "es" ? f.aEs : f.a) },
           })),
         },
       ],
@@ -198,6 +198,46 @@ function Ladder() {
   );
 }
 
+/**
+ * FAQ answers may carry one internal link written as [label](/path). It renders
+ * as a real anchor here, and in the FAQ structured data it is reduced to its
+ * label, so neither the page nor a search result ever shows the raw brackets.
+ */
+const FAQ_LINK = /\[([^\]]+)\]\((\/[a-z0-9/-]*)\)/g;
+
+function faqPlain(text: string) {
+  return text.replace(FAQ_LINK, "$1");
+}
+
+function FaqAnswer({ text }: { text: string }) {
+  const nodes: (string | { label: string; to: string })[] = [];
+  let last = 0;
+  for (const m of text.matchAll(FAQ_LINK)) {
+    if (m.index > last) nodes.push(text.slice(last, m.index));
+    nodes.push({ label: m[1], to: m[2] });
+    last = m.index + m[0].length;
+  }
+  if (last < text.length) nodes.push(text.slice(last));
+
+  return (
+    <>
+      {nodes.map((n, i) =>
+        typeof n === "string" ? (
+          <span key={i}>{n}</span>
+        ) : (
+          <Link
+            key={i}
+            to={n.to}
+            className="underline decoration-neutral-300 underline-offset-2 transition-colors hover:decoration-neutral-950"
+          >
+            {n.label}
+          </Link>
+        ),
+      )}
+    </>
+  );
+}
+
 function MedicosFAQ() {
   const t = useT();
   const { theme } = useTheme();
@@ -232,7 +272,7 @@ function MedicosFAQ() {
               </button>
               {isOpen && (
                 <p className="pb-5 text-sm leading-relaxed text-neutral-700 dark:text-neutral-300">
-                  {t(f.a, f.aEs)}
+                  <FaqAnswer text={t(f.a, f.aEs)} />
                 </p>
               )}
             </div>

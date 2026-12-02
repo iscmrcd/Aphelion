@@ -2727,9 +2727,11 @@ export const BLOG_POSTS: BlogPost[] = [
         headingEs: "Qué presupuestar",
         body: [
           "Medical and dental marketing typically costs more than average because patient acquisition value is high and the sales cycle involves more trust-building steps. The full budget breakdown is in [how much to invest in medical marketing](/blog/cuanto-invertir-en-marketing-medico).",
+          "If a directory subscription is part of that budget, the question is whether it pays for itself: [is Doctoralia worth it](/blog/doctoralia-vale-la-pena) and [how much it costs](/blog/cuanto-cuesta-doctoralia).",
         ],
         bodyEs: [
           "El marketing médico y dental suele costar más que el promedio porque el valor de adquisición de paciente es alto y el ciclo de venta involucra más pasos de construcción de confianza. El desglose completo de presupuesto está en [cuánto invertir en marketing médico](/blog/cuanto-invertir-en-marketing-medico).",
+          "Si en ese presupuesto hay una suscripción a un directorio, la pregunta es si se paga sola: [¿Doctoralia vale la pena?](/blog/doctoralia-vale-la-pena) y [cuánto cuesta](/blog/cuanto-cuesta-doctoralia).",
         ],
       },
       {
@@ -7908,6 +7910,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "A useful procedure page covers what the treatment is in plain language, who it is appropriate for, what actually happens step by step, how long recovery takes, what it costs or what determines the cost, what the alternatives are, and what the risks are.",
           "That last item is worth arguing for. Clinics resist publishing risks because it feels like discouraging the sale. In practice it is the section that separates a clinic that treats patients as adults from one that is selling. The patient will find the risks elsewhere; the only question is whether they find them from you.",
           "Keep claims defensible. Article 18 withholds authorisation from advertising that offers preventive, curative or rehabilitative treatments whose efficacy has not been scientifically proven, so the phrasing on procedure pages is not purely a marketing choice.",
+          "That is the structural difference against a directory profile, which gives you one description for everything you do: [alternatives to Doctoralia](/blog/alternativas-a-doctoralia).",
         ],
         bodyEs: [
           "**El error estructural más común es una sola página de servicios que enlista veinte tratamientos en viñetas.** No posiciona para nada y no le responde a nadie.",
@@ -7915,6 +7918,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "Una página de procedimiento útil cubre qué es el tratamiento en lenguaje llano, para quién es apropiado, qué ocurre realmente paso a paso, cuánto tarda la recuperación, cuánto cuesta o qué determina el costo, cuáles son las alternativas y cuáles son los riesgos.",
           "Ese último punto vale la pena defenderlo. Las clínicas se resisten a publicar riesgos porque se siente como desalentar la venta. En la práctica es la sección que separa a una clínica que trata al paciente como adulto de una que está vendiendo. El paciente va a encontrar los riesgos en otro lado; la única pregunta es si los encuentra contigo.",
           "Mantén las afirmaciones defendibles. El artículo 18 niega la autorización a la publicidad que ofrezca tratamientos preventivos, curativos o rehabilitatorios cuya eficacia no haya sido comprobada científicamente, así que la redacción de las páginas de procedimiento no es una decisión puramente de marketing.",
+          "Esa es la diferencia estructural contra un perfil de directorio, que te da una sola descripción para todo lo que haces: [alternativas a Doctoralia](/blog/alternativas-a-doctoralia).",
         ],
       },
       {
@@ -8525,6 +8529,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "You are spending on acquisition while the no-show rate sits untouched. Recovering an existing booking is cheaper than buying a new one, every time.",
           "You increased the budget because results were poor. If the cost per enquiry is above what your patient value supports, more volume at the same cost makes the loss bigger, not smaller.",
           "The detail by channel is in [the medical marketing guide](/blog/guia-marketing-medico); if you want a plan with numbers for your clinic, see [marketing for doctors and clinics](/marketing-medicos).",
+          "The clearest one: paying a directory for years without ever dividing what you paid by the patients it actually brought. [How to run that sum](/blog/cuanto-cuesta-doctoralia).",
         ],
         bodyEs: [
           "No puedes decir de dónde vinieron los pacientes nuevos del mes pasado. Es la condición más común y vuelve incontestable cualquier otra pregunta.",
@@ -8533,6 +8538,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "Gastas en captación mientras la tasa de inasistencia sigue intacta. Recuperar una cita existente es más barato que comprar una nueva, siempre.",
           "Subiste el presupuesto porque los resultados eran malos. Si el costo por consulta está por encima de lo que tu valor de paciente soporta, más volumen al mismo costo hace la pérdida más grande, no más chica.",
           "El detalle por canal está en [la guía de marketing médico](/blog/guia-marketing-medico); si quieres un plan con números para tu clínica, revisa [marketing para médicos y clínicas](/marketing-medicos).",
+          "La más clara: pagar un directorio durante años sin haber dividido nunca lo que pagaste entre los pacientes que de verdad trajo. [Cómo hacer esa cuenta](/blog/cuanto-cuesta-doctoralia).",
         ],
       },
     ],
@@ -23341,6 +23347,251 @@ export const BLOG_POSTS: BlogPost[] = [
         "planes doctoralia méxico",
         "doctoralia mensualidad",
         "costo directorio médico",
+      ],
+    },
+  },
+  {
+    slug: "alternativas-a-doctoralia",
+    title: "Alternatives to Doctoralia in Mexico",
+    titleEs: "Alternativas a Doctoralia en México: qué más hay y qué conviene",
+    category: "Medical Marketing",
+    categoryEs: "Marketing Médico",
+    excerpt: "Other directories, and the channels that are not directories at all. What each one is good for, what it costs, and the one most practices skip because it is free.",
+    excerptEs: "Otros directorios, y los canales que no son directorios. Para qué sirve cada uno, qué cuesta, y el que casi todos se saltan justamente por ser gratis.",
+    readingTime: 8,
+    date: "2026-12-05",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "**If you are looking for a replacement, the honest answer is that the best alternative is usually not another directory.** Swapping one rented listing for another changes the logo and leaves the structure intact: a profile on someone else's address, next to your colleagues, that stops working when the payment stops. Below are the real options, ordered by what we would do first, and the first one is free.",
+    ledeEs: "**Si andas buscando un reemplazo, la respuesta honesta es que la mejor alternativa normalmente no es otro directorio.** Cambiar un listado rentado por otro cambia el logo y deja la estructura igual: un perfil en la dirección de alguien más, junto a tus colegas, que deja de trabajar cuando deja de pagarse. Abajo están las opciones reales, ordenadas por lo que haríamos primero, y la primera es gratis.",
+    sections: [
+      {
+        id: "1-el-gratis",
+        heading: "1. Google Business Profile, free, and first",
+        headingEs: "1. Perfil de Empresa de Google, gratis, y primero",
+        body: [
+          "For a patient searching 'dentist near me' from their phone, the map block above the normal results is where most of those searches end. That block is fed by your [[Google Business Profile|google-business-profile]], and claiming it costs nothing.",
+          "Complete means: real photos of the practice, correct hours including holidays, the services you offer listed one by one, your address, and reviews you ask for after each visit. An abandoned profile ranks below a maintained one in the same block.",
+          "We put this first knowing it reduces what you might spend with an agency, including ours. It outperforms any paid plan you are considering, per peso, because the peso is zero.",
+        ],
+        bodyEs: [
+          "Para un paciente que busca «dentista cerca de mí» desde el teléfono, el bloque del mapa arriba de los resultados normales es donde termina la mayoría de esas búsquedas. Ese bloque se alimenta de tu [[Perfil de Empresa de Google|google-business-profile]], y reclamarlo no cuesta nada.",
+          "Completo significa: fotos reales del consultorio, horarios correctos incluidos los días festivos, los servicios que das listados uno por uno, tu dirección, y reseñas que pidas después de cada visita. Un perfil abandonado aparece debajo de uno mantenido en el mismo bloque.",
+          "Lo ponemos primero sabiendo que reduce lo que podrías gastar con una agencia, la nuestra incluida. Rinde más que cualquier plan de pago que estés considerando, por peso invertido, porque el peso es cero.",
+        ],
+      },
+      {
+        id: "2-otros-directorios",
+        heading: "2. Other directories",
+        headingEs: "2. Otros directorios",
+        body: [
+          "They exist and some send patients. Top Doctors positions itself at the private and specialist end. Some insurers and hospital groups run their own listings, and for a specialist those can matter more than a general directory because the patient arrives already covered.",
+          "The honest evaluation of any of them is the same question: if you stopped paying, what would be left? The answer is the same for all directories, which is why swapping one for another is a lateral move rather than a fix.",
+          "Where they do earn their place: specialties where patients genuinely browse and compare before choosing, and practices with no site and no reviews that need volume this quarter.",
+        ],
+        bodyEs: [
+          "Existen y algunos mandan pacientes. Top Doctors se posiciona en el extremo privado y de especialidad. Algunas aseguradoras y grupos hospitalarios manejan sus propios listados, y para un especialista esos pueden importar más que un directorio general, porque el paciente llega ya cubierto.",
+          "La evaluación honesta de cualquiera es la misma pregunta: si dejaras de pagar, ¿qué te quedaría? La respuesta es igual para todos los directorios, y por eso cambiar uno por otro es un movimiento lateral y no un arreglo.",
+          "Dónde sí se ganan su lugar: especialidades donde el paciente de verdad navega y compara antes de elegir, y consultorios sin sitio y sin reseñas que necesitan volumen este trimestre.",
+        ],
+      },
+      {
+        id: "3-lo-que-no-es-directorio",
+        heading: "3. The channels that are not directories",
+        headingEs: "3. Los canales que no son directorios",
+        body: [
+          "This is where the structure changes rather than the logo.",
+          "Your own site with a page per treatment. Patients search by procedure, and each procedure carries different worries: pain, recovery, cost, how many visits. One profile gives you a single description for everything you do. A page per treatment can answer each of those, and it keeps the position it earns.",
+          "Online booking on that site. The patient who compares three clinics books with whoever let them book, not with whoever was best. A [[booking system|sistema-de-citas]] turns an interested visitor into an appointment without anyone answering the phone.",
+          "WhatsApp, which is where Mexican patients actually write. Answering within minutes beats answering well tomorrow.",
+          "Paid ads pointed at your own pages, which only works properly when there is a page of yours to point them at.",
+        ],
+        bodyEs: [
+          "Aquí es donde cambia la estructura y no el logo.",
+          "Tu propio sitio con una página por tratamiento. Los pacientes buscan por procedimiento, y cada procedimiento carga preocupaciones distintas: dolor, recuperación, costo, cuántas visitas. Un perfil te da una sola descripción para todo lo que haces. Una página por tratamiento puede contestar cada una de esas, y se queda con la posición que gana.",
+          "Agenda en línea en ese sitio. El paciente que compara tres clínicas agenda con quien lo dejó agendar, no con quien era mejor. Un [[sistema de citas|sistema-de-citas]] convierte a un visitante interesado en una cita sin que nadie conteste el teléfono.",
+          "WhatsApp, que es donde el paciente mexicano de verdad escribe. Contestar en minutos le gana a contestar bien mañana.",
+          "Anuncios pagados apuntando a tus propias páginas, que solo funciona bien cuando hay una página tuya a dónde apuntarlos.",
+        ],
+        diagram: {
+          kind: "table",
+          title: "What each option is actually for",
+          titleEs: "Para qué sirve realmente cada opción",
+          note: "Most practices should run two or three of these at once, not pick one.",
+          noteEs: "La mayoría de los consultorios debería traer dos o tres de estas a la vez, no escoger una.",
+          columns: [
+            {
+              label: "Cost",
+              labelEs: "Costo",
+            },
+            {
+              label: "How fast",
+              labelEs: "Qué tan rápido",
+            },
+            {
+              label: "What stays if you stop",
+              labelEs: "Qué queda si paras",
+            },
+          ],
+          rows: [
+            {
+              label: "Google Business Profile",
+              labelEs: "Perfil de Empresa de Google",
+              cells: [
+                {
+                  text: "Free",
+                  textEs: "Gratis",
+                },
+                {
+                  text: "Days",
+                  textEs: "Días",
+                },
+                {
+                  text: "The profile and its reviews",
+                  textEs: "El perfil y sus reseñas",
+                },
+              ],
+            },
+            {
+              label: "Paid directory",
+              labelEs: "Directorio de pago",
+              cells: [
+                {
+                  text: "Monthly",
+                  textEs: "Mensual",
+                },
+                {
+                  text: "Days",
+                  textEs: "Días",
+                },
+                {
+                  text: "The free profile only",
+                  textEs: "Solo el perfil gratuito",
+                },
+              ],
+            },
+            {
+              label: "Your site with treatment pages",
+              labelEs: "Tu sitio con páginas de tratamiento",
+              cells: [
+                {
+                  text: "Setup plus monthly",
+                  textEs: "Inversión inicial más mensualidad",
+                },
+                {
+                  text: "Months",
+                  textEs: "Meses",
+                },
+                {
+                  text: "The pages and their positions",
+                  textEs: "Las páginas y sus posiciones",
+                },
+              ],
+            },
+            {
+              label: "Ads to your own pages",
+              labelEs: "Anuncios a tus páginas",
+              cells: [
+                {
+                  text: "Budget plus fee",
+                  textEs: "Presupuesto más honorarios",
+                },
+                {
+                  text: "Days",
+                  textEs: "Días",
+                },
+                {
+                  text: "The data and the audiences",
+                  textEs: "Los datos y los públicos",
+                },
+              ],
+            },
+          ],
+        },
+      },
+      {
+        id: "el-orden-que-recomendamos",
+        heading: "The order we would actually do it in",
+        headingEs: "El orden en que lo haríamos",
+        body: [
+          "Week one: claim and complete the Google profile, and take the free directory profile. Both cost nothing and both put you where people already look.",
+          "Month one: start asking every satisfied patient for a review, on Google and on the directory. This is the cheapest thing that moves local position, and it is the one practices skip because it feels awkward to ask.",
+          "Month two or three: your own site, starting with the treatments that actually pay your rent rather than all of them. Two good treatment pages beat twelve thin ones.",
+          "After that, and only after: paid ads, pointed at those pages, with the front desk writing down where each patient came from so you can tell what worked.",
+          "If you want this ordered against your own situation rather than in general, [the two minute review](/recursos/diagnostico/clinicas) gives you a short list of what to fix first.",
+        ],
+        bodyEs: [
+          "Semana uno: reclama y completa el perfil de Google, y toma el perfil gratuito del directorio. Las dos cosas no cuestan nada y las dos te ponen donde la gente ya busca.",
+          "Mes uno: empieza a pedirle reseña a cada paciente satisfecho, en Google y en el directorio. Es lo más barato que mueve posición local, y es lo que más se saltan los consultorios porque da pena pedirlo.",
+          "Mes dos o tres: tu propio sitio, empezando por los tratamientos que de verdad pagan tu renta y no por todos. Dos páginas de tratamiento buenas le ganan a doce flacas.",
+          "Después de eso, y solo después: anuncios pagados apuntando a esas páginas, con recepción anotando de dónde llegó cada paciente para que puedas saber qué funcionó.",
+          "Si quieres esto ordenado contra tu situación y no en general, [la revisión de dos minutos](/recursos/diagnostico/clinicas) te deja una lista corta de qué arreglar primero.",
+        ],
+      },
+      {
+        id: "lo-que-no-cambia",
+        heading: "What does not change whichever you pick",
+        headingEs: "Lo que no cambia, elijas lo que elijas",
+        body: [
+          "Mexican health advertising rules apply to all of it. Article 19 of the health advertising regulation requires stating the institution that issued your degree and, where applicable, your professional licence number, whatever the advertising medium. That is true on a directory profile, on your own site and in an ad.",
+          "Patient data is sensitive personal data under Mexican law, so whatever channel collects it needs a privacy notice that reflects the law in force.",
+          "And no channel fixes a practice that does not answer. A patient comparing three clinics books with whoever answered first, which is a front desk problem before it is a marketing problem.",
+        ],
+        bodyEs: [
+          "El reglamento mexicano de publicidad sanitaria aplica para todo. El artículo 19 exige expresar la institución que expidió tu título y, en su caso, tu número de cédula profesional, cualquiera que sea el medio publicitario. Eso vale en un perfil de directorio, en tu propio sitio y en un anuncio.",
+          "Los datos del paciente son datos personales sensibles conforme a la ley mexicana, así que cualquier canal que los recoja necesita un aviso de privacidad que refleje la ley vigente.",
+          "Y ningún canal arregla un consultorio que no contesta. El paciente que compara tres clínicas agenda con quien le contestó primero, y eso es un problema de recepción antes que de marketing.",
+        ],
+      },
+    ],
+    gradient: "from-neutral-800 to-zinc-950",
+    faq: [
+      {
+        q: "¿Cuál es la mejor alternativa a Doctoralia?",
+        qEn: "What is the best alternative to Doctoralia?",
+        a: "Para la mayoría de los consultorios, un Perfil de Empresa de Google completo más una página propia con una página por tratamiento. No es un reemplazo directo, porque funciona distinto y tarda más, pero es lo que se acumula en lugar de rentarse.",
+        aEn: "For most practices, a complete Google Business Profile plus your own site with a page per treatment. It is not a drop-in replacement, because it works differently and takes longer, but it is the thing that accumulates instead of being rented.",
+      },
+      {
+        q: "¿Me salgo de Doctoralia si hago mi página?",
+        qEn: "Should I leave Doctoralia if I build my own site?",
+        a: "No. Quédate con el perfil gratuito y manda a esa gente a tu página. Un directorio es una fuente que te envía gente; tu sitio es el lugar a donde llegan. Las dos cosas pueden convivir y normalmente deben.",
+        aEn: "No. Keep the free profile and send those people to your site. A directory is a source that sends you people; your site is where they land. The two can coexist and usually should.",
+      },
+      {
+        q: "¿Sirve Top Doctors u otro directorio?",
+        qEn: "Is Top Doctors or another directory worth it?",
+        a: "Puede servir, sobre todo en especialidades donde el paciente compara antes de elegir. La prueba es la misma para todos: cuenta cuántos pacientes llegaron de ahí en tres meses y divide lo que pagaste entre ese número. Cambiar de directorio sin hacer esa cuenta es cambiar de logo.",
+        aEn: "It can be, especially in specialties where patients compare before choosing. The test is the same for all of them: count how many patients came from there in three months and divide what you paid by that number. Switching directories without doing that sum is switching logos.",
+      },
+      {
+        q: "¿Cuánto tarda mi propia página en reemplazar al directorio?",
+        qEn: "How long before my own site replaces the directory?",
+        a: "Meses para términos competidos, y eso es lo honesto. Lo que sí hace desde el primer día es darte a dónde mandar a la gente que ya te encontró en el directorio, en tus anuncios o en tu tarjeta, y dejarle agendar sin que nadie conteste el teléfono.",
+        aEn: "Months for competitive terms, and that is the honest part. What it does from day one is give you somewhere to send the people who already found you in the directory, in your ads or on your card, and let them book without anyone answering the phone.",
+      },
+      {
+        q: "¿Puedo hacer todo esto sin agencia?",
+        qEn: "Can I do all of this without an agency?",
+        a: "El perfil de Google y pedir reseñas, sí, y deberías hacerlos tú. La página con páginas de tratamiento y la agenda conectada es donde normalmente entra alguien. Si las tres comprobaciones de la revisión salen bien, todavía no nos necesitas y te lo vamos a decir.",
+        aEn: "The Google profile and asking for reviews, yes, and you should do those yourself. The site with treatment pages and connected booking is usually where someone else comes in. If the three checks in the review come out fine, you do not need us yet and we will say so.",
+      },
+    ],
+    schema: {
+      keywords: [
+        "alternatives to Doctoralia",
+        "Doctoralia competitors Mexico",
+        "medical directories Mexico",
+        "Top Doctors vs Doctoralia",
+        "get patients without Doctoralia",
+      ],
+      keywordsEs: [
+        "alternativas a doctoralia",
+        "competencia de doctoralia méxico",
+        "directorios médicos méxico",
+        "top doctors o doctoralia",
+        "conseguir pacientes sin doctoralia",
       ],
     },
   },

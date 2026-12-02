@@ -2922,4 +2922,22 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://aphelion.mx/blog/alternativas-a-doctoralia</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/alternativas-a-doctoralia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/alternativas-a-doctoralia?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/alternativas-a-doctoralia" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/alternativas-a-doctoralia?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/alternativas-a-doctoralia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/alternativas-a-doctoralia?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/alternativas-a-doctoralia" />
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
