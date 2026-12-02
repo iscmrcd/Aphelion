@@ -2886,4 +2886,40 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://aphelion.mx/blog/doctoralia-vale-la-pena</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/doctoralia-vale-la-pena" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/doctoralia-vale-la-pena?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/doctoralia-vale-la-pena" />
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/doctoralia-vale-la-pena?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/doctoralia-vale-la-pena" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/doctoralia-vale-la-pena?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/doctoralia-vale-la-pena" />
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/cuanto-cuesta-doctoralia</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/cuanto-cuesta-doctoralia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/cuanto-cuesta-doctoralia?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/cuanto-cuesta-doctoralia" />
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/cuanto-cuesta-doctoralia?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/cuanto-cuesta-doctoralia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/cuanto-cuesta-doctoralia?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/cuanto-cuesta-doctoralia" />
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
