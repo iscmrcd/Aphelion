@@ -1,4 +1,4 @@
-# Validación de idioma y URLs — 3 diciembre 2026
+# Validación de idioma y URLs — 2 diciembre 2026
 
 ## Alcance
 
@@ -47,7 +47,12 @@ También se ejecutó `src/lib/hubspot.test.ts`, con sus mocks existentes: **15 a
 ## Límites y hallazgos conservados
 
 - Los fragmentos `#...` no se envían al servidor. SSR no puede incluir un fragmento desconocido en un enlace; con JavaScript se recupera de la URL real después de hidratar. Con JavaScript deshabilitado, el selector conserva ruta y consulta, pero no puede conservar ese fragmento desconocido. No se inventan hashes ni redirecciones.
-- El título y descripción ingleses de `/recursos/diagnostico/clinicas` ya contienen texto español en los datos existentes. El cuerpo, html lang, canonical y referencias JSON-LD sí cambian correctamente; se deja intacto ese texto para respetar la prohibición de cambios de contenido.
+- Se corrigió el título inglés de `/recursos/diagnostico/clinicas`; su descripción ya estaba en inglés. Los otros ocho diagnósticos conservan sus metadatos ingleses.
 - Si la versión inglesa es más corta y la posición anterior excede su altura disponible, el navegador limita el scroll al final. La prueba de conservación se realizó en una posición disponible en ambos idiomas.
 - Pruebas visuales en Chromium, no en Safari/iPhone físico. No se verificaron indexación de Google, recepción real de Meta ni procesamiento remoto de CRM/CAPI. No hay nuevo píxel ni cambios de campañas, credenciales o CAPI.
 - No se cambia el sitemap ni el conjunto de páginas. Las correcciones alcanzarán el sitio público sólo tras el despliegue que revisará el asistente solicitante.
+## Revisión posterior del asistente
+
+- El generador omite `lastmod` inválidos o posteriores a la fecha UTC actual; no reemplaza fechas por la fecha de compilación. Se conservan `date` y `updated` editoriales.
+- Cuatro pruebas de fechas con Node pasan: fecha pasada y actual, futura, inválida y conservación del dato original.
+
