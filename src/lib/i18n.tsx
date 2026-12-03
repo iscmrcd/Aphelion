@@ -1,11 +1,10 @@
-import { useNavigate } from "@tanstack/react-router";
+import { useRouter } from "@tanstack/react-router";
 import {
   createContext,
   useCallback,
   useContext,
   useEffect,
   useMemo,
-  useState,
   type ReactNode,
 } from "react";
 
@@ -27,18 +26,8 @@ function langFromUrl(): Lang | null {
   return v === "es" || v === "en" ? v : null;
 }
 
-function langFromStorage(): Lang | null {
-  if (typeof window === "undefined") return null;
-  try {
-    const v = window.localStorage.getItem(STORAGE_KEY);
-    return v === "es" || v === "en" ? v : null;
-  } catch {
-    return null;
-  }
-}
-
 /**
- * URL param > saved choice > Spanish.
+ * The URL is authoritative; saved choices must never change a clean Spanish URL.
  *
  * The browser language is deliberately not used. Google renders pages with an
  * English browser, so switching on navigator.language would show it the
@@ -46,7 +35,16 @@ function langFromStorage(): Lang | null {
  * and that choice is remembered.
  */
 export function detectLang(): Lang {
-  return langFromUrl() ?? langFromStorage() ?? DEFAULT_LANG;
+  return langFromUrl() ?? DEFAULT_LANG;
+}
+
+/** Crawlable language destination, preserving the current query context and hash. */
+export function languageHref(pathname: string, search: string, hash: string, lang: Lang): string {
+  const params = new URLSearchParams(search);
+  params.delete("lang");
+  if (lang === "en") params.set("lang", "en");
+  const query = params.toString();
+  return `${pathname}${query ? `?${query}` : ""}${hash ? `#${hash.replace(/^#/, "")}` : ""}`;
 }
 
 type Ctx = { lang: Lang; setLang: (l: Lang) => void; ready: boolean };
@@ -79,42 +77,9 @@ export function LangProvider({
    * first paint, so there is no hydration mismatch and no flash of English on
    * a Spanish ad click.
    */
-  const [lang, setLangState] = useState<Lang>(initialLang ?? DEFAULT_LANG);
-  const [ready, setReady] = useState(false);
-  const navigate = useNavigate();
-
-  /** Keeps ?lang in sync so route head() metadata renders in the right language. */
-  const syncUrl = useCallback(
-    // resetScroll stays false for the EN/ES toggle, so switching language
-    // does not jump the reader to the top. Auto-detection passes true: it
-    // runs right after a navigation, and a false there would cancel that
-    // navigation's scroll to top.
-    (l: Lang, resetScroll = false) => {
-      navigate({
-        // @ts-expect-error — search is validated at the root route
-        search: (prev: Record<string, unknown>) => ({
-          ...prev,
-          lang: l === DEFAULT_LANG ? undefined : l,
-        }),
-        replace: true,
-        resetScroll,
-      });
-    },
-    [navigate],
-  );
-
-  useEffect(() => {
-    // An explicit ?lang is a decision already made; re-detecting would let a
-    // stale saved preference override the link the visitor actually opened.
-    if (initialLang) {
-      setReady(true);
-      return;
-    }
-    const detected = detectLang();
-    setLangState(detected);
-    setReady(true);
-    if (detected !== DEFAULT_LANG) syncUrl(detected, true);
-  }, [syncUrl, initialLang]);
+  const lang = initialLang ?? DEFAULT_LANG;
+  const ready = true;
+  const router = useRouter();
 
   useEffect(() => {
     if (typeof document !== "undefined") {
@@ -124,15 +89,16 @@ export function LangProvider({
 
   const setLang = useCallback(
     (l: Lang) => {
-      setLangState(l);
       try {
         window.localStorage.setItem(STORAGE_KEY, l);
       } catch {
         /* ignore */
       }
-      syncUrl(l);
+      const { pathname, search, hash } = window.location;
+      const href = languageHref(pathname, search, hash, l);
+      if (href !== `${pathname}${search}${hash}`) void router.navigate({ href, resetScroll: false });
     },
-    [syncUrl],
+    [router],
   );
 
   const value = useMemo(() => ({ lang, setLang, ready }), [lang, setLang, ready]);

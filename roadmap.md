@@ -8,3 +8,6 @@
 - [x] Publicar y probar un envío real autorizado; confirmar solicitudes Lead y Contact al píxel correcto desde los recursos del navegador.
 - [x] Corregir PageView en navegación interna sin duplicar por idioma.
 - [ ] Confirmar procesamiento de Lead/Contact en el panel de Meta cuando actualice su lista de eventos.
+- [x] Corregir enlaces de idioma y coherencia URL/contenido al alternar, volver y recargar.
+- [x] Localizar referencias de página JSON-LD conservando identidades de organización.
+- [x] Verificar SSR, navegación, pruebas de idioma y Meta/CRM; documentar resultados y limitaciones sin publicar.

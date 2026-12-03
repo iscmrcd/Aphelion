@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from "react";
-import { Link } from "@tanstack/react-router";
+import { Link, useRouterState } from "@tanstack/react-router";
 import { Menu, X, Sun, Moon } from "lucide-react";
 import { AphelionLogo } from "@/components/Brand";
-import { useT, useLang } from "@/lib/i18n";
+import { useT, useLang, languageHref } from "@/lib/i18n";
 import { useTheme } from "@/lib/theme";
 
 function ThemeToggle() {
@@ -29,6 +29,19 @@ function ThemeToggle() {
 
 function LangSwitch({ compact = false }: { compact?: boolean }) {
   const { lang, setLang } = useLang();
+  const location = useRouterState({ select: (state) => state.location });
+  const [hash, setHash] = useState("");
+  useEffect(() => {
+    // Fragments never reach SSR; read the real browser fragment after hydration.
+    const syncHash = () => setHash(window.location.hash);
+    syncHash();
+    window.addEventListener("hashchange", syncHash);
+    window.addEventListener("popstate", syncHash);
+    return () => {
+      window.removeEventListener("hashchange", syncHash);
+      window.removeEventListener("popstate", syncHash);
+    };
+  }, [location.href]);
   return (
     <div
       className={`flex items-center rounded-full border border-neutral-300 p-0.5 text-[11px] font-medium ${
@@ -36,18 +49,23 @@ function LangSwitch({ compact = false }: { compact?: boolean }) {
       }`}
     >
       {(["en", "es"] as const).map((l) => (
-        <button
+        <a
           key={l}
-          type="button"
-          onClick={() => setLang(l)}
+          href={languageHref(location.pathname, location.searchStr, hash, l)}
+          hrefLang={l === "es" ? "es-MX" : "en"}
+          onClick={(event) => {
+            if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            setLang(l);
+          }}
           aria-label={l === "en" ? "Switch to English" : "Cambiar a español"}
-          aria-pressed={lang === l}
+          aria-current={lang === l ? "true" : undefined}
           className={`rounded-full px-2 py-0.5 uppercase tracking-[0.08em] transition ${
             lang === l ? "bg-neutral-950 text-white" : "text-neutral-500 hover:text-neutral-950"
           }`}
         >
           {l}
-        </button>
+        </a>
       ))}
     </div>
   );

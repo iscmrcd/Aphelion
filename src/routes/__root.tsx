@@ -84,11 +84,8 @@ function ErrorComponent({ error, reset }: { error: unknown; reset: () => void })
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   validateSearch: validateLangSearch,
-  // Every internal <Link> keeps ?lang. Without this a Spanish visitor clicking
-  // a related article landed on /blog/x with no lang, LangProvider re-synced
-  // the URL with a second navigation, and that one (resetScroll: false)
-  // cancelled the scroll to top: the new article opened at the bottom.
-  // Switching language still works: syncUrl sets lang explicitly.
+  // Internal links retain English; the language selector supplies an explicit
+  // destination, and clean URLs always remain Spanish without auto-redirects.
   search: { middlewares: [retainSearchParams(["lang"])] },
   head: () => ({
     meta: [

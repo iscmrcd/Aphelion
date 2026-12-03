@@ -30,11 +30,41 @@ type BuildHeadArgs = {
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 };
 
-const url = (path: string, lang?: Lang) => {
+export const localizedPageUrl = (path: string, lang: Lang = "es") => {
   const base = `${SITE_URL}${path === "/" ? "" : path}` || SITE_URL;
   // Spanish is the main language: it owns the bare URL and English adds ?lang=en.
   return lang === "en" ? `${base || SITE_URL}?lang=en` : base || SITE_URL;
 };
+
+/** Only page references are localized; business/media/external identities stay stable. */
+export function localizePageGraph(graph: Record<string, unknown>, lang: Lang): Record<string, unknown> {
+  const pageTypes = new Set(["Article", "WebPage", "ContactPage", "CollectionPage", "WebApplication", "WebSite", "FAQPage", "Service", "ListItem"]);
+  const entityTypes = new Set(["Organization", "ProfessionalService", "LocalBusiness", "Person"]);
+  const pageReference = (value: unknown): unknown => {
+    if (typeof value !== "string") return walk(value);
+    try {
+      const parsed = new URL(value);
+      if (parsed.origin !== SITE_URL || parsed.hash === "#business") return value;
+      return localizedPageUrl(parsed.pathname, lang) + parsed.hash;
+    } catch {
+      return value;
+    }
+  };
+  const walk = (value: unknown): unknown => {
+    if (Array.isArray(value)) return value.map(walk);
+    if (!value || typeof value !== "object") return value;
+    const node = value as Record<string, unknown>;
+    const types = Array.isArray(node["@type"]) ? node["@type"] : [node["@type"]];
+    if (types.some((type) => entityTypes.has(String(type))) || node["@id"] === `${SITE_URL}/#business`) return value;
+    const isPage = types.some((type) => pageTypes.has(String(type)));
+    return Object.fromEntries(Object.entries(node).map(([key, entry]) => {
+      if (["provider", "publisher", "author", "image", "logo", "sameAs"].includes(key)) return [key, entry];
+      if ((isPage && (key === "url" || key === "@id")) || key === "mainEntityOfPage" || (types.includes("ListItem") && key === "item")) return [key, pageReference(entry)];
+      return [key, walk(entry)];
+    }));
+  };
+  return walk(graph) as Record<string, unknown>;
+}
 
 /**
  * Builds fully localized head metadata: title/description/OG/Twitter in the
@@ -52,7 +82,7 @@ export function buildHead({
   jsonLd,
 }: BuildHeadArgs) {
   const copy = lang === "es" ? es : en;
-  const self = url(path, lang);
+  const self = localizedPageUrl(path, lang);
   const ogImage = image ?? DEFAULT_OG_IMAGE;
 
   const meta: Array<Record<string, string>> = [
@@ -86,10 +116,10 @@ export function buildHead({
 
   const links = [
     { rel: "canonical", href: self },
-    { rel: "alternate", hrefLang: "es-MX", href: url(path, "es") },
-    { rel: "alternate", hrefLang: "es", href: url(path, "es") },
-    { rel: "alternate", hrefLang: "en", href: url(path, "en") },
-    { rel: "alternate", hrefLang: "x-default", href: url(path, "es") },
+    { rel: "alternate", hrefLang: "es-MX", href: localizedPageUrl(path, "es") },
+    { rel: "alternate", hrefLang: "es", href: localizedPageUrl(path, "es") },
+    { rel: "alternate", hrefLang: "en", href: localizedPageUrl(path, "en") },
+    { rel: "alternate", hrefLang: "x-default", href: localizedPageUrl(path, "es") },
   ];
 
   const graphs = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
@@ -98,7 +128,7 @@ export function buildHead({
     children: JSON.stringify({
       "@context": "https://schema.org",
       inLanguage: lang === "es" ? "es-MX" : "en-US",
-      ...g,
+      ...localizePageGraph(g, lang),
     }),
   }));
 

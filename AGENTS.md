@@ -12,3 +12,5 @@
 - Use the connected GitHub account AphelionMX (hola@aphelion.mx) for repository writes. The user chose the agency account over iscmrcd. Keep any local author identity scoped to the operation or worktree, not global Git settings.
 - Keep the home banner's scroll-responsive wave field in a canvas component, with its light/dark palette in global CSS; this maintains a consistent visual while honoring reduced motion.
 - Centralize Meta initialization, permission and deduplication in src/lib/pixel.ts. Initial and router PageViews share trackPageView's pathname guard; language/query-only changes do not create extra views.
+- Treat route search as the language source of truth and emit language-switch hrefs preserving query/hash; this keeps SSR, history and no-JavaScript navigation consistent.
+- Localize JSON-LD page references centrally in buildHead with the canonical URL helper, preserving organization/provider/publisher/media identities; this prevents canonical and graph drift across routes.
