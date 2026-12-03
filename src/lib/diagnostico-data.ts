@@ -677,7 +677,7 @@ export const CLINICAS: DiagnosticoVertical = {
     "Responde diez preguntas en dos minutos y recibe un diagnóstico claro de qué le falta a tu clínica y qué conviene atender primero. Si una herramienta gratuita resuelve el punto, nosotros la configuramos y la operamos como parte del servicio.",
   introEn:
     "Answer ten questions in two minutes and receive a clear diagnostic of what your practice is missing and what to address first. When a free tool solves the gap, we configure and operate it as part of the service.",
-  seoTitle: "Diagnóstico digital para clínicas y consultorios | Aphelion",
+  seoTitle: "Free digital diagnostic for medical practices | Aphelion",
   seoTitleEs: "Diagnóstico digital para clínicas y consultorios | Aphelion",
   seoDescription:
     "Free two-minute diagnostic for medical practices: score your digital setup and get a prioritised plan. No call required.",
@@ -1928,3 +1928,4 @@ export const bandaFor = (score: number, v: DiagnosticoVertical) => {
   const bandas = bandasFor(v);
   return bandas.find((b) => score >= b.min) ?? bandas[bandas.length - 1];
 };
+
