@@ -96,7 +96,14 @@ export function LangProvider({
       }
       const { pathname, search, hash } = window.location;
       const href = languageHref(pathname, search, hash, l);
-      if (href !== `${pathname}${search}${hash}`) void router.navigate({ href, resetScroll: false });
+      if (href !== `${pathname}${search}${hash}`) {
+        void router.navigate({
+          // Explicit undefined removes English instead of letting retainSearchParams restore it.
+          search: (previous) => ({ ...previous, lang: l === "en" ? "en" : undefined }),
+          hash: hash.replace(/^#/, ""),
+          resetScroll: false,
+        });
+      }
     },
     [router],
   );
