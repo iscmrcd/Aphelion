@@ -11,6 +11,7 @@
 import { readFileSync, writeFileSync, readdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
+import { eligibleLastmod } from "./sitemap-dates.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE_URL = "https://aphelion.mx";
@@ -83,7 +84,8 @@ function entry(path, { priority, lastmod, changefreq }) {
     const lines = ["  <url>", `    <loc>${loc.replace(/&/g, "&amp;")}</loc>`, ...alternates];
     // <lastmod> is emitted only when it comes from a page-specific date (a post's
     // own publication/update date), never the clock at generation time.
-    if (lastmod) lines.push(`    <lastmod>${lastmod}</lastmod>`);
+    const actualLastmod = eligibleLastmod(lastmod);
+    if (actualLastmod) lines.push(`    <lastmod>${actualLastmod}</lastmod>`);
     if (changefreq) lines.push(`    <changefreq>${changefreq}</changefreq>`);
     lines.push(`    <priority>${priority}</priority>`, "  </url>");
     return lines.join("\n");
@@ -219,3 +221,4 @@ writeFileSync(join(root, "public/sitemap.xml"), xml);
 console.log(
   `sitemap.xml: ${check.count} URLs = ${pages} pages x 2 languages (${routes.length} routes + ${verticales.length} diagnostics + ${posts.length} posts); hreflang pairs reciprocal`,
 );
+
