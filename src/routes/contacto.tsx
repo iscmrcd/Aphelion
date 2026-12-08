@@ -10,23 +10,6 @@ import { LAST_LEAD_KEY, SpamNotice } from "@/components/SpamNotice";
 
 type ContactPref = "whatsapp" | "llamada" | "email";
 
-/**
- * The form used to send whatever the visitor typed, so a US number without
- * country code ended up looking Mexican. The visitor now picks the country and
- * we build an international number; a number already starting with "+" wins.
- */
-function buildPhone(raw: string, cc: string): string {
-  const trimmed = raw.trim();
-  if (!trimmed) return "";
-  const digits = trimmed.replace(/\D/g, "");
-  if (trimmed.startsWith("+") || cc === "other") return digits ? `+${digits}` : trimmed;
-  const code = cc.replace("+", "");
-  if (digits.startsWith(code) && digits.length === code.length + 10) return `+${digits}`;
-  if (code === "52" && digits.length === 13 && digits.startsWith("521"))
-    return `+52${digits.slice(3)}`;
-  return `+${code}${digits}`;
-}
-
 export const Route = createFileRoute("/contacto")({
   validateSearch: validateLangSearch,
   loaderDeps: ({ search }) => ({ lang: search.lang }),
@@ -94,13 +77,6 @@ function ContactoPage() {
   const [services, setServices] = useState<string[]>([]);
   const [industry, setIndustry] = useState<string>("");
   const [contactPref, setContactPref] = useState<ContactPref>("whatsapp");
-  const [countryCode, setCountryCode] = useState<string>("");
-  // English visitors are mostly from the US; default the code by language but
-  // let them change it. Effect, because the language is known after hydration.
-  useEffect(() => {
-    setCountryCode((cur) => cur || (lang === "en" ? "+1" : "+52"));
-  }, [lang]);
-  const cc = countryCode || (lang === "en" ? "+1" : "+52");
   const submittingRef = useRef(false);
   const captureIdRef = useRef<string | null>(null);
 
@@ -179,7 +155,7 @@ function ContactoPage() {
     const data = new FormData(e.currentTarget);
     const service = services.join(", ");
     const name = String(data.get("name") || "").trim();
-    const phone = buildPhone(String(data.get("phone") || ""), cc);
+    const phone = String(data.get("phone") || "").trim();
     const email = String(data.get("email") || "").trim();
     const prefLabel = {
       whatsapp: "WhatsApp",
@@ -265,8 +241,8 @@ function ContactoPage() {
 
   return (
     <main className="min-h-screen bg-neutral-50 text-neutral-950 antialiased selection:bg-neutral-950 selection:text-white">
-      <section className="px-5 py-16 sm:py-24">
-        <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[1fr_1.2fr]">
+      <section className="px-4 py-10 sm:px-5 sm:py-24">
+        <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[1fr_1.2fr] lg:gap-12">
           <div>
             <p className="mb-3 text-xs font-medium uppercase tracking-[0.16em] text-neutral-500">
               {t("Contact", "Contacto")}
@@ -274,14 +250,23 @@ function ContactoPage() {
             <h1 className="text-[clamp(2rem,4.5vw,3.25rem)] font-medium leading-[1.05] tracking-[-0.03em]">
               {t("Tell us what's on your mind.", "Cuéntanos qué tienes en mente.")}
             </h1>
-            <p className="mt-5 max-w-md text-base leading-relaxed text-neutral-500">
+            <p className="mt-4 max-w-md text-sm leading-relaxed text-neutral-500 sm:mt-5 sm:text-base">
               {t(
                 "We reply within 24 hours. If your project fits, we'll set up a free 30-minute call to understand scope, timelines and budget.",
                 "Respondemos en menos de 24 horas. Si tu proyecto encaja, agendamos una llamada de 30 minutos sin compromiso para entender alcance, tiempos y presupuesto.",
               )}
             </p>
 
-            <div className="mt-10 space-y-4 border-t border-neutral-200 pt-8">
+            {/* Mobile: the contact list below is hidden so the form shows up
+                sooner; WhatsApp stays one tap away. */}
+            <a
+              href="https://wa.me/526461293352"
+              className="mt-4 inline-flex text-sm font-medium text-neutral-950 underline-offset-4 hover:underline lg:hidden"
+            >
+              {t("Rather WhatsApp? Message us →", "¿Prefieres WhatsApp? Escríbenos →")}
+            </a>
+
+            <div className="mt-10 hidden space-y-4 border-t border-neutral-200 pt-8 lg:block">
               <Item
                 label={t("Email", "Email")}
                 value="hola@aphelion.mx"
@@ -302,7 +287,7 @@ function ContactoPage() {
             </div>
           </div>
 
-          <div className="rounded-3xl border border-neutral-200 bg-white p-6 sm:p-8">
+          <div className="rounded-3xl border border-neutral-200 bg-white p-5 sm:p-8">
             {sent ? (
               <div className="flex flex-col items-center justify-center py-16 text-center">
                 <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-neutral-950 text-white">
@@ -348,80 +333,67 @@ function ContactoPage() {
                   </div>
                 )}
 
-                <div className="grid gap-5 sm:grid-cols-2">
+                <div className="grid gap-4 sm:grid-cols-2 sm:gap-5">
                   <Field name="name" label={t("Name *", "Nombre *")} required />
                   <Field name="company" label={t("Company", "Empresa")} />
                 </div>
-                <div>
-                  <label className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-neutral-500">
-                    {t(
-                      "How should we contact you?",
-                      "¿Por qué medio prefieres que te contactemos?",
-                    )}
-                  </label>
-                  <div className="flex flex-wrap gap-2">
-                    {(
-                      [
-                        ["whatsapp", "WhatsApp"],
-                        ["llamada", t("Phone call", "Llamada")],
-                        ["email", "Email"],
-                      ] as [ContactPref, string][]
-                    ).map(([k, label]) => (
-                      <Chip key={k} active={contactPref === k} onClick={() => setContactPref(k)}>
-                        {label}
-                      </Chip>
-                    ))}
-                  </div>
-                </div>
-
-                <div className="grid gap-5 sm:grid-cols-2">
+                <div className="grid gap-4 sm:grid-cols-2 sm:gap-5">
                   {/* WhatsApp is where prospects answer and where we close, so it
-                      stays required unless the visitor chose email. */}
-                  <div>
-                    <label
-                      htmlFor="phone"
-                      className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-neutral-500"
-                    >
-                      {contactPref === "email"
+                      stays required unless the visitor chose email. Sent exactly
+                      as typed. */}
+                  <Field
+                    name="phone"
+                    label={
+                      contactPref === "email"
                         ? t("WhatsApp / Phone", "WhatsApp / Teléfono")
-                        : t("WhatsApp / Phone *", "WhatsApp / Teléfono *")}
-                    </label>
-                    <div className="flex gap-2">
-                      <select
-                        aria-label={t("Country code", "Código de país")}
-                        value={cc}
-                        onChange={(e) => setCountryCode(e.target.value)}
-                        className="shrink-0 rounded-full border border-neutral-200 bg-neutral-50 px-3 py-2.5 text-sm text-neutral-950 outline-none transition focus:border-neutral-950 focus:bg-white"
-                      >
-                        <option value="+52">🇲🇽 +52</option>
-                        <option value="+1">🇺🇸 +1</option>
-                        <option value="other">{t("Other (+)", "Otro (+)")}</option>
-                      </select>
-                      <input
-                        id="phone"
-                        name="phone"
-                        type="tel"
-                        inputMode="tel"
-                        autoComplete="tel-national"
-                        required={contactPref !== "email"}
-                        maxLength={30}
-                        placeholder={
-                          cc === "other"
-                            ? "+34 600 000 000"
-                            : cc === "+1"
-                              ? "619 555 0123"
-                              : "646 123 4567"
-                        }
-                        className="w-full min-w-0 rounded-full border border-neutral-200 bg-neutral-50 px-4 py-2.5 text-sm text-neutral-950 outline-none transition placeholder:text-neutral-400 focus:border-neutral-950 focus:bg-white"
-                      />
-                    </div>
-                  </div>
+                        : t("WhatsApp / Phone *", "WhatsApp / Teléfono *")
+                    }
+                    type="tel"
+                    required={contactPref !== "email"}
+                  />
                   <Field
                     name="email"
                     label={contactPref === "email" ? t("Email *", "Email *") : t("Email", "Email")}
                     type="email"
                     required={contactPref === "email"}
                   />
+                </div>
+
+                {/* Segmented control instead of another row of chips: a single
+                    choice that is always answered reads as a setting, not a
+                    question, and takes one line. */}
+                <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                  <span className="text-xs text-neutral-500">
+                    {t("Best way to reach you", "Prefiero que me contacten por")}
+                  </span>
+                  <div
+                    role="radiogroup"
+                    aria-label={t("Preferred contact method", "Medio de contacto preferido")}
+                    className="grid grid-cols-3 rounded-full border border-neutral-200 bg-neutral-50 p-1"
+                  >
+                    {(
+                      [
+                        ["whatsapp", "WhatsApp"],
+                        ["llamada", t("Call", "Llamada")],
+                        ["email", "Email"],
+                      ] as [ContactPref, string][]
+                    ).map(([k, label]) => (
+                      <button
+                        key={k}
+                        type="button"
+                        role="radio"
+                        aria-checked={contactPref === k}
+                        onClick={() => setContactPref(k)}
+                        className={`rounded-full px-4 py-1.5 text-xs font-medium transition ${
+                          contactPref === k
+                            ? "bg-neutral-950 text-white shadow-sm"
+                            : "text-neutral-500 hover:text-neutral-950"
+                        }`}
+                      >
+                        {label}
+                      </button>
+                    ))}
+                  </div>
                 </div>
                 {contactPref === "email" && (
                   <p className="-mt-2 text-xs text-neutral-500">
@@ -436,7 +408,7 @@ function ContactoPage() {
                   <label className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-neutral-500">
                     {t("What kind of business is it?", "¿Qué giro es tu negocio?")}
                   </label>
-                  <div className="flex flex-wrap gap-2">
+                  <div className="-mx-5 grid auto-cols-max grid-flow-col grid-rows-2 gap-2 overflow-x-auto px-5 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0 [&::-webkit-scrollbar]:hidden">
                     {INDUSTRIES.map((s) => (
                       <Chip
                         key={s}
@@ -456,7 +428,7 @@ function ContactoPage() {
                       {t("(pick any)", "(puedes elegir varias)")}
                     </span>
                   </label>
-                  <div className="flex flex-wrap gap-2">
+                  <div className="-mx-5 grid auto-cols-max grid-flow-col grid-rows-2 gap-2 overflow-x-auto px-5 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0 [&::-webkit-scrollbar]:hidden">
                     {SERVICES.map((s) => (
                       <Chip key={s} active={services.includes(s)} onClick={() => toggleService(s)}>
                         {s}
@@ -477,7 +449,7 @@ function ContactoPage() {
                     name="message"
                     rows={4}
                     maxLength={1000}
-                    className="w-full rounded-2xl border border-neutral-200 bg-neutral-50 px-4 py-3 text-sm text-neutral-950 outline-none transition placeholder:text-neutral-400 focus:border-neutral-950 focus:bg-white"
+                    className="w-full rounded-2xl border border-neutral-200 bg-neutral-50 px-4 py-3 text-base text-neutral-950 outline-none sm:text-sm transition placeholder:text-neutral-400 focus:border-neutral-950 focus:bg-white"
                     placeholder={t(
                       "What you need to solve, timelines, reference links…",
                       "Qué necesitas resolver, tiempos, ligas de referencia…",
@@ -563,7 +535,7 @@ function Field({
         type={type}
         required={required}
         maxLength={255}
-        className="w-full rounded-full border border-neutral-200 bg-neutral-50 px-4 py-2.5 text-sm text-neutral-950 outline-none transition placeholder:text-neutral-400 focus:border-neutral-950 focus:bg-white"
+        className="w-full rounded-full border border-neutral-200 bg-neutral-50 px-4 py-2.5 text-base text-neutral-950 outline-none sm:text-sm transition placeholder:text-neutral-400 focus:border-neutral-950 focus:bg-white"
       />
     </div>
   );
