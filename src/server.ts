@@ -37,8 +37,25 @@ async function normalizeCatastrophicSsrResponse(response: Response): Promise<Res
   });
 }
 
+/**
+ * Canonical URLs on this site never end in a slash. The router already sends
+ * "/seo/" to "/seo", but with a 307 (temporary), so Google kept the slashed
+ * URL as a page of its own and Search Console reported
+ * /recursos/diagnostico/ as a soft 404. A 301 tells Google the slashed URL is
+ * the same page and should be dropped from the index.
+ */
+function trailingSlashRedirect(request: Request): Response | null {
+  if (request.method !== "GET" && request.method !== "HEAD") return null;
+  const url = new URL(request.url);
+  if (url.pathname.length <= 1 || !url.pathname.endsWith("/")) return null;
+  url.pathname = url.pathname.replace(/\/+$/, "") || "/";
+  return new Response(null, { status: 301, headers: { location: url.toString() } });
+}
+
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
+    const redirect = trailingSlashRedirect(request);
+    if (redirect) return redirect;
     try {
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
