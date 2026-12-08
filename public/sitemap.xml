@@ -691,6 +691,60 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/materialidad-fiscal-cfdi-no-basta</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/materialidad-fiscal-cfdi-no-basta" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/materialidad-fiscal-cfdi-no-basta?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/materialidad-fiscal-cfdi-no-basta" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/materialidad-fiscal-cfdi-no-basta?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/materialidad-fiscal-cfdi-no-basta" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/materialidad-fiscal-cfdi-no-basta?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/materialidad-fiscal-cfdi-no-basta" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/requisitos-profeco-promociones</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/requisitos-profeco-promociones" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/requisitos-profeco-promociones?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/requisitos-profeco-promociones" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/requisitos-profeco-promociones?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/requisitos-profeco-promociones" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/requisitos-profeco-promociones?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/requisitos-profeco-promociones" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/requisitos-legales-tienda-en-linea</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/requisitos-legales-tienda-en-linea" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/requisitos-legales-tienda-en-linea?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/requisitos-legales-tienda-en-linea" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/requisitos-legales-tienda-en-linea?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/requisitos-legales-tienda-en-linea" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/requisitos-legales-tienda-en-linea?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/requisitos-legales-tienda-en-linea" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/cuanto-cuesta-el-seo-en-mexico</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/cuanto-cuesta-el-seo-en-mexico" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/cuanto-cuesta-el-seo-en-mexico?lang=en" />
@@ -2927,6 +2981,7 @@
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/alternativas-a-doctoralia" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/alternativas-a-doctoralia?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/alternativas-a-doctoralia" />
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2935,8 +2990,8 @@
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/alternativas-a-doctoralia" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/alternativas-a-doctoralia?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/alternativas-a-doctoralia" />
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 </urlset>
-
