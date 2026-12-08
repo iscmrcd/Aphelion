@@ -416,6 +416,690 @@ export const BLOG_POSTS: BlogPost[] = [
     },
   },
   {
+    slug: "requisitos-profeco-promociones",
+    title: "Profeco Requirements for a Promotion: What the Law Actually Says",
+    titleEs: "Requisitos de Profeco para una promoción: lo que sí dice la ley",
+    category: "Advertising",
+    categoryEs: "Publicidad",
+    excerpt: "You do not need a permit to run a promotion in Mexico. You do need to state the conditions and either a duration or a volume, and be able to prove the volume. The articles, the 2026 fine brackets, and the December 2025 subscription rule.",
+    excerptEs: "No necesitas permiso para hacer una promoción en México. Sí necesitas indicar las condiciones y un plazo o un volumen, y poder acreditar el volumen. Los artículos, los montos de multa 2026, y la regla de suscripciones de diciembre de 2025.",
+    readingTime: 12,
+    date: "2026-12-08",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "Two myths cost Mexican businesses real money. The first is that a promotion needs [[Profeco|profeco]]'s permission: it does not, and Article 47 of the *Ley Federal de Protección al Consumidor* says so in one sentence. The second is that a disclaimer protects you: it does not, because Article 48 requires the announcement to state **the conditions and either a duration or a volume**, and if you state neither, the law presumes your promotion runs **indefinitely** until you revoke it publicly through the same media you announced it in.",
+    ledeEs: "Dos mitos le cuestan dinero real a los negocios en México. El primero es que una promoción necesita permiso de [[Profeco|profeco]]: no lo necesita, y el artículo 47 de la Ley Federal de Protección al Consumidor lo dice en una frase. El segundo es que una letra chica te protege: no te protege, porque el artículo 48 exige que el anuncio indique **las condiciones y un plazo de duración o un volumen**, y si no indicas ninguno de los dos, la ley presume que tu promoción es **indefinida** hasta que la revoques públicamente por los mismos medios en que la anunciaste.",
+    sections: [
+      {
+        id: "no-necesitas-permiso",
+        heading: "No, you do not need a permit",
+        headingEs: "No, no necesitas permiso",
+        body: [
+          "Article 47, first paragraph: *\"No se necesitará autorización ni aviso para llevar a cabo promociones, excepto cuando así lo dispongan las normas oficiales mexicanas, en los casos en que se lesionen o se puedan lesionar los intereses de los consumidores.\"*",
+          "So the default is free: no authorization, no prior notice. The exception is narrow and specific, a *Norma Oficial Mexicana* for a particular case. If someone offers to \"register your promotion with Profeco\" as a paid service for an ordinary discount, they are selling you a step the law does not ask for.",
+          "The second paragraph of the same article cuts the other way too: no restrictions may be imposed on commercial activity beyond those in the law itself, and no authority may specifically favour the promotions of particular providers. The framework is permissive. What it is strict about is what the announcement has to say."
+        ],
+        bodyEs: [
+          "Artículo 47, primer párrafo: *\"No se necesitará autorización ni aviso para llevar a cabo promociones, excepto cuando así lo dispongan las normas oficiales mexicanas, en los casos en que se lesionen o se puedan lesionar los intereses de los consumidores.\"*",
+          "Entonces el estado natural es libre: sin autorización, sin aviso previo. La excepción es estrecha y específica, una Norma Oficial Mexicana para un caso en particular. Si alguien te ofrece \"registrar tu promoción ante Profeco\" como servicio de paga para un descuento común, te está vendiendo un paso que la ley no pide.",
+          "El segundo párrafo del mismo artículo también corta para el otro lado: no pueden imponerse restricciones a la actividad comercial adicionales a las de la propia ley, ni favorecer específicamente las promociones de proveedores determinados. El marco es permisivo. En lo que sí es estricto es en lo que debe decir el anuncio."
+        ],
+      },
+      {
+        id: "que-es-una-promocion",
+        heading: "What counts as a promotion, and what counts as an offer",
+        headingEs: "Qué cuenta como promoción y qué cuenta como oferta",
+        body: [
+          "The law distinguishes the two, and the distinction decides which rules you are reading. Article 46 defines a **promoción** as the practice of offering goods or services to the public in four cases: with the incentive of additionally providing another good or service, equal or different, free, at a reduced price or at a single price; with additional content in the usual presentation of a product, free or at a reduced price; with figures or legends printed on caps, labels or packaging, or included inside them, different from those that must be used by obligation; and goods or services with the incentive of entering raffles, contests and similar events.",
+          "Then the last paragraph of Article 46 defines the other family: *\"Por 'oferta', 'barata', 'descuento', 'remate' o cualquier otra expresión similar se entiende el ofrecimiento al público de productos o servicios de la misma calidad a precios rebajados o inferiores a los normales del establecimiento.\"*",
+          "Read that definition slowly, because it contains a requirement people miss: **of the same quality**. An \"offer\" in the legal sense is the same product at a lower price. Discounting a lower-grade version and calling it an offer is not the figure the law describes.",
+          "Buy one get one free, a free gift with purchase, a bigger bottle for the same price, a cap you collect to enter a draw: promociones. Twenty percent off, clearance, *remate*: ofertas. Both are governed by Article 48."
+        ],
+        bodyEs: [
+          "La ley distingue las dos, y la distinción decide qué reglas estás leyendo. El artículo 46 define una **promoción** como la práctica comercial de ofrecer al público bienes o servicios en cuatro casos: con el incentivo de proporcionar adicionalmente otro bien o servicio, iguales o diversos, en forma gratuita, a precio reducido o a un solo precio; con un contenido adicional en la presentación usual de un producto, gratis o a precio reducido; con figuras o leyendas impresas en tapas, etiquetas o envases, o incluidas dentro de ellos, distintas a las que obligatoriamente deben usarse; y bienes o servicios con el incentivo de participar en sorteos, concursos y otros eventos similares.",
+          "Luego el último párrafo del artículo 46 define la otra familia: *\"Por 'oferta', 'barata', 'descuento', 'remate' o cualquier otra expresión similar se entiende el ofrecimiento al público de productos o servicios de la misma calidad a precios rebajados o inferiores a los normales del establecimiento.\"*",
+          "Lee esa definición despacio, porque contiene un requisito que a muchos se les va: **de la misma calidad**. Una \"oferta\" en sentido legal es el mismo producto a menor precio. Rebajar una versión inferior y llamarle oferta no es la figura que describe la ley.",
+          "Dos por uno, un regalo con tu compra, un envase más grande al mismo precio, una tapa que coleccionas para entrar a un sorteo: promociones. Veinte por ciento de descuento, barata, remate: ofertas. Las dos se rigen por el artículo 48."
+        ],
+      },
+      {
+        id: "las-dos-reglas-del-48",
+        heading: "The two rules in Article 48, and the trap in the first",
+        headingEs: "Las dos reglas del artículo 48, y la trampa de la primera",
+        body: [
+          "Article 48, fraction I, is the one that matters most and is broken most often: *\"En los anuncios respectivos deberán indicarse las condiciones, así como el plazo de duración o el volumen de los bienes o servicios ofrecidos; dicho volumen deberá acreditarse a solicitud de la autoridad. Si no se fija plazo ni volumen, se presume que son indefinidos hasta que se haga del conocimiento público la revocación de la promoción o de la oferta, de modo suficiente y por los mismos medios de difusión.\"*",
+          "Three obligations hide in that paragraph. You must state **the conditions**. You must state **a duration or a volume**, not neither. And if you state a volume, you must be able to **prove it when the authority asks**, which means \"only 50 available\" has to correspond to something in your inventory records, not to a number that sounded scarce.",
+          "The consequence of silence is the part that costs money. No deadline and no volume means the promotion is presumed **indefinite**, and the only way out is a public revocation **through the same media**, done sufficiently. A story on Instagram cannot close a promotion you ran in a radio spot.",
+          "Fraction II completes it: every consumer who meets the respective requirements has the right to acquire the goods or services during the previously determined period, or while availability lasts. Combined with fraction I, the practical reading is that \"while stock lasts\" is only a defence if you declared the stock."
+        ],
+        bodyEs: [
+          "El artículo 48, fracción I, es el que más importa y el que más se incumple: *\"En los anuncios respectivos deberán indicarse las condiciones, así como el plazo de duración o el volumen de los bienes o servicios ofrecidos; dicho volumen deberá acreditarse a solicitud de la autoridad. Si no se fija plazo ni volumen, se presume que son indefinidos hasta que se haga del conocimiento público la revocación de la promoción o de la oferta, de modo suficiente y por los mismos medios de difusión.\"*",
+          "Tres obligaciones se esconden en ese párrafo. Debes indicar **las condiciones**. Debes indicar **un plazo o un volumen**, no ninguno de los dos. Y si indicas un volumen, debes poder **acreditarlo cuando la autoridad lo pida**, lo que significa que \"solo 50 disponibles\" tiene que corresponder a algo en tus registros de inventario, no a un número que sonaba escaso.",
+          "La consecuencia del silencio es la parte que cuesta dinero. Sin plazo y sin volumen, la promoción se presume **indefinida**, y la única salida es una revocación pública **por los mismos medios de difusión**, hecha de modo suficiente. Una historia de Instagram no puede cerrar una promoción que corriste en un spot de radio.",
+          "La fracción II lo completa: todo consumidor que reúna los requisitos respectivos tendrá derecho a la adquisición, durante el plazo previamente determinado o en tanto exista disponibilidad. Junto con la fracción I, la lectura práctica es que \"hasta agotar existencias\" solo te defiende si declaraste las existencias."
+        ],
+      },
+      {
+        id: "el-49-y-el-precio-inflado",
+        heading: "Article 49: the inflated \"before\" price",
+        headingEs: "Artículo 49: el precio \"antes\" inflado",
+        body: [
+          "Article 49 is one sentence long and it bans a very common tactic: *\"No se podrán realizar promociones en las que se anuncie un valor monetario para el bien, producto o servicio ofrecido, notoriamente superior al normalmente disponible en el mercado.\"*",
+          "This is the rule against the fake anchor. If the item is normally available at $1,999 and your creative says \"regular price $5,000, today $1,999\", the announced monetary value is notoriously higher than what the market normally offers, and that is what the article prohibits. It does not matter that you once sold one at $5,000.",
+          "In a market where **Buen Fin** and seasonal campaigns are built on before-and-after prices, this is the single easiest article to breach by accident, because the inflated anchor usually comes from a designer trying to make the discount look better, not from anyone deciding to break a rule. If you are planning a seasonal campaign, [how to prepare your business for Buen Fin](/blog/buen-fin-para-negocios) covers the commercial side; this article covers what the announcement has to say."
+        ],
+        bodyEs: [
+          "El artículo 49 tiene una sola frase y prohíbe una táctica muy común: *\"No se podrán realizar promociones en las que se anuncie un valor monetario para el bien, producto o servicio ofrecido, notoriamente superior al normalmente disponible en el mercado.\"*",
+          "Esta es la regla contra el ancla falsa. Si el artículo normalmente está disponible en $1,999 y tu creatividad dice \"precio regular $5,000, hoy $1,999\", el valor monetario anunciado es notoriamente superior al que el mercado ofrece normalmente, y eso es lo que prohíbe el artículo. No importa que alguna vez hayas vendido uno en $5,000.",
+          "En un mercado donde el **Buen Fin** y las campañas de temporada se construyen con precios de antes y después, este es el artículo más fácil de incumplir por accidente, porque el ancla inflada casi siempre viene de un diseñador tratando de que el descuento luzca mejor, no de alguien decidiendo romper una regla. Si estás planeando una campaña de temporada, [cómo preparar tu negocio para el Buen Fin](/blog/buen-fin-para-negocios) cubre el lado comercial; este artículo cubre lo que debe decir el anuncio."
+        ],
+      },
+      {
+        id: "publicidad-32-y-7-bis",
+        heading: "The advertising articles that apply at the same time",
+        headingEs: "Los artículos de publicidad que aplican al mismo tiempo",
+        body: [
+          "A promotion is also advertising, so Article 32 applies on top of everything above. Information or advertising about goods, products or services, spread **by any medium or form**, must be *veraz, comprobable, clara* and free of texts, dialogues, sounds, images, trademarks, appellations of origin and other descriptions that induce or may induce error or confusion by being misleading or abusive.",
+          "The second paragraph defines the standard, and it is broader than people expect: misleading or abusive information is that which refers to characteristics or information about a good, product or service that, **whether or not it is true**, induces error or confusion in the consumer by the inexact, false, exaggerated, partial, artificial or tendentious way in which it is presented. A true claim presented partially is covered by that definition.",
+          "The same article prohibits stating that a product or service has been endorsed, approved, recommended or certified by professional societies or associations when those lack the appropriate documentation supporting, with scientific, objective and reliable evidence, the qualities or properties claimed. And it allows something few businesses use: under the last paragraph, providers may **voluntarily submit their advertising to Profeco for review in advance**, which issues a non-binding opinion.",
+          "Two more apply to the price itself. Article 7 BIS requires the provider to inform, **in a notorious and visible way, the total amount to be paid**, and that amount must include taxes, commissions, interest, insurance and any other cost, charge, expense or additional outlay required to acquire or contract, whether in cash or on credit. Article 34 requires the data on products, labels, packaging and the respective advertising to be expressed **in Spanish and the price in national currency**, in comprehensible and legible terms."
+        ],
+        bodyEs: [
+          "Una promoción también es publicidad, así que el artículo 32 aplica encima de todo lo anterior. La información o publicidad sobre bienes, productos o servicios que se difunda **por cualquier medio o forma** debe ser veraz, comprobable, clara y exenta de textos, diálogos, sonidos, imágenes, marcas, denominaciones de origen y otras descripciones que induzcan o puedan inducir a error o confusión por engañosas o abusivas.",
+          "El segundo párrafo define el estándar, y es más amplio de lo que la gente supone: información o publicidad engañosa o abusiva es aquella que refiere características o información relacionadas con algún bien, producto o servicio que, **pudiendo o no ser verdaderas**, inducen a error o confusión al consumidor por la forma inexacta, falsa, exagerada, parcial, artificiosa o tendenciosa en que se presenta. Una afirmación verdadera presentada de forma parcial cabe en esa definición.",
+          "El mismo artículo prohíbe señalar que un producto o servicio ha sido avalado, aprobado, recomendado o certificado por sociedades o asociaciones profesionales cuando éstas carezcan de la documentación apropiada que soporte, con evidencia científica, objetiva y fehaciente, las cualidades o propiedades que se afirman. Y permite algo que pocos negocios usan: conforme al último párrafo, los proveedores pueden **someter su publicidad voluntariamente a revisión de Profeco antes de difundirla**, que emite una opinión no vinculante.",
+          "Dos más aplican al precio mismo. El artículo 7 BIS obliga al proveedor a informar, **de forma notoria y visible, el monto total a pagar**, y ese monto debe incluir impuestos, comisiones, intereses, seguros y cualquier otro costo, cargo, gasto o erogación adicional que se requiera cubrir con motivo de la adquisición o contratación, sea al contado o a crédito. El artículo 34 exige que los datos de los productos, etiquetas, envases y la publicidad respectiva se expresen **en idioma español y el precio en moneda nacional**, en términos comprensibles y legibles."
+        ],
+      },
+      {
+        id: "si-no-cumples",
+        heading: "What happens if you do not comply",
+        headingEs: "Qué pasa si no cumples",
+        body: [
+          "There are three layers, and the first one has nothing to do with fines. Under Article 50, if the author of the promotion or offer does not honour it, the consumer may **demand compliance, accept an equivalent good or service, or rescind the contract**, and in every case has the right to the economic difference between the promotional price and the normal price, plus the *bonificación* of Article 92 TER. That *bonificación* **cannot be less than twenty percent of the price paid** (Article 92 TER). Article 93 gives the consumer two months from receiving the product to claim, and gives the provider **fifteen days** to satisfy the claim.",
+          "The second layer is precautionary measures, and it is faster than a sanction. Article 25 BIS lets Profeco place seals and warning information, and order the suspension of advertising under Article 35, among others, **when the economy of a collectivity of consumers is or may be affected**, and it names the triggering conduct expressly: failure to honour prices or rates displayed, conditioning a sale, **failure to honour offers and promotions**, discriminatory conduct, and misleading advertising or information. Article 35 also lets the Procuraduría order that the offending advertising be **corrected**, in the form it considers sufficient.",
+          "The third layer is the fine. Breaches of Articles 47, 48, 49 and 50 are sanctioned under **Article 127**; breaches of Article 7, Article 44 and Article 76 Bis, among others, fall under **Article 128**. The peso amounts are not in the law: Article 129 BIS obliges Profeco to update them every year for inflation and publish them in the DOF by 30 December. The figures below come from the *Acuerdo* published in the **DOF on 23 December 2025**, and are in force **from 1 January to 31 December 2026**.",
+          "Two practical notes on top of the table. Reincidence, under Article 130, means two or more violations of the same legal provision within three years, and under Article 128 TER, fraction VII, reincidence on the Article 128 list is itself treated as particularly serious. And Article 134 BIS gives a **fifty percent reduction** if the fine is paid within thirty business days of notification and no means of defence has been filed against it."
+        ],
+        bodyEs: [
+          "Hay tres capas, y la primera no tiene nada que ver con multas. Conforme al artículo 50, si el autor de la promoción u oferta no cumple su ofrecimiento, el consumidor puede **exigir el cumplimiento, aceptar otro bien o servicio equivalente, o rescindir el contrato**, y en todo caso tiene derecho al pago de la diferencia económica entre el precio promocional y el precio normal, más la bonificación del artículo 92 TER. Esa bonificación **no puede ser menor al veinte por ciento del precio pagado** (artículo 92 TER). El artículo 93 le da al consumidor dos meses desde que recibió el producto para reclamar, y le da al proveedor **quince días** para satisfacer la reclamación.",
+          "La segunda capa son las medidas precautorias, y es más rápida que una sanción. El artículo 25 BIS permite a Profeco colocar sellos e información de advertencia, y ordenar la suspensión de publicidad conforme al artículo 35, entre otras, **cuando se afecte o se pueda afectar la economía de una colectividad de consumidores**, y nombra expresamente las conductas que la detonan: el incumplimiento de precios o tarifas exhibidos, el condicionamiento de la venta, **el incumplimiento de ofertas y promociones**, las conductas discriminatorias, y la publicidad o información engañosa. El artículo 35 también permite a la Procuraduría ordenar que la publicidad infractora se **corrija**, en la forma que estime suficiente.",
+          "La tercera capa es la multa. Las infracciones a los artículos 47, 48, 49 y 50 se sancionan conforme al **artículo 127**; las infracciones a los artículos 7, 44 y 76 Bis, entre otros, caen en el **artículo 128**. Los montos en pesos no están en la ley: el artículo 129 BIS obliga a Profeco a actualizarlos cada año por inflación y publicarlos en el DOF a más tardar el 30 de diciembre. Las cifras de abajo vienen del Acuerdo publicado en el **DOF el 23 de diciembre de 2025**, y están vigentes **del 1 de enero al 31 de diciembre de 2026**.",
+          "Dos notas prácticas además de la tabla. La reincidencia, conforme al artículo 130, es incurrir en dos o más violaciones del mismo precepto legal en tres años, y conforme al artículo 128 TER, fracción VII, la reincidencia en la lista del artículo 128 se trata en sí misma como particularmente grave. Y el artículo 134 BIS da una **reducción del cincuenta por ciento** si la multa se paga dentro de los treinta días hábiles siguientes a su notificación y no se interpuso medio de defensa en su contra."
+        ],
+        diagram: {
+          kind: "table",
+          title: "Fine brackets in force during 2026",
+          titleEs: "Montos de multa vigentes durante 2026",
+          note: "Amounts from the Acuerdo updating the amounts of operations and fines under the Ley Federal de Protección al Consumidor for 2026, published in the DOF on 23 December 2025, in force from 1 January to 31 December 2026. Article 129 BIS requires a new Acuerdo each year, published by 30 December.",
+          noteEs: "Montos tomados del Acuerdo por el que se actualizan los montos de las operaciones y multas previstas en la Ley Federal de Protección al Consumidor para 2026, publicado en el DOF el 23 de diciembre de 2025, vigente del 1 de enero al 31 de diciembre de 2026. El artículo 129 BIS obliga a un Acuerdo nuevo cada año, publicado a más tardar el 30 de diciembre.",
+          columns: [
+            {
+              label: "What it covers",
+              labelEs: "Qué cubre",
+            },
+            {
+              label: "2026 bracket",
+              labelEs: "Rango 2026",
+            }
+          ],
+          rows: [
+            {
+              label: "Article 127",
+              labelEs: "Artículo 127",
+              cells: [
+                {
+                  text: "Includes breaches of Articles 7 BIS, 33, 34, 35, 47, 48, 49 and 50: the promotion and advertising rules.",
+                  textEs: "Incluye infracciones a los artículos 7 BIS, 33, 34, 35, 47, 48, 49 y 50: las reglas de promociones y publicidad.",
+                },
+                {
+                  text: "$760.89 to $2,434,847.42",
+                  textEs: "$760.89 a $2,434,847.42",
+                }
+              ],
+            },
+            {
+              label: "Article 128",
+              labelEs: "Artículo 128",
+              cells: [
+                {
+                  text: "Includes breaches of Articles 7, 8, 10, 10 BIS, 44, 76 Bis, 92, 92 TER and 121.",
+                  textEs: "Incluye infracciones a los artículos 7, 8, 10, 10 BIS, 44, 76 Bis, 92, 92 TER y 121.",
+                },
+                {
+                  text: "$1,093.02 to $4,274,960.73",
+                  textEs: "$1,093.02 a $4,274,960.73",
+                }
+              ],
+            },
+            {
+              label: "Article 128 BIS",
+              labelEs: "Artículo 128 BIS",
+              cells: [
+                {
+                  text: "Particularly serious cases: total or partial closure of up to ninety days, plus a fine. The closure applies only at the establishment where the irregularity was proven.",
+                  textEs: "Casos particularmente graves: clausura total o parcial de hasta noventa días, más multa. La clausura solo se impone en el establecimiento donde se acreditó la irregularidad.",
+                },
+                {
+                  text: "$228,266.96 to $6,391,474.56",
+                  textEs: "$228,266.96 a $6,391,474.56",
+                }
+              ],
+            },
+            {
+              label: "Article 133",
+              labelEs: "Artículo 133",
+              cells: [
+                {
+                  text: "Cap when several infractions are committed by the same act or omission.",
+                  textEs: "Tope cuando por un mismo hecho u omisión se cometen varias infracciones.",
+                },
+                {
+                  text: "Must not exceed $12,782,949.06",
+                  textEs: "No debe rebasar $12,782,949.06",
+                }
+              ],
+            },
+            {
+              label: "Article 25, fraction I",
+              labelEs: "Artículo 25, fracción I",
+              cells: [
+                {
+                  text: "Measure of restraint, separate from the sanction, applied after a warning.",
+                  textEs: "Medida de apremio, distinta de la sanción, aplicada previo apercibimiento.",
+                },
+                {
+                  text: "$380.44 to $38,044.47",
+                  textEs: "$380.44 a $38,044.47",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "suscripciones-cobro-recurrente",
+        heading: "New since December 2025: subscriptions and recurring charges",
+        headingEs: "Nuevo desde diciembre de 2025: suscripciones y cobro recurrente",
+        body: [
+          "If your promotion ends in a recurring charge, which describes most memberships, plans and free trials, there is a reform almost nobody has adjusted to yet. The decree adding fractions VIII and IX to Article 76 Bis was published in the **DOF on 12 December 2025**, and its sole transitional article put it in force the day after publication.",
+          "Fraction VIII: the provider must inform **clearly, prominently and accessibly** whether the contracted service involves automatic recurring charges, **their frequency, amount and charge date**. Those charges require the consumer's **express and informed consent**. And where the contract provides for automatic renewal, the consumer must be notified **at least five calendar days in advance**, allowing cancellation **without penalty**.",
+          "Fraction IX: the provider must implement mechanisms that, without contravening the contractual provisions, allow the consumer to cancel the service, subscription or membership **immediately**.",
+          "Two things follow for anyone running a subscription offer. The renewal notice is a system requirement, not a copy requirement: something has to know each customer's renewal date and send a message five calendar days before it. And \"call us during business hours to cancel\" sits badly against a fraction that uses the word *inmediata*. Article 76 Bis is in the Article 128 list, which is the higher of the two brackets in the table above."
+        ],
+        bodyEs: [
+          "Si tu promoción termina en un cobro recurrente, lo que describe a la mayoría de las membresías, planes y pruebas gratis, hay una reforma a la que casi nadie se ha ajustado todavía. El decreto que agregó las fracciones VIII y IX al artículo 76 Bis se publicó en el **DOF el 12 de diciembre de 2025**, y su artículo transitorio único lo puso en vigor al día siguiente de su publicación.",
+          "Fracción VIII: el proveedor deberá informar **de forma clara, destacada y accesible** si el servicio contratado implica cobros automáticos recurrentes, **su periodicidad, monto y fecha de cobro**. Esos cobros requieren **consentimiento expreso e informado** de la persona consumidora. Y cuando el contrato prevea la renovación automática, se deberá notificar **al menos con cinco días naturales de anticipación**, permitiendo su cancelación **sin penalización**.",
+          "Fracción IX: el proveedor deberá implementar mecanismos que, sin contravenir las disposiciones contractuales, permitan a la persona consumidora cancelar el servicio, suscripción o membresía **de manera inmediata**.",
+          "De ahí se siguen dos cosas para cualquiera que corra una oferta de suscripción. El aviso de renovación es un requisito de sistema, no de copy: algo tiene que saber la fecha de renovación de cada cliente y mandar un mensaje cinco días naturales antes. Y \"llámanos en horario de oficina para cancelar\" encaja mal con una fracción que usa la palabra inmediata. El artículo 76 Bis está en la lista del artículo 128, que es el más alto de los dos rangos de la tabla de arriba."
+        ],
+      },
+      {
+        id: "como-se-ve-una-que-cumple",
+        heading: "What a compliant announcement looks like",
+        headingEs: "Cómo se ve un anuncio que cumple",
+        body: [
+          "None of the above requires legal language in your creative. It requires four facts to be visible wherever the promotion is announced, in every medium: **what the conditions are**, **when it ends or how many units there are**, **the total amount to be paid** including everything, and, if there is a recurring charge, **its frequency, amount and date**.",
+          "In practice that is one line. \"20% off your first order. Valid until 31 December 2026. Does not combine with other promotions. Prices include VAT.\" That line satisfies Article 48 fraction I by stating conditions and a duration, keeps Article 7 BIS by showing the total, and leaves nothing for a complaint to hang on. The version that gets businesses in trouble is the same offer with no end date.",
+          "If you announce a volume instead of a date, keep the inventory record that proves it. That is not a formality: Article 48 fraction I says the volume **must be proven at the authority's request**, and a number invented for the ad has no record behind it.",
+          "The deeper pattern is the same one behind [why a stamped CFDI is no longer enough](/blog/materialidad-fiscal-cfdi-no-basta): the rules increasingly ask a business to **show, on demand, what it told a customer**. That is a systems problem. If your promotions live in a designer's head and a Canva file, nothing can answer it. If you sell online, [the legal requirements for an online store](/blog/requisitos-legales-tienda-en-linea) is the companion piece, and when you want the announcing, the renewal notice and the cancellation to actually run by themselves, that is [AI and automation for your business](/servicios/automatizacion)."
+        ],
+        bodyEs: [
+          "Nada de lo anterior exige lenguaje legal en tu creatividad. Exige que cuatro datos estén visibles donde sea que se anuncie la promoción, en cada medio: **cuáles son las condiciones**, **cuándo termina o cuántas unidades hay**, **el monto total a pagar** incluyendo todo, y, si hay cobro recurrente, **su periodicidad, monto y fecha**.",
+          "En la práctica eso es una línea. \"20% de descuento en tu primer pedido. Vigente hasta el 31 de diciembre de 2026. No se acumula con otras promociones. Precios con IVA incluido.\" Esa línea cumple el artículo 48 fracción I al indicar condiciones y plazo, respeta el artículo 7 BIS al mostrar el total, y no le deja nada de dónde agarrarse a una queja. La versión que mete en problemas a los negocios es la misma oferta sin fecha de término.",
+          "Si anuncias un volumen en lugar de una fecha, guarda el registro de inventario que lo acredita. No es un formalismo: el artículo 48 fracción I dice que el volumen **deberá acreditarse a solicitud de la autoridad**, y un número inventado para el anuncio no tiene registro detrás.",
+          "El patrón de fondo es el mismo que hay detrás de [por qué un CFDI timbrado ya no basta](/blog/materialidad-fiscal-cfdi-no-basta): las reglas piden cada vez más que un negocio pueda **mostrar, cuando se lo pidan, qué le dijo a un cliente**. Eso es un problema de sistemas. Si tus promociones viven en la cabeza de un diseñador y un archivo de Canva, nada puede responderlo. Si vendes en línea, [los requisitos legales de una tienda en línea](/blog/requisitos-legales-tienda-en-linea) es la pieza complementaria, y cuando quieras que el anuncio, el aviso de renovación y la cancelación corran solos, eso es [IA y automatizaciones para tu negocio](/servicios/automatizacion)."
+        ],
+      }
+    ],
+    gradient: "from-zinc-700 to-neutral-950",
+    faq: [
+      {
+        q: "¿Tengo que registrar mi promoción ante Profeco?",
+        qEn: "Do I have to register my promotion with Profeco?",
+        a: "No. El artículo 47 de la Ley Federal de Protección al Consumidor dice que no se necesitará autorización ni aviso para llevar a cabo promociones, salvo cuando así lo disponga una Norma Oficial Mexicana en casos en que se lesionen o puedan lesionar los intereses de los consumidores.",
+        aEn: "No. Article 47 of the Ley Federal de Protección al Consumidor says no authorization or notice is needed to run promotions, except where a Norma Oficial Mexicana so provides in cases where consumer interests are or may be harmed.",
+      },
+      {
+        q: "¿Qué pasa si no pongo fecha de término a una promoción?",
+        qEn: "What happens if I do not put an end date on a promotion?",
+        a: "Si no fijas plazo ni volumen, el artículo 48 fracción I presume que la promoción es indefinida, hasta que hagas del conocimiento público su revocación de modo suficiente y por los mismos medios de difusión en que la anunciaste.",
+        aEn: "If you fix neither a duration nor a volume, Article 48 fraction I presumes the promotion is indefinite, until you make its revocation publicly known sufficiently and through the same media in which you announced it.",
+      },
+      {
+        q: "¿Puedo anunciar \"hasta agotar existencias\" sin decir cuántas tengo?",
+        qEn: "Can I announce \"while stock lasts\" without saying how many I have?",
+        a: "El artículo 48 fracción I pide indicar el plazo de duración o el volumen de los bienes ofrecidos, y añade que dicho volumen deberá acreditarse a solicitud de la autoridad. La lectura práctica es que conviene declarar una fecha, o declarar un volumen que puedas acreditar con tus registros.",
+        aEn: "Article 48 fraction I requires stating the duration or the volume of the goods offered, and adds that the volume must be proven at the authority's request. The practical reading is that it is better to declare a date, or declare a volume you can prove with your records.",
+      },
+      {
+        q: "¿Puedo poner un precio \"regular\" más alto para que el descuento luzca mejor?",
+        qEn: "Can I show a higher \"regular\" price so the discount looks better?",
+        a: "No si ese valor es notoriamente superior al normalmente disponible en el mercado. El artículo 49 prohíbe expresamente anunciar un valor monetario notoriamente superior al normalmente disponible para ese bien, producto o servicio.",
+        aEn: "Not if that value is notoriously higher than what is normally available in the market. Article 49 expressly prohibits announcing a monetary value notoriously higher than the one normally available for that good, product or service.",
+      },
+      {
+        q: "¿De cuánto son las multas de Profeco en 2026?",
+        qEn: "How much are Profeco's fines in 2026?",
+        a: "Conforme al Acuerdo publicado en el DOF el 23 de diciembre de 2025, vigente del 1 de enero al 31 de diciembre de 2026: artículo 127, de $760.89 a $2,434,847.42; artículo 128, de $1,093.02 a $4,274,960.73; artículo 128 BIS, de $228,266.96 a $6,391,474.56, con clausura de hasta noventa días. El artículo 134 BIS permite una reducción del cincuenta por ciento si se paga dentro de treinta días hábiles y no se interpuso medio de defensa.",
+        aEn: "Under the Acuerdo published in the DOF on 23 December 2025, in force from 1 January to 31 December 2026: Article 127, from $760.89 to $2,434,847.42; Article 128, from $1,093.02 to $4,274,960.73; Article 128 BIS, from $228,266.96 to $6,391,474.56, with closure of up to ninety days. Article 134 BIS allows a fifty percent reduction if paid within thirty business days and no means of defence was filed.",
+      },
+      {
+        q: "¿Qué cambió para las suscripciones con cobro recurrente?",
+        qEn: "What changed for subscriptions with recurring charges?",
+        a: "El decreto publicado en el DOF el 12 de diciembre de 2025 agregó las fracciones VIII y IX al artículo 76 Bis. Ahora hay que informar de forma clara, destacada y accesible la periodicidad, monto y fecha de cobro, obtener consentimiento expreso e informado, avisar la renovación automática al menos cinco días naturales antes permitiendo cancelar sin penalización, e implementar mecanismos que permitan cancelar de manera inmediata.",
+        aEn: "The decree published in the DOF on 12 December 2025 added fractions VIII and IX to Article 76 Bis. You must now inform clearly, prominently and accessibly of the frequency, amount and charge date, obtain express and informed consent, give notice of automatic renewal at least five calendar days in advance allowing cancellation without penalty, and implement mechanisms allowing immediate cancellation.",
+      },
+      {
+        q: "¿Puedo pedirle a Profeco que revise mi publicidad antes de publicarla?",
+        qEn: "Can I ask Profeco to review my advertising before publishing it?",
+        a: "Sí. El último párrafo del artículo 32 permite a los proveedores someter su publicidad voluntariamente a revisión de la Procuraduría antes de difundirla, para que emita una opinión no vinculante.",
+        aEn: "Yes. The last paragraph of Article 32 allows providers to voluntarily submit their advertising to the Procuraduría for review before publishing it, so that it issues a non-binding opinion.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "Profeco promotion requirements",
+        "LFPC Article 48",
+        "promotion rules Mexico",
+        "Profeco fines 2026",
+        "misleading advertising Mexico",
+        "subscription cancellation law Mexico"
+      ],
+      keywordsEs: [
+        "requisitos profeco promociones",
+        "artículo 48 LFPC",
+        "reglas de promociones méxico",
+        "multas profeco 2026",
+        "publicidad engañosa méxico",
+        "cancelación de suscripciones ley"
+      ],
+    },
+  },
+  {
+    slug: "requisitos-legales-tienda-en-linea",
+    title: "Legal Requirements for an Online Store in Mexico",
+    titleEs: "Requisitos legales de una tienda en línea en México",
+    category: "Web Design",
+    categoryEs: "Diseño Web",
+    excerpt: "Three authorities regulate a Mexican online store, and one of them changed in 2025. The articles that apply, what has to be visible on the page, and the deadlines you are already on the clock for.",
+    excerptEs: "Tres autoridades regulan una tienda en línea mexicana, y una de ellas cambió en 2025. Los artículos que aplican, qué debe estar visible en la página, y los plazos que ya están corriendo.",
+    readingTime: 14,
+    date: "2026-12-08",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "An online store in Mexico answers to three different authorities, and most store owners can only name one. [[Profeco|profeco]] governs what you tell the customer, under Chapter VIII BIS of the *Ley Federal de Protección al Consumidor*. Personal data is now overseen by the **Secretaría Anticorrupción y Buen Gobierno**, because the law that created the INAI was replaced on **20 March 2025**. And the SAT governs your [[CFDI|cfdi]]. None of the three asks for a permit to open a store. All three ask for things that have to already be on the page.",
+    ledeEs: "Una tienda en línea en México responde a tres autoridades distintas, y la mayoría de los dueños solo puede nombrar una. [[Profeco|profeco]] rige lo que le dices al cliente, conforme al Capítulo VIII BIS de la Ley Federal de Protección al Consumidor. Los datos personales ahora los vigila la **Secretaría Anticorrupción y Buen Gobierno**, porque la ley que creó al INAI se sustituyó el **20 de marzo de 2025**. Y el SAT rige tu [[CFDI|cfdi]]. Ninguna de las tres pide permiso para abrir una tienda. Las tres piden cosas que ya deben estar en la página.",
+    sections: [
+      {
+        id: "quien-te-regula",
+        heading: "Who actually regulates you, and what changed in 2025",
+        headingEs: "Quién te regula realmente, y qué cambió en 2025",
+        body: [
+          "Start with the change, because it invalidates most of the advice online. The *Ley Federal de Protección de Datos Personales en Posesión de los Particulares* in force today is **not** the 2010 one. A new law was issued by the decree published in the **DOF on 20 March 2025**, alongside the *Ley General de Transparencia* and the *Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados*. It has been reformed once since, by the decree published in the DOF on **14 November 2025**.",
+          "The practical consequence: the authority is no longer the INAI. Article 2, fraction XV of the new law defines *Secretaría* as the **Secretaría Anticorrupción y Buen Gobierno**, and that is who imposes the sanctions in Chapter XI. Any privacy notice template, blog post or checklist that tells you to file something with the INAI is describing an institution that no longer exercises that function.",
+          "Profeco's side did not change institutionally, but it did change substantively. The LFPC's most recent reform was published in the **DOF on 12 December 2025**, and it added two fractions to Article 76 Bis about recurring charges. Its monetary amounts were updated for 2026 by the *Acuerdo* published in the DOF on **23 December 2025**.",
+          "On the tax side, the Federal Tax Code reform published in the **DOF on 7 November 2025** added fraction IX to Article 29-A, requiring every receipt to cover a real operation. In force since 1 January 2026. We covered that one separately in [why a stamped CFDI is no longer enough](/blog/materialidad-fiscal-cfdi-no-basta)."
+        ],
+        bodyEs: [
+          "Empecemos por el cambio, porque invalida la mayoría de los consejos que hay en internet. La Ley Federal de Protección de Datos Personales en Posesión de los Particulares vigente hoy **no** es la de 2010. Se expidió una ley nueva mediante el decreto publicado en el **DOF el 20 de marzo de 2025**, junto con la Ley General de Transparencia y la Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados. Desde entonces se ha reformado una vez, por el decreto publicado en el DOF el **14 de noviembre de 2025**.",
+          "La consecuencia práctica: la autoridad ya no es el INAI. El artículo 2, fracción XV de la ley nueva define Secretaría como la **Secretaría Anticorrupción y Buen Gobierno**, y es quien impone las sanciones del Capítulo XI. Cualquier plantilla de aviso de privacidad, entrada de blog o checklist que te diga que presentes algo ante el INAI está describiendo una institución que ya no ejerce esa función.",
+          "El lado de Profeco no cambió institucionalmente, pero sí cambió de fondo. La reforma más reciente a la LFPC se publicó en el **DOF el 12 de diciembre de 2025**, y agregó dos fracciones al artículo 76 Bis sobre cobros recurrentes. Sus montos se actualizaron para 2026 con el Acuerdo publicado en el DOF el **23 de diciembre de 2025**.",
+          "Del lado fiscal, la reforma al Código Fiscal de la Federación publicada en el **DOF el 7 de noviembre de 2025** agregó la fracción IX al artículo 29-A, que exige que todo comprobante ampare una operación real. Vigente desde el 1 de enero de 2026. Eso lo cubrimos aparte en [por qué un CFDI timbrado ya no basta](/blog/materialidad-fiscal-cfdi-no-basta)."
+        ],
+      },
+      {
+        id: "capitulo-viii-bis",
+        heading: "Chapter VIII BIS: the seven obligations of Article 76 Bis",
+        headingEs: "Capítulo VIII BIS: las siete obligaciones del artículo 76 Bis",
+        body: [
+          "Chapter VIII BIS of the LFPC is titled *De los derechos de los consumidores en las transacciones efectuadas a través del uso de medios electrónicos, ópticos o de cualquier otra tecnología*, and it was added by the decree published in the DOF on **29 May 2000**. Article 76 Bis applies to relations between providers and consumers in transactions carried out through those means. That is your store, without interpretation needed.",
+          "Fraction I: the provider will use the information the consumer provides **confidentially**, and may not disseminate or transmit it to other providers outside the transaction, except with the consumer's express authorization or at the request of a competent authority.",
+          "Fraction II: the provider will use **some of the available technical elements** to give security and confidentiality to the information, and will inform the consumer, **before the transaction**, of the general characteristics of those elements. In plain terms: not only does the connection need to be secure, the page has to say something about how it is secured, before checkout.",
+          "Fraction III: the provider must give the consumer, **before closing the transaction**, its **physical address, telephone numbers and the other means** the consumer can use to file complaints or request clarifications. This is the most commonly breached fraction in Mexico. A store whose only contact is a web form is not giving a physical address or a telephone number.",
+          "Fraction IV: the provider will avoid misleading commercial practices regarding the characteristics of the products, and must comply with the information and advertising provisions of the law. That is the hook that pulls Articles 32, 34 and 7 BIS into your product pages.",
+          "Fraction V: the consumer has the right to know **all the information about the terms, conditions, costs, additional charges where applicable, and payment methods** of the goods and services offered.",
+          "Fraction VI: the provider will respect the consumer's decision as to the **quantity and quality** of the products they wish to receive, and their decision **not to receive commercial notices**. An unsubscribe that does not work is a breach of this fraction, not just bad manners.",
+          "Fraction VII: the provider must refrain from sales or advertising strategies that do not give the consumer clear and sufficient information about the services offered, especially in marketing practices directed at vulnerable populations such as children, the elderly and the sick, incorporating mechanisms that warn when the information is not suitable for that population."
+        ],
+        bodyEs: [
+          "El Capítulo VIII BIS de la LFPC se titula De los derechos de los consumidores en las transacciones efectuadas a través del uso de medios electrónicos, ópticos o de cualquier otra tecnología, y se agregó con el decreto publicado en el DOF el **29 de mayo de 2000**. El artículo 76 Bis aplica a las relaciones entre proveedores y consumidores en transacciones efectuadas por esos medios. Esa es tu tienda, sin necesidad de interpretación.",
+          "Fracción I: el proveedor utilizará la información que proporcione el consumidor **en forma confidencial**, por lo que no podrá difundirla ni transmitirla a otros proveedores ajenos a la transacción, salvo autorización expresa del propio consumidor o por requerimiento de autoridad competente.",
+          "Fracción II: el proveedor utilizará **alguno de los elementos técnicos disponibles** para brindar seguridad y confidencialidad a la información, e informará al consumidor, **previamente a la transacción**, de las características generales de dichos elementos. En simple: no solo la conexión debe ser segura, la página tiene que decir algo sobre cómo lo está, antes del pago.",
+          "Fracción III: el proveedor deberá proporcionar al consumidor, **antes de celebrar la transacción**, su **domicilio físico, números telefónicos y demás medios** a los que pueda acudir para presentar reclamaciones o solicitar aclaraciones. Es la fracción que más se incumple en México. Una tienda cuyo único contacto es un formulario no está dando domicilio físico ni teléfono.",
+          "Fracción IV: el proveedor evitará las prácticas comerciales engañosas respecto de las características de los productos, por lo que deberá cumplir con las disposiciones de información y publicidad de la ley. Ese es el gancho que jala los artículos 32, 34 y 7 BIS hacia tus páginas de producto.",
+          "Fracción V: el consumidor tendrá derecho a conocer **toda la información sobre los términos, condiciones, costos, cargos adicionales, en su caso, y formas de pago** de los bienes y servicios ofrecidos.",
+          "Fracción VI: el proveedor respetará la decisión del consumidor en cuanto a la **cantidad y calidad** de los productos que desea recibir, así como la de **no recibir avisos comerciales**. Una baja de suscripción que no funciona incumple esta fracción, no solo es mala educación.",
+          "Fracción VII: el proveedor deberá abstenerse de estrategias de venta o publicitarias que no proporcionen al consumidor información clara y suficiente sobre los servicios ofrecidos, en especial tratándose de prácticas de mercadotecnia dirigidas a la población vulnerable, como los niños, ancianos y enfermos, incorporando mecanismos que adviertan cuando la información no sea apta para esa población."
+        ],
+      },
+      {
+        id: "76-bis-1-y-la-nmx",
+        heading: "Article 76 BIS 1 and the Mexican e-commerce standard",
+        headingEs: "El artículo 76 BIS 1 y la norma mexicana de comercio electrónico",
+        body: [
+          "Article 76 BIS 1 was added by the reform published in the DOF on **11 January 2018**, and it says that a provider offering, marketing or selling goods, products or services through electronic, optical or any other technological means **will be guided by** the provisions of the *Norma Mexicana* issued by the Secretaría de Economía, which must contain at least seven items: specifications and terms applicable to what is offered; mechanisms for the consumer to verify that the operation reflects their purchase intent; mechanisms for the consumer to accept the transaction; mechanisms supporting proof of the transaction; appropriate and reliable technical security mechanisms protecting the consumer's personal information and the transaction; mechanisms for submitting petitions, complaints or claims; and identity, payment and delivery mechanisms.",
+          "That standard exists. It is **NMX-COE-001-SCFI-2018**, *Comercio electrónico: disposiciones a las que se sujetarán aquellas personas que ofrezcan, comercialicen o vendan bienes, productos o servicios*, and the Secretaría de Economía published its *declaratoria de vigencia* in the DOF on **30 April 2019**.",
+          "Here is the nuance worth knowing, and it is the kind of thing that gets flattened in most summaries. A *Norma Mexicana* is not a *Norma Oficial Mexicana*: the former is a reference standard, the latter is mandatory technical regulation. The law's verb is *se guiará por*, not *deberá cumplir*. And Article 76 BIS 1 does not appear in the lists of articles sanctioned by Article 127 or Article 128 of the LFPC, which we checked by reading both lists.",
+          "The practical reading is not \"ignore it\". It is that the seven items in Article 76 BIS 1 describe, better than any checklist you will find, **what a store is expected to have**, and that the enforcement teeth sit in Article 76 Bis, Article 32 and the data protection law, not in the standard itself."
+        ],
+        bodyEs: [
+          "El artículo 76 BIS 1 se agregó con la reforma publicada en el DOF el **11 de enero de 2018**, y dice que el proveedor que ofrezca, comercialice o venda bienes, productos o servicios utilizando medios electrónicos, ópticos o de cualquier otra tecnología **se guiará por** las disposiciones de la Norma Mexicana expedida por la Secretaría de Economía, la cual contendrá por lo menos siete puntos: especificaciones y términos aplicables a lo que se ofrece; mecanismos para que el consumidor verifique que la operación refleja su intención de adquisición; mecanismos para que el consumidor acepte la transacción; mecanismos de soporte de la prueba de la transacción; mecanismos técnicos de seguridad apropiados y confiables que protejan la información personal del consumidor y la transacción; mecanismos para presentar peticiones, quejas o reclamos; y mecanismos de identidad, de pago y de entrega.",
+          "Esa norma existe. Es la **NMX-COE-001-SCFI-2018**, Comercio electrónico: disposiciones a las que se sujetarán aquellas personas que ofrezcan, comercialicen o vendan bienes, productos o servicios, y la Secretaría de Economía publicó su declaratoria de vigencia en el DOF el **30 de abril de 2019**.",
+          "Aquí está el matiz que vale la pena conocer, y es el tipo de cosa que se aplana en casi cualquier resumen. Una Norma Mexicana no es una Norma Oficial Mexicana: la primera es una norma de referencia, la segunda es regulación técnica obligatoria. El verbo de la ley es se guiará por, no deberá cumplir. Y el artículo 76 BIS 1 no aparece en las listas de artículos sancionados por el artículo 127 ni por el artículo 128 de la LFPC, lo cual verificamos leyendo las dos listas.",
+          "La lectura práctica no es \"ignórala\". Es que los siete puntos del artículo 76 BIS 1 describen, mejor que cualquier checklist que vayas a encontrar, **qué se espera que tenga una tienda**, y que los dientes de la sanción están en el artículo 76 Bis, el artículo 32 y la ley de datos personales, no en la norma misma."
+        ],
+      },
+      {
+        id: "precio-y-publicidad",
+        heading: "The price, the language, and the advertising",
+        headingEs: "El precio, el idioma y la publicidad",
+        body: [
+          "Three articles apply to every product page, and none of them is in Chapter VIII BIS.",
+          "Article 7 BIS: the provider must inform **in a notorious and visible way the total amount to be paid**, and that amount must include taxes, commissions, interest, insurance and any other cost, charge, expense or additional outlay required to acquire or contract, whether in cash or on credit. A price that becomes a different number at checkout, because shipping or a card fee appears there, is the thing this article is about.",
+          "Article 34: the data on products, their labels, containers and packaging, and the respective advertising, whether nationally manufactured or of foreign origin, must be expressed **in Spanish and the price in national currency**, in comprehensible and legible terms, without prejudice to also being expressed in another language or another system of measurement. Selling in Mexico with prices only in dollars is not what the article describes. Showing both is.",
+          "Article 32: information or advertising must be *veraz, comprobable, clara*, and misleading or abusive advertising is defined as that which, **whether or not it is true**, induces error or confusion by the inexact, false, exaggerated, partial, artificial or tendentious way it is presented. If your store runs discounts, the promotion rules deserve their own read: [what Profeco requires of a promotion](/blog/requisitos-profeco-promociones) covers Articles 46 to 50 and the 2026 fine brackets."
+        ],
+        bodyEs: [
+          "Tres artículos aplican a cada página de producto, y ninguno está en el Capítulo VIII BIS.",
+          "Artículo 7 BIS: el proveedor deberá informar **de forma notoria y visible el monto total a pagar**, y ese monto deberá incluir impuestos, comisiones, intereses, seguros y cualquier otro costo, cargo, gasto o erogación adicional que se requiera cubrir con motivo de la adquisición o contratación, sea al contado o a crédito. Un precio que se convierte en otro número en el checkout, porque ahí aparece el envío o una comisión de tarjeta, es exactamente de lo que trata este artículo.",
+          "Artículo 34: los datos que ostenten los productos, sus etiquetas, envases y empaques y la publicidad respectiva, tanto de manufactura nacional como de procedencia extranjera, se expresarán **en idioma español y su precio en moneda nacional**, en términos comprensibles y legibles, sin perjuicio de que además se expresen en otro idioma u otro sistema de medida. Vender en México con precios solo en dólares no es lo que describe el artículo. Mostrar los dos sí.",
+          "Artículo 32: la información o publicidad debe ser veraz, comprobable y clara, y define la publicidad engañosa o abusiva como aquella que, **pudiendo o no ser verdadera**, induce a error o confusión por la forma inexacta, falsa, exagerada, parcial, artificiosa o tendenciosa en que se presenta. Si tu tienda corre descuentos, las reglas de promociones merecen su propia lectura: [qué exige Profeco de una promoción](/blog/requisitos-profeco-promociones) cubre los artículos 46 al 50 y los montos de multa 2026."
+        ],
+      },
+      {
+        id: "datos-personales",
+        heading: "Personal data: the privacy notice, and the deadlines already running",
+        headingEs: "Datos personales: el aviso de privacidad, y los plazos que ya corren",
+        body: [
+          "Article 15 of the 2025 law lists what a [[privacy notice|aviso-de-privacidad]] must contain, at minimum: the identity and address of the *responsable*; the personal data that will be processed, identifying which are sensitive; the purposes of the processing, distinguishing those that require the data subject's consent; the options and means offered to limit the use or disclosure of the data; the mechanisms, means and procedures to exercise the **ARCO rights** (access, rectification, cancellation, opposition); and the procedure and means by which changes to the notice will be communicated.",
+          "Article 16, fraction II, is the one written for websites and almost nobody implements correctly. When personal data is obtained **by any electronic, optical, sound, visual or other technological means**, the notice must be provided **in its simplified form**, which must contain at least the information in fractions I to IV of Article 15, and must indicate **the site where the integral notice can be consulted**. So the correct pattern is two documents: a short notice at the point of collection, and a full one at a stable URL.",
+          "Then the obligations that are not documents. Article 18: establish and maintain administrative, technical and physical security measures, and do not adopt measures lower than those you keep for your own information. Article 19: security breaches that significantly affect the data subject's patrimonial or moral rights must be reported to them **immediately**. Article 29: designate a person or a personal data department to handle requests. Article 20: confidentiality controls over everyone who takes part in the processing, an obligation that **survives after** the relationship ends.",
+          "The ARCO deadlines are the ones that catch stores off guard, because they start running the moment an email arrives. Under Article 31, the *responsable* must communicate the determination adopted within a maximum of **twenty days** from receiving the request, and if it is well founded, make it effective within the **fifteen days** following that reply. Those deadlines may be extended **once**, by an equal period, where the circumstances justify it.",
+          "Sanctions are in Articles 58 and 59, and they are expressed in UMAs, not pesos. Omitting any or all of the Article 15 elements from the privacy notice is listed in Article 58, fraction V, and falls in the Article 59, fraction II bracket: **100 to 160,000 times the UMA**. The heavier bracket, Article 59 fraction III, is **200 to 320,000 times the UMA**, and covers fractions VIII to XVIII of Article 58, which include breaching confidentiality, transferring data outside the permitted cases, collecting or transferring data without express consent where required, obstructing the authority's verification, and collecting data in a deceptive or fraudulent way. Where the infraction involves **sensitive** data, the amounts may be increased by up to two times. Articles 62 to 64 add prison terms, doubled for sensitive data.",
+          "To convert, you need the UMA in force. INEGI publishes it each year and it applies from 1 February. The daily value in force since **1 February 2026 is $117.31 MXN**, so the lower bracket's ceiling of 160,000 UMAs is on the order of eighteen million pesos. Recompute it every February rather than copying a peso figure from an article, including this one."
+        ],
+        bodyEs: [
+          "El artículo 15 de la ley de 2025 enumera lo que debe contener un [[aviso de privacidad|aviso-de-privacidad]], al menos: la identidad y domicilio del responsable; los datos personales que serán sometidos a tratamiento, identificando los sensibles; las finalidades del tratamiento, distinguiendo las que requieren consentimiento de la persona titular; las opciones y medios que se ofrecen para limitar el uso o divulgación de los datos; los mecanismos, medios y procedimientos para ejercer los **derechos ARCO** (acceso, rectificación, cancelación, oposición); y el procedimiento y medio por el cual se comunicarán los cambios al aviso.",
+          "El artículo 16, fracción II, es el que está escrito para sitios web y que casi nadie implementa bien. Cuando los datos personales se obtengan **por cualquier medio electrónico, óptico, sonoro, visual o a través de cualquier otra tecnología**, el aviso deberá proporcionarse **en su modalidad simplificada**, la cual deberá contener al menos la información de las fracciones I a IV del artículo 15, y señalar **el sitio donde se podrá consultar el aviso de privacidad integral**. Entonces el patrón correcto son dos documentos: un aviso corto en el punto de captura, y uno completo en una URL estable.",
+          "Luego las obligaciones que no son documentos. Artículo 18: establecer y mantener medidas de seguridad administrativas, técnicas y físicas, y no adoptar medidas menores a las que mantengas para tu propia información. Artículo 19: las vulneraciones de seguridad que afecten de forma significativa los derechos patrimoniales o morales de la persona titular se le informarán **de forma inmediata**. Artículo 29: designar a una persona o departamento de datos personales que dé trámite a las solicitudes. Artículo 20: controles de confidencialidad sobre todos los que intervengan en el tratamiento, obligación que **subsiste aun después** de terminada la relación.",
+          "Los plazos ARCO son los que agarran desprevenidas a las tiendas, porque empiezan a correr en el momento en que llega un correo. Conforme al artículo 31, el responsable debe comunicar la determinación adoptada en un plazo máximo de **veinte días** contados desde la fecha en que recibió la solicitud, y si resulta procedente, hacerla efectiva dentro de los **quince días** siguientes a la fecha en que se comunica la respuesta. Esos plazos pueden ampliarse **una sola vez** por un periodo igual, cuando las circunstancias lo justifiquen.",
+          "Las sanciones están en los artículos 58 y 59, y se expresan en UMA, no en pesos. Omitir alguno o todos los elementos del artículo 15 en el aviso de privacidad está en el artículo 58, fracción V, y cae en el rango del artículo 59, fracción II: **de 100 a 160,000 veces la UMA**. El rango más alto, artículo 59 fracción III, es de **200 a 320,000 veces la UMA**, y cubre las fracciones VIII a XVIII del artículo 58, que incluyen incumplir el deber de confidencialidad, transferir datos fuera de los casos permitidos, recabar o transferir datos sin consentimiento expreso cuando es exigible, obstruir los actos de verificación de la autoridad, y recabar datos en forma engañosa y fraudulenta. Cuando la infracción involucra datos **sensibles**, los montos pueden incrementarse hasta por dos veces. Los artículos 62 a 64 agregan penas de prisión, que se duplican tratándose de datos sensibles.",
+          "Para convertir necesitas la UMA vigente. El INEGI la publica cada año y aplica a partir del 1 de febrero. El valor diario vigente desde el **1 de febrero de 2026 es de $117.31 MXN**, así que el techo de 160,000 UMA del rango menor anda del orden de dieciocho millones de pesos. Recalcúlalo cada febrero en lugar de copiar una cifra en pesos de un artículo, incluido este."
+        ],
+      },
+      {
+        id: "entrega-garantias-devoluciones",
+        heading: "Warranty, returns and the five-day question",
+        headingEs: "Garantía, devoluciones y la pregunta de los cinco días",
+        body: [
+          "Article 77: any good or service offered with a warranty must comply with the law and with what was agreed, and **the warranty may not be less than ninety days** counted from delivery of the good or provision of the service. That is a floor, not a ceiling, and it applies whether or not your store page mentions a warranty.",
+          "Articles 92, 92 BIS and 92 TER set the remedies. The consumer has the right, **at their choice**, to replacement of the product or refund of the amount paid, against return of the product, and **in every case** to a *bonificación* or compensation, in the cases listed in Article 92: when the net content or quantity delivered is less than indicated; when the good does not correspond to the quality, brand, specifications or other substantial elements under which it was offered, or does not comply with the official Mexican standards; when a repaired good is not left in adequate condition within the warranty period; and in the other cases provided by the law. Article 92 BIS extends the right to a *bonificación* when a service is deficient, is not provided, or is not delivered for reasons attributable to the provider. Article 92 TER fixes the floor: the *bonificación* **may not be less than twenty percent of the price paid**.",
+          "Article 93 sets the clock on claims: the consumer may claim, at their choice, from the seller, the manufacturer or the importer, **within the two months** following the date the product was received, provided it has not been altered through the consumer's fault, and **the provider must satisfy the claim within a period not exceeding fifteen days** from that claim. The same article lists when the provider may refuse: an untimely claim, use in conditions other than those recommended or proper to the product's nature or purpose, or essential, irreparable and serious deterioration attributable to the consumer.",
+          "Now the question every store owner asks, and the honest answer. Chapter V of the LFPC, *De las ventas a domicilio o fuera del establecimiento mercantil, mediatas o indirectas*, contains Article 56, which gives the consumer **five business days** from delivery of the good or signature of the contract, whichever happens last, to **revoke their consent with no liability whatsoever**, and obliges the provider to return the price paid, with freight and insurance at the consumer's cost. Article 51 defines the chapter's scope as sales proposed or carried out **outside the provider's premises or establishment**. Whether a given online sale falls inside that chapter is a question that depends on the case and is worth putting to a lawyer, and you will find confident answers in both directions online. What is not in dispute is Chapter VIII BIS, which applies expressly to transactions carried out through electronic means. The commercially sensible move, independent of the legal argument, is to publish a return policy you can live with, because Article 76 Bis fraction V obliges you to disclose the terms and conditions anyway."
+        ],
+        bodyEs: [
+          "Artículo 77: todo bien o servicio que se ofrezca con garantía deberá sujetarse a la ley y a lo pactado, y **la garantía no podrá ser inferior a noventa días** contados a partir de la entrega del bien o la prestación del servicio. Es un piso, no un techo, y aplica independientemente de que tu página mencione una garantía.",
+          "Los artículos 92, 92 BIS y 92 TER fijan los remedios. El consumidor tiene derecho, **a su elección**, a la reposición del producto o a la devolución de la cantidad pagada, contra la entrega del producto, y **en todo caso** a una bonificación o compensación, en los casos del artículo 92: cuando el contenido neto o la cantidad entregada sea menor a la indicada; cuando el bien no corresponda a la calidad, marca, especificaciones u otros elementos sustanciales bajo los cuales se ofreció, o no cumpla con las normas oficiales mexicanas; cuando el bien reparado no quede en estado adecuado para su uso dentro del plazo de garantía; y en los demás casos previstos por la ley. El artículo 92 BIS extiende el derecho a bonificación cuando un servicio sea deficiente, no se preste o no se proporcione por causas imputables al proveedor. El artículo 92 TER fija el piso: la bonificación **no podrá ser menor al veinte por ciento del precio pagado**.",
+          "El artículo 93 pone el reloj a las reclamaciones: el consumidor puede reclamar, a su elección, al vendedor, al fabricante o al importador, **dentro de los dos meses** siguientes a la fecha en que recibió el producto, siempre que no se hubiese alterado por su culpa, y **el proveedor deberá satisfacer la reclamación en un plazo que no excederá de quince días** contados a partir de dicha reclamación. El mismo artículo enumera cuándo puede negarse el proveedor: reclamación extemporánea, uso en condiciones distintas a las recomendadas o propias de la naturaleza o destino del producto, o deterioro esencial, irreparable y grave por causas imputables al consumidor.",
+          "Ahora la pregunta que hace todo dueño de tienda, y la respuesta honesta. El Capítulo V de la LFPC, De las ventas a domicilio o fuera del establecimiento mercantil, mediatas o indirectas, contiene el artículo 56, que da al consumidor **cinco días hábiles** contados a partir de la entrega del bien o de la firma del contrato, lo último que suceda, para **revocar su consentimiento sin responsabilidad alguna**, y obliga al proveedor a reintegrar el precio pagado, con flete y seguro a cargo del consumidor. El artículo 51 define el alcance del capítulo como las ventas que se propongan o lleven a cabo **fuera del local o establecimiento del proveedor**. Si una venta en línea determinada cae dentro de ese capítulo es una pregunta que depende del caso y vale la pena llevarla a un abogado, y vas a encontrar respuestas seguras en los dos sentidos en internet. Lo que no está en discusión es el Capítulo VIII BIS, que aplica expresamente a transacciones efectuadas por medios electrónicos. La jugada comercialmente sensata, independiente del argumento legal, es publicar una política de devoluciones con la que puedas vivir, porque el artículo 76 Bis fracción V te obliga a revelar los términos y condiciones de todos modos."
+        ],
+      },
+      {
+        id: "checklist",
+        heading: "What has to be on the page, and which article asks for it",
+        headingEs: "Qué debe estar en la página, y qué artículo lo pide",
+        body: [
+          "None of this requires a lawyer to implement, and most of it is a day of work on an existing store. What it requires is knowing which line of your page answers to which article, so that when something is questioned you are not guessing.",
+          "The table below is the version we use when we build a store. It is not a legal opinion, and it is not exhaustive: it maps the obligations cited in this article to the place on a site where each one actually lives."
+        ],
+        bodyEs: [
+          "Nada de esto requiere un abogado para implementarse, y la mayoría es un día de trabajo sobre una tienda existente. Lo que sí requiere es saber qué línea de tu página responde a qué artículo, para que cuando algo se cuestione no estés adivinando.",
+          "La tabla de abajo es la versión que usamos cuando construimos una tienda. No es una opinión legal, y no es exhaustiva: mapea las obligaciones citadas en este artículo al lugar del sitio donde cada una vive realmente."
+        ],
+        diagram: {
+          kind: "table",
+          title: "Obligation, where it lives, and its source",
+          titleEs: "Obligación, dónde vive, y su fundamento",
+          note: "Mapping of the obligations cited in this article. The articles are those of the Ley Federal de Protección al Consumidor (last reform DOF 12 December 2025) and the Ley Federal de Protección de Datos Personales en Posesión de los Particulares (issued DOF 20 March 2025, last reform DOF 14 November 2025). This is documentation practice, not legal advice.",
+          noteEs: "Mapeo de las obligaciones citadas en este artículo. Los artículos son los de la Ley Federal de Protección al Consumidor (última reforma DOF 12 de diciembre de 2025) y la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (expedida DOF 20 de marzo de 2025, última reforma DOF 14 de noviembre de 2025). Esto es práctica de documentación, no asesoría legal.",
+          columns: [
+            {
+              label: "Where it lives on the site",
+              labelEs: "Dónde vive en el sitio",
+            },
+            {
+              label: "Source",
+              labelEs: "Fundamento",
+            }
+          ],
+          rows: [
+            {
+              label: "Physical address and telephone",
+              labelEs: "Domicilio físico y teléfono",
+              cells: [
+                {
+                  text: "Footer and a contact page reachable before checkout, not only a form.",
+                  textEs: "Pie de página y una página de contacto accesible antes del pago, no solo un formulario.",
+                },
+                {
+                  text: "LFPC art. 76 Bis, fr. III",
+                  textEs: "LFPC art. 76 Bis, fr. III",
+                }
+              ],
+            },
+            {
+              label: "Total amount to be paid",
+              labelEs: "Monto total a pagar",
+              cells: [
+                {
+                  text: "Product page and cart, with taxes and any charge included, before the final step.",
+                  textEs: "Página de producto y carrito, con impuestos y cualquier cargo incluido, antes del paso final.",
+                },
+                {
+                  text: "LFPC art. 7 BIS and 76 Bis, fr. V",
+                  textEs: "LFPC art. 7 BIS y 76 Bis, fr. V",
+                }
+              ],
+            },
+            {
+              label: "Spanish and prices in pesos",
+              labelEs: "Español y precios en pesos",
+              cells: [
+                {
+                  text: "Every product page. A second language or currency may be added, not substituted.",
+                  textEs: "Cada página de producto. Se puede agregar otro idioma o moneda, no sustituir.",
+                },
+                {
+                  text: "LFPC art. 34",
+                  textEs: "LFPC art. 34",
+                }
+              ],
+            },
+            {
+              label: "Security of the information, described",
+              labelEs: "Seguridad de la información, descrita",
+              cells: [
+                {
+                  text: "A line before checkout about the general characteristics of the protection used.",
+                  textEs: "Una línea antes del pago sobre las características generales de la protección que usas.",
+                },
+                {
+                  text: "LFPC art. 76 Bis, fr. II",
+                  textEs: "LFPC art. 76 Bis, fr. II",
+                }
+              ],
+            },
+            {
+              label: "Simplified privacy notice",
+              labelEs: "Aviso de privacidad simplificado",
+              cells: [
+                {
+                  text: "At every point data is collected, with a link to the integral notice at a stable URL.",
+                  textEs: "En cada punto donde se capturan datos, con enlace al aviso integral en una URL estable.",
+                },
+                {
+                  text: "LFPDPPP art. 16, fr. II, and art. 15",
+                  textEs: "LFPDPPP art. 16, fr. II, y art. 15",
+                }
+              ],
+            },
+            {
+              label: "A route to exercise ARCO rights",
+              labelEs: "Una vía para ejercer derechos ARCO",
+              cells: [
+                {
+                  text: "A named contact or department, and an address that someone actually monitors: the 20-day clock starts on arrival.",
+                  textEs: "Un contacto o departamento designado, y una dirección que alguien realmente revise: el plazo de 20 días empieza cuando llega.",
+                },
+                {
+                  text: "LFPDPPP arts. 29 and 31",
+                  textEs: "LFPDPPP arts. 29 y 31",
+                }
+              ],
+            },
+            {
+              label: "Working unsubscribe",
+              labelEs: "Baja de avisos que funcione",
+              cells: [
+                {
+                  text: "Every commercial email and message, honoured on the system that sends them.",
+                  textEs: "Cada correo y mensaje comercial, respetada en el sistema que los envía.",
+                },
+                {
+                  text: "LFPC art. 76 Bis, fr. VI",
+                  textEs: "LFPC art. 76 Bis, fr. VI",
+                }
+              ],
+            },
+            {
+              label: "Warranty, returns and claims",
+              labelEs: "Garantía, devoluciones y reclamaciones",
+              cells: [
+                {
+                  text: "A published policy consistent with the 90-day floor and the 15-day response window.",
+                  textEs: "Una política publicada consistente con el piso de 90 días y la ventana de respuesta de 15 días.",
+                },
+                {
+                  text: "LFPC arts. 77, 92 TER and 93",
+                  textEs: "LFPC arts. 77, 92 TER y 93",
+                }
+              ],
+            },
+            {
+              label: "Recurring charge disclosure",
+              labelEs: "Revelación del cobro recurrente",
+              cells: [
+                {
+                  text: "Frequency, amount and charge date before consent, renewal notice five calendar days ahead, and immediate cancellation.",
+                  textEs: "Periodicidad, monto y fecha de cobro antes del consentimiento, aviso de renovación cinco días naturales antes, y cancelación inmediata.",
+                },
+                {
+                  text: "LFPC art. 76 Bis, fr. VIII and IX (DOF 12-12-2025)",
+                  textEs: "LFPC art. 76 Bis, fr. VIII y IX (DOF 12-12-2025)",
+                }
+              ],
+            },
+            {
+              label: "Invoicing that matches the sale",
+              labelEs: "Facturación que corresponde a la venta",
+              cells: [
+                {
+                  text: "A record tying the order, the delivery and the receipt to one reference.",
+                  textEs: "Un registro que ligue el pedido, la entrega y el comprobante a una misma referencia.",
+                },
+                {
+                  text: "CFF art. 29-A, fr. IX (DOF 07-11-2025)",
+                  textEs: "CFF art. 29-A, fr. IX (DOF 07-11-2025)",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "que-sigue",
+        heading: "What this costs to get right",
+        headingEs: "Qué cuesta hacer esto bien",
+        body: [
+          "On a store that already exists, almost everything above is content and configuration: a contact page with a real address, a total price that does not change at checkout, two privacy notices instead of one, a monitored mailbox for ARCO requests, an unsubscribe that is honoured, and a return policy you actually follow. The expensive items are the two that need plumbing: the renewal notice five calendar days before a recurring charge, and the record that ties an order to its delivery and its receipt.",
+          "If you are still pricing the project, [how much an online store costs in Mexico](/blog/cuanto-cuesta-una-tienda-en-linea-en-mexico) has the ranges, and [what a website should include](/blog/que-debe-incluir-una-pagina-web) covers the rest of the page. If you want this built in rather than bolted on, that is what we do: [online stores](/ecommerce) for the storefront, [AI and automation](/servicios/automatizacion) for the notices and records that have to run without anyone remembering them.",
+          "A closing note, said plainly: this article cites the articles and publication dates so you can verify every line against the *Diario Oficial de la Federación* and the Cámara de Diputados site, which is where we read them. It is not legal advice, it does not replace a lawyer, and the specific questions, such as whether Chapter V applies to your sales, are exactly the ones worth paying one to answer."
+        ],
+        bodyEs: [
+          "En una tienda que ya existe, casi todo lo anterior es contenido y configuración: una página de contacto con domicilio real, un precio total que no cambia en el checkout, dos avisos de privacidad en lugar de uno, un buzón atendido para solicitudes ARCO, una baja que de verdad se respete, y una política de devoluciones que sí cumplas. Lo caro son los dos puntos que necesitan plomería: el aviso de renovación cinco días naturales antes de un cobro recurrente, y el registro que liga un pedido con su entrega y su comprobante.",
+          "Si todavía estás costeando el proyecto, [cuánto cuesta una tienda en línea en México](/blog/cuanto-cuesta-una-tienda-en-linea-en-mexico) tiene los rangos, y [qué debe incluir una página web](/blog/que-debe-incluir-una-pagina-web) cubre el resto de la página. Si quieres esto construido desde el inicio en lugar de atornillado después, eso es lo que hacemos: [tiendas en línea](/ecommerce) para el frente, [IA y automatizaciones](/servicios/automatizacion) para los avisos y registros que tienen que correr sin que nadie se acuerde de ellos.",
+          "Una nota final, dicha en claro: este artículo cita los artículos y las fechas de publicación para que puedas verificar cada línea contra el Diario Oficial de la Federación y el sitio de la Cámara de Diputados, que es donde los leímos. No es asesoría legal, no sustituye a un abogado, y las preguntas específicas, como si el Capítulo V aplica a tus ventas, son justamente las que vale la pena pagarle a uno para que responda."
+        ],
+      }
+    ],
+    gradient: "from-slate-700 to-neutral-900",
+    faq: [
+      {
+        q: "¿Necesito permiso para abrir una tienda en línea en México?",
+        qEn: "Do I need a permit to open an online store in Mexico?",
+        a: "No hay un permiso de apertura para vender en línea. Lo que hay son obligaciones de información y de trato que aplican desde el primer día, principalmente el Capítulo VIII BIS de la Ley Federal de Protección al Consumidor, la Ley Federal de Protección de Datos Personales en Posesión de los Particulares y las obligaciones fiscales de facturación.",
+        aEn: "There is no opening permit for selling online. What exists are information and conduct obligations that apply from day one, mainly Chapter VIII BIS of the Ley Federal de Protección al Consumidor, the Ley Federal de Protección de Datos Personales en Posesión de los Particulares, and the tax invoicing obligations.",
+      },
+      {
+        q: "¿Es obligatorio publicar mi domicilio físico y teléfono en la tienda?",
+        qEn: "Is it mandatory to publish my physical address and telephone on the store?",
+        a: "El artículo 76 Bis, fracción III de la LFPC dice que el proveedor deberá proporcionar al consumidor, antes de celebrar la transacción, su domicilio físico, números telefónicos y demás medios a los que pueda acudir para presentar reclamaciones o solicitar aclaraciones.",
+        aEn: "Article 76 Bis, fraction III of the LFPC says the provider must give the consumer, before closing the transaction, its physical address, telephone numbers and the other means it can use to file complaints or request clarifications.",
+      },
+      {
+        q: "¿Sigue siendo el INAI la autoridad de datos personales?",
+        qEn: "Is the INAI still the personal data authority?",
+        a: "No. La ley vigente se expidió con el decreto publicado en el DOF el 20 de marzo de 2025, y su artículo 2, fracción XV define Secretaría como la Secretaría Anticorrupción y Buen Gobierno, que es la que impone las sanciones del Capítulo XI.",
+        aEn: "No. The law in force was issued by the decree published in the DOF on 20 March 2025, and its Article 2, fraction XV defines Secretaría as the Secretaría Anticorrupción y Buen Gobierno, which imposes the sanctions in Chapter XI.",
+      },
+      {
+        q: "¿Cuánto tiempo tengo para responder una solicitud de datos personales?",
+        qEn: "How long do I have to answer a personal data request?",
+        a: "Veinte días para comunicar la determinación adoptada, contados desde que recibiste la solicitud, y quince días más para hacerla efectiva si procede, conforme al artículo 31. Los plazos pueden ampliarse una sola vez por un periodo igual cuando las circunstancias lo justifiquen.",
+        aEn: "Twenty days to communicate the determination adopted, counted from when you received the request, plus fifteen days to make it effective if well founded, under Article 31. The deadlines may be extended once, by an equal period, where the circumstances justify it.",
+      },
+      {
+        q: "¿Tengo que aceptar devoluciones en una tienda en línea?",
+        qEn: "Do I have to accept returns in an online store?",
+        a: "La garantía no puede ser inferior a noventa días (artículo 77), y los artículos 92, 92 BIS y 92 TER dan al consumidor derecho a reposición o devolución más una bonificación de al menos veinte por ciento del precio pagado en los casos que ahí se enumeran. El artículo 93 le da dos meses para reclamar y a ti quince días para satisfacer la reclamación. Si además aplica el artículo 56, de cinco días hábiles de revocación, depende del caso y conviene preguntárselo a un abogado.",
+        aEn: "The warranty may not be less than ninety days (Article 77), and Articles 92, 92 BIS and 92 TER give the consumer the right to replacement or refund plus a bonificación of at least twenty percent of the price paid in the cases listed there. Article 93 gives them two months to claim and gives you fifteen days to satisfy the claim. Whether Article 56's five-business-day revocation also applies depends on the case and is worth asking a lawyer.",
+      },
+      {
+        q: "¿Puedo mostrar mis precios solo en dólares?",
+        qEn: "Can I show my prices only in dollars?",
+        a: "El artículo 34 de la LFPC exige que los datos y la publicidad se expresen en idioma español y el precio en moneda nacional, sin perjuicio de que además se expresen en otro idioma u otro sistema de medida. Mostrar pesos y dólares cabe en ese artículo; mostrar solo dólares no es lo que describe.",
+        aEn: "Article 34 of the LFPC requires the data and advertising to be expressed in Spanish and the price in national currency, without prejudice to also being expressed in another language or system of measurement. Showing pesos and dollars fits that article; showing only dollars is not what it describes.",
+      },
+      {
+        q: "¿La norma mexicana de comercio electrónico es obligatoria?",
+        qEn: "Is the Mexican e-commerce standard mandatory?",
+        a: "El artículo 76 BIS 1 de la LFPC dice que el proveedor se guiará por las disposiciones de la Norma Mexicana expedida por la Secretaría de Economía, que es la NMX-COE-001-SCFI-2018, con declaratoria de vigencia publicada en el DOF el 30 de abril de 2019. Una Norma Mexicana es una norma de referencia, no una Norma Oficial Mexicana de cumplimiento obligatorio, y el artículo 76 BIS 1 no aparece en las listas de artículos sancionados por los artículos 127 y 128. Los siete puntos que enumera siguen siendo la mejor descripción de lo que se espera que tenga una tienda.",
+        aEn: "Article 76 BIS 1 of the LFPC says the provider will be guided by the provisions of the Norma Mexicana issued by the Secretaría de Economía, which is NMX-COE-001-SCFI-2018, whose declaratoria de vigencia was published in the DOF on 30 April 2019. A Norma Mexicana is a reference standard, not a mandatory Norma Oficial Mexicana, and Article 76 BIS 1 does not appear in the lists of articles sanctioned by Articles 127 and 128. The seven items it lists remain the best description of what a store is expected to have.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "online store legal requirements Mexico",
+        "LFPC Chapter VIII BIS",
+        "Article 76 Bis",
+        "privacy notice Mexico 2026",
+        "ARCO rights deadlines",
+        "NMX-COE-001-SCFI-2018"
+      ],
+      keywordsEs: [
+        "requisitos legales tienda en línea",
+        "capítulo VIII BIS LFPC",
+        "artículo 76 Bis",
+        "aviso de privacidad 2026",
+        "derechos ARCO plazos",
+        "NMX-COE-001-SCFI-2018"
+      ],
+    },
+  },
+  {
     slug: "cuanto-cuesta-el-seo-en-mexico",
     cover: true,
     title: "How Much Does SEO Cost in Mexico? Real 2026 Prices",
