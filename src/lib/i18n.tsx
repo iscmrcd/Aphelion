@@ -98,6 +98,9 @@ export function LangProvider({
       const href = languageHref(pathname, search, hash, l);
       if (href !== `${pathname}${search}${hash}`) {
         void router.navigate({
+          // Same page, new ?lang. `to` is required here: without it the router
+          // cannot resolve the target route's search type and rejects the reducer.
+          to: pathname,
           // Explicit undefined removes English instead of letting retainSearchParams restore it.
           search: (previous) => ({ ...previous, lang: l === "en" ? "en" : undefined }),
           hash: hash.replace(/^#/, ""),
