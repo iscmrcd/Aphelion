@@ -24,6 +24,7 @@ export type Database = {
           session_id: string
           user_message: string
         }
+        ComputedFields: never
         Insert: {
           assistant_message: string
           created_at?: string
@@ -55,6 +56,7 @@ export type Database = {
           session_id: string
           user_message: string
         }
+        ComputedFields: never
         Insert: {
           agent_type: string
           assistant_message: string
@@ -86,6 +88,7 @@ export type Database = {
           session_id: string
           status: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: never
@@ -106,11 +109,11 @@ export type Database = {
       }
       diagnosticos: {
         Row: {
-          answers: Json
+          answers: NonNullable<Json>
           attempt_id: string
           band: string | null
           click_source: string | null
-          context: Json
+          context: NonNullable<Json>
           coverage: number
           created_at: string
           entry: string
@@ -134,12 +137,13 @@ export type Database = {
           version: string
           vertical: string
         }
+        ComputedFields: never
         Insert: {
-          answers: Json
+          answers: NonNullable<Json>
           attempt_id: string
           band?: string | null
           click_source?: string | null
-          context?: Json
+          context?: NonNullable<Json>
           coverage: number
           created_at?: string
           entry?: string
@@ -164,11 +168,11 @@ export type Database = {
           vertical: string
         }
         Update: {
-          answers?: Json
+          answers?: NonNullable<Json>
           attempt_id?: string
           band?: string | null
           click_source?: string | null
-          context?: Json
+          context?: NonNullable<Json>
           coverage?: number
           created_at?: string
           entry?: string
@@ -200,6 +204,7 @@ export type Database = {
           id: boolean
           token: string
         }
+        ComputedFields: never
         Insert: {
           expires_at: string
           id?: boolean
@@ -218,6 +223,7 @@ export type Database = {
           contact_id: string
           identity_hash: string
         }
+        ComputedFields: never
         Insert: {
           ambiguous?: boolean
           contact_id: string
@@ -242,6 +248,7 @@ export type Database = {
           status: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           attempts?: number
           contact_id?: string | null
@@ -293,6 +300,7 @@ export type Database = {
           status: string
           transcript: string | null
         }
+        ComputedFields: never
         Insert: {
           budget?: string | null
           capture_id?: string | null
