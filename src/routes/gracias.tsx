@@ -2,6 +2,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Check, MessageCircle } from "lucide-react";
 import { useLang, useT } from "@/lib/i18n";
 import { buildHead, validateLangSearch } from "@/lib/seo";
+import { useEffect, useState } from "react";
+import { lastLeadWantsEmail, SpamNotice } from "@/components/SpamNotice";
 
 export const Route = createFileRoute("/gracias")({
   validateSearch: validateLangSearch,
@@ -31,6 +33,9 @@ export const Route = createFileRoute("/gracias")({
 function GraciasPage() {
   const t = useT();
   const { lang } = useLang();
+  // Client-only: sessionStorage is not available during SSR.
+  const [wantsEmail, setWantsEmail] = useState(false);
+  useEffect(() => setWantsEmail(lastLeadWantsEmail()), []);
   const whatsapp =
     "https://wa.me/526461293352?text=" +
     encodeURIComponent(
@@ -58,6 +63,7 @@ function GraciasPage() {
             "Ya tenemos tu mensaje. Nuestro equipo revisará tu solicitud y te responderá en menos de 24 horas.",
           )}
         </p>
+        {wantsEmail && <SpamNotice />}
         <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <a
             href={whatsapp}

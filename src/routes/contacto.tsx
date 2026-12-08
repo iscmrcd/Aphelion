@@ -5,6 +5,27 @@ import { useLang, useT } from "@/lib/i18n";
 import { submitLead } from "@/lib/notify-server";
 import { buildHead, SITE_URL, validateLangSearch } from "@/lib/seo";
 import { trackContactFormResult } from "@/lib/pixel";
+import { leadAttribution } from "@/lib/attribution";
+import { LAST_LEAD_KEY, SpamNotice } from "@/components/SpamNotice";
+
+type ContactPref = "whatsapp" | "llamada" | "email";
+
+/**
+ * The form used to send whatever the visitor typed, so a US number without
+ * country code ended up looking Mexican. The visitor now picks the country and
+ * we build an international number; a number already starting with "+" wins.
+ */
+function buildPhone(raw: string, cc: string): string {
+  const trimmed = raw.trim();
+  if (!trimmed) return "";
+  const digits = trimmed.replace(/\D/g, "");
+  if (trimmed.startsWith("+") || cc === "other") return digits ? `+${digits}` : trimmed;
+  const code = cc.replace("+", "");
+  if (digits.startsWith(code) && digits.length === code.length + 10) return `+${digits}`;
+  if (code === "52" && digits.length === 13 && digits.startsWith("521"))
+    return `+52${digits.slice(3)}`;
+  return `+${code}${digits}`;
+}
 
 export const Route = createFileRoute("/contacto")({
   validateSearch: validateLangSearch,
@@ -72,6 +93,14 @@ function ContactoPage() {
   const [waHref, setWaHref] = useState("");
   const [services, setServices] = useState<string[]>([]);
   const [industry, setIndustry] = useState<string>("");
+  const [contactPref, setContactPref] = useState<ContactPref>("whatsapp");
+  const [countryCode, setCountryCode] = useState<string>("");
+  // English visitors are mostly from the US; default the code by language but
+  // let them change it. Effect, because the language is known after hydration.
+  useEffect(() => {
+    setCountryCode((cur) => cur || (lang === "en" ? "+1" : "+52"));
+  }, [lang]);
+  const cc = countryCode || (lang === "en" ? "+1" : "+52");
   const submittingRef = useRef(false);
   const captureIdRef = useRef<string | null>(null);
 
@@ -150,12 +179,20 @@ function ContactoPage() {
     const data = new FormData(e.currentTarget);
     const service = services.join(", ");
     const name = String(data.get("name") || "").trim();
+    const phone = buildPhone(String(data.get("phone") || ""), cc);
+    const email = String(data.get("email") || "").trim();
+    const prefLabel = {
+      whatsapp: "WhatsApp",
+      llamada: t("Phone call", "Llamada"),
+      email: "Email",
+    }[contactPref];
     const lines = t(
       [
         `Hi, I'm ${name}.`,
         `Company: ${data.get("company") || "—"}`,
         `Email: ${data.get("email")}`,
-        `Phone: ${data.get("phone") || "—"}`,
+        `Phone: ${phone || "—"}`,
+        `Contact me by: ${prefLabel}`,
         `Business type: ${industry || "—"}`,
         `Service: ${service || "—"}`,
         "",
@@ -165,7 +202,8 @@ function ContactoPage() {
         `Hola, soy ${name}.`,
         `Empresa: ${data.get("company") || "—"}`,
         `Email: ${data.get("email")}`,
-        `Teléfono: ${data.get("phone") || "—"}`,
+        `Teléfono: ${phone || "—"}`,
+        `Contactarme por: ${prefLabel}`,
         `Giro: ${industry || "—"}`,
         `Servicio: ${service || "—"}`,
         "",
@@ -174,14 +212,24 @@ function ContactoPage() {
     ).join("\n");
     setWaHref(`https://wa.me/526461293352?text=${encodeURIComponent(lines)}`);
 
+    let attribution = { channel: "", detail: "" };
+    try {
+      attribution = leadAttribution();
+    } catch {
+      // Attribution is a nice-to-have; never block the lead.
+    }
+
     try {
       const res = await submitLead({
         data: {
           source: "contact-form",
           captureId: captureIdRef.current,
           name,
-          email: String(data.get("email") || ""),
-          phone: String(data.get("phone") || ""),
+          email,
+          phone,
+          contactPref,
+          channel: attribution.channel,
+          channelDetail: attribution.detail,
           company: String(data.get("company") || ""),
           service: service || "",
           industry: industry || "",
@@ -194,6 +242,14 @@ function ContactoPage() {
       });
       if (res?.ok === true) {
         trackContactFormResult(res, eventId);
+        try {
+          window.sessionStorage.setItem(
+            LAST_LEAD_KEY,
+            JSON.stringify({ pref: contactPref, hasEmail: !!email }),
+          );
+        } catch {
+          // Only drives the spam reminder.
+        }
         setSent(true);
         // Keep the confirmed inline state as a fallback if navigation fails.
         // The destination never contains contact fields or fires another Lead.
@@ -261,6 +317,7 @@ function ContactoPage() {
                     "Nos llegó y respondemos en menos de 24 horas. Si prefieres hablar ahora, abajo está el WhatsApp.",
                   )}
                 </p>
+                {contactPref === "email" && <SpamNotice />}
                 {waHref && (
                   <a
                     href={waHref}
@@ -295,17 +352,85 @@ function ContactoPage() {
                   <Field name="name" label={t("Name *", "Nombre *")} required />
                   <Field name="company" label={t("Company", "Empresa")} />
                 </div>
-                <div className="grid gap-5 sm:grid-cols-2">
-                  {/* WhatsApp first and required: it is where prospects answer
-                      and where we close. Email is optional. */}
-                  <Field
-                    name="phone"
-                    label={t("WhatsApp / Phone *", "WhatsApp / Teléfono *")}
-                    type="tel"
-                    required
-                  />
-                  <Field name="email" label={t("Email", "Email")} type="email" />
+                <div>
+                  <label className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-neutral-500">
+                    {t(
+                      "How should we contact you?",
+                      "¿Por qué medio prefieres que te contactemos?",
+                    )}
+                  </label>
+                  <div className="flex flex-wrap gap-2">
+                    {(
+                      [
+                        ["whatsapp", "WhatsApp"],
+                        ["llamada", t("Phone call", "Llamada")],
+                        ["email", "Email"],
+                      ] as [ContactPref, string][]
+                    ).map(([k, label]) => (
+                      <Chip key={k} active={contactPref === k} onClick={() => setContactPref(k)}>
+                        {label}
+                      </Chip>
+                    ))}
+                  </div>
                 </div>
+
+                <div className="grid gap-5 sm:grid-cols-2">
+                  {/* WhatsApp is where prospects answer and where we close, so it
+                      stays required unless the visitor chose email. */}
+                  <div>
+                    <label
+                      htmlFor="phone"
+                      className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-neutral-500"
+                    >
+                      {contactPref === "email"
+                        ? t("WhatsApp / Phone", "WhatsApp / Teléfono")
+                        : t("WhatsApp / Phone *", "WhatsApp / Teléfono *")}
+                    </label>
+                    <div className="flex gap-2">
+                      <select
+                        aria-label={t("Country code", "Código de país")}
+                        value={cc}
+                        onChange={(e) => setCountryCode(e.target.value)}
+                        className="shrink-0 rounded-full border border-neutral-200 bg-neutral-50 px-3 py-2.5 text-sm text-neutral-950 outline-none transition focus:border-neutral-950 focus:bg-white"
+                      >
+                        <option value="+52">🇲🇽 +52</option>
+                        <option value="+1">🇺🇸 +1</option>
+                        <option value="other">{t("Other (+)", "Otro (+)")}</option>
+                      </select>
+                      <input
+                        id="phone"
+                        name="phone"
+                        type="tel"
+                        inputMode="tel"
+                        autoComplete="tel-national"
+                        required={contactPref !== "email"}
+                        maxLength={30}
+                        placeholder={
+                          cc === "other"
+                            ? "+34 600 000 000"
+                            : cc === "+1"
+                              ? "619 555 0123"
+                              : "646 123 4567"
+                        }
+                        className="w-full min-w-0 rounded-full border border-neutral-200 bg-neutral-50 px-4 py-2.5 text-sm text-neutral-950 outline-none transition placeholder:text-neutral-400 focus:border-neutral-950 focus:bg-white"
+                      />
+                    </div>
+                  </div>
+                  <Field
+                    name="email"
+                    label={contactPref === "email" ? t("Email *", "Email *") : t("Email", "Email")}
+                    type="email"
+                    required={contactPref === "email"}
+                  />
+                </div>
+                {contactPref === "email" && (
+                  <p className="-mt-2 text-xs text-neutral-500">
+                    {t(
+                      "We'll write from hola@aphelion.mx. If you don't see it, check your spam folder.",
+                      "Te escribiremos desde hola@aphelion.mx. Si no lo ves, revisa tu carpeta de spam.",
+                    )}
+                  </p>
+                )}
 
                 <div>
                   <label className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-neutral-500">

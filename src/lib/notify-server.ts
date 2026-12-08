@@ -41,6 +41,12 @@ export type LeadPayload = {
   transcript?: string;
   /** Page the lead came from, for attribution. */
   path?: string;
+  /** How the visitor wants to be contacted: WhatsApp, llamada or email. */
+  contactPref?: string;
+  /** Traffic channel in plain words (Google Ads, Meta Ads, ChatGPT, directo…). */
+  channel?: string;
+  /** utm / click / referrer detail behind that channel. */
+  channelDetail?: string;
   /**
    * Diagnostic attempt id. Stored in leads.session_id, whose unique index makes
    * a double submit harmless, and which joins the lead to its row in
@@ -109,10 +115,21 @@ async function storeLead(
         company: lead.company || null,
         service: lead.service || null,
         budget: lead.budget || null,
-        // No dedicated column yet: the business type travels at the top of the
-        // message so it is never lost in the table.
+        // No dedicated columns yet: business type, contact preference and
+        // traffic source travel at the top of the message so they are never
+        // lost in the table (or in HubSpot, which reads this row).
         message:
-          [lead.industry ? `Giro: ${lead.industry}` : "", lead.message || ""]
+          [
+            [
+              lead.contactPref ? `Contactar por: ${lead.contactPref}` : "",
+              lead.industry ? `Giro: ${lead.industry}` : "",
+              lead.channel ? `Fuente: ${lead.channel}` : "",
+              lead.channelDetail ? `Detalle fuente: ${lead.channelDetail}` : "",
+            ]
+              .filter(Boolean)
+              .join("\n"),
+            lead.message || "",
+          ]
             .filter(Boolean)
             .join("\n\n") || null,
         transcript: lead.transcript || null,
@@ -147,6 +164,11 @@ async function storeLead(
 function renderEmail(lead: LeadPayload): { subject: string; html: string; text: string } {
   const rows: [string, string][] = [
     ["Origen", lead.source],
+    ...(lead.channel ? ([["Fuente", lead.channel]] as [string, string][]) : []),
+    ...(lead.channelDetail ? ([["Detalle fuente", lead.channelDetail]] as [string, string][]) : []),
+    ...(lead.contactPref
+      ? ([["Contactar por", lead.contactPref.toUpperCase()]] as [string, string][])
+      : []),
     ["Nombre", lead.name],
     ["Email", lead.email || "—"],
     ["Teléfono / WhatsApp", lead.phone || "—"],
@@ -156,7 +178,14 @@ function renderEmail(lead: LeadPayload): { subject: string; html: string; text: 
     ...(lead.budget ? ([["Presupuesto", lead.budget]] as [string, string][]) : []),
     ["Página", lead.path || "—"],
   ];
-  const subject = `Nuevo lead · ${lead.name}${lead.phone ? ` · ${lead.phone}` : ""}`;
+  const subject = [
+    `Nuevo lead · ${lead.name}`,
+    lead.phone || "",
+    lead.contactPref ? `prefiere ${lead.contactPref}` : "",
+    lead.channel ? lead.channel.replace(/ \(.*\)$/, "") : "",
+  ]
+    .filter(Boolean)
+    .join(" · ");
   const text = [
     ...rows.map(([k, v]) => `${k}: ${v}`),
     "",
@@ -273,7 +302,9 @@ async function sendLeadAlert(lead: LeadPayload, ipHash: string): Promise<boolean
   const body = ascii(
     [
       `Aphelion lead (${lead.source}): ${lead.name}`,
-      lead.phone || lead.email || "",
+      lead.contactPref ? `x ${lead.contactPref}` : "",
+      lead.contactPref === "email" ? lead.email || "" : lead.phone || lead.email || "",
+      lead.channel ? lead.channel.replace(/ \(.*\)$/, "") : "",
       lead.industry || "",
       lead.service || "",
     ]
@@ -319,6 +350,11 @@ export const submitLead = createServerFn({ method: "POST" })
       message: clean(d.message),
       transcript: clean(d.transcript, MAX_TRANSCRIPT),
       path: clean(d.path, 300),
+      contactPref: ["whatsapp", "llamada", "email"].includes(String(d.contactPref))
+        ? String(d.contactPref)
+        : "",
+      channel: clean(d.channel, 160),
+      channelDetail: clean(d.channelDetail, 400),
       // Only diagnostic leads carry an attempt id; the chat widget writes its
       // own session id through its own server function.
       sessionId:
