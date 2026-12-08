@@ -87,6 +87,335 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "materialidad-fiscal-cfdi-no-basta",
+    title: "Tax Materiality in Mexico: Why a Stamped CFDI Is No Longer Enough",
+    titleEs: "Materialidad fiscal: por qué un CFDI timbrado ya no basta",
+    category: "Automation",
+    categoryEs: "Automatización",
+    excerpt: "Since 1 January 2026, Article 29-A of Mexico's Federal Tax Code requires an invoice to cover a real operation, and gives you five business days to prove it. What that procedure actually says, deadline by deadline.",
+    excerptEs: "Desde el 1 de enero de 2026, el artículo 29-A del Código Fiscal de la Federación exige que una factura ampare una operación real, y te da cinco días hábiles para probarlo. Lo que dice el procedimiento, plazo por plazo.",
+    readingTime: 12,
+    date: "2026-12-08",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "A [[CFDI|cfdi]] used to be valid if it was stamped, paid and complete. Since **1 January 2026** it also has to **cover a real operation**, and the Federal Tax Code now says in writing that an invoice failing that requirement **is considered false**. The new procedure gives the taxpayer **five business days** to produce evidence. That is the whole story: the rule did not get stricter about paperwork, it got stricter about proof, and five business days is not enough time to go build a file that does not exist yet.",
+    ledeEs: "Un [[CFDI|cfdi]] antes era válido si estaba timbrado, pagado y completo. Desde el **1 de enero de 2026** además tiene que **amparar una operación real**, y el Código Fiscal de la Federación ya dice por escrito que un comprobante que no cumpla ese requisito **se considera falso**. El procedimiento nuevo le da al contribuyente **cinco días hábiles** para ofrecer pruebas. Ahí está todo: la regla no se volvió más estricta con el papeleo, se volvió más estricta con la evidencia, y cinco días hábiles no alcanzan para construir un expediente que todavía no existe.",
+    sections: [
+      {
+        id: "que-cambio-y-cuando",
+        heading: "What changed, and exactly when",
+        headingEs: "Qué cambió, y exactamente desde cuándo",
+        body: [
+          "The change comes from the **Decreto por el que se reforman, adicionan y derogan diversas disposiciones del Código Fiscal de la Federación**, published in the *Diario Oficial de la Federación* on **7 November 2025, evening edition**. Its first transitional article sets the entry into force at **1 January 2026**, with one exception: Article 30-B took effect on **1 April 2026**.",
+          "That decree is still the text in force. As of the date of this article, the most recent reform to the Federal Tax Code is the one published in the DOF on **9 April 2026**, and it amended only Article 141, which deals with guaranteeing a tax interest. No 2027 tax package has changed any of what follows. So this is not a preview of something coming: it has been the applicable law for the whole of 2026, and most owners have simply not had a visit yet.",
+          "Four pieces move together, and reading any one of them alone makes the reform look smaller than it is: a new requirement in Article 29-A, a new object of inspection in Article 42, a new procedure in Article 49 Bis, and a shortcut in Article 29-A Bis that lets the authority skip that procedure in some cases."
+        ],
+        bodyEs: [
+          "El cambio viene del **Decreto por el que se reforman, adicionan y derogan diversas disposiciones del Código Fiscal de la Federación**, publicado en el *Diario Oficial de la Federación* el **7 de noviembre de 2025, edición vespertina**. Su artículo transitorio primero fija la entrada en vigor el **1 de enero de 2026**, con una excepción: el artículo 30-B entró en vigor el **1 de abril de 2026**.",
+          "Ese decreto sigue siendo el texto vigente. A la fecha de este artículo, la reforma más reciente al Código Fiscal de la Federación es la publicada en el DOF el **9 de abril de 2026**, y solo modificó el artículo 141, que trata de garantizar el interés fiscal. Ningún paquete fiscal 2027 ha cambiado nada de lo que sigue. Entonces esto no es un adelanto de algo que viene: es la ley aplicable durante todo 2026, y la mayoría de los dueños simplemente no ha tenido una visita todavía.",
+          "Cuatro piezas se mueven juntas, y leer cualquiera por separado hace que la reforma parezca más chica de lo que es: un requisito nuevo en el artículo 29-A, un objeto nuevo de inspección en el artículo 42, un procedimiento nuevo en el artículo 49 Bis, y un atajo en el artículo 29-A Bis que permite a la autoridad saltarse ese procedimiento en algunos casos."
+        ],
+      },
+      {
+        id: "el-texto-de-la-ley",
+        heading: "The requirement, word for word",
+        headingEs: "El requisito, palabra por palabra",
+        body: [
+          "Article 29-A lists what a digital tax receipt must contain. The reform added a fraction IX (the previous fraction IX became X) that reads, in full:",
+          "> *\"Amparar operaciones existentes, verdaderas o actos jurídicos reales. Los comprobantes fiscales que no cumplan con el requisito establecido en esta fracción, se consideran falsos para efectos de este Código.\"*",
+          "Two things are worth noticing about that sentence. First, it is written as a **requirement of the receipt itself**, sitting in the same list as the RFC, the amount and the fiscal regime. It is not a presumption, not an anti-abuse rule, not a special regime for suspicious taxpayers. It is a box that every invoice has to tick, the same way it has to carry a folio.",
+          "Second, the consequence is written into the same fraction: a receipt that fails it **is considered false**, by definition, not after a finding of fraud. The old mental model, where an invoice was fine until the authority proved something was wrong with the operation, is inverted in the text.",
+          "Article 42, fraction V, which lists what a domiciliary visit can verify, gained a new subparagraph g): verifying that the digital tax receipts issued **cover real operations**. That is how the requirement becomes a thing an inspector walks in to check, rather than a thing litigated years later."
+        ],
+        bodyEs: [
+          "El artículo 29-A enumera lo que debe contener un comprobante fiscal digital. La reforma le agregó una fracción IX (la fracción IX anterior pasó a ser X) que dice, completa:",
+          "> *\"Amparar operaciones existentes, verdaderas o actos jurídicos reales. Los comprobantes fiscales que no cumplan con el requisito establecido en esta fracción, se consideran falsos para efectos de este Código.\"*",
+          "Dos cosas valen la pena de esa frase. Primero, está escrita como un **requisito del comprobante mismo**, en la misma lista que el RFC, el importe y el régimen fiscal. No es una presunción, no es una regla antiabuso, no es un régimen especial para contribuyentes sospechosos. Es una casilla que toda factura tiene que cumplir, igual que tiene que traer folio.",
+          "Segundo, la consecuencia está escrita en la misma fracción: un comprobante que no lo cumpla **se considera falso**, por definición, no después de acreditar un fraude. El modelo mental viejo, donde una factura estaba bien hasta que la autoridad probara que algo andaba mal con la operación, queda invertido en el texto.",
+          "El artículo 42, fracción V, que enumera lo que puede verificar una visita domiciliaria, ganó un inciso g) nuevo: verificar que los comprobantes fiscales digitales emitidos **amparen operaciones reales**. Así es como el requisito se convierte en algo que un verificador entra a revisar, en lugar de algo que se litiga años después."
+        ],
+      },
+      {
+        id: "el-procedimiento-49-bis",
+        heading: "The 49 Bis procedure, deadline by deadline",
+        headingEs: "El procedimiento del 49 Bis, plazo por plazo",
+        body: [
+          "Article 49 Bis is new, and it is the operative part of the reform. It sets up a short, self-contained procedure that starts with a visit and ends, at most **24 business days** later, with a resolution.",
+          "Three features of it change how an owner should think about documentation. The order that opens the procedure **states the presumption and suspends the issuance of digital tax receipts from the moment it is delivered**, so the commercial consequence lands before any defence is heard. The visit can be carried out **where the services were performed**, not only at the fiscal domicile. And the visitors **may record photographs, audio and video** of what they find.",
+          "Then the clock starts. The taxpayer has **five business days** to offer evidence. The authority then has **fifteen business days** to resolve. The whole procedure cannot exceed **twenty-four business days**."
+        ],
+        bodyEs: [
+          "El artículo 49 Bis es nuevo, y es la parte operativa de la reforma. Monta un procedimiento corto y autocontenido que empieza con una visita y termina, cuando más, **24 días hábiles** después, con una resolución.",
+          "Tres rasgos de ese procedimiento cambian cómo debería pensar un dueño la documentación. La orden que abre el procedimiento **señala la presunción y suspende la emisión de comprobantes fiscales digitales desde el momento en que se entrega**, así que la consecuencia comercial cae antes de que se escuche cualquier defensa. La visita puede practicarse **donde se prestaron los servicios**, no solo en el domicilio fiscal. Y los visitadores **pueden recabar fotografías, audio y video** de lo que encuentren.",
+          "Luego arranca el reloj. El contribuyente tiene **cinco días hábiles** para ofrecer pruebas. La autoridad tiene después **quince días hábiles** para resolver. El procedimiento completo no puede exceder **veinticuatro días hábiles**."
+        ],
+        diagram: {
+          kind: "flow",
+          title: "Article 49 Bis, from the order to the resolution",
+          titleEs: "Artículo 49 Bis, de la orden a la resolución",
+          note: "Deadlines as written in the Federal Tax Code, reform published in the DOF on 7 November 2025, in force since 1 January 2026. Business days, not calendar days.",
+          noteEs: "Plazos como están escritos en el Código Fiscal de la Federación, reforma publicada en el DOF el 7 de noviembre de 2025, vigente desde el 1 de enero de 2026. Días hábiles, no días naturales.",
+          steps: [
+            {
+              label: "Day 0: the order is delivered",
+              labelEs: "Día 0: se entrega la orden",
+              detail: "The order states the presumption that the receipts do not cover real operations, and suspends the issuance of digital tax receipts from that moment.",
+              detailEs: "La orden señala la presunción de que los comprobantes no amparan operaciones reales, y suspende la emisión de comprobantes fiscales digitales desde ese momento.",
+            },
+            {
+              label: "The visit",
+              labelEs: "La visita",
+              detail: "It may be carried out where the services were performed. The visitors may record photographs, audio and video.",
+              detailEs: "Puede practicarse donde se prestaron los servicios. Los visitadores pueden recabar fotografías, audio y video.",
+            },
+            {
+              label: "5 business days: evidence",
+              labelEs: "5 días hábiles: pruebas",
+              detail: "The taxpayer offers the evidence it considers proves the operation existed. This is the only window.",
+              detailEs: "El contribuyente ofrece las pruebas que considere acreditan que la operación existió. Es la única ventana.",
+            },
+            {
+              label: "15 business days: resolution",
+              labelEs: "15 días hábiles: resolución",
+              detail: "The authority assesses the evidence and resolves. The procedure as a whole cannot exceed 24 business days.",
+              detailEs: "La autoridad valora las pruebas y resuelve. El procedimiento en su conjunto no puede exceder 24 días hábiles.",
+            },
+            {
+              label: "If the presumption is not rebutted",
+              labelEs: "Si no se desvirtúa la presunción",
+              detail: "The receipts are false with general effects, and the operations produce and produced no tax effect whatsoever.",
+              detailEs: "Los comprobantes son falsos con efectos generales, y las operaciones no producen ni produjeron efecto fiscal alguno.",
+            }
+          ],
+        },
+      },
+      {
+        id: "que-cuenta-como-prueba",
+        heading: "What counts as evidence, and what gets thrown out",
+        headingEs: "Qué cuenta como prueba, y qué se desecha",
+        body: [
+          "This is the part almost nobody reads, and it is where most files fall apart. Article 49 Bis does not accept any document the taxpayer happens to have. The evidence offered has to meet conditions written into the text: it must be **identified and clearly corroborated** (the law uses *identificarse y adminicularse claramente*) with the specific fact it is meant to prove, it must **relate directly** to the visit, it must **not be dilatory**, it must **not have been unlawfully obtained**, and it must **not have been previously annulled**.",
+          "*Adminicular* is the word that matters. It means a piece of evidence has to join up with the others to point at one fact. A single invoice does not corroborate anything. An invoice plus a signed quote with the same scope, plus a dated delivery record, plus a payment that matches the amount, plus a photograph of the work in progress, corroborate each other.",
+          "That is the standard a file either meets on day one or does not meet at all. Five business days is enough time to **gather** documentation that exists and is organised. It is not enough time to **create** it, and anything created after the order is delivered is exactly what the \"not dilatory\" and \"relates directly\" conditions are there to catch.",
+          "There is also a quiet deadline most owners miss. Under the fourth paragraph of Article 29-A, a receipt can only be cancelled up to the month in which the annual income tax return for the year of issuance is due, and with the recipient's acceptance. So \"we will fix the invoicing later\" has a hard expiry date."
+        ],
+        bodyEs: [
+          "Esta es la parte que casi nadie lee, y es donde se cae la mayoría de los expedientes. El artículo 49 Bis no acepta cualquier documento que el contribuyente tenga a la mano. Las pruebas ofrecidas tienen que cumplir condiciones escritas en el texto: deben **identificarse y adminicularse claramente** con el hecho específico que pretenden acreditar, deben **relacionarse directamente** con la visita, **no** deben ser **dilatorias**, **no** deben haberse **obtenido ilícitamente**, y **no** deben haber sido **anuladas previamente**.",
+          "*Adminicular* es la palabra que importa. Significa que una prueba tiene que enlazarse con las demás para apuntar a un mismo hecho. Una factura sola no adminicula nada. Una factura más una cotización firmada con el mismo alcance, más un registro de entrega con fecha, más un pago que cuadra con el importe, más una fotografía del trabajo en proceso, se adminiculan entre sí.",
+          "Ese es el estándar que un expediente cumple desde el día uno o no cumple nunca. Cinco días hábiles alcanzan para **juntar** documentación que existe y está ordenada. No alcanzan para **crearla**, y lo que se crea después de entregada la orden es precisamente lo que las condiciones de \"no dilatorias\" y \"relacionarse directamente\" están ahí para atrapar.",
+          "Hay además un plazo silencioso que a muchos dueños se les va. Conforme al cuarto párrafo del artículo 29-A, un comprobante solo puede cancelarse a más tardar en el mes en que debe presentarse la declaración anual del impuesto sobre la renta del ejercicio en que se emitió, y con la aceptación del receptor. Así que \"luego arreglamos la facturación\" tiene fecha de caducidad."
+        ],
+      },
+      {
+        id: "lo-que-le-pasa-a-tus-clientes",
+        heading: "The part that reaches your customers and suppliers",
+        headingEs: "La parte que llega a tus clientes y proveedores",
+        body: [
+          "If the presumption is not rebutted, the receipts are false **with general effects**, and the operations they cover **produce and produced no tax effect whatsoever**. Not \"going forward\": the text covers the past too. Article 17-H, fraction XIII, cancels the digital seal certificate, which in practice means the business stops being able to invoice.",
+          "Then it becomes public. The name and RFC are published **on the SAT portal and in the DOF within 45 business days**. And whoever received those receipts has **30 calendar days** from the DOF publication to reverse the tax effect through a complementary return, or face a restriction on their own seal under Article 17-H Bis, fraction XIV.",
+          "Read that again from your customer's side. A company that bought from you in good faith learns from the DOF that it has a month to amend a return and pay the difference, because of a file you could not produce in five days. The commercial damage of that notice does not depend on who was right. It is the reason this stopped being a conversation between a business and its accountant, and became a reason clients ask suppliers how they document delivery."
+        ],
+        bodyEs: [
+          "Si no se desvirtúa la presunción, los comprobantes son falsos **con efectos generales**, y las operaciones que amparan **no producen ni produjeron efecto fiscal alguno**. No \"de aquí en adelante\": el texto alcanza también el pasado. El artículo 17-H, fracción XIII, cancela el certificado de sello digital, lo que en la práctica significa que el negocio deja de poder facturar.",
+          "Después se vuelve público. El nombre y el RFC se publican **en el portal del SAT y en el DOF dentro de los 45 días hábiles siguientes**. Y quien haya recibido esos comprobantes tiene **30 días naturales** desde la publicación en el DOF para revertir el efecto fiscal mediante declaración complementaria, o se expone a la restricción de su propio sello conforme al artículo 17-H Bis, fracción XIV.",
+          "Lee eso otra vez desde el lado de tu cliente. Una empresa que te compró de buena fe se entera por el DOF de que tiene un mes para corregir una declaración y pagar la diferencia, por un expediente que tú no pudiste armar en cinco días. El daño comercial de ese aviso no depende de quién tenía razón. Es la razón por la que esto dejó de ser una conversación entre un negocio y su contador, y se volvió un motivo por el que los clientes preguntan a sus proveedores cómo documentan la entrega."
+        ],
+      },
+      {
+        id: "29-a-bis-y-lo-penal",
+        heading: "The shortcut, and the criminal side",
+        headingEs: "El atajo, y la parte penal",
+        body: [
+          "Article 29-A Bis is short and consequential: when the authority detects a breach of Article 29-A, fraction IX **while exercising any of its other powers**, it can act on it **without first exhausting the 49 Bis procedure**. In other words, the five-day window is the procedure designed for this specific check, not a guarantee that you always get a window.",
+          "On the criminal side, Article 113 Bis was amended to sanction whoever issues, sells, buys, acquires **or gives tax effects to** false receipts, and says expressly that this is pursued **independently of the administrative procedure**. The same article also reaches digital platforms that allow advertisements for buying and selling such receipts.",
+          "Article 115 Ter is new: **three to six years in prison** for knowingly declaring false data or presenting false or altered documentation in any procedure under the Code. That is the provision that makes \"we will put together something that looks right\" a materially worse idea than an incomplete file. An incomplete file is a tax problem. A manufactured one is described in the Code as a crime."
+        ],
+        bodyEs: [
+          "El artículo 29-A Bis es corto y de consecuencias: cuando la autoridad detecte un incumplimiento al artículo 29-A, fracción IX **en ejercicio de cualquiera de sus otras facultades**, puede actuar en consecuencia **sin agotar previamente el procedimiento del 49 Bis**. En otras palabras, la ventana de cinco días es el procedimiento diseñado para esta revisión en particular, no una garantía de que siempre vas a tener ventana.",
+          "En la parte penal, el artículo 113 Bis se reformó para sancionar a quien expida, enajene, compre, adquiera **o dé efectos fiscales a** comprobantes falsos, y dice expresamente que esto se persigue **con independencia del procedimiento administrativo**. El mismo artículo alcanza también a las plataformas digitales que permitan anuncios para la compraventa de esos comprobantes.",
+          "El artículo 115 Ter es nuevo: **de tres a seis años de prisión** a quien declare datos falsos a sabiendas o presente documentación falsa o alterada en cualquier procedimiento previsto en el Código. Esa es la disposición que vuelve \"armamos algo que se vea bien\" una idea materialmente peor que un expediente incompleto. Un expediente incompleto es un problema fiscal. Uno fabricado está descrito en el Código como un delito."
+        ],
+      },
+      {
+        id: "que-produce-la-evidencia",
+        heading: "Where the evidence actually comes from",
+        headingEs: "De dónde sale realmente la evidencia",
+        body: [
+          "Here is the practical point, and it is not a legal one. Evidence that corroborates an operation is a **byproduct of how the work is run**, not a document anybody sits down to write. A business whose quotes, approvals, scheduling, delivery and payment all pass through a system ends up with a dated, cross-referenced trail without anyone trying. A business run on verbal agreements and WhatsApp threads ends up with screenshots, and screenshots of a chat do not corroborate what was delivered, when, to whom, or at what scope.",
+          "This is also why the five-day window is the design that bites. The authority did not ask for more documents. It asked for documents **that already exist**, and gave a deadline short enough that the answer depends entirely on decisions made months earlier.",
+          "None of this is tax advice, and nothing here replaces your accountant. The reason it belongs on an agency blog is narrower and real: the question of whether your operation leaves a trail is an operations and systems question, and it gets answered by how you quote, schedule and deliver, long before it gets answered by a contador."
+        ],
+        bodyEs: [
+          "Aquí está el punto práctico, y no es legal. La evidencia que adminicula una operación es un **subproducto de cómo se opera**, no un documento que alguien se sienta a redactar. Un negocio donde las cotizaciones, aprobaciones, agenda, entrega y cobro pasan por un sistema termina con un rastro fechado y cruzado sin que nadie lo intente. Un negocio que opera con acuerdos de palabra e hilos de WhatsApp termina con capturas de pantalla, y las capturas de un chat no adminiculan qué se entregó, cuándo, a quién, ni con qué alcance.",
+          "Por eso también la ventana de cinco días es el diseño que muerde. La autoridad no pidió más documentos. Pidió documentos **que ya existan**, y puso un plazo lo bastante corto para que la respuesta dependa por completo de decisiones tomadas meses antes.",
+          "Nada de esto es asesoría fiscal, y nada de lo aquí escrito sustituye a tu contador. La razón por la que vive en el blog de una agencia es más estrecha y es real: la pregunta de si tu operación deja rastro es una pregunta de operación y sistemas, y se responde en cómo cotizas, agendas y entregas, mucho antes de que la responda un contador."
+        ],
+        diagram: {
+          kind: "table",
+          title: "The same job, documented two ways",
+          titleEs: "El mismo trabajo, documentado de dos formas",
+          note: "Illustrative comparison of the trail each way of working leaves behind. It is not a checklist of legal requirements: Article 49 Bis does not list specific documents, it sets conditions the evidence has to meet.",
+          noteEs: "Comparación ilustrativa del rastro que deja cada forma de trabajar. No es una lista de requisitos legales: el artículo 49 Bis no enumera documentos específicos, fija condiciones que la evidencia debe cumplir.",
+          columns: [
+            {
+              label: "Run on WhatsApp and memory",
+              labelEs: "Operado con WhatsApp y memoria",
+            },
+            {
+              label: "Run on a system",
+              labelEs: "Operado con un sistema",
+            }
+          ],
+          rows: [
+            {
+              label: "What was agreed",
+              labelEs: "Lo que se acordó",
+              cells: [
+                {
+                  text: "A chat thread with prices discussed across several days and changed verbally.",
+                  textEs: "Un hilo de chat con precios discutidos a lo largo de varios días y cambiados de palabra.",
+                },
+                {
+                  text: "A quote with a version, a date and a recorded approval.",
+                  textEs: "Una cotización con versión, fecha y aprobación registrada.",
+                }
+              ],
+            },
+            {
+              label: "When it was delivered",
+              labelEs: "Cuándo se entregó",
+              cells: [
+                {
+                  text: "Whatever anyone remembers, plus the invoice date.",
+                  textEs: "Lo que alguien recuerde, más la fecha de la factura.",
+                },
+                {
+                  text: "A delivery or service record with its own timestamp, independent of the invoice.",
+                  textEs: "Un registro de entrega o de servicio con su propia marca de tiempo, independiente de la factura.",
+                }
+              ],
+            },
+            {
+              label: "Who did the work",
+              labelEs: "Quién hizo el trabajo",
+              cells: [
+                {
+                  text: "Known internally, written down nowhere.",
+                  textEs: "Se sabe internamente, no está escrito en ninguna parte.",
+                },
+                {
+                  text: "Assignment and hours tied to the same job number as the quote and the invoice.",
+                  textEs: "Asignación y horas ligadas al mismo número de trabajo que la cotización y la factura.",
+                }
+              ],
+            },
+            {
+              label: "Proof it happened",
+              labelEs: "Prueba de que ocurrió",
+              cells: [
+                {
+                  text: "Photos in someone's phone gallery, undated in context.",
+                  textEs: "Fotos en la galería del teléfono de alguien, sin fecha en contexto.",
+                },
+                {
+                  text: "Files attached to the job record, with date and author.",
+                  textEs: "Archivos adjuntos al expediente del trabajo, con fecha y autor.",
+                }
+              ],
+            },
+            {
+              label: "Time to assemble a file",
+              labelEs: "Tiempo para armar un expediente",
+              cells: [
+                {
+                  text: "Days of searching, and gaps that cannot be closed after the fact.",
+                  textEs: "Días de búsqueda, y huecos que no se pueden cerrar después.",
+                },
+                {
+                  text: "An export, because everything already shares one reference.",
+                  textEs: "Una exportación, porque todo ya comparte una misma referencia.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "que-hacer-esta-semana",
+        heading: "What is worth doing this week",
+        headingEs: "Qué vale la pena hacer esta semana",
+        body: [
+          "Pick your three largest invoices from the last quarter and try to assemble the file for each, as if an order had been delivered this morning. Not a theoretical exercise: open the folders, find the quote, the approval, the delivery record, the payment, and anything that shows the work existed. Time it. Whatever is missing from those three is missing from all the others, and you have just learned it on a day when nothing is suspended.",
+          "If that exercise turns up gaps, the fix is a change to how the work gets recorded, not a folder of documents written this month. In practice it usually means the quote, the job and the invoice end up sharing one reference, and delivery leaves a record on its own. We build that kind of plumbing: see [AI and automation for your business](/servicios/automatizacion), and if you are earlier in the process, [what to automate in my business](/blog/que-automatizar-en-mi-negocio) is the shorter read.",
+          "Two neighbouring rules are worth knowing if you sell to the public: [what Profeco requires of a promotion](/blog/requisitos-profeco-promociones) and [the legal requirements for an online store in Mexico](/blog/requisitos-legales-tienda-en-linea). Both ask the same underlying question this one does, which is whether your operation can show, on demand, what it told a customer and what it delivered."
+        ],
+        bodyEs: [
+          "Toma tus tres facturas más grandes del último trimestre e intenta armar el expediente de cada una, como si te hubieran entregado una orden esta mañana. No como ejercicio teórico: abre las carpetas, busca la cotización, la aprobación, el registro de entrega, el pago, y cualquier cosa que muestre que el trabajo existió. Mide cuánto te toma. Lo que falte en esas tres falta en todas las demás, y te acabas de enterar en un día en que nada está suspendido.",
+          "Si ese ejercicio saca huecos, el arreglo es un cambio en cómo se registra el trabajo, no una carpeta de documentos redactados este mes. En la práctica suele significar que la cotización, el trabajo y la factura terminan compartiendo una misma referencia, y que la entrega deja registro por sí sola. Nosotros construimos esa plomería: revisa [IA y automatizaciones para tu negocio](/servicios/automatizacion), y si estás más temprano en el proceso, [qué automatizar en mi negocio](/blog/que-automatizar-en-mi-negocio) es la lectura más corta.",
+          "Dos reglas vecinas vale la pena conocer si le vendes al público: [qué exige Profeco de una promoción](/blog/requisitos-profeco-promociones) y [los requisitos legales de una tienda en línea en México](/blog/requisitos-legales-tienda-en-linea). Las dos hacen la misma pregunta de fondo que esta, que es si tu operación puede mostrar, cuando se lo pidan, qué le dijo a un cliente y qué le entregó."
+        ],
+      }
+    ],
+    gradient: "from-slate-800 to-zinc-950",
+    faq: [
+      {
+        q: "¿Desde cuándo aplica que un CFDI deba amparar una operación real?",
+        qEn: "Since when does a CFDI have to cover a real operation?",
+        a: "Desde el 1 de enero de 2026. La fracción IX del artículo 29-A del Código Fiscal de la Federación se agregó con el decreto publicado en el DOF el 7 de noviembre de 2025, edición vespertina, y su transitorio primero fijó la entrada en vigor en esa fecha, salvo el artículo 30-B que entró el 1 de abril de 2026.",
+        aEn: "Since 1 January 2026. Fraction IX of Article 29-A of the Federal Tax Code was added by the decree published in the DOF on 7 November 2025, evening edition, and its first transitional article set entry into force on that date, except for Article 30-B which took effect on 1 April 2026.",
+      },
+      {
+        q: "¿Cuántos días tengo para presentar pruebas si me abren el procedimiento?",
+        qEn: "How many days do I have to offer evidence if the procedure is opened?",
+        a: "Cinco días hábiles para ofrecer pruebas, conforme al artículo 49 Bis. La autoridad tiene después quince días hábiles para resolver, y el procedimiento completo no puede exceder veinticuatro días hábiles.",
+        aEn: "Five business days to offer evidence, under Article 49 Bis. The authority then has fifteen business days to resolve, and the procedure as a whole cannot exceed twenty-four business days.",
+      },
+      {
+        q: "¿Qué pasa con mi facturación mientras dura el procedimiento?",
+        qEn: "What happens to my invoicing while the procedure runs?",
+        a: "La orden que abre el procedimiento suspende la emisión de comprobantes fiscales digitales desde el momento en que se entrega. Si la presunción no se desvirtúa, el artículo 17-H, fracción XIII, cancela el certificado de sello digital.",
+        aEn: "The order that opens the procedure suspends the issuance of digital tax receipts from the moment it is delivered. If the presumption is not rebutted, Article 17-H, fraction XIII, cancels the digital seal certificate.",
+      },
+      {
+        q: "¿Les afecta a mis clientes si mis comprobantes se declaran falsos?",
+        qEn: "Does it affect my customers if my receipts are declared false?",
+        a: "Sí. El nombre y el RFC se publican en el portal del SAT y en el DOF dentro de los 45 días hábiles siguientes, y quien recibió esos comprobantes tiene 30 días naturales desde la publicación en el DOF para revertir el efecto fiscal mediante declaración complementaria, o se expone a la restricción de su sello conforme al artículo 17-H Bis, fracción XIV.",
+        aEn: "Yes. The name and RFC are published on the SAT portal and in the DOF within 45 business days, and whoever received those receipts has 30 calendar days from the DOF publication to reverse the tax effect through a complementary return, or faces a restriction on their seal under Article 17-H Bis, fraction XIV.",
+      },
+      {
+        q: "¿Sirve una captura de WhatsApp como prueba?",
+        qEn: "Does a WhatsApp screenshot work as evidence?",
+        a: "El artículo 49 Bis no enumera documentos, fija condiciones: la prueba debe identificarse y adminicularse claramente con el hecho específico, relacionarse directamente con la visita, no ser dilatoria, no haberse obtenido ilícitamente y no haber sido anulada previamente. Una captura suelta difícilmente se adminicula con nada; una captura que coincide en fecha, importe y alcance con una cotización, una entrega y un pago es otra cosa. La valoración la hace la autoridad, y en una revisión real conviene que la vea tu contador o tu abogado.",
+        aEn: "Article 49 Bis does not list documents, it sets conditions: the evidence must be identified and clearly corroborated with the specific fact, relate directly to the visit, not be dilatory, not have been unlawfully obtained and not have been previously annulled. A lone screenshot corroborates very little; a screenshot that matches the date, amount and scope of a quote, a delivery and a payment is a different matter. The assessment is the authority's, and in a real audit it is worth having your accountant or lawyer look at it.",
+      },
+      {
+        q: "¿Ya cambió algo de esto con el paquete fiscal 2027?",
+        qEn: "Has any of this changed with the 2027 tax package?",
+        a: "No a la fecha de este artículo. La última reforma al Código Fiscal de la Federación es la publicada en el DOF el 9 de abril de 2026, y solo modificó el artículo 141. Conviene verificar el índice de reformas del Código en el sitio de la Cámara de Diputados antes de tomar una decisión, porque esto cambia por decreto y sin aviso.",
+        aEn: "Not as of the date of this article. The most recent reform to the Federal Tax Code is the one published in the DOF on 9 April 2026, and it amended only Article 141. It is worth checking the Code's reform index on the Cámara de Diputados site before making a decision, because this changes by decree and without notice.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "tax materiality Mexico",
+        "CFDI false invoice",
+        "Article 49 Bis CFF",
+        "Article 29-A fraction IX",
+        "SAT audit documentation",
+        "CFDI real operation"
+      ],
+      keywordsEs: [
+        "materialidad fiscal",
+        "CFDI falso",
+        "artículo 49 Bis CFF",
+        "artículo 29-A fracción IX",
+        "comprobante fiscal operación real",
+        "reforma código fiscal 2026"
+      ],
+    },
+  },
+  {
     slug: "cuanto-cuesta-el-seo-en-mexico",
     cover: true,
     title: "How Much Does SEO Cost in Mexico? Real 2026 Prices",
