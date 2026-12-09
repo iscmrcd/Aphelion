@@ -691,6 +691,24 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://aphelion.mx/blog/paquete-fiscal-2027-que-cambia</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/paquete-fiscal-2027-que-cambia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/paquete-fiscal-2027-que-cambia?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/paquete-fiscal-2027-que-cambia" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aphelion.mx/blog/paquete-fiscal-2027-que-cambia?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/paquete-fiscal-2027-que-cambia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/paquete-fiscal-2027-que-cambia?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aphelion.mx/blog/paquete-fiscal-2027-que-cambia" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://aphelion.mx/blog/materialidad-fiscal-cfdi-no-basta</loc>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://aphelion.mx/blog/materialidad-fiscal-cfdi-no-basta" />
     <xhtml:link rel="alternate" hreflang="en" href="https://aphelion.mx/blog/materialidad-fiscal-cfdi-no-basta?lang=en" />
