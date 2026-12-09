@@ -87,13 +87,351 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "paquete-fiscal-2027-que-cambia",
+    title: "Mexico's 2027 Tax Package: What Changes for Your Business on 1 January",
+    titleEs: "Paquete fiscal 2027: qué cambia para tu negocio el 1 de enero",
+    category: "Automation",
+    categoryEs: "Automatización",
+    excerpt: "The 2027 income tax reform was published in the DOF on 13 November 2026. RESICO's ceiling rises to five million pesos, the rates do not move, and the Federal Tax Code was not touched at all. What that last part means is the part nobody is saying.",
+    excerptEs: "La reforma al ISR para 2027 se publicó en el DOF el 13 de noviembre de 2026. El tope de RESICO sube a cinco millones, las tasas no se mueven, y el Código Fiscal no se tocó. Lo que significa esto último es la parte que nadie está diciendo.",
+    readingTime: 11,
+    date: "2026-12-08",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "The headline for a small business is short: **RESICO's ceiling rises from 3.5 to 5 million pesos**, and the rates stay exactly where they were. Most coverage will tell you \"the RESICO tables change\". They do not, except in the last row. The second headline is the one almost nobody will lead with: **the 2027 package did not reform the Federal Tax Code**, which means the rule that can shut off your invoicing is unchanged and entering its second year of enforcement.",
+    ledeEs: "El titular para un negocio chico es corto: **el tope de RESICO sube de 3.5 a 5 millones de pesos**, y las tasas se quedan exactamente donde estaban. Casi toda la cobertura te va a decir que \"cambian las tablas de RESICO\". No cambian, salvo en el último renglón. El segundo titular es el que casi nadie va a poner adelante: **el paquete 2027 no reformó el Código Fiscal de la Federación**, lo que significa que la regla que te puede apagar la facturación sigue igual y entra a su segundo año de aplicación.",
+    sections: [
+      {
+        id: "que-se-publico",
+        heading: "What was published, and what was not",
+        headingEs: "Qué se publicó, y qué no",
+        body: [
+          "The fiscal piece of the 2027 package is the **Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta y se expiden disposiciones de vigencia transitoria**, published in the *Diario Oficial de la Federación* on **13 November 2026**. In the Cámara de Diputados' reform index for the income tax law it is decree number 09, and it is the first reform to that law since 1 April 2024.",
+          "Its transitional provisions refer repeatedly to **1 January 2027**, and the transitional article governing provisional payments speaks expressly of *\"el ejercicio fiscal de 2027\"*.",
+          "Now the absence, which is the part worth your attention. **The Federal Tax Code is not in that decree.** Checked today against the Code's own reform index: its most recent reform remains the one published on **9 April 2026**, which amended only Article 141, on guaranteeing a tax interest. The 2027 package left the Code alone."
+        ],
+        bodyEs: [
+          "La pieza fiscal del paquete 2027 es el **Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta y se expiden disposiciones de vigencia transitoria**, publicado en el *Diario Oficial de la Federación* el **13 de noviembre de 2026**. En el índice de reformas de la Cámara de Diputados para la ley del ISR es el decreto número 09, y es la primera reforma a esa ley desde el 1 de abril de 2024.",
+          "Sus disposiciones transitorias se refieren una y otra vez al **1 de enero de 2027**, y el transitorio que rige los pagos provisionales habla expresamente del *\"ejercicio fiscal de 2027\"*.",
+          "Ahora la ausencia, que es la parte que merece tu atención. **El Código Fiscal de la Federación no está en ese decreto.** Verificado hoy contra el índice de reformas del propio Código: su reforma más reciente sigue siendo la publicada el **9 de abril de 2026**, que solo modificó el artículo 141, sobre garantizar el interés fiscal. El paquete 2027 dejó el Código en paz."
+        ],
+      },
+      {
+        id: "resico-sube",
+        heading: "RESICO: the ceiling moves, the rates do not",
+        headingEs: "RESICO: se mueve el techo, no las tasas",
+        body: [
+          "Article 113-E now reads that individuals carrying out business or professional activities, or granting temporary use of goods, may opt to pay income tax under this Section provided their income in the immediately preceding year **did not exceed five million pesos**. The decree that created RESICO, published on 12 November 2021, said **three million five hundred thousand**.",
+          "That is the whole change for most readers, and it has two practical faces. If you were about to be thrown out of RESICO for crossing 3.5 million, you now have headroom to five. And if you had been holding invoicing back to stay under the old ceiling, that reason is gone.",
+          "The tables are where the reporting will get it wrong. Put the old and the new side by side and only the final row moves. Same brackets, same rates.",
+          "Two details that travel with the ceiling. The exit trigger moves with it: income exceeding **five million at any moment of the year** of taxation now throws you out of the Section, from the month following the one in which it is exceeded, and the payments already made in the elapsed months are treated as definitive. And re-entry follows the same number: a taxpayer who left may return the following fiscal year provided the preceding year's income did not exceed five million and they are current on their obligations."
+        ],
+        bodyEs: [
+          "El artículo 113-E ahora dice que las personas físicas que realicen únicamente actividades empresariales, profesionales u otorguen el uso o goce temporal de bienes podrán optar por pagar el impuesto sobre la renta conforme a esa Sección siempre que sus ingresos del ejercicio inmediato anterior **no hubieran excedido de cinco millones de pesos**. El decreto que creó RESICO, publicado el 12 de noviembre de 2021, decía **tres millones quinientos mil**.",
+          "Ese es todo el cambio para la mayoría de los lectores, y tiene dos caras prácticas. Si estabas por salirte de RESICO al cruzar los 3.5 millones, ahora tienes aire hasta cinco. Y si venías frenando facturación para quedarte debajo del techo viejo, esa razón se acabó.",
+          "Las tablas son donde la cobertura se va a equivocar. Pon la vieja y la nueva lado a lado y solo se mueve el último renglón. Mismos escalones, mismas tasas.",
+          "Dos detalles que viajan con el techo. La causal de salida se mueve con él: ingresos que excedan **cinco millones en cualquier momento del año** de tributación ahora te sacan de la Sección, a partir del mes siguiente a aquel en que se excedan, y los pagos ya hechos en los meses transcurridos se consideran definitivos. Y el reingreso sigue el mismo número: quien salió puede volver a tributar a partir del ejercicio siguiente siempre que los ingresos del ejercicio inmediato anterior no excedan de cinco millones y esté al corriente en sus obligaciones."
+        ],
+        diagram: {
+          kind: "table",
+          title: "RESICO for individuals: before and from 2027",
+          titleEs: "RESICO personas físicas: antes y desde 2027",
+          note: "Monthly table of Article 113-E. The 'before' column is the text of the decree published in the DOF on 12 November 2021; the '2027' column is the text of the decree published in the DOF on 13 November 2026. Income covered by digital tax receipts actually collected, without VAT.",
+          noteEs: "Tabla mensual del artículo 113-E. La columna de antes es el texto del decreto publicado en el DOF el 12 de noviembre de 2021; la columna de 2027 es el texto del decreto publicado en el DOF el 13 de noviembre de 2026. Ingresos amparados por comprobantes fiscales efectivamente cobrados, sin impuesto al valor agregado.",
+          columns: [
+            {
+              label: "Until 2026",
+              labelEs: "Hasta 2026",
+            },
+            {
+              label: "From 1 Jan 2027",
+              labelEs: "Desde el 1 de enero de 2027",
+            }
+          ],
+          rows: [
+            {
+              label: "Ceiling to enter and stay",
+              labelEs: "Tope para entrar y permanecer",
+              cells: [
+                {
+                  text: "$3,500,000",
+                  textEs: "$3,500,000",
+                },
+                {
+                  text: "$5,000,000",
+                  textEs: "$5,000,000",
+                }
+              ],
+            },
+            {
+              label: "Up to $25,000 monthly",
+              labelEs: "Hasta $25,000 mensuales",
+              cells: [
+                {
+                  text: "1.00%",
+                  textEs: "1.00%",
+                },
+                {
+                  text: "1.00%, unchanged",
+                  textEs: "1.00%, sin cambio",
+                }
+              ],
+            },
+            {
+              label: "Up to $50,000",
+              labelEs: "Hasta $50,000",
+              cells: [
+                {
+                  text: "1.10%",
+                  textEs: "1.10%",
+                },
+                {
+                  text: "1.10%, unchanged",
+                  textEs: "1.10%, sin cambio",
+                }
+              ],
+            },
+            {
+              label: "Up to $83,333.33",
+              labelEs: "Hasta $83,333.33",
+              cells: [
+                {
+                  text: "1.50%",
+                  textEs: "1.50%",
+                },
+                {
+                  text: "1.50%, unchanged",
+                  textEs: "1.50%, sin cambio",
+                }
+              ],
+            },
+            {
+              label: "Up to $208,333.33",
+              labelEs: "Hasta $208,333.33",
+              cells: [
+                {
+                  text: "2.00%",
+                  textEs: "2.00%",
+                },
+                {
+                  text: "2.00%, unchanged",
+                  textEs: "2.00%, sin cambio",
+                }
+              ],
+            },
+            {
+              label: "Top bracket",
+              labelEs: "Último renglón",
+              cells: [
+                {
+                  text: "Up to $3,500,000 at 2.50%",
+                  textEs: "Hasta $3,500,000 al 2.50%",
+                },
+                {
+                  text: "Up to $5,000,000 at 2.50%",
+                  textEs: "Hasta $5,000,000 al 2.50%",
+                }
+              ],
+            },
+            {
+              label: "Annual table (Art. 113-F)",
+              labelEs: "Tabla anual (art. 113-F)",
+              cells: [
+                {
+                  text: "300,000 / 600,000 / 1,000,000 / 2,500,000 / 3,500,000",
+                  textEs: "300,000 / 600,000 / 1,000,000 / 2,500,000 / 3,500,000",
+                },
+                {
+                  text: "Same first four, last row to 5,000,000",
+                  textEs: "Mismos primeros cuatro, último renglón a 5,000,000",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "sat-te-asigna-regimen",
+        heading: "The sentence worth reading twice",
+        headingEs: "La frase que vale la pena leer dos veces",
+        body: [
+          "Inside the same Article 113-E, after describing what happens when you exceed the ceiling or fail the obligations of Articles 113-G or 113-I, the reformed text adds: *\"En su caso, las autoridades fiscales podrán asignar al contribuyente el régimen que le corresponda, sin que medie solicitud del contribuyente.\"*",
+          "Read plainly, the tax authority may place you in the regime it considers applicable **without you asking**. Before, leaving RESICO was something you noticed when your own filings stopped working. Now the move can come from the other side of the counter.",
+          "That is not a reason to panic, and it is not a change in what you owe. It is a change in **who notices first**, and it rewards a business that can see its own numbers month by month rather than at the annual filing. If your income only becomes legible to you when your accountant assembles it in March, you will learn about a regime change after it has already happened."
+        ],
+        bodyEs: [
+          "Dentro del mismo artículo 113-E, después de describir qué pasa cuando excedes el tope o incumples las obligaciones de los artículos 113-G o 113-I, el texto reformado agrega: *\"En su caso, las autoridades fiscales podrán asignar al contribuyente el régimen que le corresponda, sin que medie solicitud del contribuyente.\"*",
+          "Leído en simple, la autoridad fiscal puede colocarte en el régimen que considere aplicable **sin que tú lo pidas**. Antes, salirte de RESICO era algo de lo que te enterabas cuando tus propias declaraciones dejaban de cuadrar. Ahora el movimiento puede venir del otro lado del mostrador.",
+          "Eso no es motivo de pánico, y no cambia lo que debes. Cambia **quién se entera primero**, y premia al negocio que puede ver sus propios números mes con mes en lugar de en la declaración anual. Si tus ingresos solo se vuelven legibles para ti cuando tu contador los arma en marzo, te vas a enterar de un cambio de régimen después de que ya ocurrió."
+        ],
+      },
+      {
+        id: "capitulo-x",
+        heading: "The new Chapter X, and whether it reaches you",
+        headingEs: "El Capítulo X nuevo, y si te alcanza",
+        body: [
+          "The decree adds a whole chapter to Title II: **Capítulo X, \"Del Mecanismo de Control de las Deducciones Autorizadas y de las Pérdidas Fiscales\"**, comprising Articles 78-A through 78-F. First question to settle: it applies to Mexican-resident legal entities with **accruable income above 50 million pesos**. If you are below that, this section is context, not homework.",
+          "Article 78-B caps authorized deductions. When total deductions are less than or equal to accruable income multiplied by a factor of **0.9667**, the limit is total deductions multiplied by **0.9900**. When deductions exceed that result, the limit is that result itself. Deductions not taken because of the cap may be used over the following **twenty fiscal years**, updated for inflation, and the right to use them is **personal to the taxpayer that generated them**: it does not transfer through a merger or a spin-off.",
+          "Article 78-C caps prior-year losses: what may be subtracted from the year's taxable profit, after applying the deduction cap, is that profit multiplied by a factor of **0.5000**. Article 78-D extends the same 0.5000 factor to provisional payments.",
+          "Article 78-E lists who is outside the chapter: taxpayers in the Coordinados regime, those in the agricultural, livestock, forestry and fishing regime, those carrying out maquila operations under Article 182, those declared bankrupt under the Ley de Concursos Mercantiles, and those applying the immediate deduction of investments or the additional deduction for training, initial certifications, utility models and patents, among others.",
+          "One more consequence for groups: the decree **repeals Chapter VI of Title II**, Articles 59 through 71, the optional regime for corporate groups. Whoever was taxed under it as of 31 December 2026 **must disintegrate on 1 January 2027**, and the deferred income tax still pending must be paid **no later than 31 December 2027**, updated."
+        ],
+        bodyEs: [
+          "El decreto agrega un capítulo completo al Título II: **Capítulo X, \"Del Mecanismo de Control de las Deducciones Autorizadas y de las Pérdidas Fiscales\"**, que comprende los artículos 78-A al 78-F. Primera pregunta a resolver: aplica a personas morales residentes en México con **ingresos acumulables superiores a 50 millones de pesos**. Si estás debajo de eso, esta sección es contexto, no tarea.",
+          "El artículo 78-B pone tope a las deducciones autorizadas. Cuando el total de deducciones es menor o igual a los ingresos acumulables multiplicados por un factor de **0.9667**, el límite es el total de deducciones multiplicado por **0.9900**. Cuando las deducciones exceden ese resultado, el límite es ese mismo resultado. Las deducciones que no se tomaron por el tope pueden usarse en los **veinte ejercicios siguientes**, actualizadas por inflación, y el derecho a usarlas es **personal del contribuyente que las generó**: no se transmite por fusión ni por escisión.",
+          "El artículo 78-C pone tope a las pérdidas de ejercicios anteriores: lo que se puede restar de la utilidad fiscal del ejercicio, después de aplicar el tope a deducciones, es esa utilidad multiplicada por un factor de **0.5000**. El artículo 78-D extiende el mismo factor 0.5000 a los pagos provisionales.",
+          "El artículo 78-E enumera a quién no le aplica el capítulo: los del régimen de Coordinados, los del régimen de Actividades Agrícolas, Ganaderas, Silvícolas y Pesqueras, quienes realicen operaciones de maquila en términos del artículo 182, los declarados en quiebra conforme a la Ley de Concursos Mercantiles, y quienes apliquen la deducción inmediata de inversiones o la deducción adicional de gastos de capacitación, certificaciones iniciales, modelos de utilidad y obtención de patentes, entre otros.",
+          "Una consecuencia más para grupos: el decreto **deroga el Capítulo VI del Título II**, artículos 59 al 71, el régimen opcional para grupos de sociedades. Quien tributaba ahí al 31 de diciembre de 2026 **deberá desintegrarse el 1 de enero de 2027**, y el impuesto sobre la renta diferido pendiente deberá enterarse **a más tardar el 31 de diciembre de 2027**, actualizado."
+        ],
+      },
+      {
+        id: "lo-que-no-cambio",
+        heading: "What did not change, and why that is the real story",
+        headingEs: "Lo que no cambió, y por qué esa es la nota de verdad",
+        body: [
+          "Every December the same article gets written: *what changes next year*. It is worth asking the opposite question, because the answer this time is unusual.",
+          "The rule with the sharpest teeth for a small business did not come from the 2027 package. It came a year earlier. Article 29-A, fraction IX of the Federal Tax Code, added by the decree published in the DOF on **7 November 2025** and in force since **1 January 2026**, requires every digital tax receipt to **cover a real operation**, and states that a receipt failing that requirement **is considered false**. Article 49 Bis gives the taxpayer **five business days** to produce evidence, and the order that opens the procedure **suspends the issuance of receipts from the moment it is delivered**.",
+          "None of that was touched in November 2026. Which means 2027 is not year one of that rule; it is **year two**, with a full year of practice behind the authority and, for most businesses, a full year of not having changed anything. We took that reform apart article by article in [why a stamped CFDI is no longer enough](/blog/materialidad-fiscal-cfdi-no-basta).",
+          "So the honest planning answer for 2027 is not \"learn the new ISR tables\". For most readers of this page the tables barely moved. It is: the thing that can stop you invoicing has been law for a year, and the five-day window only works if the file already exists."
+        ],
+        bodyEs: [
+          "Cada diciembre se escribe el mismo artículo: qué cambia el año que entra. Vale la pena hacerse la pregunta contraria, porque esta vez la respuesta es rara.",
+          "La regla con los dientes más filosos para un negocio chico no vino del paquete 2027. Vino un año antes. El artículo 29-A, fracción IX del Código Fiscal de la Federación, agregado por el decreto publicado en el DOF el **7 de noviembre de 2025** y vigente desde el **1 de enero de 2026**, exige que todo comprobante fiscal digital **ampare una operación real**, y dice que el comprobante que no cumpla ese requisito **se considera falso**. El artículo 49 Bis le da al contribuyente **cinco días hábiles** para ofrecer pruebas, y la orden que abre el procedimiento **suspende la emisión de comprobantes desde el momento en que se entrega**.",
+          "Nada de eso se tocó en noviembre de 2026. Lo que significa que 2027 no es el año uno de esa regla, es el **año dos**, con un año de práctica atrás para la autoridad y, para la mayoría de los negocios, un año de no haber cambiado nada. Esa reforma la desarmamos artículo por artículo en [por qué un CFDI timbrado ya no basta](/blog/materialidad-fiscal-cfdi-no-basta).",
+          "Entonces la respuesta honesta de planeación para 2027 no es \"apréndete las tablas nuevas del ISR\". Para la mayoría de quienes leen esta página las tablas casi no se movieron. Es: lo que te puede detener la facturación lleva un año siendo ley, y la ventana de cinco días solo sirve si el expediente ya existe."
+        ],
+      },
+      {
+        id: "el-calendario",
+        heading: "The three weeks that actually matter",
+        headingEs: "Las tres semanas que de verdad importan",
+        body: [
+          "Between the middle of December and the first days of February, four things land that change numbers you may be publishing or paying. None of them is optional and all of them are datable in advance.",
+          "The one with a legal deadline is Profeco's. Article 129 BIS of the *Ley Federal de Protección al Consumidor* obliges the Procuraduría to update its amounts each year for inflation and publish them in the DOF **no later than 30 December**. The amounts in force through 2026 come from the Acuerdo published on 23 December 2025 and expire on **31 December 2026**: we list them, with that caveat, in [what Profeco requires of a promotion](/blog/requisitos-profeco-promociones)."
+        ],
+        bodyEs: [
+          "Entre mediados de diciembre y los primeros días de febrero caen cuatro cosas que cambian números que quizá estés publicando o pagando. Ninguna es opcional y todas son datables por adelantado.",
+          "La que trae plazo legal es la de Profeco. El artículo 129 BIS de la Ley Federal de Protección al Consumidor obliga a la Procuraduría a actualizar sus montos cada año por inflación y publicarlos en el DOF **a más tardar el 30 de diciembre**. Los montos vigentes durante 2026 vienen del Acuerdo publicado el 23 de diciembre de 2025 y vencen el **31 de diciembre de 2026**: los listamos, con esa advertencia, en [qué exige Profeco de una promoción](/blog/requisitos-profeco-promociones)."
+        ],
+        diagram: {
+          kind: "flow",
+          title: "From publication to the new numbers",
+          titleEs: "De la publicación a los números nuevos",
+          note: "Dates taken from each instrument's own text. The Profeco deadline is the one set by Article 129 BIS of the Ley Federal de Protección al Consumidor; the UMA date is the one INEGI's annual value takes effect.",
+          noteEs: "Fechas tomadas del texto de cada instrumento. El plazo de Profeco es el del artículo 129 BIS de la Ley Federal de Protección al Consumidor; la fecha de la UMA es aquella en que entra en vigor el valor anual del INEGI.",
+          steps: [
+            {
+              label: "13 November 2026",
+              labelEs: "13 de noviembre de 2026",
+              detail: "The income tax reform is published in the DOF. The Federal Tax Code is not part of it.",
+              detailEs: "Se publica en el DOF la reforma al ISR. El Código Fiscal de la Federación no forma parte de ella.",
+            },
+            {
+              label: "By 30 December 2026",
+              labelEs: "A más tardar el 30 de diciembre de 2026",
+              detail: "Profeco must publish the Acuerdo updating its amounts for 2027. The 2026 figures expire on 31 December.",
+              detailEs: "Profeco debe publicar el Acuerdo que actualiza sus montos para 2027. Las cifras de 2026 vencen el 31 de diciembre.",
+            },
+            {
+              label: "1 January 2027",
+              labelEs: "1 de enero de 2027",
+              detail: "The income tax changes apply: the five-million ceiling, Chapter X, and the disintegration of the repealed group regime.",
+              detailEs: "Aplican los cambios del ISR: el tope de cinco millones, el Capítulo X, y la desintegración del régimen de grupos derogado.",
+            },
+            {
+              label: "1 February 2027",
+              labelEs: "1 de febrero de 2027",
+              detail: "The new UMA takes effect, which is what the personal data fines are expressed in.",
+              detailEs: "Entra en vigor la UMA nueva, que es la unidad en que están expresadas las multas de datos personales.",
+            }
+          ],
+        },
+      },
+      {
+        id: "que-hacer",
+        heading: "What to do with this before January",
+        headingEs: "Qué hacer con esto antes de enero",
+        body: [
+          "If you are an individual in RESICO, the question to settle with your accountant is narrow: whether the move from 3.5 to 5 million changes anything about how you were planning to invoice, and whether you had been holding anything back for a reason that no longer exists.",
+          "If you are a legal entity, the question is whether you cross 50 million in accruable income, because that is the switch that turns Chapter X on. Below it, nothing in that chapter is yours.",
+          "And whatever your regime, the one that does not depend on this package: can you produce, in five business days, the file that shows an operation existed. That has been the law since January 2026 and the 2027 package did nothing to soften it. It is also the only item on this page that is not a tax question but an operations one, and it gets answered by how you quote, schedule and deliver. That part we do build: [AI and automation for your business](/servicios/automatizacion).",
+          "None of this is tax advice and none of it replaces your accountant. Every figure above carries its article and its DOF publication date so you can check it yourself. If you sell to the public, the companion pieces are [what Profeco requires of a promotion](/blog/requisitos-profeco-promociones) and [the legal requirements for an online store](/blog/requisitos-legales-tienda-en-linea)."
+        ],
+        bodyEs: [
+          "Si eres persona física en RESICO, la pregunta que hay que cerrar con tu contador es estrecha: si el salto de 3.5 a 5 millones cambia algo de cómo pensabas facturar, y si venías frenando algo por una razón que ya no existe.",
+          "Si eres persona moral, la pregunta es si cruzas los 50 millones de ingresos acumulables, porque ese es el interruptor que enciende el Capítulo X. Debajo de eso, nada de ese capítulo es tuyo.",
+          "Y sea cual sea tu régimen, la que no depende de este paquete: si puedes producir, en cinco días hábiles, el expediente que muestra que una operación existió. Eso es ley desde enero de 2026 y el paquete 2027 no hizo nada para suavizarlo. Es también el único punto de esta página que no es una pregunta fiscal sino de operación, y se responde en cómo cotizas, agendas y entregas. Esa parte sí la construimos: [IA y automatizaciones para tu negocio](/servicios/automatizacion).",
+          "Nada de esto es asesoría fiscal y nada sustituye a tu contador. Cada cifra de arriba trae su artículo y su fecha de publicación en el DOF para que la verifiques tú. Si le vendes al público, las piezas complementarias son [qué exige Profeco de una promoción](/blog/requisitos-profeco-promociones) y [los requisitos legales de una tienda en línea](/blog/requisitos-legales-tienda-en-linea)."
+        ],
+      }
+    ],
+    gradient: "from-slate-700 to-neutral-900",
+    faq: [
+      {
+        q: "¿Cuánto sube el tope de RESICO en 2027?",
+        qEn: "How much does the RESICO ceiling rise in 2027?",
+        a: "De tres millones quinientos mil a cinco millones de pesos. El artículo 113-E reformado por el decreto publicado en el DOF el 13 de noviembre de 2026 dice cinco millones; el decreto que creó RESICO, publicado el 12 de noviembre de 2021, decía tres millones quinientos mil.",
+        aEn: "From three million five hundred thousand to five million pesos. Article 113-E as reformed by the decree published in the DOF on 13 November 2026 says five million; the decree that created RESICO, published on 12 November 2021, said three million five hundred thousand.",
+      },
+      {
+        q: "¿Cambian las tasas de RESICO?",
+        qEn: "Do the RESICO rates change?",
+        a: "No. Los escalones de 25,000, 50,000, 83,333.33 y 208,333.33 pesos mensuales siguen con sus tasas de 1.00%, 1.10%, 1.50% y 2.00%. Lo único que se movió es el último renglón, que pasa de 3,500,000 a 5,000,000 pesos, en ambos casos al 2.50%. La tabla anual se comporta igual.",
+        aEn: "No. The brackets of 25,000, 50,000, 83,333.33 and 208,333.33 pesos monthly keep their rates of 1.00%, 1.10%, 1.50% and 2.00%. The only thing that moved is the last row, which goes from 3,500,000 to 5,000,000 pesos, in both cases at 2.50%. The annual table behaves the same way.",
+      },
+      {
+        q: "¿El SAT me puede cambiar de régimen sin que yo lo pida?",
+        qEn: "Can the SAT change my regime without me asking?",
+        a: "El artículo 113-E reformado dice: \"En su caso, las autoridades fiscales podrán asignar al contribuyente el régimen que le corresponda, sin que medie solicitud del contribuyente\". Aparece después de los supuestos de exceder el tope o incumplir las obligaciones de los artículos 113-G o 113-I.",
+        aEn: "Article 113-E as reformed says: \"En su caso, las autoridades fiscales podrán asignar al contribuyente el régimen que le corresponda, sin que medie solicitud del contribuyente\". It appears after the cases of exceeding the ceiling or failing the obligations of Articles 113-G or 113-I.",
+      },
+      {
+        q: "¿Me aplica el Capítulo X nuevo?",
+        qEn: "Does the new Chapter X apply to me?",
+        a: "Solo si eres persona moral residente en México con ingresos acumulables superiores a 50 millones de pesos, conforme al artículo 78-A. El artículo 78-E además excluye a Coordinados, al régimen agrícola, ganadero, silvícola y pesquero, a quienes realicen operaciones de maquila en términos del artículo 182, a los declarados en quiebra y a quienes apliquen deducción inmediata de inversiones, entre otros.",
+        aEn: "Only if you are a Mexican-resident legal entity with accruable income above 50 million pesos, under Article 78-A. Article 78-E further excludes Coordinados, the agricultural, livestock, forestry and fishing regime, those carrying out maquila operations under Article 182, those declared bankrupt, and those applying the immediate deduction of investments, among others.",
+      },
+      {
+        q: "¿El paquete 2027 cambió el Código Fiscal de la Federación?",
+        qEn: "Did the 2027 package change the Federal Tax Code?",
+        a: "No. A la fecha de este artículo, la última reforma al Código Fiscal de la Federación es la publicada en el DOF el 9 de abril de 2026, que solo modificó el artículo 141. La regla de materialidad del artículo 29-A, fracción IX sigue tal cual, vigente desde el 1 de enero de 2026.",
+        aEn: "No. As of the date of this article, the most recent reform to the Federal Tax Code is the one published in the DOF on 9 April 2026, which amended only Article 141. The materiality rule of Article 29-A, fraction IX stands as it is, in force since 1 January 2026.",
+      },
+      {
+        q: "¿Qué pasa con el régimen opcional para grupos de sociedades?",
+        qEn: "What happens to the optional regime for corporate groups?",
+        a: "Se deroga. El decreto elimina el Capítulo VI del Título II, artículos 59 al 71. Quien tributaba ahí al 31 de diciembre de 2026 deberá desintegrarse el 1 de enero de 2027, y el impuesto sobre la renta diferido pendiente deberá enterarse a más tardar el 31 de diciembre de 2027, actualizado.",
+        aEn: "It is repealed. The decree eliminates Chapter VI of Title II, Articles 59 through 71. Whoever was taxed under it as of 31 December 2026 must disintegrate on 1 January 2027, and the pending deferred income tax must be paid no later than 31 December 2027, updated.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "Mexico 2027 tax package",
+        "RESICO 2027",
+        "ISR reform 2027",
+        "Chapter X deductions limit",
+        "DOF 13 November 2026",
+        "tax changes Mexico 2027"
+      ],
+      keywordsEs: [
+        "paquete fiscal 2027",
+        "RESICO 2027",
+        "reforma ISR 2027",
+        "capítulo X deducciones",
+        "cambios fiscales 2027",
+        "tope RESICO cinco millones"
+      ],
+    },
+  },
+  {
     slug: "materialidad-fiscal-cfdi-no-basta",
     title: "Tax Materiality in Mexico: Why a Stamped CFDI Is No Longer Enough",
     titleEs: "Materialidad fiscal: por qué un CFDI timbrado ya no basta",
     category: "Automation",
     categoryEs: "Automatización",
-    excerpt: "Since 1 January 2026, Article 29-A of Mexico's Federal Tax Code requires an invoice to cover a real operation, and gives you five business days to prove it. What that procedure actually says, deadline by deadline.",
-    excerptEs: "Desde el 1 de enero de 2026, el artículo 29-A del Código Fiscal de la Federación exige que una factura ampare una operación real, y te da cinco días hábiles para probarlo. Lo que dice el procedimiento, plazo por plazo.",
+    excerpt: "The 2027 tax package left this rule untouched: it enters its second year. Article 29-A of Mexico's Federal Tax Code requires an invoice to cover a real operation and gives you five business days to prove it. What that procedure actually says, deadline by deadline.",
+    excerptEs: "El paquete fiscal 2027 no tocó esta regla: entra a su segundo año. El artículo 29-A del Código Fiscal exige que una factura ampare una operación real y te da cinco días hábiles para probarlo. Lo que dice el procedimiento, plazo por plazo.",
     readingTime: 12,
     date: "2026-12-08",
     author: "Isaac",
@@ -108,12 +446,12 @@ export const BLOG_POSTS: BlogPost[] = [
         headingEs: "Qué cambió, y exactamente desde cuándo",
         body: [
           "The change comes from the **Decreto por el que se reforman, adicionan y derogan diversas disposiciones del Código Fiscal de la Federación**, published in the *Diario Oficial de la Federación* on **7 November 2025, evening edition**. Its first transitional article sets the entry into force at **1 January 2026**, with one exception: Article 30-B took effect on **1 April 2026**.",
-          "That decree is still the text in force. As of the date of this article, the most recent reform to the Federal Tax Code is the one published in the DOF on **9 April 2026**, and it amended only Article 141, which deals with guaranteeing a tax interest. No 2027 tax package has changed any of what follows. So this is not a preview of something coming: it has been the applicable law for the whole of 2026, and most owners have simply not had a visit yet.",
+          "That decree is still the text in force, and the 2027 package did not touch it. The income tax reform published in the DOF on **13 November 2026** does not include the Federal Tax Code: the Code's most recent reform remains the one published on **9 April 2026**, which amended only Article 141, on guaranteeing a tax interest. So this is not a preview of something coming, and 2027 is not year one. It has been the applicable law for all of 2026, it enters its **second year** in January, and most owners have simply not had a visit yet. What the 2027 package did change is in [the 2027 tax package, article by article](/blog/paquete-fiscal-2027-que-cambia).",
           "Four pieces move together, and reading any one of them alone makes the reform look smaller than it is: a new requirement in Article 29-A, a new object of inspection in Article 42, a new procedure in Article 49 Bis, and a shortcut in Article 29-A Bis that lets the authority skip that procedure in some cases."
         ],
         bodyEs: [
           "El cambio viene del **Decreto por el que se reforman, adicionan y derogan diversas disposiciones del Código Fiscal de la Federación**, publicado en el *Diario Oficial de la Federación* el **7 de noviembre de 2025, edición vespertina**. Su artículo transitorio primero fija la entrada en vigor el **1 de enero de 2026**, con una excepción: el artículo 30-B entró en vigor el **1 de abril de 2026**.",
-          "Ese decreto sigue siendo el texto vigente. A la fecha de este artículo, la reforma más reciente al Código Fiscal de la Federación es la publicada en el DOF el **9 de abril de 2026**, y solo modificó el artículo 141, que trata de garantizar el interés fiscal. Ningún paquete fiscal 2027 ha cambiado nada de lo que sigue. Entonces esto no es un adelanto de algo que viene: es la ley aplicable durante todo 2026, y la mayoría de los dueños simplemente no ha tenido una visita todavía.",
+          "Ese decreto sigue siendo el texto vigente, y el paquete 2027 no lo tocó. La reforma al ISR publicada en el DOF el **13 de noviembre de 2026** no incluye al Código Fiscal de la Federación: la reforma más reciente del Código sigue siendo la publicada el **9 de abril de 2026**, que solo modificó el artículo 141, sobre garantizar el interés fiscal. Entonces esto no es un adelanto de algo que viene, y 2027 no es el año uno. Es la ley aplicable durante todo 2026, entra a su **segundo año** en enero, y la mayoría de los dueños simplemente no ha tenido una visita todavía. Lo que el paquete 2027 sí cambió está en [el paquete fiscal 2027, artículo por artículo](/blog/paquete-fiscal-2027-que-cambia).",
           "Cuatro piezas se mueven juntas, y leer cualquiera por separado hace que la reforma parezca más chica de lo que es: un requisito nuevo en el artículo 29-A, un objeto nuevo de inspección en el artículo 42, un procedimiento nuevo en el artículo 49 Bis, y un atajo en el artículo 29-A Bis que permite a la autoridad saltarse ese procedimiento en algunos casos."
         ],
       },
@@ -392,8 +730,8 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         q: "¿Ya cambió algo de esto con el paquete fiscal 2027?",
         qEn: "Has any of this changed with the 2027 tax package?",
-        a: "No a la fecha de este artículo. La última reforma al Código Fiscal de la Federación es la publicada en el DOF el 9 de abril de 2026, y solo modificó el artículo 141. Conviene verificar el índice de reformas del Código en el sitio de la Cámara de Diputados antes de tomar una decisión, porque esto cambia por decreto y sin aviso.",
-        aEn: "Not as of the date of this article. The most recent reform to the Federal Tax Code is the one published in the DOF on 9 April 2026, and it amended only Article 141. It is worth checking the Code's reform index on the Cámara de Diputados site before making a decision, because this changes by decree and without notice.",
+        a: "No. El paquete 2027 se publicó en el DOF el 13 de noviembre de 2026 y reformó la ley del ISR, no el Código Fiscal de la Federación, cuya reforma más reciente sigue siendo la del 9 de abril de 2026 que solo modificó el artículo 141. Entonces la regla de materialidad entra a 2027 sin cambios, en su segundo año de aplicación. Aun así conviene verificar el índice de reformas del Código en el sitio de la Cámara de Diputados antes de tomar una decisión, porque esto cambia por decreto y sin aviso.",
+        aEn: "No. The 2027 package was published in the DOF on 13 November 2026 and reformed the income tax law, not the Federal Tax Code, whose most recent reform remains the one of 9 April 2026 amending only Article 141. So the materiality rule enters 2027 unchanged, in its second year of enforcement. It is still worth checking the Code's reform index on the Cámara de Diputados site before making a decision, because this changes by decree and without notice.",
       }
     ],
     schema: {
@@ -520,20 +858,22 @@ export const BLOG_POSTS: BlogPost[] = [
           "There are three layers, and the first one has nothing to do with fines. Under Article 50, if the author of the promotion or offer does not honour it, the consumer may **demand compliance, accept an equivalent good or service, or rescind the contract**, and in every case has the right to the economic difference between the promotional price and the normal price, plus the *bonificación* of Article 92 TER. That *bonificación* **cannot be less than twenty percent of the price paid** (Article 92 TER). Article 93 gives the consumer two months from receiving the product to claim, and gives the provider **fifteen days** to satisfy the claim.",
           "The second layer is precautionary measures, and it is faster than a sanction. Article 25 BIS lets Profeco place seals and warning information, and order the suspension of advertising under Article 35, among others, **when the economy of a collectivity of consumers is or may be affected**, and it names the triggering conduct expressly: failure to honour prices or rates displayed, conditioning a sale, **failure to honour offers and promotions**, discriminatory conduct, and misleading advertising or information. Article 35 also lets the Procuraduría order that the offending advertising be **corrected**, in the form it considers sufficient.",
           "The third layer is the fine. Breaches of Articles 47, 48, 49 and 50 are sanctioned under **Article 127**; breaches of Article 7, Article 44 and Article 76 Bis, among others, fall under **Article 128**. The peso amounts are not in the law: Article 129 BIS obliges Profeco to update them every year for inflation and publish them in the DOF by 30 December. The figures below come from the *Acuerdo* published in the **DOF on 23 December 2025**, and are in force **from 1 January to 31 December 2026**.",
+          "Before the table, the warning it deserves: **these figures expire on 31 December 2026**. Article 129 BIS itself obliges Profeco to publish the following year's Acuerdo no later than 30 December, so from 1 January 2027 the applicable amounts are those of that new Acuerdo, not the ones below. We update this table on this same page as soon as it is published. The rest of the January calendar is in [the 2027 tax package](/blog/paquete-fiscal-2027-que-cambia).",
           "Two practical notes on top of the table. Reincidence, under Article 130, means two or more violations of the same legal provision within three years, and under Article 128 TER, fraction VII, reincidence on the Article 128 list is itself treated as particularly serious. And Article 134 BIS gives a **fifty percent reduction** if the fine is paid within thirty business days of notification and no means of defence has been filed against it."
         ],
         bodyEs: [
           "Hay tres capas, y la primera no tiene nada que ver con multas. Conforme al artículo 50, si el autor de la promoción u oferta no cumple su ofrecimiento, el consumidor puede **exigir el cumplimiento, aceptar otro bien o servicio equivalente, o rescindir el contrato**, y en todo caso tiene derecho al pago de la diferencia económica entre el precio promocional y el precio normal, más la bonificación del artículo 92 TER. Esa bonificación **no puede ser menor al veinte por ciento del precio pagado** (artículo 92 TER). El artículo 93 le da al consumidor dos meses desde que recibió el producto para reclamar, y le da al proveedor **quince días** para satisfacer la reclamación.",
           "La segunda capa son las medidas precautorias, y es más rápida que una sanción. El artículo 25 BIS permite a Profeco colocar sellos e información de advertencia, y ordenar la suspensión de publicidad conforme al artículo 35, entre otras, **cuando se afecte o se pueda afectar la economía de una colectividad de consumidores**, y nombra expresamente las conductas que la detonan: el incumplimiento de precios o tarifas exhibidos, el condicionamiento de la venta, **el incumplimiento de ofertas y promociones**, las conductas discriminatorias, y la publicidad o información engañosa. El artículo 35 también permite a la Procuraduría ordenar que la publicidad infractora se **corrija**, en la forma que estime suficiente.",
           "La tercera capa es la multa. Las infracciones a los artículos 47, 48, 49 y 50 se sancionan conforme al **artículo 127**; las infracciones a los artículos 7, 44 y 76 Bis, entre otros, caen en el **artículo 128**. Los montos en pesos no están en la ley: el artículo 129 BIS obliga a Profeco a actualizarlos cada año por inflación y publicarlos en el DOF a más tardar el 30 de diciembre. Las cifras de abajo vienen del Acuerdo publicado en el **DOF el 23 de diciembre de 2025**, y están vigentes **del 1 de enero al 31 de diciembre de 2026**.",
+          "Antes de la tabla, la advertencia que le corresponde: **estas cifras vencen el 31 de diciembre de 2026**. El propio artículo 129 BIS obliga a Profeco a publicar el Acuerdo del año siguiente a más tardar el 30 de diciembre, así que a partir del 1 de enero de 2027 los montos aplicables son los de ese Acuerdo nuevo, no los de abajo. Actualizamos esta tabla en cuanto se publique, en esta misma página. El resto del calendario de enero está en [el paquete fiscal 2027](/blog/paquete-fiscal-2027-que-cambia).",
           "Dos notas prácticas además de la tabla. La reincidencia, conforme al artículo 130, es incurrir en dos o más violaciones del mismo precepto legal en tres años, y conforme al artículo 128 TER, fracción VII, la reincidencia en la lista del artículo 128 se trata en sí misma como particularmente grave. Y el artículo 134 BIS da una **reducción del cincuenta por ciento** si la multa se paga dentro de los treinta días hábiles siguientes a su notificación y no se interpuso medio de defensa en su contra."
         ],
         diagram: {
           kind: "table",
           title: "Fine brackets in force during 2026",
           titleEs: "Montos de multa vigentes durante 2026",
-          note: "Amounts from the Acuerdo updating the amounts of operations and fines under the Ley Federal de Protección al Consumidor for 2026, published in the DOF on 23 December 2025, in force from 1 January to 31 December 2026. Article 129 BIS requires a new Acuerdo each year, published by 30 December.",
-          noteEs: "Montos tomados del Acuerdo por el que se actualizan los montos de las operaciones y multas previstas en la Ley Federal de Protección al Consumidor para 2026, publicado en el DOF el 23 de diciembre de 2025, vigente del 1 de enero al 31 de diciembre de 2026. El artículo 129 BIS obliga a un Acuerdo nuevo cada año, publicado a más tardar el 30 de diciembre.",
+          note: "In force from 1 January to 31 December 2026: from 1 January 2027 the amounts of the following Acuerdo apply. Figures from the Acuerdo updating the amounts of operations and fines under the Ley Federal de Protección al Consumidor for 2026, published in the DOF on 23 December 2025. Article 129 BIS requires a new Acuerdo each year, published by 30 December.",
+          noteEs: "Vigentes del 1 de enero al 31 de diciembre de 2026: a partir del 1 de enero de 2027 aplican los del Acuerdo siguiente. Montos tomados del Acuerdo por el que se actualizan los montos de las operaciones y multas previstas en la Ley Federal de Protección al Consumidor para 2026, publicado en el DOF el 23 de diciembre de 2025. El artículo 129 BIS obliga a un Acuerdo nuevo cada año, publicado a más tardar el 30 de diciembre.",
           columns: [
             {
               label: "What it covers",
@@ -819,7 +1159,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "Then the obligations that are not documents. Article 18: establish and maintain administrative, technical and physical security measures, and do not adopt measures lower than those you keep for your own information. Article 19: security breaches that significantly affect the data subject's patrimonial or moral rights must be reported to them **immediately**. Article 29: designate a person or a personal data department to handle requests. Article 20: confidentiality controls over everyone who takes part in the processing, an obligation that **survives after** the relationship ends.",
           "The ARCO deadlines are the ones that catch stores off guard, because they start running the moment an email arrives. Under Article 31, the *responsable* must communicate the determination adopted within a maximum of **twenty days** from receiving the request, and if it is well founded, make it effective within the **fifteen days** following that reply. Those deadlines may be extended **once**, by an equal period, where the circumstances justify it.",
           "Sanctions are in Articles 58 and 59, and they are expressed in UMAs, not pesos. Omitting any or all of the Article 15 elements from the privacy notice is listed in Article 58, fraction V, and falls in the Article 59, fraction II bracket: **100 to 160,000 times the UMA**. The heavier bracket, Article 59 fraction III, is **200 to 320,000 times the UMA**, and covers fractions VIII to XVIII of Article 58, which include breaching confidentiality, transferring data outside the permitted cases, collecting or transferring data without express consent where required, obstructing the authority's verification, and collecting data in a deceptive or fraudulent way. Where the infraction involves **sensitive** data, the amounts may be increased by up to two times. Articles 62 to 64 add prison terms, doubled for sensitive data.",
-          "To convert, you need the UMA in force. INEGI publishes it each year and it applies from 1 February. The daily value in force since **1 February 2026 is $117.31 MXN**, so the lower bracket's ceiling of 160,000 UMAs is on the order of eighteen million pesos. Recompute it every February rather than copying a peso figure from an article, including this one."
+          "To convert, you need the UMA in force. INEGI publishes it each year and it applies from 1 February. The daily value in force since **1 February 2026 is $117.31 MXN**, so the lower bracket's ceiling of 160,000 UMAs is on the order of eighteen million pesos. Mind the date: that value runs until **31 January 2027**, and the new one takes effect on **1 February 2027**. Recompute it every February rather than copying a peso figure from an article, including this one."
         ],
         bodyEs: [
           "El artículo 15 de la ley de 2025 enumera lo que debe contener un [[aviso de privacidad|aviso-de-privacidad]], al menos: la identidad y domicilio del responsable; los datos personales que serán sometidos a tratamiento, identificando los sensibles; las finalidades del tratamiento, distinguiendo las que requieren consentimiento de la persona titular; las opciones y medios que se ofrecen para limitar el uso o divulgación de los datos; los mecanismos, medios y procedimientos para ejercer los **derechos ARCO** (acceso, rectificación, cancelación, oposición); y el procedimiento y medio por el cual se comunicarán los cambios al aviso.",
@@ -827,7 +1167,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "Luego las obligaciones que no son documentos. Artículo 18: establecer y mantener medidas de seguridad administrativas, técnicas y físicas, y no adoptar medidas menores a las que mantengas para tu propia información. Artículo 19: las vulneraciones de seguridad que afecten de forma significativa los derechos patrimoniales o morales de la persona titular se le informarán **de forma inmediata**. Artículo 29: designar a una persona o departamento de datos personales que dé trámite a las solicitudes. Artículo 20: controles de confidencialidad sobre todos los que intervengan en el tratamiento, obligación que **subsiste aun después** de terminada la relación.",
           "Los plazos ARCO son los que agarran desprevenidas a las tiendas, porque empiezan a correr en el momento en que llega un correo. Conforme al artículo 31, el responsable debe comunicar la determinación adoptada en un plazo máximo de **veinte días** contados desde la fecha en que recibió la solicitud, y si resulta procedente, hacerla efectiva dentro de los **quince días** siguientes a la fecha en que se comunica la respuesta. Esos plazos pueden ampliarse **una sola vez** por un periodo igual, cuando las circunstancias lo justifiquen.",
           "Las sanciones están en los artículos 58 y 59, y se expresan en UMA, no en pesos. Omitir alguno o todos los elementos del artículo 15 en el aviso de privacidad está en el artículo 58, fracción V, y cae en el rango del artículo 59, fracción II: **de 100 a 160,000 veces la UMA**. El rango más alto, artículo 59 fracción III, es de **200 a 320,000 veces la UMA**, y cubre las fracciones VIII a XVIII del artículo 58, que incluyen incumplir el deber de confidencialidad, transferir datos fuera de los casos permitidos, recabar o transferir datos sin consentimiento expreso cuando es exigible, obstruir los actos de verificación de la autoridad, y recabar datos en forma engañosa y fraudulenta. Cuando la infracción involucra datos **sensibles**, los montos pueden incrementarse hasta por dos veces. Los artículos 62 a 64 agregan penas de prisión, que se duplican tratándose de datos sensibles.",
-          "Para convertir necesitas la UMA vigente. El INEGI la publica cada año y aplica a partir del 1 de febrero. El valor diario vigente desde el **1 de febrero de 2026 es de $117.31 MXN**, así que el techo de 160,000 UMA del rango menor anda del orden de dieciocho millones de pesos. Recalcúlalo cada febrero en lugar de copiar una cifra en pesos de un artículo, incluido este."
+          "Para convertir necesitas la UMA vigente. El INEGI la publica cada año y aplica a partir del 1 de febrero. El valor diario vigente desde el **1 de febrero de 2026 es de $117.31 MXN**, así que el techo de 160,000 UMA del rango menor anda del orden de dieciocho millones de pesos. Ojo con la fecha: ese valor rige hasta el **31 de enero de 2027**, y el **1 de febrero de 2027** entra el valor nuevo. Recalcúlalo cada febrero en lugar de copiar una cifra en pesos de un artículo, incluido este."
         ],
       },
       {
