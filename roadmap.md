@@ -11,3 +11,6 @@
 - [x] Corregir enlaces de idioma y coherencia URL/contenido al alternar, volver y recargar.
 - [x] Localizar referencias de página JSON-LD conservando identidades de organización.
 - [x] Verificar SSR, navegación, pruebas de idioma y Meta/CRM; documentar resultados y limitaciones sin publicar.
+- [x] Normalizar `?lang=es` y barra final en un solo 301 limitado a documentos GET/HEAD, con pruebas unitarias.
+- [x] Añadir alcance y explicación bilingüe SSR a los diagnósticos sin alterar preguntas, puntuación ni envíos.
+- [x] Verificar SSR/UI ES/EN, canonical/hreflang/sitemap y compilación; entregar commit revisable sin publicar.

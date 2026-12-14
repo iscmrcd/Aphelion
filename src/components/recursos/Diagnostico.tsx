@@ -8,6 +8,7 @@ import { diagnosticoPalette, type DiagnosticoPalette } from "@/lib/diagnostico-t
 import { BlogTeaserSection } from "@/components/blog/BlogTeaserSection";
 import {
   bandaFor,
+  MIN_COVERAGE,
   scoreDiagnostic,
   scoredQuestions,
   type Answers,
@@ -161,6 +162,8 @@ export function Diagnostico({ vertical }: { vertical: DiagnosticoVertical }) {
           )}
         </header>
 
+        {!done && <DiagnosticScope vertical={vertical} C={C} />}
+
         <div
           ref={cardRef}
           className="scroll-mt-24 rounded-[28px] border p-6 backdrop-blur-xl sm:p-9"
@@ -294,6 +297,82 @@ export function Diagnostico({ vertical }: { vertical: DiagnosticoVertical }) {
         )}
       </div>
     </main>
+  );
+}
+
+function DiagnosticScope({
+  vertical,
+  C,
+}: {
+  vertical: DiagnosticoVertical;
+  C: DiagnosticoPalette;
+}) {
+  const t = useT();
+  const scored = scoredQuestions(vertical);
+  const contextCount = vertical.questions.length - scored.length;
+  const minimumCoverage = Math.round(MIN_COVERAGE * 100);
+  const contextExplanation =
+    contextCount > 0
+      ? t(
+          `If you request a review, ${contextCount} context questions are included in its summary; they do not change the score.`,
+          `Si pides una revisión, ${contextCount} preguntas de contexto se incluyen en su resumen; no modifican el puntaje.`,
+        )
+      : t("There are no context questions.", "No incluye preguntas de contexto.");
+
+  return (
+    <section
+      aria-labelledby="diagnostic-scope"
+      className="mb-6 rounded-[28px] border p-6 sm:p-8"
+      style={{ borderColor: C.glassBorder, backgroundColor: C.glass }}
+    >
+      <h2
+        id="diagnostic-scope"
+        className="text-lg font-medium tracking-[-0.02em]"
+        style={{ color: C.deep }}
+      >
+        {t("What this diagnostic measures", "Qué mide este diagnóstico")}
+      </h2>
+      <p className="mt-3 text-sm leading-relaxed text-neutral-600 dark:text-neutral-300">
+        {`${t(`It reviews ${scored.length} weighted factors.`, `Revisa ${scored.length} aspectos con peso en la puntuación.`)} ${contextExplanation}`}
+      </p>
+      <h3 className="mt-5 text-sm font-medium" style={{ color: C.deep }}>
+        {t("How you get and understand the result", "Cómo obtienes y entiendes el resultado")}
+      </h3>
+      <p className="mt-2 text-sm leading-relaxed text-neutral-600 dark:text-neutral-300">
+        {t(
+          `Answer one option per question. At the end you will instantly see a score from 0 to 100 based on your known answers, plus ordered priorities, strengths and points to confirm. "Not sure" neither adds nor subtracts; "Not applicable" excludes that factor. If known answers cover less than ${minimumCoverage}% of the applicable weight, you will see a partial result instead of a single score.`,
+          `Responde una opción por pregunta. Al terminar verás al momento un puntaje de 0 a 100 calculado sobre tus respuestas conocidas, además de prioridades ordenadas, aciertos y puntos por confirmar. "No lo sé" no suma ni resta; "No aplica" excluye ese aspecto. Si las respuestas conocidas cubren menos del ${minimumCoverage}% del peso aplicable, verás un resultado parcial en lugar de un puntaje único.`,
+        )}
+      </p>
+      <details className="mt-5 border-t border-neutral-200 pt-4 dark:border-neutral-700">
+        <summary className="cursor-pointer text-sm font-medium" style={{ color: C.mid }}>
+          {t(
+            `See the ${vertical.questions.length} questions and factors reviewed`,
+            `Ver las ${vertical.questions.length} preguntas y los aspectos que revisa`,
+          )}
+        </summary>
+        <ol className="mt-4 space-y-4">
+          {vertical.questions.map((question, index) => {
+            const isContext = question.context || question.weight === 0;
+            return (
+              <li key={question.id}>
+                <p className="text-xs font-medium tracking-[0.08em] uppercase" style={{ color: C.mid }}>
+                  {index + 1}. {t(question.topicEn, question.topic)}
+                  {isContext && (
+                    <span className="ml-2 font-normal normal-case tracking-normal text-neutral-500 dark:text-neutral-400">
+                      {t("Context · not scored", "Contexto · no puntúa")}
+                    </span>
+                  )}
+                </p>
+                <p className="mt-1 text-sm leading-relaxed text-neutral-700 dark:text-neutral-200">
+                  {t(question.questionEn, question.question)}
+                </p>
+              </li>
+            );
+          })}
+        </ol>
+      </details>
+    </section>
   );
 }
 

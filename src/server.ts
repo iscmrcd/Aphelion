@@ -37,24 +37,42 @@ async function normalizeCatastrophicSsrResponse(response: Response): Promise<Res
   });
 }
 
+const NON_DOCUMENT_PATH =
+  /^\/(?:api|_serverFn|_server|__l5e|assets|images|fonts|media|videos|@vite|src|node_modules|\.well-known)(?:\/|$)/;
+
+function isDocumentPath(pathname: string): boolean {
+  const normalized = pathname.replace(/\/+$/, "") || "/";
+  if (normalized === "/sitemap.xml" || normalized === "/robots.txt") return false;
+  if (NON_DOCUMENT_PATH.test(normalized)) return false;
+  // Public files are assets even when their directory is not listed above.
+  return !(normalized.split("/").pop() ?? "").includes(".");
+}
+
 /**
- * Canonical URLs on this site never end in a slash. The router already sends
- * "/seo/" to "/seo", but with a 307 (temporary), so Google kept the slashed
- * URL as a page of its own and Search Console reported
- * /recursos/diagnostico/ as a soft 404. A 301 tells Google the slashed URL is
- * the same page and should be dropped from the index.
+ * Spanish owns the clean URL; English keeps ?lang=en and its own canonical.
+ * Normalize only document GET/HEAD requests and calculate both changes before
+ * returning, so /page/?lang=es reaches /page in one permanent redirect.
+ * Query context survives; fragments never reach the server. Unknown paths
+ * still continue to the router and return their real 404 after normalization.
  */
-function trailingSlashRedirect(request: Request): Response | null {
+export function canonicalDocumentRedirect(request: Request): Response | null {
   if (request.method !== "GET" && request.method !== "HEAD") return null;
   const url = new URL(request.url);
-  if (url.pathname.length <= 1 || !url.pathname.endsWith("/")) return null;
-  url.pathname = url.pathname.replace(/\/+$/, "") || "/";
+  if (!isDocumentPath(url.pathname)) return null;
+
+  const removeSlash = url.pathname.length > 1 && url.pathname.endsWith("/");
+  const languages = url.searchParams.getAll("lang");
+  const removeSpanish = languages.length > 0 && languages.every((lang) => lang === "es");
+  if (!removeSlash && !removeSpanish) return null;
+
+  if (removeSlash) url.pathname = url.pathname.replace(/\/+$/, "") || "/";
+  if (removeSpanish) url.searchParams.delete("lang");
   return new Response(null, { status: 301, headers: { location: url.toString() } });
 }
 
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
-    const redirect = trailingSlashRedirect(request);
+    const redirect = canonicalDocumentRedirect(request);
     if (redirect) return redirect;
     try {
       const handler = await getServerEntry();
