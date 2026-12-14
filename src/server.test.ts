@@ -64,6 +64,13 @@ test("RPC, API, assets, sitemap and robots stay outside document normalization",
   }
 });
 
+test("a fragment on a synthetic request survives normalization; real HTTP fragments never reach the server", () => {
+  assert.equal(
+    location("/contacto/?lang=es&servicio=web#form"),
+    "https://aphelion.mx/contacto?servicio=web#form",
+  );
+});
+
 test("unknown documents normalize without becoming a home redirect", () => {
   assert.equal(location("/ruta-inexistente/?lang=es"), "https://aphelion.mx/ruta-inexistente");
 });
