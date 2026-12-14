@@ -162,8 +162,6 @@ export function Diagnostico({ vertical }: { vertical: DiagnosticoVertical }) {
           )}
         </header>
 
-        {!done && <DiagnosticScope vertical={vertical} C={C} />}
-
         <div
           ref={cardRef}
           className="scroll-mt-24 rounded-[28px] border p-6 backdrop-blur-xl sm:p-9"
@@ -295,6 +293,10 @@ export function Diagnostico({ vertical }: { vertical: DiagnosticoVertical }) {
             )}
           </p>
         )}
+
+        {/* Below the card so the first question stays above the fold; still
+            server-rendered for anyone who wants to check the scope first. */}
+        {!done && <DiagnosticScope vertical={vertical} C={C} />}
       </div>
     </main>
   );
@@ -322,7 +324,7 @@ function DiagnosticScope({
   return (
     <section
       aria-labelledby="diagnostic-scope"
-      className="mb-6 rounded-[28px] border p-6 sm:p-8"
+      className="mt-10 rounded-[28px] border p-6 sm:p-8"
       style={{ borderColor: C.glassBorder, backgroundColor: C.glass }}
     >
       <h2
