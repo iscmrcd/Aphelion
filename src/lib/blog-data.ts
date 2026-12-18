@@ -87,6 +87,1432 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "tap-to-pay-iphone-mexico",
+    title: "Tap to Pay on iPhone in Mexico: Charging Cards With No Terminal",
+    titleEs: "Tap to Pay en iPhone en México: cobrar con tarjeta sin terminal",
+    category: "Automation",
+    categoryEs: "Automatización",
+    excerpt: "Apple enabled Tap to Pay on iPhone in Mexico on 24 March 2026. What it costs, which platforms offer it, the transaction ceiling nobody mentions, and the customers you still cannot charge.",
+    excerptEs: "Apple habilitó Tap to Pay en iPhone en México el 24 de marzo de 2026. Cuánto cuesta, qué plataformas lo ofrecen, el tope de monto que nadie menciona, y los clientes a los que aun así no les puedes cobrar.",
+    readingTime: 10,
+    date: "2026-12-18",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "Your iPhone can take card payments with **no terminal, no reader and no cable**. Apple enabled it in Mexico on **24 March 2026**, it works on **iPhone Xs or newer**, and you pay nothing until you sell. The part the launch coverage left out is the one that decides whether it works for you: there is a **ceiling on each charge**, and a customer whose card has no contactless antenna cannot pay you at all.",
+    ledeEs: "Tu iPhone puede cobrar con tarjeta **sin terminal, sin lector y sin cable**. Apple lo habilitó en México el **24 de marzo de 2026**, funciona en **iPhone Xs o posterior**, y no pagas nada hasta que vendes. Lo que la cobertura de lanzamiento dejó fuera es justo lo que decide si te sirve: hay un **tope por cobro**, y a un cliente cuya tarjeta no tiene antena sin contacto no le puedes cobrar.",
+    sections: [
+      {
+        id: "que-es-y-desde-cuando",
+        heading: "What it is, and since when",
+        headingEs: "Qué es, y desde cuándo",
+        body: [
+          "Apple's newsroom in Mexico published the announcement on **24 March 2026**. Tap to Pay on iPhone lets a business accept contactless payments in person using only an iPhone and a compatible iOS app, with **no additional hardware or payment terminal**.",
+          "It runs on **iPhone Xs or later** with the latest version of iOS. The customer holds their contactless debit or credit card, iPhone, Apple Watch or digital wallet near the top of your iPhone, and the payment completes over NFC. It accepts Apple Pay and other digital wallets, plus contactless cards from **American Express, Mastercard and Visa**.",
+          "Apple does not process the money itself. It works through payment platforms, and in Mexico the ones available from launch were **Adyen, Clip, Mercado Pago and Visa Acceptance Platform**. No bank appeared on that list. So the question \"what does Tap to Pay charge\" has no single answer: it charges whatever the platform you sign up with charges.",
+          "On privacy, Apple's own wording is specific: transactions are encrypted and processed using the Secure Element, and **Apple does not store card numbers or transaction information** on the device or on its servers. The exception it names in its footnotes is Store and Forward mode, which temporarily keeps encrypted card numbers on the iPhone."
+        ],
+        bodyEs: [
+          "El newsroom de Apple en México publicó el anuncio el **24 de marzo de 2026**. Tap to Pay en iPhone permite a un negocio aceptar pagos sin contacto en persona usando solo un iPhone y una app de iOS compatible, **sin hardware ni terminal de pago adicional**.",
+          "Funciona en **iPhone Xs o posterior** con la última versión de iOS. El cliente acerca su tarjeta de débito o crédito sin contacto, su iPhone, su Apple Watch o su cartera digital a la parte superior de tu iPhone, y el pago se completa por NFC. Acepta Apple Pay y otras carteras digitales, más tarjetas sin contacto de **American Express, Mastercard y Visa**.",
+          "Apple no procesa el dinero. Funciona a través de plataformas de cobro, y en México las disponibles desde el lanzamiento fueron **Adyen, Clip, Mercado Pago y Visa Acceptance Platform**. Ningún banco apareció en esa lista. Así que la pregunta \"cuánto cobra Tap to Pay\" no tiene una sola respuesta: cobra lo que cobre la plataforma con la que te des de alta.",
+          "En privacidad, las palabras de Apple son específicas: las transacciones se cifran y se procesan usando el Secure Element, y **Apple no almacena números de tarjeta ni información de las transacciones** en el dispositivo ni en sus servidores. La excepción que menciona en sus notas al pie es el modo Guardar y Reenviar, que almacena temporalmente números cifrados en el iPhone."
+        ],
+      },
+      {
+        id: "cuanto-cuesta",
+        heading: "What it actually costs",
+        headingEs: "Cuánto cuesta realmente",
+        body: [
+          "Clip publishes its rate openly, so we can use it as the worked example. Verified on its own site on 18 de diciembre de 2026: Tap to Pay, on both iPhone and Android, costs **2.99% + $1 MXN + IVA per successful transaction**, with **no monthly rent and no minimum**. You pay only when you sell.",
+          "Note what that implies, because it is the opposite of what most people assume. On the same date, Clip's promotional rate for its **physical terminals** was **2.59% + $1**, valid \"hasta fin de año\". **Charging with your phone was the more expensive option, not the cheaper one.** What you save is the hardware, not the commission.",
+          "And the advertised percentage is not what leaves your account. IVA applies **to the commission**, not to the sale. Clip's own calculator spells it out on a $1,000 sale: commission $26.90, IVA on the commission $4.30, you receive $968.80. That is **$31.20 on $1,000, or 3.12% effective**, from a headline of 2.59%. We take that arithmetic apart in [what a card terminal really charges you](/blog/cuanto-cobra-realmente-una-terminal).",
+          "Mercado Pago, the other launch platform, is reported to charge 3.5% + IVA on its Point terminal. We could not read its site directly, so we flag that figure as reported rather than verified."
+        ],
+        bodyEs: [
+          "Clip publica su tarifa abiertamente, así que la usamos como ejemplo trabajado. Verificado en su propio sitio el 18 de diciembre de 2026: Tap to Pay, tanto en iPhone como en Android, cuesta **2.99% + $1 MXN + IVA por transacción exitosa**, **sin renta mensual y sin mínimos**. Solo pagas cuando vendes.",
+          "Fíjate en lo que eso implica, porque es lo contrario de lo que casi todos suponen. En esa misma fecha, la tarifa promocional de Clip para sus **terminales físicas** era de **2.59% + $1**, vigente \"hasta fin de año\". **Cobrar con el celular salía más caro, no más barato.** Lo que te ahorras es el hardware, no la comisión.",
+          "Y el porcentaje anunciado no es lo que sale de tu cuenta. El IVA se aplica **sobre la comisión**, no sobre la venta. La propia calculadora de Clip lo deletrea en una venta de $1,000: comisión $26.90, IVA de la comisión $4.30, recibes $968.80. Son **$31.20 sobre $1,000, o 3.12% efectivo**, partiendo de un titular de 2.59%. Esa aritmética la desarmamos en [cuánto cobra realmente una terminal](/blog/cuanto-cobra-realmente-una-terminal).",
+          "De Mercado Pago, la otra plataforma de lanzamiento, se reporta una comisión de 3.5% + IVA en su terminal Point. No pudimos leer su sitio directamente, así que marcamos esa cifra como reportada, no verificada."
+        ],
+      },
+      {
+        id: "el-tope-por-cobro",
+        heading: "The ceiling on each charge, and why providers disagree about it",
+        headingEs: "El tope por cobro, y por qué los proveedores no se ponen de acuerdo",
+        body: [
+          "This is the part that decides whether Tap to Pay fits your business, and it is almost absent from the coverage.",
+          "Clip states on its own page that with Tap to Pay you can charge **from $5 to a maximum of $1,000 MXN**, and describes that ceiling as \"un límite aplicable a todas las soluciones de pago sin contacto en México, el cual es establecido por los emisores, redes y proveedores de servicios de pago\". In other words, Clip presents it as an industry rule, not a Clip rule.",
+          "Except Mercado Pago is reported to publish a maximum of **$3,000** per charge on its Point Tap page. Two launch platforms, two different published ceilings. We could not verify Mercado Pago's figure directly because its site refuses automated access, so treat it as reported.",
+          "The reconciliation, as best the public record supports it: **$1,000 is the contactless ceiling without a PIN**. Above it, a solution needs **PIN on Glass**, where the customer types their PIN on the seller's own screen, and digital wallets such as Apple Pay can exceed the limit because the customer already authenticated on their own device. The press reported that the no-PIN ceiling rose from $400 to $1,000 in early 2025; we have not been able to confirm that against a primary source, so we report it as press rather than as fact.",
+          "The practical consequence does not depend on resolving the dispute. **Before you choose a platform, check its published ceiling against your average ticket.** A clinic charging $3,500 a consultation, a workshop invoicing $8,000 a repair or a contractor collecting a deposit cannot run on a solution capped at $1,000, however attractive the commission looks."
+        ],
+        bodyEs: [
+          "Esta es la parte que decide si Tap to Pay le queda a tu negocio, y está casi ausente de la cobertura.",
+          "Clip dice en su propia página que con Tap to Pay puedes cobrar **desde $5 hasta un máximo de $1,000 MXN**, y describe ese tope como \"un límite aplicable a todas las soluciones de pago sin contacto en México, el cual es establecido por los emisores, redes y proveedores de servicios de pago\". Es decir, Clip lo presenta como regla de la industria, no como regla de Clip.",
+          "Salvo que de Mercado Pago se reporta un máximo publicado de **$3,000** por cobro en su página de Point Tap. Dos plataformas de lanzamiento, dos topes publicados distintos. No pudimos verificar la cifra de Mercado Pago directamente porque su sitio rechaza el acceso automatizado, así que tómala como reportada.",
+          "La reconciliación, hasta donde el registro público la sostiene: **$1,000 es el tope de contactless sin NIP**. Por encima, una solución necesita **PIN on Glass**, donde el cliente teclea su NIP en la pantalla del propio vendedor, y las carteras digitales como Apple Pay pueden exceder el límite porque el cliente ya se autenticó en su dispositivo. La prensa reportó que ese techo sin NIP subió de $400 a $1,000 a principios de 2025; no hemos podido confirmarlo contra fuente primaria, así que lo reportamos como prensa y no como hecho.",
+          "La consecuencia práctica no depende de resolver la disputa. **Antes de elegir plataforma, compara su tope publicado contra tu ticket promedio.** Un consultorio que cobra $3,500 por consulta, un taller que factura $8,000 por una reparación o un contratista que recibe un anticipo no pueden operar con una solución topada en $1,000, por atractiva que se vea la comisión."
+        ],
+      },
+      {
+        id: "a-quien-no-le-puedes-cobrar",
+        heading: "The customer you still cannot charge",
+        headingEs: "El cliente al que aun así no le puedes cobrar",
+        body: [
+          "There is a second limit, and it has nothing to do with amounts. **The customer's card has to have a contactless antenna.** Clip says it plainly: if the card is magnetic stripe only, or a traditional chip card with no antenna, your phone cannot read it, and it recommends a physical terminal such as the Clip Plus 2 for those cases.",
+          "That matters more in Mexico than the launch coverage suggested. Every card without the little waves icon is a sale you lose if the phone is your only way to charge. Apple's own footnote hedges the same way: \"algunas tarjetas sin contacto podrían no ser aceptadas\".",
+          "You also need internet. The phone has to be on Wi-Fi or mobile data to authorise the transaction in real time, exactly like a traditional terminal. A market stall with no signal does not become a payment terminal because the app is installed.",
+          "So the realistic reading of Tap to Pay is not \"the terminal is dead\". It is **a second way to charge that costs no hardware, covers contactless cards and wallets up to a ceiling, and needs a backup for everything else**."
+        ],
+        bodyEs: [
+          "Hay un segundo límite, y no tiene nada que ver con montos. **La tarjeta del cliente tiene que traer antena sin contacto.** Clip lo dice sin rodeos: si la tarjeta es solo de banda magnética, o de chip tradicional sin antena, tu celular no la puede leer, y recomienda una terminal física como la Clip Plus 2 para esos casos.",
+          "Eso pesa más en México de lo que sugirió la cobertura de lanzamiento. Cada tarjeta sin el iconito de ondas es una venta que pierdes si el celular es tu única forma de cobrar. La propia nota al pie de Apple se cubre igual: \"algunas tarjetas sin contacto podrían no ser aceptadas\".",
+          "También necesitas internet. El celular tiene que estar en Wi-Fi o datos móviles para autorizar la transacción en tiempo real, igual que una terminal tradicional. Un puesto sin señal no se convierte en terminal de pago porque la app esté instalada.",
+          "Entonces la lectura realista de Tap to Pay no es \"se acabaron las terminales\". Es **una segunda forma de cobrar que no cuesta hardware, cubre tarjetas sin contacto y carteras hasta cierto tope, y necesita respaldo para todo lo demás**."
+        ],
+      },
+      {
+        id: "como-se-activa",
+        heading: "How you actually turn it on",
+        headingEs: "Cómo se activa realmente",
+        body: [
+          "There is no Apple contract to sign and no device to buy. The whole process runs through the payment platform.",
+          "With Clip, which publishes its requirements, it comes down to four things: an **iPhone XS or newer** with the latest iOS, the **Clip app** installed, an **active account** (it says registration takes about five minutes from the app, with identity validation), and an internet connection. Then you enter the amount in the app, show the screen to the customer, they hold their card or device over the top of the iPhone for a couple of seconds, and the confirmation appears. The receipt goes out by SMS or email at no cost.",
+          "Apple maintains the official list of countries and regions where Tap to Pay on iPhone is available, at developer.apple.com/tap-to-pay/regions/, which is the place to check rather than a blog if you operate across borders."
+        ],
+        bodyEs: [
+          "No hay contrato que firmar con Apple ni dispositivo que comprar. Todo el proceso corre por la plataforma de cobro.",
+          "Con Clip, que publica sus requisitos, se reduce a cuatro cosas: un **iPhone XS o más reciente** con el iOS más reciente, la **app de Clip** instalada, una **cuenta activa** (dice que el registro toma unos cinco minutos desde la app, con validación de identidad), y conexión a internet. Después capturas el monto en la app, le muestras la pantalla al cliente, él sostiene su tarjeta o dispositivo sobre la parte superior del iPhone un par de segundos, y aparece la confirmación. El comprobante sale por SMS o correo sin costo.",
+          "Apple mantiene la lista oficial de países y regiones donde Tap to Pay en iPhone está disponible, en developer.apple.com/tap-to-pay/regions/, que es el lugar a consultar en vez de un blog si operas entre fronteras."
+        ],
+      },
+      {
+        id: "android-tambien",
+        heading: "Android does the same thing, with its own requirements",
+        headingEs: "Android hace lo mismo, con sus propios requisitos",
+        body: [
+          "If your phone is not an iPhone, you are not excluded. Clip runs the same feature on Android at the same commission, **2.99% + $1 + IVA**, with the same $5 to $1,000 range, and asks for **Android 10 or later with NFC active**.",
+          "The difference worth knowing is institutional rather than technical. Tap to Pay on iPhone is an Apple programme with a published country list and published partners, so what is available and where is easy to verify. On Android the capability depends on the app and the handset, and there is no equivalent single registry to check against.",
+          "Either way the economics are identical: no hardware, no rent, commission per sale, and a ceiling you need to compare with your ticket."
+        ],
+        bodyEs: [
+          "Si tu teléfono no es iPhone, no quedas fuera. Clip corre la misma función en Android con la misma comisión, **2.99% + $1 + IVA**, con el mismo rango de $5 a $1,000, y pide **Android 10 o superior con NFC activo**.",
+          "La diferencia que vale la pena conocer es institucional, no técnica. Tap to Pay en iPhone es un programa de Apple con lista de países y socios publicada, así que qué hay disponible y dónde es fácil de verificar. En Android la capacidad depende de la app y del equipo, y no existe un registro único equivalente contra el cual confirmarlo.",
+          "De cualquier forma la economía es idéntica: sin hardware, sin renta, comisión por venta, y un tope que necesitas comparar con tu ticket."
+        ],
+      },
+      {
+        id: "te-conviene",
+        heading: "Does it fit your business",
+        headingEs: "Si te conviene o no",
+        body: [
+          "Tap to Pay earns its place when the hardware is the obstacle and the tickets are small: a stall, a delivery, a fair, a queue at peak hour, a professional who charges on site a few times a week, a second point of sale you did not want to buy a terminal for.",
+          "It does not replace a terminal when your average ticket sits above the published ceiling, when a meaningful share of your customers carry cards with no antenna, when you need to print a paper receipt, or when you charge where there is no signal.",
+          "The decision between the two is its own article: [physical terminal or charging with your phone](/blog/terminal-fisica-o-cobrar-con-el-celular) works through it with numbers. And before you sign with anyone, two neighbouring costs decide more than the commission does: [when the money actually lands in your account](/blog/cuando-te-depositan-el-dinero-de-tus-ventas) and [what months without interest really cost you](/blog/cuanto-cuestan-los-meses-sin-intereses).",
+          "Every rate on this page was read on the provider's own site on 18 de diciembre de 2026, and rates in this market move with monthly promotions. Check the figure before you decide on it. If what you want is for the charging, the invoicing and the record of the sale to stop being three separate chores, that is the part we build: [AI and automation for your business](/servicios/automatizacion)."
+        ],
+        bodyEs: [
+          "Tap to Pay se gana su lugar cuando el hardware es el obstáculo y los tickets son chicos: un puesto, una entrega, una feria, la fila en hora pico, un profesionista que cobra en sitio unas veces por semana, un segundo punto de cobro para el que no querías comprar terminal.",
+          "No sustituye una terminal cuando tu ticket promedio está arriba del tope publicado, cuando una parte importante de tus clientes trae tarjetas sin antena, cuando necesitas imprimir un comprobante en papel, o cuando cobras donde no hay señal.",
+          "La decisión entre las dos es un artículo aparte: [terminal física o cobrar con el celular](/blog/terminal-fisica-o-cobrar-con-el-celular) la trabaja con números. Y antes de firmar con nadie, dos costos vecinos deciden más que la comisión: [cuándo te depositan el dinero de tus ventas](/blog/cuando-te-depositan-el-dinero-de-tus-ventas) y [cuánto te cuestan realmente los meses sin intereses](/blog/cuanto-cuestan-los-meses-sin-intereses).",
+          "Cada tarifa de esta página se leyó en el sitio del proveedor el 18 de diciembre de 2026, y las tarifas de este mercado se mueven con promociones mensuales. Verifica la cifra antes de decidir sobre ella. Si lo que quieres es que el cobro, la factura y el registro de la venta dejen de ser tres tareas separadas, esa parte sí la construimos: [IA y automatizaciones para tu negocio](/servicios/automatizacion)."
+        ],
+      }
+    ],
+    gradient: "from-slate-800 to-zinc-950",
+    faq: [
+      {
+        q: "¿Desde cuándo está disponible Tap to Pay en iPhone en México?",
+        qEn: "Since when is Tap to Pay on iPhone available in Mexico?",
+        a: "Desde el 24 de marzo de 2026, según el anuncio publicado por Apple en su newsroom de México. Funciona en iPhone Xs o posterior con la última versión de iOS.",
+        aEn: "Since 24 March 2026, according to the announcement published by Apple in its Mexico newsroom. It works on iPhone Xs or later with the latest version of iOS.",
+      },
+      {
+        q: "¿Qué plataformas ofrecen Tap to Pay en iPhone en México?",
+        qEn: "Which platforms offer Tap to Pay on iPhone in Mexico?",
+        a: "Apple nombró a Adyen, Clip, Mercado Pago y Visa Acceptance Platform como las primeras plataformas en México. Ningún banco apareció en esa lista de lanzamiento. La comisión que pagas es la de la plataforma que elijas, no la de Apple.",
+        aEn: "Apple named Adyen, Clip, Mercado Pago and Visa Acceptance Platform as the first platforms in Mexico. No bank appeared on that launch list. The commission you pay is the platform's, not Apple's.",
+      },
+      {
+        q: "¿Cuál es el monto máximo que puedo cobrar con Tap to Pay?",
+        qEn: "What is the maximum I can charge with Tap to Pay?",
+        a: "Depende del proveedor y no hay acuerdo entre ellos. Clip publica un rango de $5 a $1,000 MXN y lo describe como un límite de toda la industria en México. De Mercado Pago se reporta un máximo de $3,000 en Point Tap, cifra que no pudimos verificar en su sitio. El tope de $1,000 corresponde al contactless sin NIP; arriba de eso se requiere que la solución soporte PIN on Glass. Verifica el tope publicado del proveedor antes de contratar.",
+        aEn: "It depends on the provider and they do not agree. Clip publishes a range of $5 to $1,000 MXN and describes it as an industry-wide limit in Mexico. Mercado Pago is reported to publish a maximum of $3,000 on Point Tap, a figure we could not verify on its site. The $1,000 ceiling corresponds to contactless without a PIN; above that the solution needs to support PIN on Glass. Check the provider's published ceiling before signing up.",
+      },
+      {
+        q: "¿Cuánto cobra de comisión Tap to Pay?",
+        qEn: "What commission does Tap to Pay charge?",
+        a: "Apple no cobra comisión: cobra la plataforma. Clip publica 2.99% + $1 MXN + IVA por transacción exitosa, sin renta mensual ni mínimos, verificado en su sitio el 18 de diciembre de 2026. Ojo: ese día su tarifa promocional para terminales físicas era menor, 2.59% + $1.",
+        aEn: "Apple charges no commission: the platform does. Clip publishes 2.99% + $1 MXN + IVA per successful transaction, with no monthly rent or minimums, verified on its site on 18 December 2026. Note that on the same day its promotional rate for physical terminals was lower, 2.59% + $1.",
+      },
+      {
+        q: "¿Puedo cobrarle a un cliente cuya tarjeta no es sin contacto?",
+        qEn: "Can I charge a customer whose card is not contactless?",
+        a: "No. La tarjeta del cliente debe traer el icono de ondas (NFC). Si es de banda magnética o de chip tradicional sin antena, el celular no la puede leer y necesitas una terminal física. Apple también advierte en sus notas que algunas tarjetas sin contacto podrían no ser aceptadas.",
+        aEn: "No. The customer's card must have the waves icon (NFC). If it is magnetic stripe or a traditional chip card with no antenna, the phone cannot read it and you need a physical terminal. Apple also warns in its footnotes that some contactless cards might not be accepted.",
+      },
+      {
+        q: "¿Necesito internet para cobrar con Tap to Pay?",
+        qEn: "Do I need internet to charge with Tap to Pay?",
+        a: "Sí. El dispositivo debe estar conectado a Wi-Fi o a datos móviles para procesar y autorizar la transacción en tiempo real, igual que una terminal tradicional.",
+        aEn: "Yes. The device must be connected to Wi-Fi or mobile data to process and authorise the transaction in real time, exactly like a traditional terminal.",
+      },
+      {
+        q: "¿Apple guarda los datos de la tarjeta de mi cliente?",
+        qEn: "Does Apple store my customer's card data?",
+        a: "Apple señala que las transacciones se cifran y procesan con el Secure Element, y que no almacena números de tarjeta ni información de las transacciones en el dispositivo ni en sus servidores. La excepción que menciona es el modo Guardar y Reenviar, que almacena temporalmente números cifrados en el iPhone.",
+        aEn: "Apple states that transactions are encrypted and processed with the Secure Element, and that it does not store card numbers or transaction information on the device or on its servers. The exception it names is Store and Forward mode, which temporarily stores encrypted card numbers on the iPhone.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "Tap to Pay iPhone Mexico",
+        "accept cards with iPhone",
+        "contactless payment iPhone business",
+        "Clip Tap to Pay",
+        "charge without terminal Mexico"
+      ],
+      keywordsEs: [
+        "tap to pay iphone méxico",
+        "cobrar con tarjeta sin terminal",
+        "cobrar con el celular méxico",
+        "tap to pay clip comisión",
+        "aceptar pagos con iphone"
+      ],
+    },
+  },
+  {
+    slug: "cuanto-cobra-realmente-una-terminal",
+    title: "What a Card Terminal Really Charges You in Mexico",
+    titleEs: "Cuánto cobra realmente una terminal en México",
+    category: "Automation",
+    categoryEs: "Automatización",
+    excerpt: "The advertised percentage is never what leaves your account. IVA applies to the commission, the fixed per-sale charge wrecks small tickets, and the cheapest provider changes depending on how much you charge. With the arithmetic, and the crossover points.",
+    excerptEs: "El porcentaje anunciado nunca es lo que sale de tu cuenta. El IVA se aplica sobre la comisión, el cargo fijo por venta destroza los tickets chicos, y el proveedor más barato cambia según cuánto cobras. Con la aritmética y los puntos de cruce.",
+    readingTime: 13,
+    date: "2026-12-18",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "Nobody in this market charges what they advertise, and they are not hiding it: the arithmetic is published, almost nobody does it. **IVA applies to the commission, not to the sale.** There is usually a **fixed charge per transaction** that barely matters on a $2,000 sale and is brutal on a $50 one. And the provider with the lowest headline rate **is not the cheapest for every ticket**. On a $50 sale, a published 2.9% works out to 9.16%.",
+    ledeEs: "Nadie en este mercado cobra lo que anuncia, y no lo están escondiendo: la aritmética está publicada, casi nadie la hace. **El IVA se aplica sobre la comisión, no sobre la venta.** Normalmente hay un **cargo fijo por transacción** que casi no pesa en una venta de $2,000 y es brutal en una de $50. Y el proveedor con la tarifa más baja en el anuncio **no es el más barato para todos los tickets**. En una venta de $50, un 2.9% publicado sale en 9.16%.",
+    sections: [
+      {
+        id: "las-cinco-variables",
+        heading: "The five variables that decide what you pay",
+        headingEs: "Las cinco variables que deciden lo que pagas",
+        body: [
+          "Comparing terminals by their advertised percentage is like comparing cars by their top speed. The number is real and it tells you almost nothing. Five things decide your actual cost:",
+          "**The base commission**, the percentage everyone advertises. **The IVA**, which applies on top of that commission. **The fixed charge per transaction**, one or two or four pesos per sale depending on the provider. **The settlement term**, how many days your money takes to become usable. And **what you actually get charged**, which several providers state openly may differ from the published rate after they review your business.",
+          "The rest of this page works through each one with figures read on each provider's own site on 18 de diciembre de 2026. Rates in this market move with monthly promotions, so treat every number here as dated, and check it before you sign anything."
+        ],
+        bodyEs: [
+          "Comparar terminales por su porcentaje anunciado es como comparar coches por su velocidad máxima. El número es real y no te dice casi nada. Cinco cosas deciden tu costo real:",
+          "**La comisión base**, el porcentaje que todos anuncian. **El IVA**, que se aplica encima de esa comisión. **El cargo fijo por transacción**, uno o dos o cuatro pesos por venta según el proveedor. **El plazo de depósito**, cuántos días tarda tu dinero en volverse usable. Y **lo que realmente te van a cobrar**, que varios proveedores declaran abiertamente que puede diferir de la tarifa publicada después de revisar tu negocio.",
+          "El resto de esta página trabaja cada una con cifras leídas en el sitio de cada proveedor el 18 de diciembre de 2026. Las tarifas de este mercado se mueven con promociones mensuales, así que toma cada número de aquí como fechado, y verifícalo antes de firmar nada."
+        ],
+      },
+      {
+        id: "el-iva-va-sobre-la-comision",
+        heading: "The IVA goes on the commission, not on the sale",
+        headingEs: "El IVA va sobre la comisión, no sobre la venta",
+        body: [
+          "This is the single most misunderstood point, and it cuts both ways: it is **less bad** than people fear, and **worse** than the advertised number suggests.",
+          "It is less bad because the IVA is not 16% of your sale. It is 16% of the commission. On a $1,000 sale with a 2.59% commission, the IVA is not $160, it is $4.30.",
+          "It is worse than advertised because that IVA is still yours to pay. Clip's own calculator lays it out on a $1,000 sale: commission $26.90, IVA on the commission $4.30, you receive $968.80. So the real cost is **$31.20, or 3.12%**, from a headline of 2.59%.",
+          "The shortcut: **multiply the advertised rate by 1.16**. A 3.5% becomes 4.06%. A 2.9% becomes 3.364%. A 3.6% becomes 4.176%. Two providers confirm this independently on their own pages: Clip through its calculator, and Billpocket by publishing a months-without-interest table whose totals already include IVA. On Billpocket's 24-month row: 22.99% surcharge plus 3.5% commission equals 26.49%, times 1.16 equals the **30.73%** it prints.",
+          "If a comparison article you read does not multiply by 1.16, it is understating every number on its table by about a sixth."
+        ],
+        bodyEs: [
+          "Este es el punto peor entendido, y corta para los dos lados: es **menos grave** de lo que la gente teme, y **peor** de lo que sugiere el número anunciado.",
+          "Es menos grave porque el IVA no es el 16% de tu venta. Es el 16% de la comisión. En una venta de $1,000 con comisión de 2.59%, el IVA no son $160, son $4.30.",
+          "Es peor de lo anunciado porque ese IVA igual lo pagas tú. La propia calculadora de Clip lo deja escrito en una venta de $1,000: comisión $26.90, IVA de la comisión $4.30, recibes $968.80. El costo real son **$31.20, o 3.12%**, partiendo de un titular de 2.59%.",
+          "El atajo: **multiplica la tarifa anunciada por 1.16**. Un 3.5% se vuelve 4.06%. Un 2.9% se vuelve 3.364%. Un 3.6% se vuelve 4.176%. Dos proveedores lo confirman por separado en sus propias páginas: Clip con su calculadora, y Billpocket al publicar una tabla de meses sin intereses cuyos totales ya traen IVA. En su renglón de 24 meses: 22.99% de sobretasa más 3.5% de comisión son 26.49%, por 1.16 da el **30.73%** que imprime.",
+          "Si un artículo comparativo que leíste no multiplica por 1.16, está subestimando cada número de su tabla en cerca de una sexta parte."
+        ],
+      },
+      {
+        id: "el-cargo-fijo",
+        heading: "The fixed charge, and why your average ticket decides everything",
+        headingEs: "El cargo fijo, y por qué tu ticket promedio lo decide todo",
+        body: [
+          "Most providers add a fixed amount per transaction on top of the percentage. Clip adds **$1** on Tap to Pay. Openpay adds **$2.50**. Billpocket adds **nothing**. Mercado Pago is reported to add **$4** on its checkout, a figure we could not verify directly because its site refuses automated access.",
+          "A peso sounds irrelevant. On a $2,000 sale it is. On a $50 sale it is 2% all by itself, before the percentage and before IVA. That single detail reorders the whole market depending on what you sell.",
+          "The table below computes the real effective cost of three published rates across ticket sizes. The method is the same one Clip's calculator uses, and we checked it against their tool: our figures reproduce their $26.90, $4.30 and $968.80 exactly.",
+          "Read the first row. A business whose average sale is $50, a coffee shop, a juice stand, a bakery, pays **9.16% with the provider that advertises the lowest percentage of the three**, and **4.06% with the one that advertises the highest**. The headline rate pointed in exactly the wrong direction."
+        ],
+        bodyEs: [
+          "La mayoría de los proveedores suma un monto fijo por transacción encima del porcentaje. Clip suma **$1** en Tap to Pay. Openpay suma **$2.50**. Billpocket **no suma nada**. De Mercado Pago se reporta que suma **$4** en su checkout, cifra que no pudimos verificar directamente porque su sitio rechaza el acceso automatizado.",
+          "Un peso suena irrelevante. En una venta de $2,000 lo es. En una de $50 es 2% él solo, antes del porcentaje y antes del IVA. Ese único detalle reordena el mercado entero según lo que vendas.",
+          "La tabla de abajo calcula el costo efectivo real de tres tarifas publicadas a distintos tamaños de ticket. El método es el mismo que usa la calculadora de Clip, y lo verificamos contra su herramienta: nuestras cifras reproducen exacto sus $26.90, $4.30 y $968.80.",
+          "Lee el primer renglón. Un negocio con venta promedio de $50, una cafetería, un puesto de jugos, una panadería, paga **9.16% con el proveedor que anuncia el porcentaje más bajo de los tres**, y **4.06% con el que anuncia el más alto**. La tarifa del anuncio apuntaba exactamente al revés."
+        ],
+        diagram: {
+          kind: "table",
+          title: "Real effective cost by ticket size, IVA included",
+          titleEs: "Costo efectivo real por tamaño de ticket, con IVA",
+          note: "Calculated from rates published by each provider and read on their own sites on 18 December 2026: Clip Tap to Pay 2.99% + $1 + IVA, Openpay cards 2.9% + $2.50 + IVA, Billpocket 3.5% + IVA with no fixed charge. Method verified against Clip's own calculator. Rates move with promotions: check before deciding.",
+          noteEs: "Calculado a partir de tarifas publicadas por cada proveedor y leídas en sus propios sitios el 18 de diciembre de 2026: Clip Tap to Pay 2.99% + $1 + IVA, Openpay tarjetas 2.9% + $2.50 + IVA, Billpocket 3.5% + IVA sin cargo fijo. Método verificado contra la calculadora de Clip. Las tarifas se mueven con promociones: verifica antes de decidir.",
+          columns: [
+            {
+              label: "Clip Tap to Pay",
+              labelEs: "Clip Tap to Pay",
+            },
+            {
+              label: "Openpay",
+              labelEs: "Openpay",
+            },
+            {
+              label: "Billpocket",
+              labelEs: "Billpocket",
+            }
+          ],
+          rows: [
+            {
+              label: "Sale of $50",
+              labelEs: "Venta de $50",
+              cells: [
+                {
+                  text: "5.79%",
+                  textEs: "5.79%",
+                },
+                {
+                  text: "9.16%",
+                  textEs: "9.16%",
+                },
+                {
+                  text: "4.06%",
+                  textEs: "4.06%",
+                }
+              ],
+            },
+            {
+              label: "Sale of $100",
+              labelEs: "Venta de $100",
+              cells: [
+                {
+                  text: "4.63%",
+                  textEs: "4.63%",
+                },
+                {
+                  text: "6.26%",
+                  textEs: "6.26%",
+                },
+                {
+                  text: "4.06%",
+                  textEs: "4.06%",
+                }
+              ],
+            },
+            {
+              label: "Sale of $200",
+              labelEs: "Venta de $200",
+              cells: [
+                {
+                  text: "4.05%",
+                  textEs: "4.05%",
+                },
+                {
+                  text: "4.81%",
+                  textEs: "4.81%",
+                },
+                {
+                  text: "4.06%",
+                  textEs: "4.06%",
+                }
+              ],
+            },
+            {
+              label: "Sale of $500",
+              labelEs: "Venta de $500",
+              cells: [
+                {
+                  text: "3.70%",
+                  textEs: "3.70%",
+                },
+                {
+                  text: "3.94%",
+                  textEs: "3.94%",
+                },
+                {
+                  text: "4.06%",
+                  textEs: "4.06%",
+                }
+              ],
+            },
+            {
+              label: "Sale of $1,000",
+              labelEs: "Venta de $1,000",
+              cells: [
+                {
+                  text: "3.58%",
+                  textEs: "3.58%",
+                },
+                {
+                  text: "3.65%",
+                  textEs: "3.65%",
+                },
+                {
+                  text: "4.06%",
+                  textEs: "4.06%",
+                }
+              ],
+            },
+            {
+              label: "Sale of $3,000",
+              labelEs: "Venta de $3,000",
+              cells: [
+                {
+                  text: "3.51%",
+                  textEs: "3.51%",
+                },
+                {
+                  text: "3.46%",
+                  textEs: "3.46%",
+                },
+                {
+                  text: "4.06%",
+                  textEs: "4.06%",
+                }
+              ],
+            },
+            {
+              label: "Advertised rate",
+              labelEs: "Tarifa anunciada",
+              cells: [
+                {
+                  text: "2.99% + $1",
+                  textEs: "2.99% + $1",
+                },
+                {
+                  text: "2.9% + $2.50",
+                  textEs: "2.9% + $2.50",
+                },
+                {
+                  text: "3.5%",
+                  textEs: "3.5%",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "los-puntos-de-cruce",
+        heading: "The crossover points",
+        headingEs: "Los puntos de cruce",
+        body: [
+          "Because a fixed charge and a percentage grow differently, each pair of rates crosses at a specific ticket size. Below it one wins, above it the other does. These are the two crossovers from the rates in the table:",
+          "**Clip Tap to Pay against Billpocket crosses at about $196.** Below that sale amount Billpocket's 3.5% with no fixed charge is cheaper, despite advertising a higher percentage. Above it, Clip's 2.99% + $1 is cheaper.",
+          "**Openpay against Billpocket crosses at about $417.** Below that, Billpocket wins. The arithmetic is simple enough to redo with any pair: divide the difference in the fixed charges by the difference in the percentages.",
+          "The useful version of that for a business owner is not the formula. It is this: **work out your average ticket first, then pick the provider.** Doing it in the other order, which is what most people do because the advertisement arrives before the question, is how a coffee shop ends up on a rate designed for a furniture store."
+        ],
+        bodyEs: [
+          "Como un cargo fijo y un porcentaje crecen distinto, cada par de tarifas se cruza en un tamaño de ticket específico. Abajo de él gana una, arriba gana la otra. Estos son los dos cruces de las tarifas de la tabla:",
+          "**Clip Tap to Pay contra Billpocket se cruza cerca de los $196.** Abajo de ese monto de venta, el 3.5% sin cargo fijo de Billpocket sale más barato, a pesar de anunciar un porcentaje mayor. Arriba, sale más barato el 2.99% + $1 de Clip.",
+          "**Openpay contra Billpocket se cruza cerca de los $417.** Abajo de ahí gana Billpocket. La aritmética es lo bastante simple para rehacerla con cualquier par: divide la diferencia de los cargos fijos entre la diferencia de los porcentajes.",
+          "La versión útil de eso para un dueño de negocio no es la fórmula. Es esta: **saca tu ticket promedio primero, y después elige proveedor.** Hacerlo al revés, que es lo que hace casi todo el mundo porque el anuncio llega antes que la pregunta, es como una cafetería termina en una tarifa diseñada para una mueblería."
+        ],
+      },
+      {
+        id: "el-plazo-de-deposito",
+        heading: "The settlement term is a priced product",
+        headingEs: "El plazo de depósito es un producto con precio",
+        body: [
+          "There is a cost that never appears in the commission and that a business with tight cash flow feels more than the percentage: **how long your money takes to arrive**.",
+          "It is not an operational detail, it is a priced product. Mercado Pago is reported to publish a ladder on its checkout where you choose the release term and the rate moves with it: faster money, higher commission. Openpay publishes two card blocks with the **same commission** and different terms, **one business day** and **three business days**, without labelling on the page which is which beyond a banner about a preferential rate for BBVA customers. Billpocket publishes **next business day**. Clip offers immediate deposit through its own Clip Cuenta, including weekends and holidays.",
+          "The question to ask yourself is what a week of your sales held up costs you, because that is the real comparison. We work through it in [when they actually deposit your sales](/blog/cuando-te-depositan-el-dinero-de-tus-ventas)."
+        ],
+        bodyEs: [
+          "Hay un costo que nunca aparece en la comisión y que un negocio con flujo apretado siente más que el porcentaje: **cuánto tarda en llegarte tu dinero**.",
+          "No es un detalle operativo, es un producto con precio. De Mercado Pago se reporta una escalera en su checkout donde eliges el plazo de liberación y la tarifa se mueve con él: dinero más rápido, comisión más alta. Openpay publica dos bloques de tarjeta con la **misma comisión** y plazos distintos, **un día hábil** y **tres días hábiles**, sin etiquetar en la página cuál es cuál más allá de un banner sobre tarifa preferente para clientes BBVA. Billpocket publica **día hábil siguiente**. Clip ofrece depósito inmediato a través de su propia Clip Cuenta, incluso en fines de semana y días festivos.",
+          "La pregunta que conviene hacerte es cuánto te cuesta una semana de tus ventas detenida, porque esa es la comparación de verdad. La trabajamos en [cuándo te depositan el dinero de tus ventas](/blog/cuando-te-depositan-el-dinero-de-tus-ventas)."
+        ],
+      },
+      {
+        id: "la-tarifa-publicada-puede-no-ser-la-tuya",
+        heading: "The published rate may not be your rate",
+        headingEs: "La tarifa publicada puede no ser la tuya",
+        body: [
+          "Three things worth knowing before you treat any table, including ours, as a quote.",
+          "**Some providers say openly that the published rate may not apply to you.** Openpay's own commissions page carries this line: *\"Las comisiones aplicables están sujetas al análisis y aprobación previa de Openpay, por lo que podrían diferir de las tarifas publicadas en este sitio.\"* That is the provider telling you its price list is an opening position.",
+          "**Volume is negotiated.** Clip's shop invites businesses with high card volume to talk to an advisor about a more competitive commission, and routes businesses billing more than $100,000 MXN to a separate enterprise offering. The published rate is the small-merchant rate. If you bill well above that and you are paying list price, you are leaving the discount on the table by not asking.",
+          "**Some providers do not publish at all.** Press comparisons report that Getnet and Banorte do not publish their rate publicly. That is not a criticism, plenty of acquirers price per merchant, but it does mean any comparison table that assigns them a number is quoting something other than an official source. When you see one, check where the figure came from.",
+          "This is also why we do not publish a ranking. A ranking implies a winner that holds for everyone, and in this category the winner changes with your ticket, your volume, your card mix and the month."
+        ],
+        bodyEs: [
+          "Tres cosas que conviene saber antes de tomar cualquier tabla, incluida la nuestra, como una cotización.",
+          "**Algunos proveedores dicen abiertamente que la tarifa publicada puede no aplicarte.** La propia página de comisiones de Openpay trae esta línea: *\"Las comisiones aplicables están sujetas al análisis y aprobación previa de Openpay, por lo que podrían diferir de las tarifas publicadas en este sitio.\"* Ese es el proveedor diciéndote que su lista de precios es una posición de arranque.",
+          "**El volumen se negocia.** La tienda de Clip invita a los negocios con alto volumen de ventas con tarjeta a hablar con un asesor sobre una comisión más competitiva, y manda a los que facturan más de $100,000 MXN a una oferta empresarial aparte. La tarifa publicada es la del comercio chico. Si facturas bastante arriba de eso y estás pagando precio de lista, estás dejando el descuento en la mesa por no preguntar.",
+          "**Algunos proveedores no publican.** Comparativos de prensa reportan que Getnet y Banorte no publican su tarifa públicamente. No es una crítica, muchos adquirentes cotizan por comercio, pero sí significa que cualquier tabla comparativa que les asigne un número está citando algo que no es fuente oficial. Cuando veas una, revisa de dónde salió la cifra.",
+          "Por eso tampoco publicamos un ranking. Un ranking implica un ganador que aplica para todos, y en esta categoría el ganador cambia con tu ticket, tu volumen, la mezcla de tarjetas de tus clientes y el mes."
+        ],
+      },
+      {
+        id: "las-tarifas-caducan",
+        heading: "Rates have expiry dates, and the comparisons you read do not",
+        headingEs: "Las tarifas caducan, y los comparativos que lees no",
+        body: [
+          "On the day we checked, Clip's headline rate across its home page and shop was **2.59% + $1**, marked \"hasta fin de año\". A promotional rate with roughly two weeks left on it.",
+          "That is normal in this market and it is not a trap. The trap is the content around it. An article titled \"the best terminal commissions of 2026\" published in March was quoting a different number, and it is still ranking, still being read and still wrong. Searching found rates of 3.6%, 2.99% and 2.59% all presented as current, plus calculators quoting rates that belong to other countries.",
+          "So the durable skill is not knowing today's rate. It is **knowing how to read one**: multiply by 1.16, add the fixed charge against your own ticket, check the settlement term, and look for the line that says the published rate may not apply to you.",
+          "Every figure on this page carries the date it was read. When one of them stops matching the provider's site, the provider is right and we are out of date."
+        ],
+        bodyEs: [
+          "El día que lo revisamos, la tarifa de portada de Clip en su sitio y su tienda era **2.59% + $1**, marcada \"hasta fin de año\". Una tarifa promocional con unas dos semanas de vida por delante.",
+          "Eso es normal en este mercado y no es una trampa. La trampa es el contenido alrededor. Un artículo titulado \"las mejores comisiones de terminales 2026\" publicado en marzo citaba otro número, y sigue posicionado, sigue siendo leído y sigue equivocado. Buscando aparecen tarifas de 3.6%, 2.99% y 2.59% presentadas todas como vigentes, más calculadoras que citan tarifas de otros países.",
+          "Así que la habilidad duradera no es saberte la tarifa de hoy. Es **saber leer una**: multiplicar por 1.16, sumar el cargo fijo contra tu propio ticket, revisar el plazo de depósito, y buscar la línea que dice que la tarifa publicada puede no aplicarte.",
+          "Cada cifra de esta página trae la fecha en que se leyó. Cuando alguna deje de coincidir con el sitio del proveedor, el proveedor tiene la razón y nosotros estamos desactualizados."
+        ],
+      },
+      {
+        id: "como-comparar",
+        heading: "How to compare in ten minutes",
+        headingEs: "Cómo comparar en diez minutos",
+        body: [
+          "Open your sales from last month and get one number: **your average ticket**. Total charged on cards divided by number of card sales. Everything else follows from it.",
+          "Then, for each provider you are considering, fill in five fields: base commission, fixed charge per transaction, effective cost at your ticket (percentage times 1.16, plus the fixed charge times 1.16, divided by your ticket), settlement term, and the published maximum per charge if you are looking at phone-based charging. That last one disqualifies providers outright for some businesses, as we cover in [Tap to Pay on iPhone in Mexico](/blog/tap-to-pay-iphone-mexico).",
+          "If you offer instalments, do the same exercise again with the months-without-interest surcharge, because that is where the real money goes: [what months without interest really cost you](/blog/cuanto-cuestan-los-meses-sin-intereses) has the published tables, and the numbers are much larger than anything on this page.",
+          "And if what you want is for the charge, the receipt and the record of the sale to stop being three separate jobs that someone has to remember, that is the part we build rather than compare: [AI and automation for your business](/servicios/automatizacion)."
+        ],
+        bodyEs: [
+          "Abre tus ventas del mes pasado y saca un número: **tu ticket promedio**. Total cobrado con tarjeta entre número de ventas con tarjeta. Todo lo demás se desprende de ahí.",
+          "Después, por cada proveedor que estés considerando, llena cinco campos: comisión base, cargo fijo por transacción, costo efectivo a tu ticket (el porcentaje por 1.16, más el cargo fijo por 1.16, entre tu ticket), plazo de depósito, y el máximo publicado por cobro si estás viendo cobro con celular. Ese último descalifica proveedores de tajo para algunos negocios, como vemos en [Tap to Pay en iPhone en México](/blog/tap-to-pay-iphone-mexico).",
+          "Si ofreces mensualidades, repite el ejercicio con la sobretasa de meses sin intereses, porque ahí se va el dinero de verdad: [cuánto te cuestan realmente los meses sin intereses](/blog/cuanto-cuestan-los-meses-sin-intereses) trae las tablas publicadas, y los números son mucho más grandes que cualquiera de esta página.",
+          "Y si lo que quieres es que el cobro, el comprobante y el registro de la venta dejen de ser tres trabajos separados que alguien tiene que recordar, esa parte la construimos en vez de compararla: [IA y automatizaciones para tu negocio](/servicios/automatizacion)."
+        ],
+      }
+    ],
+    gradient: "from-neutral-800 to-zinc-950",
+    faq: [
+      {
+        q: "¿El IVA de la terminal se calcula sobre mi venta o sobre la comisión?",
+        qEn: "Is the terminal's IVA calculated on my sale or on the commission?",
+        a: "Sobre la comisión. En una venta de $1,000 con comisión de 2.59%, el IVA son $4.30, no $160. La calculadora oficial de Clip lo muestra así: comisión $26.90, IVA de la comisión $4.30, recibes $968.80.",
+        aEn: "On the commission. On a $1,000 sale with a 2.59% commission, the IVA is $4.30, not $160. Clip's official calculator shows it that way: commission $26.90, IVA on the commission $4.30, you receive $968.80.",
+      },
+      {
+        q: "¿Cómo calculo rápido lo que realmente me cobra una terminal?",
+        qEn: "How do I quickly work out what a terminal really charges me?",
+        a: "Multiplica la tarifa anunciada por 1.16 y súmale el cargo fijo por transacción, también con IVA, dividido entre tu ticket promedio. Un 3.5% sin cargo fijo es 4.06% real. Un 2.99% + $1 en una venta de $100 es 4.63% real.",
+        aEn: "Multiply the advertised rate by 1.16 and add the fixed charge per transaction, also with IVA, divided by your average ticket. A 3.5% with no fixed charge is 4.06% real. A 2.99% + $1 on a $100 sale is 4.63% real.",
+      },
+      {
+        q: "¿Cuál terminal cobra menos comisión en México?",
+        qEn: "Which terminal charges the lowest commission in Mexico?",
+        a: "Depende de tu ticket promedio, y cambia de proveedor según el monto. Con las tarifas publicadas que verificamos el 18 de diciembre de 2026: abajo de unos $196 por venta sale más barato Billpocket con 3.5% y sin cargo fijo, y arriba de ese monto sale más barato Clip Tap to Pay con 2.99% + $1. No existe un ganador único para todos los negocios.",
+        aEn: "It depends on your average ticket, and the provider changes with the amount. With the published rates we verified on 18 December 2026: below about $196 per sale Billpocket is cheaper at 3.5% with no fixed charge, and above that amount Clip Tap to Pay is cheaper at 2.99% + $1. There is no single winner for every business.",
+      },
+      {
+        q: "¿Por qué un 2.9% puede salir más caro que un 3.5%?",
+        qEn: "Why can a 2.9% end up more expensive than a 3.5%?",
+        a: "Por el cargo fijo por transacción. Un 2.9% + $2.50 en una venta de $50 sale en 9.16% efectivo con IVA, mientras que un 3.5% sin cargo fijo sale en 4.06% en cualquier monto. Entre más chico tu ticket, más pesa el cargo fijo.",
+        aEn: "Because of the fixed charge per transaction. A 2.9% + $2.50 on a $50 sale works out to 9.16% effective with IVA, while a 3.5% with no fixed charge is 4.06% at any amount. The smaller your ticket, the more the fixed charge weighs.",
+      },
+      {
+        q: "¿La tarifa que publica el proveedor es la que me van a cobrar?",
+        qEn: "Is the rate the provider publishes the one I will be charged?",
+        a: "No necesariamente. Openpay lo dice en su propia página de comisiones: las comisiones aplicables están sujetas a su análisis y aprobación previa, por lo que podrían diferir de las tarifas publicadas en el sitio. Clip, por su parte, invita a negociar a los negocios con alto volumen. Si facturas mucho y pagas precio de lista, conviene preguntar.",
+        aEn: "Not necessarily. Openpay says so on its own commissions page: applicable commissions are subject to its prior review and approval, so they could differ from the rates published on the site. Clip, for its part, invites high-volume businesses to negotiate. If you bill a lot and pay list price, it is worth asking.",
+      },
+      {
+        q: "¿Por qué los comparativos de comisiones que encuentro no coinciden entre sí?",
+        qEn: "Why do the commission comparisons I find not agree with each other?",
+        a: "Porque las tarifas cambian con promociones mensuales y casi ningún artículo pone fecha de verificación. Buscando aparecen 3.6%, 2.99% y 2.59% presentadas todas como la tarifa vigente de un mismo proveedor, además de calculadoras que citan tarifas de otros países. Revisa siempre la fecha del dato y su fuente.",
+        aEn: "Because rates change with monthly promotions and almost no article carries a verification date. Searching turns up 3.6%, 2.99% and 2.59% all presented as the same provider's current rate, plus calculators quoting rates from other countries. Always check the date of the figure and its source.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "card terminal commission Mexico",
+        "effective cost card terminal",
+        "IVA on terminal commission",
+        "compare payment terminals Mexico",
+        "Clip Openpay Billpocket commission"
+      ],
+      keywordsEs: [
+        "comisiones terminal punto de venta",
+        "cuánto cobra una terminal",
+        "iva comisión terminal",
+        "comparar terminales méxico",
+        "terminal que cobra menos comisión"
+      ],
+    },
+  },
+  {
+    slug: "terminal-fisica-o-cobrar-con-el-celular",
+    title: "Physical Terminal or Charging With Your Phone: How to Decide",
+    titleEs: "Terminal física o cobrar con el celular: cómo decidir",
+    category: "Automation",
+    categoryEs: "Automatización",
+    excerpt: "Charging with your phone costs no hardware, but it has a ceiling per charge, cannot read cards without an antenna and prints nothing. A decision worked through with the published prices and limits, not with opinions.",
+    excerptEs: "Cobrar con el celular no cuesta hardware, pero tiene tope por cobro, no lee tarjetas sin antena y no imprime nada. La decisión trabajada con los precios y límites publicados, no con opiniones.",
+    readingTime: 10,
+    date: "2026-12-18",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "The honest answer for most businesses is **both**, and the reason is not commercial, it is technical: the phone **cannot charge some of your customers at all**. Not because of the amount, but because their card has no contactless antenna. Decide this by starting with your average ticket and the cards your customers actually carry, not with the commission.",
+    ledeEs: "La respuesta honesta para la mayoría de los negocios es **las dos**, y la razón no es comercial, es técnica: el celular **no le puede cobrar a algunos de tus clientes**. No por el monto, sino porque su tarjeta no trae antena sin contacto. Esto se decide empezando por tu ticket promedio y por las tarjetas que de verdad traen tus clientes, no por la comisión.",
+    sections: [
+      {
+        id: "la-pregunta-mal-planteada",
+        heading: "The question is usually asked backwards",
+        headingEs: "La pregunta casi siempre se hace al revés",
+        body: [
+          "Almost everyone arrives at this decision asking which one is cheaper. It is the wrong first question, for a reason that surprised us while checking the rates: on the day we verified, **charging with the phone was the more expensive option at the same provider**.",
+          "Clip's published Tap to Pay rate was **2.99% + $1 + IVA**, while its promotional rate for physical terminals was **2.59% + $1**, valid until the end of the year. The phone saves you the hardware, not the commission.",
+          "So the decision is not about price. It is about **capability**: what each one can and cannot do, and which of your sales each one would have lost you."
+        ],
+        bodyEs: [
+          "Casi todos llegan a esta decisión preguntando cuál sale más barato. Es la primera pregunta equivocada, por una razón que nos sorprendió al verificar las tarifas: el día que lo revisamos, **cobrar con el celular era la opción más cara en el mismo proveedor**.",
+          "La tarifa publicada de Tap to Pay de Clip era **2.99% + $1 + IVA**, mientras que su tarifa promocional para terminales físicas era **2.59% + $1**, vigente hasta fin de año. El celular te ahorra el hardware, no la comisión.",
+          "Entonces la decisión no es de precio. Es de **capacidad**: qué puede y qué no puede hacer cada uno, y cuáles de tus ventas te habría perdido cada uno."
+        ],
+      },
+      {
+        id: "lo-que-el-celular-no-puede",
+        heading: "Four things the phone cannot do",
+        headingEs: "Cuatro cosas que el celular no puede hacer",
+        body: [
+          "**It cannot charge above its published ceiling.** Clip publishes a range of $5 to $1,000 per charge for Tap to Pay. Mercado Pago is reported to publish $3,000 for Point Tap, a figure we could not verify directly. Either way, if your average ticket sits above the ceiling of the provider you choose, the phone is not an option for your main sale.",
+          "**It cannot read a card without a contactless antenna.** This is the one that catches people out. Clip states it plainly: a magnetic stripe card, or a traditional chip card with no antenna, cannot be read by the phone, and it recommends a physical terminal for those cases. Apple hedges the same way in its own footnotes.",
+          "**It cannot print.** The receipt goes out by SMS or email. For most businesses that is fine and even preferable. For a business whose customers expect a printed ticket, or who need one to justify an expense on the spot, it is a daily friction.",
+          "**It cannot work without internet.** The phone needs Wi-Fi or mobile data to authorise in real time, the same as a terminal. A stall with no signal does not become a payment terminal because the app is installed."
+        ],
+        bodyEs: [
+          "**No puede cobrar arriba de su tope publicado.** Clip publica un rango de $5 a $1,000 por cobro para Tap to Pay. De Mercado Pago se reporta un tope de $3,000 para Point Tap, cifra que no pudimos verificar directamente. De cualquier forma, si tu ticket promedio está arriba del tope del proveedor que elijas, el celular no es opción para tu venta principal.",
+          "**No puede leer una tarjeta sin antena sin contacto.** Esta es la que agarra a la gente desprevenida. Clip lo dice sin rodeos: una tarjeta de banda magnética, o de chip tradicional sin antena, no la puede leer el celular, y recomienda una terminal física para esos casos. Apple se cubre igual en sus propias notas al pie.",
+          "**No puede imprimir.** El comprobante sale por SMS o correo. Para la mayoría de los negocios eso está bien y hasta es preferible. Para un negocio cuyos clientes esperan un ticket impreso, o que lo necesitan para comprobar un gasto en el momento, es una fricción diaria.",
+          "**No puede funcionar sin internet.** El celular necesita Wi-Fi o datos móviles para autorizar en tiempo real, igual que una terminal. Un puesto sin señal no se convierte en terminal de pago porque la app esté instalada."
+        ],
+      },
+      {
+        id: "lo-que-cuesta-la-terminal",
+        heading: "What the terminal costs before you sell anything",
+        headingEs: "Lo que cuesta la terminal antes de vender nada",
+        body: [
+          "The other side of the ledger is the hardware, and the spread is wide. These were Clip's published prices on 18 de diciembre de 2026, with the list price next to the promotional one, which tells you how much of this category is permanently on sale:",
+          "Clip Plus 2 at **$299** (list $499), the entry model that connects to your phone. Clip Ultra at **$799** (list $3,299). Clip Total 3 at **$999** (list $4,499), which works without a phone and prints. Clip Stand 2 at **$3,999** (list $4,499), a fixed counter point of sale. Plus accessories: Clip Box at $1,999 for cash, Clip Printer at $1,499, and thermal rolls at $10 for five.",
+          "Clip was also running a \"Terminal GRATIS\" offer defined as 100% cashback over 30 days, which is not the same as free: you pay, then the amount returns as cashback if you meet the terms. Read the conditions rather than the headline.",
+          "A useful way to frame the hardware is as a payback question. At the rates verified that day, the terminal's lower commission beat Tap to Pay by 0.40 percentage points, or about 0.46% once IVA is applied. Recovering a $299 Clip Plus 2 through that difference alone would take roughly **$64,000 in card sales**. If your volume gets there in a couple of months, the hardware pays for itself; if it takes you two years, you are buying capability, not savings. And note the caveat: that gap existed because the terminal rate was promotional."
+        ],
+        bodyEs: [
+          "El otro lado de la balanza es el hardware, y el rango es amplio. Estos eran los precios publicados de Clip el 18 de diciembre de 2026, con el precio de lista junto al promocional, que te dice qué tan permanentemente rebajada está esta categoría:",
+          "Clip Plus 2 en **$299** (lista $499), el modelo de entrada que se conecta a tu celular. Clip Ultra en **$799** (lista $3,299). Clip Total 3 en **$999** (lista $4,499), que funciona sin celular e imprime. Clip Stand 2 en **$3,999** (lista $4,499), un punto de venta fijo de mostrador. Más accesorios: Clip Box en $1,999 para efectivo, Clip Printer en $1,499, y rollos térmicos en $10 el paquete de cinco.",
+          "Clip también tenía una oferta de \"Terminal GRATIS\" definida como 100% de cashback en 30 días, que no es lo mismo que gratis: pagas, y el monto regresa como cashback si cumples los términos. Lee las condiciones en vez del titular.",
+          "Una forma útil de encuadrar el hardware es como pregunta de recuperación. A las tarifas verificadas ese día, la comisión menor de la terminal le ganaba a Tap to Pay por 0.40 puntos porcentuales, o cerca de 0.46% una vez aplicado el IVA. Recuperar una Clip Plus 2 de $299 solo por esa diferencia tomaría alrededor de **$64,000 en ventas con tarjeta**. Si tu volumen llega ahí en un par de meses, el hardware se paga solo; si te toma dos años, estás comprando capacidad, no ahorro. Y ojo con el matiz: esa diferencia existía porque la tarifa de la terminal era promocional."
+        ],
+      },
+      {
+        id: "matriz-de-decision",
+        heading: "Which one fits which business",
+        headingEs: "Cuál le queda a cuál negocio",
+        body: [
+          "Rather than a verdict, here is the mapping we use. Find the row that describes your sales and the answer falls out of it.",
+          "The pattern across the table is that **the phone is an excellent second point of charge and a poor only one**, unless your tickets are small and your customers carry contactless cards."
+        ],
+        bodyEs: [
+          "En vez de un veredicto, este es el mapeo que usamos. Encuentra el renglón que describe tus ventas y la respuesta se cae sola.",
+          "El patrón de toda la tabla es que **el celular es un excelente segundo punto de cobro y un mal punto único**, salvo que tus tickets sean chicos y tus clientes traigan tarjetas sin contacto."
+        ],
+        diagram: {
+          kind: "table",
+          title: "Average ticket and situation against the sensible option",
+          titleEs: "Ticket promedio y situación contra la opción sensata",
+          note: "Built from the limits published by each provider and read on their own sites on 18 December 2026. The ceiling per charge is the provider's; check it against your own ticket before signing up.",
+          noteEs: "Construida con los límites publicados por cada proveedor y leídos en sus propios sitios el 18 de diciembre de 2026. El tope por cobro es el del proveedor; verifícalo contra tu propio ticket antes de contratar.",
+          columns: [
+            {
+              label: "Sensible option",
+              labelEs: "Opción sensata",
+            },
+            {
+              label: "Why",
+              labelEs: "Por qué",
+            }
+          ],
+          rows: [
+            {
+              label: "Café, bakery, juice stand. Ticket under $200",
+              labelEs: "Cafetería, panadería, puesto de jugos. Ticket menor a $200",
+              cells: [
+                {
+                  text: "Phone is enough to start",
+                  textEs: "El celular basta para empezar",
+                },
+                {
+                  text: "Well under the ceiling, and no hardware to recover. Watch the fixed charge per transaction, which weighs most here.",
+                  textEs: "Muy debajo del tope, y sin hardware que recuperar. Cuida el cargo fijo por transacción, que es donde más pesa.",
+                }
+              ],
+            },
+            {
+              label: "Restaurant with table service",
+              labelEs: "Restaurante con servicio a mesa",
+              cells: [
+                {
+                  text: "Terminal, phone as backup",
+                  textEs: "Terminal, celular como respaldo",
+                },
+                {
+                  text: "Printed ticket, tips, several tables at once, and bills that cross the ceiling on a table for four.",
+                  textEs: "Ticket impreso, propinas, varias mesas a la vez, y cuentas que cruzan el tope en una mesa de cuatro.",
+                }
+              ],
+            },
+            {
+              label: "Clinic or consulting room. Ticket $1,500 and up",
+              labelEs: "Consultorio o clínica. Ticket de $1,500 en adelante",
+              cells: [
+                {
+                  text: "Terminal",
+                  textEs: "Terminal",
+                },
+                {
+                  text: "The ticket exceeds the published ceiling for phone charging, and patients often pay with cards that are not contactless.",
+                  textEs: "El ticket excede el tope publicado para cobro con celular, y muchos pacientes pagan con tarjetas que no son sin contacto.",
+                }
+              ],
+            },
+            {
+              label: "Deliveries, fairs, home visits",
+              labelEs: "Entregas, ferias, visitas a domicilio",
+              cells: [
+                {
+                  text: "Phone",
+                  textEs: "Celular",
+                },
+                {
+                  text: "Exactly what it was designed for. No hardware to carry or charge, and the receipt goes out by message.",
+                  textEs: "Justo para lo que fue diseñado. Sin hardware que cargar ni que mantener con batería, y el comprobante sale por mensaje.",
+                }
+              ],
+            },
+            {
+              label: "Workshop, contractor, deposits",
+              labelEs: "Taller, contratista, anticipos",
+              cells: [
+                {
+                  text: "Terminal, or payment link",
+                  textEs: "Terminal, o link de pago",
+                },
+                {
+                  text: "Amounts well above any phone ceiling. A payment link may suit better than either device.",
+                  textEs: "Montos muy arriba de cualquier tope de celular. Un link de pago puede quedar mejor que cualquiera de los dos aparatos.",
+                }
+              ],
+            },
+            {
+              label: "Shop with a queue at peak hour",
+              labelEs: "Tienda con fila en hora pico",
+              cells: [
+                {
+                  text: "Both",
+                  textEs: "Las dos",
+                },
+                {
+                  text: "The terminal at the counter, the phone as a second till that costs nothing while it sits idle.",
+                  textEs: "La terminal en el mostrador, el celular como segunda caja que no cuesta nada mientras está parada.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "los-dos-juntos",
+        heading: "Why both is usually the cheap answer",
+        headingEs: "Por qué las dos juntas suele ser la respuesta barata",
+        body: [
+          "Running both sounds like paying twice. It is not, because of how this market prices things: **charging with the phone has no monthly rent and no minimum**. Clip states it explicitly for Tap to Pay, on Android and on iPhone: no rent, no monthly fees, you pay only on a successful transaction.",
+          "So a phone sitting with the app installed costs **zero** until the day the terminal runs out of battery, or the queue doubles, or someone has to charge in the parking lot. It is the cheapest redundancy available to a small business, and it is the reason the question is rarely either-or.",
+          "The honest exception is the business whose tickets are all above the ceiling. For them the phone is not a backup, because it cannot take the sale at all. That business needs a second terminal, or a payment link."
+        ],
+        bodyEs: [
+          "Traer las dos suena a pagar doble. No lo es, por cómo este mercado pone precios: **cobrar con el celular no tiene renta mensual ni mínimos**. Clip lo dice explícito para Tap to Pay, en Android y en iPhone: sin rentas, sin mensualidades, solo pagas por transacción exitosa.",
+          "Entonces un celular con la app instalada cuesta **cero** hasta el día en que la terminal se queda sin batería, o la fila se duplica, o alguien tiene que cobrar en el estacionamiento. Es la redundancia más barata que tiene disponible un negocio chico, y es la razón por la que la pregunta pocas veces es una u otra.",
+          "La excepción honesta es el negocio cuyos tickets están todos arriba del tope. Para ese, el celular no es respaldo, porque no puede tomar la venta siquiera. Ese negocio necesita una segunda terminal, o un link de pago."
+        ],
+      },
+      {
+        id: "que-revisar-antes",
+        heading: "What to check before you commit",
+        headingEs: "Qué revisar antes de comprometerte",
+        body: [
+          "Four numbers, in this order. **Your average ticket**, which decides whether the ceiling disqualifies the phone and which fixed charge hurts you. **The published ceiling per charge** of the provider you are considering. **The share of your customers paying with contactless cards**, which you can estimate from a week of observation at the counter. And **the effective cost at your ticket**, which is the advertised rate times 1.16 plus the fixed charge, and which we work through in [what a card terminal really charges you](/blog/cuanto-cobra-realmente-una-terminal).",
+          "If you are leaning towards the phone, [Tap to Pay on iPhone in Mexico](/blog/tap-to-pay-iphone-mexico) has the requirements, the platforms and the limits. If what will decide it is cash flow rather than commission, read [when they actually deposit your sales](/blog/cuando-te-depositan-el-dinero-de-tus-ventas) first.",
+          "All prices and limits on this page were read on each provider's own site on 18 de diciembre de 2026 and move with promotions. And when the question stops being how to charge and becomes how the charge, the invoice and the record stop being three separate jobs, that is [AI and automation for your business](/servicios/automatizacion)."
+        ],
+        bodyEs: [
+          "Cuatro números, en este orden. **Tu ticket promedio**, que decide si el tope descalifica al celular y cuál cargo fijo te duele. **El tope publicado por cobro** del proveedor que estés considerando. **La proporción de tus clientes que paga con tarjeta sin contacto**, que puedes estimar con una semana de observación en el mostrador. Y **el costo efectivo a tu ticket**, que es la tarifa anunciada por 1.16 más el cargo fijo, y que trabajamos en [cuánto cobra realmente una terminal](/blog/cuanto-cobra-realmente-una-terminal).",
+          "Si te estás inclinando por el celular, [Tap to Pay en iPhone en México](/blog/tap-to-pay-iphone-mexico) trae los requisitos, las plataformas y los límites. Si lo que lo va a decidir es el flujo y no la comisión, lee antes [cuándo te depositan el dinero de tus ventas](/blog/cuando-te-depositan-el-dinero-de-tus-ventas).",
+          "Todos los precios y límites de esta página se leyeron en el sitio de cada proveedor el 18 de diciembre de 2026 y se mueven con promociones. Y cuando la pregunta deja de ser cómo cobrar y pasa a ser cómo lograr que el cobro, la factura y el registro dejen de ser tres trabajos separados, eso es [IA y automatizaciones para tu negocio](/servicios/automatizacion)."
+        ],
+      }
+    ],
+    gradient: "from-zinc-700 to-neutral-950",
+    faq: [
+      {
+        q: "¿Sale más barato cobrar con el celular que con terminal?",
+        qEn: "Is charging with the phone cheaper than with a terminal?",
+        a: "No necesariamente. El 18 de diciembre de 2026, la tarifa publicada de Tap to Pay de Clip era 2.99% + $1 + IVA y su tarifa promocional para terminales físicas era 2.59% + $1. El celular te ahorra el costo del hardware, no la comisión.",
+        aEn: "Not necessarily. On 18 December 2026, Clip's published Tap to Pay rate was 2.99% + $1 + IVA and its promotional rate for physical terminals was 2.59% + $1. The phone saves you the hardware cost, not the commission.",
+      },
+      {
+        q: "¿Puedo usar solo el celular y no comprar terminal?",
+        qEn: "Can I use only the phone and not buy a terminal?",
+        a: "Sí, si tu ticket promedio cabe debajo del tope publicado por tu proveedor y tus clientes pagan con tarjetas sin contacto o carteras digitales. No, si cobras montos altos, si necesitas imprimir comprobante, o si una parte de tus clientes trae tarjetas de banda o de chip sin antena, que el celular no puede leer.",
+        aEn: "Yes, if your average ticket fits under your provider's published ceiling and your customers pay with contactless cards or digital wallets. No, if you charge large amounts, need to print a receipt, or if some of your customers carry stripe or antenna-less chip cards, which the phone cannot read.",
+      },
+      {
+        q: "¿Cuánto cuesta una terminal Clip?",
+        qEn: "How much does a Clip terminal cost?",
+        a: "Precios publicados el 18 de diciembre de 2026: Clip Plus 2 $299 (lista $499), Clip Ultra $799 (lista $3,299), Clip Total 3 $999 (lista $4,499) y Clip Stand 2 $3,999 (lista $4,499). Accesorios: Clip Box $1,999, Clip Printer $1,499 y rollos térmicos $10 el paquete de cinco.",
+        aEn: "Prices published on 18 December 2026: Clip Plus 2 $299 (list $499), Clip Ultra $799 (list $3,299), Clip Total 3 $999 (list $4,499) and Clip Stand 2 $3,999 (list $4,499). Accessories: Clip Box $1,999, Clip Printer $1,499 and thermal rolls $10 for a pack of five.",
+      },
+      {
+        q: "¿Qué significa que la terminal sea gratis?",
+        qEn: "What does it mean that the terminal is free?",
+        a: "En la oferta que revisamos, gratis estaba definido como 100% de cashback en 30 días, con términos y condiciones aplicables. No es lo mismo que no pagar: pagas la terminal y el monto regresa como cashback si cumples las condiciones. Conviene leerlas antes de contar con ese dinero.",
+        aEn: "In the offer we reviewed, free was defined as 100% cashback over 30 days, with terms and conditions applying. That is not the same as not paying: you pay for the terminal and the amount comes back as cashback if you meet the conditions. It is worth reading them before counting on that money.",
+      },
+      {
+        q: "¿Conviene tener terminal y celular al mismo tiempo?",
+        qEn: "Is it worth having both a terminal and the phone?",
+        a: "En la mayoría de los casos sí, porque cobrar con el celular no tiene renta mensual ni mínimos: un celular con la app instalada no cuesta nada hasta el día que lo necesitas, cuando la terminal se queda sin batería o la fila se duplica. Es la redundancia más barata disponible para un negocio chico.",
+        aEn: "In most cases yes, because charging with the phone has no monthly rent or minimums: a phone with the app installed costs nothing until the day you need it, when the terminal runs out of battery or the queue doubles. It is the cheapest redundancy available to a small business.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "terminal or phone payments Mexico",
+        "Tap to Pay vs terminal",
+        "Clip terminal prices",
+        "accept cards small business Mexico"
+      ],
+      keywordsEs: [
+        "terminal o celular para cobrar",
+        "tap to pay o terminal",
+        "precios terminales clip",
+        "cobrar con tarjeta negocio pequeño"
+      ],
+    },
+  },
+  {
+    slug: "cuando-te-depositan-el-dinero-de-tus-ventas",
+    title: "When They Actually Deposit Your Card Sales, and What the Wait Costs",
+    titleEs: "Cuándo te depositan el dinero de tus ventas, y qué cuesta la espera",
+    category: "Automation",
+    categoryEs: "Automatización",
+    excerpt: "The speed of your money is a priced product, not an operational detail. What each provider publishes, why one business day can mean five, and how to work out what the wait is costing you.",
+    excerptEs: "La velocidad de tu dinero es un producto con precio, no un detalle operativo. Qué publica cada quién, por qué un día hábil puede significar cinco, y cómo calcular lo que te está costando la espera.",
+    readingTime: 10,
+    date: "2026-12-18",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "Everyone compares commissions. Almost nobody compares **when the money lands**, which for a business with tight cash flow matters more than a quarter of a percentage point. It is not a technical detail either: at least one provider publishes a **ladder where you choose the settlement term and the rate moves with it**. Faster money, higher commission. It is a product, and it has a price list.",
+    ledeEs: "Todo el mundo compara comisiones. Casi nadie compara **cuándo cae el dinero**, que para un negocio con el flujo apretado pesa más que un cuarto de punto porcentual. Tampoco es un detalle técnico: al menos un proveedor publica una **escalera donde eliges el plazo de liberación y la tarifa se mueve con él**. Dinero más rápido, comisión más alta. Es un producto, y tiene lista de precios.",
+    sections: [
+      {
+        id: "que-publica-cada-quien",
+        heading: "What each provider publishes",
+        headingEs: "Qué publica cada quién",
+        body: [
+          "These are the settlement terms read on each provider's own site on 18 de diciembre de 2026. Where we could not read the site directly, we say so rather than quoting a third party as if it were official.",
+          "**Clip** offers immediate deposit through its own Clip Cuenta, and states that it includes weekends and holidays. Note the condition: immediacy is tied to receiving the money into their account product, not to any bank account you choose.",
+          "**Billpocket** publishes **next business day**, to your bank account or card number, and offers a configurable monthly deposit limit.",
+          "**Openpay** publishes two card blocks with the **same commission**, 2.9% + $2.50 + IVA, and **different terms**: one says one business day, the other three business days. The page does not label which is which beyond a banner stating that BBVA customers have a preferential rate. For SPEI it publishes one business day, and for cash payments through Paynet, three business days.",
+          "**Mercado Pago** is reported to publish a ladder on its checkout: faster release, higher commission. We could not verify it directly because its site refuses automated access, so we flag it as reported.",
+          "A general warning that applies to all of them: the published term is the provider's commitment for the normal case. Reviews, disputes and first operations on a new account can take longer, and that is usually in the terms and conditions rather than on the pricing page."
+        ],
+        bodyEs: [
+          "Estos son los plazos de depósito leídos en el sitio de cada proveedor el 18 de diciembre de 2026. Donde no pudimos leer el sitio directamente, lo decimos en vez de citar a un tercero como si fuera oficial.",
+          "**Clip** ofrece depósito inmediato a través de su propia Clip Cuenta, y señala que incluye fines de semana y días festivos. Ojo con la condición: la inmediatez está atada a recibir el dinero en su producto de cuenta, no en cualquier cuenta bancaria que tú elijas.",
+          "**Billpocket** publica **día hábil siguiente**, a tu cuenta bancaria o número de tarjeta, y ofrece un límite mensual de depósitos configurable.",
+          "**Openpay** publica dos bloques de tarjeta con la **misma comisión**, 2.9% + $2.50 + IVA, y **plazos distintos**: uno dice un día hábil, el otro tres días hábiles. La página no etiqueta cuál es cuál más allá de un banner que indica que los clientes BBVA tienen tarifa preferente. Para SPEI publica un día hábil, y para pagos en efectivo por Paynet, tres días hábiles.",
+          "De **Mercado Pago** se reporta una escalera en su checkout: liberación más rápida, comisión más alta. No pudimos verificarlo directamente porque su sitio rechaza el acceso automatizado, así que lo marcamos como reportado.",
+          "Una advertencia general que aplica a todos: el plazo publicado es el compromiso del proveedor para el caso normal. Revisiones, aclaraciones y primeras operaciones de una cuenta nueva pueden tardar más, y eso suele estar en los términos y condiciones, no en la página de precios."
+        ],
+      },
+      {
+        id: "un-dia-habil-puede-ser-cinco",
+        heading: "One business day can mean five",
+        headingEs: "Un día hábil puede ser cinco",
+        body: [
+          "The phrase doing the heavy lifting in every one of those promises is **business day**, and it is worth reading literally.",
+          "A sale on Monday with a one-business-day term lands Tuesday. The same promise on a Friday sale lands Monday: three calendar days. The same promise on the Thursday before a long weekend lands on Tuesday: five calendar days, from a provider that advertises one day and is telling the truth.",
+          "Three business days behaves worse. A Friday sale under a three-business-day term arrives the following Wednesday, five calendar days later. Run it against the December holidays and a sale can sit for a week.",
+          "This is not an accusation against anyone, it is arithmetic that the business owner has to do and the pricing page does not. **The relevant question is not how many business days, it is which calendar day your busiest sales actually arrive.** For a restaurant that bills half its week on Friday and Saturday, a term expressed in business days is systematically worse than it looks."
+        ],
+        bodyEs: [
+          "La frase que carga todo el peso en cada una de esas promesas es **día hábil**, y conviene leerla literal.",
+          "Una venta del lunes con plazo de un día hábil cae el martes. La misma promesa en una venta del viernes cae el lunes: tres días naturales. La misma promesa en el jueves antes de un puente cae el martes: cinco días naturales, de un proveedor que anuncia un día y está diciendo la verdad.",
+          "Tres días hábiles se comporta peor. Una venta del viernes con plazo de tres días hábiles llega el miércoles siguiente, cinco días naturales después. Córrelo contra los días festivos de diciembre y una venta puede quedarse parada una semana.",
+          "Esto no es una acusación contra nadie, es aritmética que tiene que hacer el dueño y que la página de precios no hace. **La pregunta relevante no es cuántos días hábiles, es en qué día del calendario te caen tus ventas más fuertes.** Para un restaurante que factura la mitad de su semana en viernes y sábado, un plazo expresado en días hábiles es sistemáticamente peor de lo que aparenta."
+        ],
+      },
+      {
+        id: "la-velocidad-tiene-precio",
+        heading: "The speed has a published price",
+        headingEs: "La velocidad tiene precio publicado",
+        body: [
+          "The clearest proof that this is a product and not a technicality is that one provider sells it as a ladder. Mercado Pago is reported to publish, on its checkout, three release terms with three different rates: the money at once costs the most, fourteen days costs less, thirty days costs least. Same sale, same card, three prices depending on when you want your money.",
+          "Openpay shows the same logic in a different shape: two card blocks with **identical commission** and different terms, one and three business days. Whatever distinguishes them, the page makes clear that the settlement term is a variable the provider manages, not a constant of the system.",
+          "Clip answers it a third way, by offering immediacy conditional on holding its own account product.",
+          "Three providers, three commercial strategies, one shared fact: **your money's speed is negotiable, priced or conditional**. Which means it belongs on your comparison table next to the percentage, not in the fine print."
+        ],
+        bodyEs: [
+          "La prueba más clara de que esto es un producto y no un tecnicismo es que un proveedor lo vende como escalera. De Mercado Pago se reporta que publica, en su checkout, tres plazos de liberación con tres tarifas distintas: el dinero de inmediato cuesta más, a catorce días cuesta menos, a treinta días cuesta lo mínimo. Misma venta, misma tarjeta, tres precios según cuándo quieras tu dinero.",
+          "Openpay muestra la misma lógica en otra forma: dos bloques de tarjeta con **comisión idéntica** y plazos distintos, uno y tres días hábiles. Sea lo que sea que los distinga, la página deja claro que el plazo de depósito es una variable que el proveedor administra, no una constante del sistema.",
+          "Clip la responde de una tercera manera, ofreciendo inmediatez condicionada a tener su propio producto de cuenta.",
+          "Tres proveedores, tres estrategias comerciales, un hecho compartido: **la velocidad de tu dinero es negociable, tiene precio o está condicionada**. Lo que significa que va en tu tabla comparativa junto al porcentaje, no en la letra chica."
+        ],
+      },
+      {
+        id: "cuanto-te-cuesta-esperar",
+        heading: "Working out what the wait costs you",
+        headingEs: "Cómo calcular lo que te cuesta esperar",
+        body: [
+          "There is a way to put a number on this, and it turns a vague annoyance into a figure you can compare against a commission.",
+          "Start with your average daily card sales. A business taking $10,000 a day on cards has, under a three-business-day term, roughly **$30,000 of its own money permanently in transit**. That amount never arrives as a lump: it is a float that sits there as long as you keep selling.",
+          "Now ask what that $30,000 is worth to you. If you are financing inventory on a credit card or a short-term loan, it is worth whatever that costs you per month. If you are paying suppliers late and losing a prompt-payment discount, it is worth the discount. If you are simply running tight and occasionally cannot restock on a Monday, the cost is the sale you did not make, which is the most expensive version and the hardest to see.",
+          "Compare that against the commission difference. A quarter of a percentage point on $300,000 of monthly sales is $750. If moving to a provider that deposits faster costs you that $750 and releases $20,000 of permanent float, the arithmetic is no longer about the percentage. **For many small businesses, the settlement term is worth more than the rate they spend all their time comparing.**",
+          "The opposite case is just as real: a business with cash in the bank and no funding pressure should take the cheapest commission and let the money arrive whenever. The point is not that fast is better. It is that the two are priced against each other and almost nobody runs the comparison."
+        ],
+        bodyEs: [
+          "Hay una forma de ponerle número a esto, y convierte una molestia vaga en una cifra que puedes comparar contra una comisión.",
+          "Empieza por tus ventas diarias promedio con tarjeta. Un negocio que cobra $10,000 diarios con tarjeta tiene, bajo un plazo de tres días hábiles, alrededor de **$30,000 de su propio dinero permanentemente en tránsito**. Ese monto nunca llega de golpe: es un flotante que se queda ahí mientras sigas vendiendo.",
+          "Ahora pregúntate cuánto valen esos $30,000 para ti. Si estás financiando inventario con una tarjeta de crédito o un crédito de corto plazo, valen lo que eso te cueste al mes. Si estás pagando tarde a proveedores y perdiendo un descuento por pronto pago, valen el descuento. Si simplemente andas apretado y de repente no puedes resurtir un lunes, el costo es la venta que no hiciste, que es la versión más cara y la más difícil de ver.",
+          "Compara eso contra la diferencia de comisión. Un cuarto de punto porcentual sobre $300,000 de venta mensual son $750. Si cambiarte a un proveedor que deposita más rápido te cuesta esos $750 y te libera $20,000 de flotante permanente, la aritmética ya no es sobre el porcentaje. **Para muchos negocios chicos, el plazo de depósito vale más que la tarifa que se pasan todo el tiempo comparando.**",
+          "El caso contrario es igual de real: un negocio con dinero en el banco y sin presión de financiamiento debería tomar la comisión más barata y dejar que el dinero llegue cuando llegue. El punto no es que rápido sea mejor. Es que los dos tienen precio uno contra otro y casi nadie corre la comparación."
+        ],
+      },
+      {
+        id: "openpay-y-la-categoria",
+        heading: "A category note: a gateway is not a hand terminal",
+        headingEs: "Una nota de categoría: una pasarela no es una terminal de mano",
+        body: [
+          "One confusion worth clearing, because it produces unfair comparisons in both directions.",
+          "**Openpay, backed by BBVA, is a payment gateway and payment-link product for online charging.** Its own site offers payment links, a checkout gateway for your online store, buy now pay later, SPEI transfers, card payments and cash payments through roughly 32,000 Paynet locations. It does not sell a hand terminal for charging a customer standing in front of you.",
+          "So comparing Openpay's settlement term against Clip's is comparing two different jobs. If you sell in person, the relevant comparison is terminal against terminal. If you sell online or by link, Openpay competes with other gateways and the terminal providers' own online products, because Clip and Billpocket also offer links and checkouts.",
+          "The fair reading of a one-business-day term is therefore: for an online gateway, that is its published commitment, and it is the number to compare against other gateways, not against a point-of-sale terminal that deposits the same day. Which product you need comes first; the comparison comes second."
+        ],
+        bodyEs: [
+          "Una confusión que vale la pena aclarar, porque produce comparaciones injustas en los dos sentidos.",
+          "**Openpay, respaldada por BBVA, es una pasarela y un producto de link de pago para cobrar en línea.** Su propio sitio ofrece links de pago, pasarela para tu tienda en línea, compra ahora paga después, transferencias SPEI, pagos con tarjeta y pagos en efectivo en unos 32,000 puntos Paynet. No vende una terminal de mano para cobrarle a un cliente parado frente a ti.",
+          "Entonces comparar el plazo de depósito de Openpay contra el de Clip es comparar dos trabajos distintos. Si vendes en persona, la comparación relevante es terminal contra terminal. Si vendes en línea o por link, Openpay compite con otras pasarelas y con los productos en línea de los propios proveedores de terminal, porque Clip y Billpocket también ofrecen links y checkouts.",
+          "La lectura justa de un plazo de un día hábil es por lo tanto: para una pasarela en línea, ese es su compromiso publicado, y es el número a comparar contra otras pasarelas, no contra una terminal de punto de venta que deposita el mismo día. Qué producto necesitas va primero; la comparación va después."
+        ],
+      },
+      {
+        id: "que-preguntar",
+        heading: "What to ask before you sign",
+        headingEs: "Qué preguntar antes de firmar",
+        body: [
+          "Four questions, and the answers belong in writing rather than from a salesperson.",
+          "**Does the published term depend on holding an account with the provider?** Immediacy conditional on their own account product is a different offer from immediacy to your existing bank. **What happens on Friday, Saturday and holidays?** Ask for the calendar date of a Friday sale, not the number of business days. **Is there a minimum or a deposit limit?** Billpocket, for instance, publishes a configurable monthly limit. **What happens on the first operations of a new account, or on a disputed charge?**",
+          "Then put the answer next to the commission, because they trade against each other. The arithmetic for the commission side is in [what a card terminal really charges you](/blog/cuanto-cobra-realmente-una-terminal), and if instalments are part of your mix, [what months without interest really cost you](/blog/cuanto-cuestan-los-meses-sin-intereses) is where the largest numbers in this whole category live.",
+          "Every term on this page was read on each provider's own site on 18 de diciembre de 2026 and can change. And if the thing actually hurting your cash flow is not the deposit but how long it takes you to invoice and follow up on what you sold, that is the part we build: [AI and automation for your business](/servicios/automatizacion)."
+        ],
+        bodyEs: [
+          "Cuatro preguntas, y las respuestas van por escrito y no de boca de un vendedor.",
+          "**¿El plazo publicado depende de tener cuenta con el proveedor?** La inmediatez condicionada a su propio producto de cuenta es una oferta distinta de la inmediatez a tu banco de siempre. **¿Qué pasa viernes, sábado y días festivos?** Pide la fecha de calendario de una venta de viernes, no el número de días hábiles. **¿Hay mínimo o límite de depósito?** Billpocket, por ejemplo, publica un límite mensual configurable. **¿Qué pasa en las primeras operaciones de una cuenta nueva, o en un cargo aclarado?**",
+          "Después pon la respuesta junto a la comisión, porque se negocian una contra otra. La aritmética del lado de la comisión está en [cuánto cobra realmente una terminal](/blog/cuanto-cobra-realmente-una-terminal), y si las mensualidades son parte de tu mezcla, [cuánto te cuestan realmente los meses sin intereses](/blog/cuanto-cuestan-los-meses-sin-intereses) es donde viven los números más grandes de toda esta categoría.",
+          "Cada plazo de esta página se leyó en el sitio de cada proveedor el 18 de diciembre de 2026 y puede cambiar. Y si lo que de verdad te está apretando el flujo no es el depósito sino cuánto tardas en facturar y dar seguimiento a lo que vendiste, esa parte la construimos: [IA y automatizaciones para tu negocio](/servicios/automatizacion)."
+        ],
+      }
+    ],
+    gradient: "from-neutral-700 to-stone-900",
+    faq: [
+      {
+        q: "¿En cuánto tiempo deposita cada terminal en México?",
+        qEn: "How quickly does each terminal deposit in Mexico?",
+        a: "Verificado el 18 de diciembre de 2026 en los sitios de cada proveedor: Clip ofrece depósito inmediato a través de Clip Cuenta, incluso fines de semana y festivos. Billpocket publica día hábil siguiente. Openpay publica dos bloques de tarjeta con la misma comisión y plazos de uno y tres días hábiles. De Mercado Pago se reporta una escalera donde eliges el plazo y la tarifa cambia, dato que no pudimos verificar directamente.",
+        aEn: "Verified on 18 December 2026 on each provider's site: Clip offers immediate deposit through Clip Cuenta, including weekends and holidays. Billpocket publishes next business day. Openpay publishes two card blocks with the same commission and terms of one and three business days. Mercado Pago is reported to publish a ladder where you choose the term and the rate changes, which we could not verify directly.",
+      },
+      {
+        q: "¿Por qué mi venta del viernes no cae el sábado?",
+        qEn: "Why does my Friday sale not land on Saturday?",
+        a: "Porque los plazos se expresan en días hábiles. Una venta de viernes con plazo de un día hábil cae el lunes, tres días naturales después. Con plazo de tres días hábiles cae el miércoles siguiente. Si hay puente de por medio, se alarga más.",
+        aEn: "Because the terms are expressed in business days. A Friday sale with a one-business-day term lands on Monday, three calendar days later. With a three-business-day term it lands the following Wednesday. If a long weekend falls in between, it stretches further.",
+      },
+      {
+        q: "¿Cuánto me cuesta que me depositen tarde?",
+        qEn: "What does a late deposit cost me?",
+        a: "Multiplica tus ventas diarias con tarjeta por los días de plazo: eso es el dinero que tienes permanentemente en tránsito. Un negocio que cobra $10,000 diarios con plazo de tres días hábiles trae cerca de $30,000 flotando. Lo que vale ese monto depende de si estás financiando inventario, perdiendo descuentos por pronto pago o dejando de resurtir.",
+        aEn: "Multiply your daily card sales by the number of days in the term: that is the money you have permanently in transit. A business taking $10,000 a day with a three-business-day term has around $30,000 floating. What that amount is worth depends on whether you are financing inventory, losing prompt-payment discounts or failing to restock.",
+      },
+      {
+        q: "¿Openpay es una terminal?",
+        qEn: "Is Openpay a terminal?",
+        a: "No. Openpay, respaldada por BBVA, es una pasarela y un producto de link de pago para cobros en línea: links de pago, checkout para tienda en línea, compra ahora paga después, SPEI y pagos en efectivo en puntos Paynet. No vende una terminal de mano, así que compararla contra una terminal de punto de venta es comparar dos productos distintos.",
+        aEn: "No. Openpay, backed by BBVA, is a gateway and payment-link product for online charging: payment links, a checkout for your online store, buy now pay later, SPEI and cash payments at Paynet locations. It does not sell a hand terminal, so comparing it against a point-of-sale terminal is comparing two different products.",
+      },
+      {
+        q: "¿Es mejor pagar más comisión para que me depositen más rápido?",
+        qEn: "Is it better to pay a higher commission to get deposited faster?",
+        a: "Depende de qué tan apretado esté tu flujo. Si estás financiando inventario o perdiendo ventas por no poder resurtir, liberar el flotante suele valer más que el cuarto de punto que te ahorras. Si tienes dinero en el banco y no traes presión de financiamiento, toma la comisión más barata. Lo importante es correr la comparación, no suponerla.",
+        aEn: "It depends on how tight your cash flow is. If you are financing inventory or losing sales because you cannot restock, releasing the float is usually worth more than the quarter point you save. If you have money in the bank and no funding pressure, take the cheaper commission. What matters is running the comparison rather than assuming it.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "card settlement time Mexico",
+        "when does Clip deposit",
+        "Openpay deposit time",
+        "payment terminal cash flow",
+        "business day deposit Mexico"
+      ],
+      keywordsEs: [
+        "cuando deposita clip",
+        "plazo de deposito terminal",
+        "openpay cuanto tarda en depositar",
+        "flujo de efectivo terminal",
+        "dia habil deposito ventas"
+      ],
+    },
+  },
+  {
+    slug: "cuanto-cuestan-los-meses-sin-intereses",
+    title: "What Months Without Interest Really Cost You in Mexico",
+    titleEs: "Cuánto te cuestan realmente los meses sin intereses",
+    category: "Automation",
+    categoryEs: "Automatización",
+    excerpt: "Without interest for the customer, not for you. The published tables run from 8.92% at three months to 30.73% at twenty-four, which means a 30% gross margin goes negative on a two-year instalment sale.",
+    excerptEs: "Sin intereses para el cliente, no para ti. Las tablas publicadas van de 8.92% a tres meses hasta 30.73% a veinticuatro, lo que significa que un margen bruto de 30% se vuelve negativo en una venta a dos años.",
+    readingTime: 11,
+    date: "2026-12-18",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "[[Months without interest|meses-sin-intereses]] is the most expensive thing on your payment provider's price list, by a wide margin, and the name hides it: there are no interest charges **for the customer**. You pay them, as a surcharge on top of your usual commission. The published tables go from **8.92% at three months to 30.73% at twenty-four**. If your gross [[margin|margen]] is 30%, that last one is a sale you lose money on.",
+    ledeEs: "Los [[meses sin intereses|meses-sin-intereses]] son lo más caro de la lista de precios de tu proveedor de cobro, por mucho, y el nombre lo esconde: no hay intereses **para el cliente**. Los pagas tú, como sobretasa encima de tu comisión de siempre. Las tablas publicadas van de **8.92% a tres meses hasta 30.73% a veinticuatro**. Si tu [[margen|margen]] bruto es de 30%, esa última es una venta en la que pierdes dinero.",
+    sections: [
+      {
+        id: "quien-paga-los-intereses",
+        heading: "Somebody pays the interest, and it is not the bank",
+        headingEs: "Alguien paga los intereses, y no es el banco",
+        body: [
+          "A customer buying at twelve months without interest pays exactly the sticker price, in twelve equal instalments, with no surcharge. That part is true and it is why the promotion works.",
+          "The money does not disappear. The bank advances the full amount to the merchant and takes its cut up front, as a **sobretasa bancaria**, a surcharge applied to that sale on top of the commission you already pay. Your payment provider adds its own commission to that figure, and IVA applies to the total.",
+          "So the price of the promotion is paid, in full, out of the margin on that one sale. Which is fine when the margin is big enough and ruinous when it is not, and almost nobody does the subtraction before switching the feature on."
+        ],
+        bodyEs: [
+          "Un cliente que compra a doce meses sin intereses paga exactamente el precio de etiqueta, en doce mensualidades iguales, sin recargo. Esa parte es cierta y por eso funciona la promoción.",
+          "El dinero no desaparece. El banco le adelanta el monto completo al comercio y cobra su parte por adelantado, como **sobretasa bancaria**, un recargo aplicado a esa venta encima de la comisión que ya pagas. Tu proveedor de cobro le suma su propia comisión a esa cifra, y el IVA se aplica sobre el total.",
+          "Entonces el precio de la promoción se paga, completo, del margen de esa sola venta. Lo cual está bien cuando el margen alcanza y es ruinoso cuando no, y casi nadie hace la resta antes de encender la función."
+        ],
+      },
+      {
+        id: "las-tablas-publicadas",
+        heading: "The published tables",
+        headingEs: "Las tablas publicadas",
+        body: [
+          "Two providers publish their instalment pricing openly, which lets us show real figures instead of estimates. Both were read on their own sites on 18 de diciembre de 2026.",
+          "**Billpocket** publishes the cleanest version, because its table already includes IVA in the total. Its single commission is 3.5%, and the bank surcharge runs from 4.19% at three months to 22.99% at twenty-four. The total column is the one that matters, and we checked the arithmetic: 22.99% plus 3.5% is 26.49%, times 1.16 gives the **30.73%** it prints. It also notes that instalments are available on sales above $300.",
+          "**Openpay** publishes its table as commission plus surcharge **before** IVA, so you have to multiply by 1.16 yourself to compare. Its commission is 2.9%, and it publishes minimum amounts per term: $300 at three months, $600 at six, $900 at nine and $1,200 at twelve. It does not publish terms beyond twelve months.",
+          "The table below puts both on the same basis, with IVA included, so they can actually be compared. They land close at three months and separate as the term lengthens."
+        ],
+        bodyEs: [
+          "Dos proveedores publican abiertamente sus precios de mensualidades, lo que nos permite mostrar cifras reales en vez de estimaciones. Las dos se leyeron en sus propios sitios el 18 de diciembre de 2026.",
+          "**Billpocket** publica la versión más limpia, porque su tabla ya incluye el IVA en el total. Su comisión única es de 3.5%, y la sobretasa bancaria va de 4.19% a tres meses hasta 22.99% a veinticuatro. La columna de total es la que importa, y verificamos la aritmética: 22.99% más 3.5% son 26.49%, por 1.16 da el **30.73%** que imprime. También señala que las mensualidades están disponibles en ventas mayores a $300.",
+          "**Openpay** publica su tabla como comisión más sobretasa **antes** de IVA, así que tienes que multiplicar por 1.16 tú mismo para comparar. Su comisión es de 2.9%, y publica montos mínimos por plazo: $300 a tres meses, $600 a seis, $900 a nueve y $1,200 a doce. No publica plazos más allá de doce meses.",
+          "La tabla de abajo pone a las dos en la misma base, con IVA incluido, para que de verdad se puedan comparar. Quedan cerca a tres meses y se separan conforme el plazo se alarga."
+        ],
+        diagram: {
+          kind: "table",
+          title: "Total cost of an instalment sale, IVA included",
+          titleEs: "Costo total de una venta a mensualidades, con IVA",
+          note: "Billpocket figures are the totals published on its own commissions page, which already include IVA. Openpay figures are its published commission plus surcharge, multiplied by 1.16 by us so both sit on the same basis. Both read on their own sites on 18 December 2026. Openpay does not publish terms beyond twelve months.",
+          noteEs: "Las cifras de Billpocket son los totales publicados en su propia página de comisiones, que ya incluyen IVA. Las de Openpay son su comisión más sobretasa publicadas, multiplicadas por 1.16 por nosotros para que las dos queden en la misma base. Ambas leídas en sus propios sitios el 18 de diciembre de 2026. Openpay no publica plazos más allá de doce meses.",
+          columns: [
+            {
+              label: "Billpocket",
+              labelEs: "Billpocket",
+            },
+            {
+              label: "Openpay",
+              labelEs: "Openpay",
+            },
+            {
+              label: "Minimum amount",
+              labelEs: "Monto mínimo",
+            }
+          ],
+          rows: [
+            {
+              label: "Cash, no instalments",
+              labelEs: "De contado, sin mensualidades",
+              cells: [
+                {
+                  text: "4.06%",
+                  textEs: "4.06%",
+                },
+                {
+                  text: "3.36% plus $2.50 per sale",
+                  textEs: "3.36% más $2.50 por venta",
+                },
+                {
+                  text: "none",
+                  textEs: "ninguno",
+                }
+              ],
+            },
+            {
+              label: "3 months",
+              labelEs: "3 meses",
+              cells: [
+                {
+                  text: "8.92%",
+                  textEs: "8.92%",
+                },
+                {
+                  text: "8.93%",
+                  textEs: "8.93%",
+                },
+                {
+                  text: "$300",
+                  textEs: "$300",
+                }
+              ],
+            },
+            {
+              label: "6 months",
+              labelEs: "6 meses",
+              cells: [
+                {
+                  text: "12.17%",
+                  textEs: "12.17%",
+                },
+                {
+                  text: "12.41%",
+                  textEs: "12.41%",
+                },
+                {
+                  text: "$600",
+                  textEs: "$600",
+                }
+              ],
+            },
+            {
+              label: "9 months",
+              labelEs: "9 meses",
+              cells: [
+                {
+                  text: "15.30%",
+                  textEs: "15.30%",
+                },
+                {
+                  text: "15.89%",
+                  textEs: "15.89%",
+                },
+                {
+                  text: "$900",
+                  textEs: "$900",
+                }
+              ],
+            },
+            {
+              label: "12 months",
+              labelEs: "12 meses",
+              cells: [
+                {
+                  text: "18.57%",
+                  textEs: "18.57%",
+                },
+                {
+                  text: "19.37%",
+                  textEs: "19.37%",
+                },
+                {
+                  text: "$1,200",
+                  textEs: "$1,200",
+                }
+              ],
+            },
+            {
+              label: "18 months",
+              labelEs: "18 meses",
+              cells: [
+                {
+                  text: "24.93%",
+                  textEs: "24.93%",
+                },
+                {
+                  text: "not published",
+                  textEs: "no publica",
+                },
+                {
+                  text: "",
+                  textEs: "",
+                }
+              ],
+            },
+            {
+              label: "24 months",
+              labelEs: "24 meses",
+              cells: [
+                {
+                  text: "30.73%",
+                  textEs: "30.73%",
+                },
+                {
+                  text: "not published",
+                  textEs: "no publica",
+                },
+                {
+                  text: "",
+                  textEs: "",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "lo-que-queda-de-tu-margen",
+        heading: "What is left of your margin",
+        headingEs: "Lo que queda de tu margen",
+        body: [
+          "The percentages only mean something against your own gross margin, so here is the subtraction. The figures use Billpocket's published totals, and show what remains of each margin after the cost of collecting the sale.",
+          "Read the 30% row, which is a common gross margin in retail. Selling that product at twelve months leaves you **11.43%**. Selling it at twenty-four leaves you **minus 0.73%**: the sale costs you money, before rent, payroll or the cost of carrying the inventory.",
+          "At 25% margin, twenty-four months is a loss of 5.73% on every sale. At 40%, it survives but barely, at 9.27%. The feature only really works at margins of 50% and up, or on sales where the instalment is what makes a large purchase happen at all.",
+          "None of which means instalments are a mistake. It means they are a **price decision**, not a convenience you switch on. The right question is whether the sale would have happened without them."
+        ],
+        bodyEs: [
+          "Los porcentajes solo significan algo contra tu propio margen bruto, así que aquí está la resta. Las cifras usan los totales publicados de Billpocket, y muestran qué queda de cada margen después del costo de cobrar la venta.",
+          "Lee el renglón de 30%, que es un margen bruto común en comercio. Vender ese producto a doce meses te deja **11.43%**. Venderlo a veinticuatro te deja **menos 0.73%**: la venta te cuesta dinero, antes de renta, nómina o el costo de traer el inventario parado.",
+          "Con 25% de margen, veinticuatro meses es una pérdida de 5.73% en cada venta. Con 40%, sobrevive pero apenas, en 9.27%. La función realmente funciona con márgenes de 50% para arriba, o en ventas donde la mensualidad es lo que hace que una compra grande suceda siquiera.",
+          "Nada de lo cual significa que las mensualidades sean un error. Significa que son una **decisión de precio**, no una comodidad que se enciende. La pregunta correcta es si la venta habría ocurrido sin ellas."
+        ],
+        diagram: {
+          kind: "table",
+          title: "Gross margin remaining after the cost of collection",
+          titleEs: "Margen bruto que queda después del costo de cobro",
+          note: "Calculated by subtracting Billpocket's published total cost, IVA included, from each gross margin. Negative figures mean the sale loses money before fixed costs. Rates read on 18 December 2026.",
+          noteEs: "Calculado restando el costo total publicado de Billpocket, con IVA, a cada margen bruto. Las cifras negativas significan que la venta pierde dinero antes de costos fijos. Tarifas leídas el 18 de diciembre de 2026.",
+          columns: [
+            {
+              label: "Cash",
+              labelEs: "De contado",
+            },
+            {
+              label: "6 months",
+              labelEs: "6 meses",
+            },
+            {
+              label: "12 months",
+              labelEs: "12 meses",
+            },
+            {
+              label: "24 months",
+              labelEs: "24 meses",
+            }
+          ],
+          rows: [
+            {
+              label: "Gross margin 25%",
+              labelEs: "Margen bruto 25%",
+              cells: [
+                {
+                  text: "20.94%",
+                  textEs: "20.94%",
+                },
+                {
+                  text: "12.83%",
+                  textEs: "12.83%",
+                },
+                {
+                  text: "6.43%",
+                  textEs: "6.43%",
+                },
+                {
+                  text: "−5.73%",
+                  textEs: "−5.73%",
+                }
+              ],
+            },
+            {
+              label: "Gross margin 30%",
+              labelEs: "Margen bruto 30%",
+              cells: [
+                {
+                  text: "25.94%",
+                  textEs: "25.94%",
+                },
+                {
+                  text: "17.83%",
+                  textEs: "17.83%",
+                },
+                {
+                  text: "11.43%",
+                  textEs: "11.43%",
+                },
+                {
+                  text: "−0.73%",
+                  textEs: "−0.73%",
+                }
+              ],
+            },
+            {
+              label: "Gross margin 40%",
+              labelEs: "Margen bruto 40%",
+              cells: [
+                {
+                  text: "35.94%",
+                  textEs: "35.94%",
+                },
+                {
+                  text: "27.83%",
+                  textEs: "27.83%",
+                },
+                {
+                  text: "21.43%",
+                  textEs: "21.43%",
+                },
+                {
+                  text: "9.27%",
+                  textEs: "9.27%",
+                }
+              ],
+            },
+            {
+              label: "Gross margin 50%",
+              labelEs: "Margen bruto 50%",
+              cells: [
+                {
+                  text: "45.94%",
+                  textEs: "45.94%",
+                },
+                {
+                  text: "37.83%",
+                  textEs: "37.83%",
+                },
+                {
+                  text: "31.43%",
+                  textEs: "31.43%",
+                },
+                {
+                  text: "19.27%",
+                  textEs: "19.27%",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "cuando-si-conviene",
+        heading: "When it does pay off",
+        headingEs: "Cuándo sí conviene",
+        body: [
+          "There is a clean test, and it has one input: **would this sale have happened without the instalments?**",
+          "If the answer is no, the surcharge is a customer acquisition cost and should be compared against what you spend to acquire a customer any other way. Paying 18.57% to close a $20,000 sale that was not going to close is usually cheaper than the advertising it would have taken to find another buyer.",
+          "If the answer is yes, you just paid 18.57% to be nice. That is the common case in businesses that enable every term by default and never look again: the customer who was going to buy anyway takes the twelve months because it is offered, and the margin leaves with them.",
+          "Three practical consequences follow. **Enable the terms you can afford, not all of them.** A business with a 30% margin can reasonably offer three and six months and has no business offering twenty-four. **Set your own minimum above the provider's.** The published minimums ($300, $600, $900, $1,200) are the floor at which the transaction is permitted, not the floor at which it makes sense for you. **Price it in** if instalments are central to how you sell, rather than absorbing it on each sale.",
+          "The one thing not to do is what the surcharge tempts you into: quietly charging more to customers who pay in instalments without saying so. If you advertise a price and the instalment price is different, that has to be stated in the announcement, which is covered by the rules in [what Profeco requires of a promotion](/blog/requisitos-profeco-promociones)."
+        ],
+        bodyEs: [
+          "Hay una prueba limpia, y tiene una sola entrada: **¿esta venta habría ocurrido sin las mensualidades?**",
+          "Si la respuesta es no, la sobretasa es un costo de adquisición de cliente y hay que compararla contra lo que gastas para conseguir un cliente de cualquier otra forma. Pagar 18.57% por cerrar una venta de $20,000 que no se iba a cerrar normalmente sale más barato que la publicidad que habría costado encontrar a otro comprador.",
+          "Si la respuesta es sí, acabas de pagar 18.57% por ser amable. Ese es el caso común en negocios que activan todos los plazos por defecto y nunca vuelven a mirar: el cliente que iba a comprar de todos modos toma los doce meses porque se los ofrecen, y el margen se va con él.",
+          "De ahí se siguen tres consecuencias prácticas. **Activa los plazos que puedas pagar, no todos.** Un negocio con 30% de margen puede ofrecer razonablemente tres y seis meses y no tiene nada que hacer ofreciendo veinticuatro. **Pon tu propio mínimo arriba del mínimo del proveedor.** Los mínimos publicados ($300, $600, $900, $1,200) son el piso en que la transacción está permitida, no el piso en que te conviene. **Métele el costo al precio** si las mensualidades son central a cómo vendes, en vez de absorberlo en cada venta.",
+          "Lo único que no hay que hacer es aquello a lo que la sobretasa tienta: cobrar calladamente más a los clientes que pagan a mensualidades sin decirlo. Si anuncias un precio y el precio a mensualidades es otro, eso tiene que estar en el anuncio, que es lo que cubren las reglas de [qué exige Profeco de una promoción](/blog/requisitos-profeco-promociones)."
+        ],
+      },
+      {
+        id: "por-que-no-coinciden",
+        heading: "Why the two tables do not match",
+        headingEs: "Por qué las dos tablas no coinciden",
+        body: [
+          "Comparing the two published tables raises an obvious question: if the bank surcharge is set by the banks, why do two providers publish different totals for the same term?",
+          "Part of it is each provider's own commission, 3.5% against 2.9%, which is visible in the arithmetic. Part of it is that the surcharge itself is not a single national number: it varies by issuing bank, and a provider publishing one figure per term is publishing a representative rate rather than the only possible one. Clip, for instance, advertises instalments with more than thirty banks without publishing a single surcharge table on the page we read.",
+          "The practical reading is the same as everywhere else in this category: **the published table is an estimate close enough to decide with, and not a quote.** Before you lean on instalments as a sales strategy, ask your provider in writing for the surcharge table that applies to your account, by term and by issuing bank.",
+          "And run your own arithmetic on the answer, because the quoted figure may or may not include IVA. Openpay's does not; Billpocket's does. That single difference moves a twelve-month term from 16.7% to 19.37%, which is enough to change a decision."
+        ],
+        bodyEs: [
+          "Comparar las dos tablas publicadas levanta una pregunta obvia: si la sobretasa bancaria la fijan los bancos, ¿por qué dos proveedores publican totales distintos para el mismo plazo?",
+          "Parte es la comisión propia de cada proveedor, 3.5% contra 2.9%, que se ve en la aritmética. Parte es que la sobretasa misma no es un número nacional único: varía por banco emisor, y un proveedor que publica una cifra por plazo está publicando una tarifa representativa, no la única posible. Clip, por ejemplo, anuncia mensualidades con más de treinta bancos sin publicar una tabla de sobretasas en la página que leímos.",
+          "La lectura práctica es la misma que en todo lo demás de esta categoría: **la tabla publicada es una estimación lo bastante cercana para decidir, y no una cotización.** Antes de apoyarte en las mensualidades como estrategia de venta, pídele a tu proveedor por escrito la tabla de sobretasas que aplica a tu cuenta, por plazo y por banco emisor.",
+          "Y haz tu propia aritmética sobre la respuesta, porque la cifra que te den puede traer IVA o no. La de Openpay no lo trae; la de Billpocket sí. Esa sola diferencia mueve un plazo de doce meses de 16.7% a 19.37%, que alcanza para cambiar una decisión."
+        ],
+      },
+      {
+        id: "que-hacer",
+        heading: "What to do this week",
+        headingEs: "Qué hacer esta semana",
+        body: [
+          "Pull your card sales from the last three months and split them in two: sales that went to instalments and sales that did not. Apply the published total for each term to the first group. The result is a number most owners have never seen, and it is usually larger than their monthly advertising budget.",
+          "Then decide which terms stay on, using your gross margin and the table above, and set a minimum amount of your own. Those two changes cost nothing and take an afternoon.",
+          "The rest of what you pay to collect is in [what a card terminal really charges you](/blog/cuanto-cobra-realmente-una-terminal), the settlement side is in [when they actually deposit your sales](/blog/cuando-te-depositan-el-dinero-de-tus-ventas), and if you are deciding how to charge in the first place, [physical terminal or charging with your phone](/blog/terminal-fisica-o-cobrar-con-el-celular).",
+          "Every figure on this page was read on each provider's own site on 18 de diciembre de 2026, and surcharges move. And if the hard part turns out to be that nobody can tell you which sales went to instalments without rebuilding it by hand, that is a systems problem rather than a pricing one: [AI and automation for your business](/servicios/automatizacion)."
+        ],
+        bodyEs: [
+          "Saca tus ventas con tarjeta de los últimos tres meses y pártelas en dos: ventas que se fueron a mensualidades y ventas que no. Aplícale a las primeras el total publicado de cada plazo. El resultado es un número que la mayoría de los dueños nunca ha visto, y suele ser mayor que su presupuesto mensual de publicidad.",
+          "Después decide qué plazos se quedan encendidos, usando tu margen bruto y la tabla de arriba, y pon un monto mínimo propio. Esos dos cambios no cuestan nada y toman una tarde.",
+          "El resto de lo que pagas por cobrar está en [cuánto cobra realmente una terminal](/blog/cuanto-cobra-realmente-una-terminal), el lado del depósito está en [cuándo te depositan el dinero de tus ventas](/blog/cuando-te-depositan-el-dinero-de-tus-ventas), y si apenas estás decidiendo cómo cobrar, [terminal física o cobrar con el celular](/blog/terminal-fisica-o-cobrar-con-el-celular).",
+          "Cada cifra de esta página se leyó en el sitio de cada proveedor el 18 de diciembre de 2026, y las sobretasas se mueven. Y si la parte difícil resulta ser que nadie te puede decir cuáles ventas se fueron a mensualidades sin reconstruirlo a mano, eso es un problema de sistemas y no de precios: [IA y automatizaciones para tu negocio](/servicios/automatizacion)."
+        ],
+      }
+    ],
+    gradient: "from-stone-800 to-neutral-950",
+    faq: [
+      {
+        q: "¿Quién paga los intereses en una venta a meses sin intereses?",
+        qEn: "Who pays the interest on a months-without-interest sale?",
+        a: "El comercio. El cliente paga el precio de etiqueta en mensualidades iguales sin recargo, y el banco cobra una sobretasa bancaria sobre esa venta, a la que el proveedor de cobro suma su comisión. El IVA se aplica sobre el total.",
+        aEn: "The merchant. The customer pays the sticker price in equal instalments with no surcharge, and the bank charges a surcharge on that sale, to which the payment provider adds its commission. IVA applies to the total.",
+      },
+      {
+        q: "¿Cuánto cuesta vender a 12 meses sin intereses?",
+        qEn: "How much does it cost to sell at 12 months without interest?",
+        a: "Con las tablas publicadas que verificamos el 18 de diciembre de 2026: Billpocket publica un total de 18.57% con IVA incluido, y Openpay publica 16.7% más IVA, que equivale a 19.37%. Ambas son tarifas representativas: la sobretasa varía por banco emisor.",
+        aEn: "With the published tables we verified on 18 December 2026: Billpocket publishes a total of 18.57% with IVA included, and Openpay publishes 16.7% plus IVA, which comes to 19.37%. Both are representative rates: the surcharge varies by issuing bank.",
+      },
+      {
+        q: "¿Me conviene ofrecer 24 meses sin intereses?",
+        qEn: "Is it worth offering 24 months without interest?",
+        a: "Solo con margen alto. El total publicado por Billpocket a 24 meses es 30.73% con IVA. Si tu margen bruto es de 30%, esa venta te deja en menos 0.73%, es decir pierdes dinero antes de renta y nómina. Con 25% de margen pierdes 5.73%. Con 50% de margen te quedan 19.27%.",
+        aEn: "Only with a high margin. Billpocket's published total at 24 months is 30.73% with IVA. If your gross margin is 30%, that sale leaves you at minus 0.73%, meaning you lose money before rent and payroll. At 25% margin you lose 5.73%. At 50% margin you keep 19.27%.",
+      },
+      {
+        q: "¿Hay monto mínimo para ofrecer meses sin intereses?",
+        qEn: "Is there a minimum amount to offer months without interest?",
+        a: "Sí, y lo fija el proveedor por plazo. Openpay publica $300 a tres meses, $600 a seis, $900 a nueve y $1,200 a doce. Billpocket señala que las mensualidades están disponibles en ventas mayores a $300. Conviene poner un mínimo propio más alto que el del proveedor, porque ese piso es donde la transacción está permitida, no donde te conviene.",
+        aEn: "Yes, and the provider sets it by term. Openpay publishes $300 at three months, $600 at six, $900 at nine and $1,200 at twelve. Billpocket notes that instalments are available on sales above $300. It is worth setting your own minimum above the provider's, because that floor is where the transaction is permitted, not where it makes sense for you.",
+      },
+      {
+        q: "¿Puedo cobrarle más caro al cliente que paga a mensualidades?",
+        qEn: "Can I charge more to a customer who pays in instalments?",
+        a: "Si el precio a mensualidades es distinto del precio anunciado, eso tiene que estar indicado en el anuncio. El artículo 7 BIS de la Ley Federal de Protección al Consumidor obliga a informar de forma notoria y visible el monto total a pagar, y el artículo 48 exige indicar las condiciones de la promoción. Lo que no cabe es cobrar la diferencia sin decirla.",
+        aEn: "If the instalment price differs from the advertised price, that has to be stated in the announcement. Article 7 BIS of the Ley Federal de Protección al Consumidor requires informing the total amount payable in a notorious and visible way, and Article 48 requires stating the promotion's conditions. What is not acceptable is charging the difference without disclosing it.",
+      },
+      {
+        q: "¿Por qué dos proveedores cobran distinto por el mismo plazo?",
+        qEn: "Why do two providers charge differently for the same term?",
+        a: "Por dos razones: cada uno suma su propia comisión, y la sobretasa bancaria varía por banco emisor, así que una tabla publicada es una tarifa representativa y no la única posible. Conviene pedir por escrito la tabla que aplica a tu cuenta, por plazo y por banco, y revisar si la cifra incluye IVA o no.",
+        aEn: "For two reasons: each adds its own commission, and the bank surcharge varies by issuing bank, so a published table is a representative rate rather than the only possible one. It is worth asking in writing for the table that applies to your account, by term and by bank, and checking whether the figure includes IVA.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "months without interest cost Mexico",
+        "MSI surcharge merchant",
+        "meses sin intereses commission",
+        "instalment cost merchant Mexico"
+      ],
+      keywordsEs: [
+        "cuanto cuestan los meses sin intereses",
+        "sobretasa bancaria msi",
+        "meses sin intereses comercio costo",
+        "msi comision terminal"
+      ],
+    },
+  },
+  {
     slug: "paquete-fiscal-2027-que-cambia",
     title: "Mexico's 2027 Tax Package: What Changes for Your Business on 1 January",
     titleEs: "Paquete fiscal 2027: qué cambia para tu negocio el 1 de enero",
