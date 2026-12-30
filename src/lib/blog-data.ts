@@ -70,7 +70,8 @@ export type BlogPost = {
   gradient: string;
   /**
    * Cover art in public/images/blog/: <slug>.webp (header), <slug>-card.webp
-   * (listing cards) and <slug>-og.jpg (share preview, with the title baked in).
+   * (listing cards), <slug>-og.jpg and <slug>-og-en.jpg (share previews, with
+   * the title baked in). Made by scripts/blog-covers/generate.py.
    * Posts without it keep their gradient.
    */
   cover?: boolean;
@@ -89,6 +90,7 @@ export type BlogPost = {
 export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "escalar-presupuesto-google-ads",
+    cover: true,
     title: "How to Scale Your Google Ads Budget Without Your Cost per Customer Blowing Up",
     titleEs: "Cómo escalar tu presupuesto de Google Ads sin que se dispare el costo por cliente",
     category: "Paid Ads",
@@ -353,6 +355,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "equipo-ventas-no-cierra-leads",
+    cover: true,
     title: "Your Sales Team Doesn't Close Marketing Leads: How to Tell Whether the Ads or the Follow-Up Is Failing",
     titleEs: "Tu equipo de ventas no cierra los leads de marketing: cómo saber si falla la pauta o el seguimiento",
     category: "Automation",
@@ -605,6 +608,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "dejar-de-depender-de-referidos-b2b",
+    cover: true,
     title: "How a B2B Company Can Stop Depending on Referrals Without Filling Up With Tire-Kickers",
     titleEs: "Cómo dejar de depender de referidos en una empresa B2B sin llenarte de curiosos",
     category: "Marketing Strategy",
@@ -781,6 +785,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "cuando-invertir-sistema-web-a-medida",
+    cover: true,
     title: "When to Replace Spreadsheets and WhatsApp With a Custom System: Signals, Cost and Return",
     titleEs: "Cuándo reemplazar Excel y WhatsApp por un sistema a medida: señales, costo y retorno",
     category: "Automation",
@@ -1022,6 +1027,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "conseguir-clientes-eeuu-desde-mexico",
+    cover: true,
     title: "How to Win US Clients From Mexico: Website, Payments, Invoicing and Trust",
     titleEs: "Cómo conseguir clientes en Estados Unidos desde México: web, cobro, factura y confianza",
     category: "Marketing Strategy",
@@ -1254,6 +1260,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "como-ser-proveedor-de-una-maquiladora",
+    cover: true,
     title: "How to Become a Supplier to a Maquiladora in Baja California: Onboarding, Paperwork and What Procurement Checks",
     titleEs: "Cómo ser proveedor de una maquiladora en Baja California: el proceso de alta, los papeles y qué revisa compras",
     category: "Marketing Strategy",
@@ -1519,6 +1526,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "hoja-de-capacidades-industrial",
+    cover: true,
     title: "Your Plant's Capabilities Sheet: What It Must Include So You Stop Losing Quotes",
     titleEs: "La hoja de capacidades de tu planta: qué debe incluir para no perder cotizaciones",
     category: "Web Design",
@@ -1778,6 +1786,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "video-dron-plantas-industriales-b2b",
+    cover: true,
     title: "Drone Video for Industrial Plants, Ports and Builders: How to Use It to Sell B2B",
     titleEs: "Video con dron para plantas industriales, puertos y constructoras: cómo usarlo para vender B2B",
     category: "Video & Drone",
@@ -2009,6 +2018,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "automatizar-citas-ia-clinicas-laboratorios",
+    cover: true,
     title: "How to Automate Appointments, Questions and Follow-Up at High-Volume Clinics and Labs",
     titleEs: "Cómo automatizar citas, dudas y seguimiento en clínicas y laboratorios con mucho volumen",
     category: "Medical Marketing",
@@ -2236,6 +2246,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "filtrar-pacientes-turismo-medico-alto-ticket",
+    cover: true,
     title: "Why Your Medical Tourism Campaigns Attract Price Shoppers, and How to Filter US Patients",
     titleEs: "Por qué tus campañas de turismo médico atraen cazaprecios, y cómo filtrar pacientes de Estados Unidos",
     category: "Medical Marketing",
@@ -2452,6 +2463,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "marketing-clinicas-especialidad-cofepris",
+    cover: true,
     title: "Specialty Clinic Marketing Without Breaking COFEPRIS Rules: What the Law Says and What Ignoring It Costs",
     titleEs: "Marketing para clínicas de especialidad sin violar COFEPRIS: lo que dice la ley y cuánto cuesta ignorarla",
     category: "Medical Marketing",
@@ -2603,6 +2615,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "generar-clientes-contratistas-energia-solar",
+    cover: true,
     title: "Qualified Quote Requests for Commercial Solar, Construction and Contractors: How to Filter Before Sending Engineers",
     titleEs: "Cotizaciones calificadas para energía solar comercial, construcción y contratistas: cómo filtrar antes de mandar a ingeniería",
     category: "Paid Ads",
@@ -2759,6 +2772,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "marketing-vinicolas-hoteles-valle-guadalupe",
+    cover: true,
     title: "Marketing for Valle de Guadalupe Wineries, Boutique Hotels and Venues: How to Sell Directly to the Higher-Spending Visitor",
     titleEs: "Marketing para vinícolas, hoteles boutique y venues del Valle de Guadalupe: cómo vender directo al visitante que gasta más",
     category: "Marketing Strategy",
@@ -2959,6 +2973,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "marketing-digital-despachos-corporativos",
+    cover: true,
     title: "Digital Marketing for Law Firms, Notaries and Corporate Accounting Firms, Without Looking Cheap",
     titleEs: "Marketing digital para despachos de abogados, notarías y firmas contables corporativas, sin verse barato",
     category: "Marketing Strategy",
@@ -3174,6 +3189,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "como-empezar-marketing-negocio-90-dias",
+    cover: true,
     title: "How to Start Your Business's Marketing in 2027: The Real Order of the First 90 Days",
     titleEs: "Cómo empezar el marketing de tu negocio en 2027: el orden real de los primeros 90 días",
     category: "Marketing Strategy",
@@ -3363,6 +3379,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "cuanto-cuesta-lanzar-negocio-digital-mexico",
+    cover: true,
     title: "What Does It Cost to Launch a Digital Business in Mexico in 2027? A Peso-by-Peso Breakdown",
     titleEs: "¿Cuánto cuesta lanzar un negocio digital en México en 2027? Desglose peso por peso",
     category: "Marketing Strategy",
@@ -3635,6 +3652,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "donde-invertir-primeros-10-mil-marketing",
+    cover: true,
     title: "Website, Google Maps or Instagram: Where to Put Your First 10,000 Pesos of Marketing",
     titleEs: "Página web, Google Maps o Instagram: dónde meter tus primeros 10 mil pesos de marketing",
     category: "Marketing Strategy",
@@ -3814,6 +3832,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "dejar-de-vender-solo-por-whatsapp-instagram",
+    cover: true,
     title: "How to Stop Selling Only Through WhatsApp and Instagram Without Losing Customers in the Switch",
     titleEs: "Cómo dejar de vender solo por WhatsApp e Instagram sin perder a tus clientes en el cambio",
     category: "Automation",
@@ -3969,6 +3988,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "como-vender-en-la-cuesta-de-enero",
+    cover: true,
     title: "January Slump 2027: How to Keep Selling Without Giving Away Your Margin in Discounts",
     titleEs: "Cuesta de enero 2027: cómo mantener ventas sin regalar tu margen en descuentos",
     category: "Marketing Strategy",
@@ -4111,6 +4131,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "resico-5-millones-mejoras-digitales",
+    cover: true,
     title: "RESICO Rises to 5 Million in 2027: What a Growing Business Must Organize Digitally",
     titleEs: "RESICO sube a 5 millones en 2027: lo que un negocio que crece debe ordenar en lo digital",
     category: "Automation",
@@ -4322,6 +4343,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "como-auditar-tu-agencia-de-marketing",
+    cover: true,
     title: "How to Audit Your Marketing Agency in 15 Minutes, and When to Switch",
     titleEs: "Cómo auditar a tu agencia de marketing en 15 minutos, y cuándo cambiar",
     category: "Marketing Strategy",
@@ -4537,6 +4559,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "marketing-enero-gimnasios-clinicas-retencion",
+    cover: true,
     title: "January Marketing for Gyms, Nutritionists and Clinics: How to Retain New Year's Resolution Customers",
     titleEs: "Marketing en enero para gimnasios, nutriólogos y clínicas: cómo retener a los clientes de propósito de año nuevo",
     category: "Marketing Strategy",
@@ -4762,6 +4785,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "que-es-geo-aparecer-en-ia",
+    cover: true,
     title: "What GEO (Generative Engine Optimization) Is and How to Get AI to Mention Your Business",
     titleEs: "Qué es GEO (Generative Engine Optimization) y cómo hacer que la IA mencione a tu negocio",
     category: "SEO",
@@ -4989,6 +5013,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "agentes-ia-whatsapp-costos-reales-mexico",
+    cover: true,
     title: "AI Agents on WhatsApp for Small Businesses: The Real Costs in 2027 and When They Pay Off",
     titleEs: "Agentes de IA en WhatsApp para pymes: los costos reales en 2027 y cuándo sí convienen",
     category: "Automation",
@@ -5190,6 +5215,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "calendario-contenido-negocios-locales",
+    cover: true,
     title: "2027 Content Calendar for Local Businesses: What to Post Each Month Without Improvising",
     titleEs: "Calendario de contenido 2027 para negocios locales: qué publicar cada mes sin improvisar",
     category: "Marketing Strategy",
@@ -5487,6 +5513,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "automatizacion-para-negocios-pequenos",
+    cover: true,
     title: "Automation for Small Businesses: 7 Tasks You Should Stop Doing by Hand in 2027",
     titleEs: "Automatización para negocios pequeños: 7 tareas que ya no deberías hacer a mano en 2027",
     category: "Automation",
@@ -5713,6 +5740,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "ritmo-de-ventas-desarrollo-inmobiliario",
+    cover: true,
     title: "Real Estate Developments: How to Sustain Sales Pace After the Pre-Sale Launch",
     titleEs: "Desarrollos inmobiliarios: cómo sostener el ritmo de ventas después del lanzamiento de la preventa",
     category: "Real Estate Marketing",
@@ -5917,6 +5945,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "presencia-digital-licitaciones-b2b",
+    cover: true,
     title: "Tenders and B2B Bids: How to Prepare Your Digital Presence So You Are Not Ruled Out",
     titleEs: "Licitaciones y concursos B2B: cómo preparar tu presencia digital para que no te descarten",
     category: "Marketing Strategy",
@@ -6124,6 +6153,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "dashboard-rentabilidad-cac-ltv-directores",
+    cover: true,
     title: "Acquisition Cost, Customer Value and Payback: The Marketing Dashboard a Director Can Actually Use",
     titleEs: "Costo de adquisición, valor del cliente y recuperación: el tablero de marketing que sí le sirve a un director",
     category: "Marketing Strategy",
@@ -6325,6 +6355,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "tap-to-pay-iphone-mexico",
+    cover: true,
     title: "Tap to Pay on iPhone in Mexico: Charging Cards With No Terminal",
     titleEs: "Tap to Pay en iPhone en México: cobrar con tarjeta sin terminal",
     category: "Automation",
@@ -6521,6 +6552,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "cuanto-cobra-realmente-una-terminal",
+    cover: true,
     title: "What a Card Terminal Really Charges You in Mexico",
     titleEs: "Cuánto cobra realmente una terminal en México",
     category: "Automation",
@@ -6879,6 +6911,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "terminal-fisica-o-cobrar-con-el-celular",
+    cover: true,
     title: "Physical Terminal or Charging With Your Phone: How to Decide",
     titleEs: "Terminal física o cobrar con el celular: cómo decidir",
     category: "Automation",
@@ -7139,6 +7172,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "cuando-te-depositan-el-dinero-de-tus-ventas",
+    cover: true,
     title: "When They Actually Deposit Your Card Sales, and What the Wait Costs",
     titleEs: "Cuándo te depositan el dinero de tus ventas, y qué cuesta la espera",
     category: "Automation",
@@ -7314,6 +7348,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "cuanto-cuestan-los-meses-sin-intereses",
+    cover: true,
     title: "What Months Without Interest Really Cost You in Mexico",
     titleEs: "Cuánto te cuestan realmente los meses sin intereses",
     category: "Automation",
@@ -7751,6 +7786,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "paquete-fiscal-2027-que-cambia",
+    cover: true,
     title: "Mexico's 2027 Tax Package: What Changes for Your Business on 1 January",
     titleEs: "Paquete fiscal 2027: qué cambia para tu negocio el 1 de enero",
     category: "Automation",
@@ -8089,6 +8125,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "materialidad-fiscal-cfdi-no-basta",
+    cover: true,
     title: "Tax Materiality in Mexico: Why a Stamped CFDI Is No Longer Enough",
     titleEs: "Materialidad fiscal: por qué un CFDI timbrado ya no basta",
     category: "Automation",
@@ -8418,6 +8455,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "requisitos-profeco-promociones",
+    cover: true,
     title: "Profeco Requirements for a Promotion: What the Law Actually Says",
     titleEs: "Requisitos de Profeco para una promoción: lo que sí dice la ley",
     category: "Advertising",
@@ -8722,6 +8760,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "requisitos-legales-tienda-en-linea",
+    cover: true,
     title: "Legal Requirements for an Online Store in Mexico",
     titleEs: "Requisitos legales de una tienda en línea en México",
     category: "Web Design",
@@ -30988,6 +31027,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "que-es-mcp-model-context-protocol",
+    cover: true,
     title: "What Is MCP (Model Context Protocol) and Why It Changes How You Connect AI",
     titleEs: "Qué es MCP (Model Context Protocol) y por qué cambia cómo conectas la IA",
     category: "Automation",
@@ -31239,6 +31279,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "mcp-vs-api",
+    cover: true,
     title: "MCP vs API: What's the Difference and When You Need Each",
     titleEs: "MCP vs API: cuál es la diferencia y cuándo necesitas cada una",
     category: "Automation",
@@ -31481,6 +31522,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "conectar-ia-sin-amarrarte-a-un-proveedor",
+    cover: true,
     title: "Connecting AI Without Locking Yourself to One Vendor",
     titleEs: "Conectar la IA a tu negocio sin quedar amarrado a un proveedor",
     category: "Automation",
@@ -31690,6 +31732,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "que-necesitas-para-conectar-ia-a-tus-sistemas",
+    cover: true,
     title: "What Your Business Needs Before Connecting AI to Its Systems",
     titleEs: "Qué necesita tu negocio para conectar la IA a sus sistemas",
     category: "Automation",
@@ -31975,6 +32018,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "doctoralia-vale-la-pena",
+    cover: true,
     title: "Is Doctoralia Worth It for a Doctor in Mexico?",
     titleEs: "¿Doctoralia vale la pena para un médico en México?",
     category: "Medical Marketing",
@@ -32202,6 +32246,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "cuanto-cuesta-doctoralia",
+    cover: true,
     title: "How Much Does Doctoralia Cost for Doctors in Mexico?",
     titleEs: "¿Cuánto cuesta Doctoralia para médicos en México?",
     category: "Medical Marketing",
@@ -32368,6 +32413,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "alternativas-a-doctoralia",
+    cover: true,
     title: "Alternatives to Doctoralia in Mexico",
     titleEs: "Alternativas a Doctoralia en México: qué más hay y qué conviene",
     category: "Medical Marketing",
@@ -32635,9 +32681,9 @@ export const postCoverSrcSet = (post: BlogPost) =>
     ? `/images/blog/${post.slug}.webp 1440w, /images/blog/${post.slug}-2x.webp 2880w`
     : undefined;
 
-/** Share-preview image (1200x630, title baked in), or undefined. */
-export const postOgImage = (post: BlogPost) =>
-  post.cover ? `/images/blog/${post.slug}-og.jpg` : undefined;
+/** Share-preview image (1200x630, title baked in, one per language), or undefined. */
+export const postOgImage = (post: BlogPost, lang: Lang = "es") =>
+  post.cover ? `/images/blog/${post.slug}-og${lang === "en" ? "-en" : ""}.jpg` : undefined;
 
 /**
  * English <title> and meta description. The brand suffix is added only while it

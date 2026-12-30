@@ -16,3 +16,4 @@
 - English titles (60 characters) and descriptions (160) for posts are checked by src/lib/blog-seo-en.test.ts; a longer headline needs an entry in src/lib/blog-seo-en.ts.
 - Treat route search as the language source of truth and emit language-switch hrefs preserving query/hash; this keeps SSR, history and no-JavaScript navigation consistent.
 - Localize JSON-LD page references centrally in buildHead with the canonical URL helper, preserving organization/provider/publisher/media identities; this prevents canonical and graph drift across routes.
+- Every blog post ships with cover art: add it to scripts/blog-covers/covers.json, run scripts/blog-covers/generate.py (and again with --english), then set `cover: true`.

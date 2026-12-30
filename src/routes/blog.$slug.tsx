@@ -37,7 +37,7 @@ export const Route = createFileRoute("/blog/$slug")({
     if (!post) return {};
     const lang = loaderData?.lang ?? "es";
     const url = `${SITE_URL}/blog/${post.slug}`;
-    const og = postOgImage(post);
+    const og = postOgImage(post, lang);
     const ogUrl = og ? `${SITE_URL}${og}` : undefined;
 
     return buildHead({
