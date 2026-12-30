@@ -87,6 +87,6242 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "escalar-presupuesto-google-ads",
+    title: "How to Scale Your Google Ads Budget Without Your Cost per Customer Blowing Up",
+    titleEs: "Cómo escalar tu presupuesto de Google Ads sin que se dispare el costo por cliente",
+    category: "Paid Ads",
+    categoryEs: "Publicidad",
+    excerpt: "Doubling the budget almost never doubles the customers. How to tell whether your account has room to grow, why the average cost hides the real cost of the last customer, and in what order to open new volume.",
+    excerptEs: "Duplicar el presupuesto casi nunca duplica los clientes. Cómo saber si tu cuenta tiene espacio para crecer, por qué el costo promedio esconde el costo real del último cliente, y en qué orden abrir volumen nuevo.",
+    readingTime: 10,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "If you invest around **$20,000 MXN a month** in Google Ads today, the campaign is already profitable and you want to take it to $50,000 or $100,000, the first rule is uncomfortable: **the next customer almost always costs more than the last one**. Not because the agency is bad, but because the searches for your service in your city are finite and you are already buying the cheapest ones. Scaling well is not raising the budget: it is knowing **what each additional customer costs**, where the new volume will come from and whether your sales team can handle twice the leads without letting them go cold.",
+    ledeEs: "Si hoy inviertes alrededor de **$20,000 MXN al mes** en Google Ads, la campaña ya es rentable y quieres llevarla a $50,000 o $100,000, la primera regla es incómoda: **el siguiente cliente casi siempre cuesta más que el anterior**. No porque la agencia sea mala, sino porque las búsquedas de tu servicio en tu ciudad son finitas y las más baratas ya las estás comprando. Escalar bien no es subir el presupuesto: es saber **cuánto cuesta cada cliente adicional**, de dónde va a salir el volumen nuevo y si tu equipo de ventas aguanta el doble de prospectos sin dejar que se enfríen.",
+    sections: [
+      {
+        id: "por-que-sube-el-costo",
+        heading: "Why cost per customer rises when you raise the budget",
+        headingEs: "Por qué el costo por cliente sube cuando subes el presupuesto",
+        body: [
+          "Google Ads is an auction over a limited number of searches. If, say, 3,000 searches a month with clear intent are made for your service in Tijuana, and your ad already shows on most of them, the extra budget does not create new searches. What it does is push you into three more expensive places: **higher bids** on the same searches to rank higher, **broader searches** where intent is lower, and **hours, areas or devices** you had excluded before because they converted worse.",
+          "That is what economics calls diminishing returns, and in an account it looks like this: the first $20,000 buy your best searches; the next $10,000 buy slightly worse searches; the next ones, worse still. **The average cost rises slowly, but the cost of the additional customer rises fast.** That is why so many people double the budget, see that cost per customer \"only\" went up 30% and do not notice that the second block of money cost them more than double.",
+          "The exception is when your current budget runs out before the day is over. Then there are good searches you are not buying today, and raising the budget can bring customers at almost the same cost. Knowing which of the two cases you are in comes first, and Google tells you if you know where to look."
+        ],
+        bodyEs: [
+          "Google Ads es una subasta sobre una cantidad limitada de búsquedas. Si en Tijuana se hacen, digamos, 3,000 búsquedas al mes de tu servicio con intención clara, y tu anuncio ya aparece en la mayoría, el presupuesto extra no crea búsquedas nuevas. Lo que hace es empujarte a tres lugares más caros: **pujas más altas** por las mismas búsquedas para salir más arriba, **búsquedas más amplias** donde la intención es menor, y **horarios, zonas o dispositivos** que antes habías dejado fuera porque convertían peor.",
+          "Eso es lo que en economía se llama rendimientos decrecientes, y en una cuenta se ve así: los primeros $20,000 compran tus mejores búsquedas; los siguientes $10,000 compran búsquedas un poco peores; los siguientes, peores todavía. **El costo promedio sube despacio, pero el costo del cliente adicional sube rápido.** Por eso tanta gente duplica el presupuesto, ve que el costo por cliente \"solo\" subió 30% y no se da cuenta de que el segundo bloque de dinero le salió a más del doble.",
+          "La excepción es cuando tu presupuesto actual se acaba antes de que termine el día. Ahí sí hay búsquedas buenas que hoy no estás comprando, y subir el presupuesto puede traer clientes casi al mismo costo. Saber en cuál de los dos casos estás es lo primero, y Google te lo dice si sabes dónde mirar."
+        ],
+      },
+      {
+        id: "tres-numeros-antes-de-subir",
+        heading: "Three numbers that tell you whether there is room to grow",
+        headingEs: "Tres números que te dicen si hay espacio para crecer",
+        body: [
+          "In the Google Ads campaigns view you can add the columns for **search impression share**, **search lost impression share (budget)** and **search lost impression share (rank)**. They are percentages of the times your ad could have shown and did not, and why. Check them on your best-selling campaigns, not on the account total, because the average mixes what works with what does not.",
+          "The third number is not in Google: it is **how many of that campaign's leads ended up buying**. If you only measure forms or clicks to WhatsApp, you will scale what generates messages, not what generates customers. Before moving money, cross at least three months of leads with real sales by campaign. If you cannot, that is job number one, and we explain it in [how to measure conversions properly](/blog/como-medir-conversiones-google-ads)."
+        ],
+        bodyEs: [
+          "En la vista de campañas de Google Ads puedes agregar las columnas de **cuota de impresiones de búsqueda**, **cuota perdida por presupuesto** y **cuota perdida por ranking**. Son porcentajes de las veces que tu anuncio pudo haber salido y no salió, y por qué. Revísalas en tus campañas que más venden, no en el total de la cuenta, porque el promedio mezcla lo que funciona con lo que no.",
+          "El tercer número no está en Google: es **cuántos de los prospectos de esa campaña terminaron comprando**. Si solo mides formularios o clics al WhatsApp, vas a escalar lo que genera mensajes, no lo que genera clientes. Antes de mover dinero, cruza al menos tres meses de prospectos con ventas reales por campaña. Si no puedes, ese es el trabajo número uno y lo explicamos en [cómo medir conversiones de verdad](/blog/como-medir-conversiones-google-ads)."
+        ],
+        diagram: {
+          kind: "table",
+          title: "What each combination tells you before raising the budget",
+          titleEs: "Qué te dice cada combinación antes de subir presupuesto",
+          note: "The metrics are Google Ads' search impression share columns. The thresholds are working references, not Google rules: review each campaign separately and over at least two conversion cycles.",
+          noteEs: "Las métricas son las columnas de cuota de impresiones de búsqueda de Google Ads. Los umbrales son referencias de trabajo, no reglas de Google: revisa cada campaña por separado y en un periodo de al menos dos ciclos de conversión.",
+          columns: [
+            {
+              label: "What it means",
+              labelEs: "Qué significa",
+            },
+            {
+              label: "What to do",
+              labelEs: "Qué hacer",
+            }
+          ],
+          rows: [
+            {
+              label: "High lost share (budget), healthy cost per customer",
+              labelEs: "Mucha cuota perdida por presupuesto, costo por cliente sano",
+              cells: [
+                {
+                  text: "There are good searches you are not buying because the money runs out.",
+                  textEs: "Hay búsquedas buenas que hoy no compras porque el dinero se acaba.",
+                },
+                {
+                  text: "This is the cheapest scaling you will ever get. Raise the budget here first.",
+                  textEs: "Es el escalamiento más barato que vas a tener. Sube presupuesto aquí primero.",
+                }
+              ],
+            },
+            {
+              label: "High lost share (rank)",
+              labelEs: "Mucha cuota perdida por ranking",
+              cells: [
+                {
+                  text: "You lose auctions on bid or on ad and landing page quality.",
+                  textEs: "Pierdes subastas por puja o por calidad del anuncio y la página.",
+                },
+                {
+                  text: "More budget will not fix it. Improve relevance, ad and page before paying more per click.",
+                  textEs: "Más presupuesto no lo arregla. Mejora relevancia, anuncio y página antes de pagar más por clic.",
+                }
+              ],
+            },
+            {
+              label: "High share on your core terms",
+              labelEs: "Cuota alta en tus términos principales",
+              cells: [
+                {
+                  text: "You already buy almost all the demand that exists for those searches.",
+                  textEs: "Ya compras casi toda la demanda que existe para esas búsquedas.",
+                },
+                {
+                  text: "New volume has to come from other searches, areas or channels, not from raising the same campaign.",
+                  textEs: "El volumen nuevo tiene que venir de otras búsquedas, zonas o canales, no de subir la misma campaña.",
+                }
+              ],
+            },
+            {
+              label: "Low share and high cost per customer",
+              labelEs: "Cuota baja y costo por cliente alto",
+              cells: [
+                {
+                  text: "The campaign is not solved yet.",
+                  textEs: "La campaña todavía no está resuelta.",
+                },
+                {
+                  text: "Do not scale. Fix offer, page and measurement; scaling something that does not work multiplies the loss.",
+                  textEs: "No escales. Corrige oferta, página y medición; escalar algo que no funciona multiplica la pérdida.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "costo-marginal",
+        heading: "The average cost lies: calculate the cost of the additional customer",
+        headingEs: "El costo promedio miente: calcula el costo del cliente adicional",
+        body: [
+          "This is the calculation that separates people who scale with method from those who scale blind. Suppose that with $20,000 a month you get 40 customers: **$500 per customer**. You raise it to $30,000 and get 50. The report will tell you cost per customer rose to $600, just 20% more. But the extra $10,000 brought only 10 new customers: **each of those cost you $1,000**, double.",
+          "The right question is not \"what does a customer cost me?\" but **\"what does a customer leave me and what does the next one cost?\"**. If your margin per customer is $3,000, paying $1,000 for customer number 50 is still good business and you should keep going. If your margin is $800, that second block of money lost you money even though the average looks fine. That is why the budget ceiling is not decided by the agency or by Google: it is decided by your margin.",
+          "In practice, raise in steps, let each step run long enough to measure it and write down three things: spend, customers and the cost of the additional customer in that step. When the cost of the additional customer gets close to your margin, that is your ceiling with that strategy."
+        ],
+        bodyEs: [
+          "Este es el cálculo que separa a quien escala con método de quien escala a ciegas. Supón que con $20,000 al mes consigues 40 clientes: **$500 por cliente**. Subes a $30,000 y consigues 50. El reporte te va a decir que tu costo por cliente subió a $600, apenas 20% más. Pero los $10,000 adicionales trajeron solo 10 clientes nuevos: **cada uno de esos te costó $1,000**, el doble.",
+          "La pregunta correcta no es \"¿cuánto me cuesta un cliente?\" sino **\"¿cuánto me deja un cliente y cuánto me cuesta el siguiente?\"**. Si tu margen por cliente es de $3,000, pagar $1,000 por el cliente número 50 sigue siendo buen negocio y deberías seguir. Si tu margen es de $800, ese segundo bloque de dinero te hizo perder aunque el promedio se vea bien. Por eso el tope de presupuesto no lo decide la agencia ni Google: lo decide tu margen.",
+          "En la práctica, sube por escalones, deja correr cada escalón el tiempo suficiente para medirlo y anota tres cosas: inversión, clientes y costo del cliente adicional del escalón. Cuando el costo del cliente adicional se acerque a tu margen, ahí está tu techo con esa estrategia."
+        ],
+        chart: {
+          title: "Average cost versus cost of the additional customer, by budget step",
+          titleEs: "Costo promedio contra costo del cliente adicional, por escalón de presupuesto",
+          source: "Illustrative example with round numbers to explain the calculation; not data from a real account. Steps: $20,000 (40 customers), $30,000 (50), $40,000 (56), $50,000 (60).",
+          sourceEs: "Ejemplo ilustrativo con números redondos para explicar el cálculo; no son datos de una cuenta real. Escalones: $20,000 (40 clientes), $30,000 (50), $40,000 (56), $50,000 (60).",
+          bars: [
+            { label: "Average at $20,000", labelEs: "Promedio a $20,000", value: 500, display: "$500", displayEs: "$500" },
+            { label: "Average at $30,000", labelEs: "Promedio a $30,000", value: 600, display: "$600", displayEs: "$600" },
+            { label: "Additional customer $20k to $30k", labelEs: "Cliente adicional de $20k a $30k", value: 1000, display: "$1,000", displayEs: "$1,000" },
+            { label: "Average at $50,000", labelEs: "Promedio a $50,000", value: 833, display: "$833", displayEs: "$833" },
+            { label: "Additional customer $40k to $50k", labelEs: "Cliente adicional de $40k a $50k", value: 2500, display: "$2,500", displayEs: "$2,500" },
+          ],
+        },
+      },
+      {
+        id: "como-subir-sin-romper",
+        heading: "How to raise it without breaking the campaign's learning",
+        headingEs: "Cómo subir sin romper el aprendizaje de la campaña",
+        body: [
+          "There is a lot of myth around this, so let us go to what Google says in its Smart Bidding documentation: the **learning status appears after structural changes**, such as a new strategy, adding or removing campaigns, ad groups or keywords, or significantly changing the conversions you optimize for. Google also says **that status never lasts more than 7 days**, and that changes to budgets, targets or ads **do not erase history or trigger learning** on their own.",
+          "That does not mean you can multiply the budget by five overnight. What Google does recommend is **evaluating results over two conversion cycles or two weeks, whichever is longer**, and **not making several target changes within the same cycle**. If your customer takes three weeks between filling out the form and paying, that is your cycle, and any conclusion before that is noise.",
+          "The practice we use, which is a working criterion and not a Google rule, is raising in steps of 20% to 30% on campaigns that have already proven profitable, waiting a full cycle and measuring the cost of the additional customer for that step before the next one. It is slower than doubling, but it lets you see where the ceiling is before you hit it. And Google recommends something almost nobody does when scaling: **consolidating**. Ten small campaigns with few conversions each learn worse than three large ones with all conversions pooled."
+        ],
+        bodyEs: [
+          "Hay mucho mito alrededor de esto, así que vamos a lo que dice Google en su documentación de Smart Bidding: el estado de **aprendizaje aparece por cambios estructurales**, como una estrategia nueva, agregar o quitar campañas, grupos o palabras, o cambiar de forma importante las conversiones que optimizas. Google también dice que **ese estado nunca dura más de 7 días**, y que los cambios de presupuesto, objetivos o anuncios **no borran el historial ni activan el aprendizaje** por sí solos.",
+          "Eso no significa que puedas multiplicar por cinco el presupuesto de un día para otro. Lo que sí recomienda Google es **evaluar los resultados sobre dos ciclos de conversión o dos semanas, lo que sea más largo**, y **no hacer varios cambios de objetivo dentro de un mismo ciclo**. Si tu cliente tarda tres semanas entre que llena el formulario y paga, ese es tu ciclo, y cualquier conclusión antes de eso es ruido.",
+          "La práctica que usamos, y que es criterio de trabajo y no una regla de Google, es subir por escalones de 20% a 30% en las campañas que ya probaron rentabilidad, esperar un ciclo completo y medir el costo del cliente adicional del escalón antes del siguiente. Es más lento que duplicar, pero te deja ver dónde está el techo antes de chocar con él. Y Google recomienda otra cosa que casi nadie hace al escalar: **consolidar**. Diez campañas chicas con pocas conversiones cada una aprenden peor que tres grandes con todas las conversiones juntas."
+        ],
+      },
+      {
+        id: "de-donde-sale-el-volumen",
+        heading: "Where new volume comes from, in order",
+        headingEs: "De dónde sale el volumen nuevo, en orden",
+        body: [
+          "Once you have recovered the share lost to budget on your best campaigns, the next money has to buy something different. This is the order that usually gives the best ratio between volume and cost, from safest to riskiest.",
+          "**First, neighboring searches with the same intent.** Service variants, problems your service solves, comparisons (\"X or Y\"). You open them with phrase or broad match, but only if you review the search terms report every week and add negatives. If you use AI Max, this becomes even more important; we explain it in [what changed with AI Max](/blog/google-ai-max-para-busqueda).",
+          "**Second, new areas.** If you sell in Tijuana, Mexicali and Ensenada are different markets with different competition. If your service crosses the border, San Diego and Los Angeles County have searches in Spanish and English. Each new area belongs in its own campaign so you can measure it without mixing it with the one that already works.",
+          "**Third, services or products you do not advertise today.** Many companies advertise only their flagship service and leave out lines they also sell. That is high-intent volume that does not compete with what you already have.",
+          "**Fourth, demand that is not searching yet.** [[Remarketing|remarketing]], YouTube, Demand Gen and Meta. Here you no longer buy intent, you create it, and cost per customer is almost always higher and the cycle longer. It works, but it needs everything else to be solved and measured already. If you get here before exhausting the above, you are paying a lot for something you had cheaper."
+        ],
+        bodyEs: [
+          "Cuando ya recuperaste la cuota perdida por presupuesto en tus mejores campañas, el siguiente dinero tiene que comprar algo diferente. Este es el orden que suele dar mejor relación entre volumen y costo, de lo más seguro a lo más arriesgado.",
+          "**Primero, búsquedas vecinas con la misma intención.** Variantes del servicio, problemas que tu servicio resuelve, comparaciones (\"X o Y\"). Se abren con concordancia de frase o amplia, pero solo si revisas el informe de términos de búsqueda cada semana y agregas negativas. Si usas AI Max, esto se vuelve todavía más importante; lo explicamos en [qué cambió con AI Max](/blog/google-ai-max-para-busqueda).",
+          "**Segundo, zonas nuevas.** Si vendes en Tijuana, Mexicali y Ensenada son mercados distintos con competencia distinta. Si tu servicio cruza la frontera, San Diego y el condado de Los Ángeles tienen búsquedas en español e inglés. Cada zona nueva conviene en su propia campaña para medirla sin mezclarla con la que ya funciona.",
+          "**Tercero, servicios o productos que hoy no anuncias.** Muchas empresas anuncian solo su servicio estrella y dejan fuera líneas que también venden. Es volumen con intención alta que no compite con lo que ya tienes.",
+          "**Cuarto, demanda que todavía no busca.** [[Remarketing|remarketing]], YouTube, Demand Gen y Meta. Aquí ya no compras intención, la creas, y el costo por cliente casi siempre es mayor y el ciclo más largo. Funciona, pero necesita que el resto ya esté resuelto y medido. Si llegas aquí antes de agotar lo anterior, estás pagando caro por algo que tenías más barato."
+        ],
+      },
+      {
+        id: "la-senal-que-alimentas",
+        heading: "When you scale, Google buys whatever you tell it a conversion is",
+        headingEs: "Al escalar, Google compra lo que tú le dices que es una conversión",
+        body: [
+          "With automated strategies, Google optimizes toward the conversion you report. If you report forms, it will look for cheap forms, and with more budget it will find plenty: people who ask for a price and vanish, students, salespeople, competitors. **At $20,000 a month that noise is tolerable; at $100,000 it drowns you.**",
+          "The solution is feeding Google what happens after the form. Google Ads lets you **import offline conversions** from your [[CRM|crm]], or use enhanced conversions for leads, to mark which leads qualified and which bought, with their value. With that signal, automated bidding stops chasing messages and starts chasing customers. It is the difference between scaling volume and scaling sales.",
+          "This has a requirement that is not technical: your team has to record in the CRM what happened with each lead, every day. Without that record there is no signal, and without a signal the account scales blind."
+        ],
+        bodyEs: [
+          "Con estrategias automáticas, Google optimiza hacia la conversión que tú le reportas. Si le reportas formularios, va a buscar formularios baratos, y con más presupuesto va a encontrar muchos: gente que pide precio y desaparece, estudiantes, vendedores, competencia. **A $20,000 al mes ese ruido se tolera; a $100,000 te ahoga.**",
+          "La solución es alimentar a Google con lo que pasa después del formulario. Google Ads permite **importar conversiones sin conexión** desde tu [[CRM|crm]], o usar conversiones mejoradas para prospectos, para marcar cuáles prospectos se calificaron y cuáles compraron, con su valor. Con esa señal, la puja automática deja de perseguir mensajes y empieza a perseguir clientes. Es la diferencia entre escalar volumen y escalar ventas.",
+          "Esto tiene un requisito que no es técnico: tu equipo tiene que registrar en el CRM qué pasó con cada prospecto, todos los días. Sin ese registro no hay señal, y sin señal la cuenta escala a ciegas."
+        ],
+      },
+      {
+        id: "cuando-no-escalar",
+        heading: "When it is not yet worth scaling",
+        headingEs: "Cuándo no conviene escalar todavía",
+        body: [
+          "**When your sales team cannot handle the current volume.** If today a lead waits two hours for a reply and when you double volume they wait eight, the real cost per customer rises even if Google Ads does its job perfectly. A 2011 Harvard Business Review study of 2,241 companies found that replying within an hour makes qualifying the lead nearly seven times more likely. Before scaling the ads, check whether your problem is in the ads or in the follow-up; we take it apart in [why your team does not close marketing leads](/blog/equipo-ventas-no-cierra-leads).",
+          "**When you cannot measure customers by campaign.** Scaling without knowing which campaign sells is handing out money faster.",
+          "**When your delivery capacity has a ceiling.** If your plant, clinic or installation team is already at 90%, the additional customer does not leave you margin: it leaves you delays. Sometimes the best decision is raising prices instead of raising the budget.",
+          "If you already invest seriously and want a second opinion on how much room your account has, a [Google Ads audit](/blog/auditoria-google-ads-tijuana) reviews exactly these numbers before you move another peso."
+        ],
+        bodyEs: [
+          "**Cuando tu equipo de ventas no puede con el volumen actual.** Si hoy un prospecto espera dos horas por respuesta y al duplicar el volumen espera ocho, el costo real por cliente sube aunque Google Ads haga su trabajo perfecto. Un estudio de Harvard Business Review de 2011 con 2,241 empresas encontró que responder en menos de una hora hace casi siete veces más probable calificar al prospecto. Antes de escalar la pauta, revisa si tu problema está en la pauta o en el seguimiento; lo desarmamos en [por qué tu equipo no cierra los leads de marketing](/blog/equipo-ventas-no-cierra-leads).",
+          "**Cuando no puedes medir clientes por campaña.** Escalar sin saber qué campaña vende es repartir dinero más rápido.",
+          "**Cuando tu capacidad de entrega tiene techo.** Si tu planta, tu clínica o tu equipo de instalación ya está al 90%, el cliente adicional no te deja margen: te deja retrasos. A veces la mejor decisión es subir precio en vez de subir presupuesto.",
+          "Si ya inviertes en serio y quieres una segunda opinión sobre cuánto espacio tiene tu cuenta, una [auditoría de Google Ads](/blog/auditoria-google-ads-tijuana) revisa exactamente estos números antes de mover un peso más."
+        ],
+      }
+    ],
+    gradient: "from-neutral-800 to-zinc-950",
+    faq: [
+      {
+        q: "¿Si duplico el presupuesto de Google Ads duplico los clientes?",
+        qEn: "If I double my Google Ads budget, do I double my customers?",
+        a: "Casi nunca. Solo pasa cerca de eso cuando tu campaña pierde mucha cuota de impresiones por presupuesto, es decir, cuando el dinero se acaba antes de que termine el día. Si ya compras casi toda la demanda de tus búsquedas principales, el dinero extra compra búsquedas más caras o menos relevantes y el costo del cliente adicional sube.",
+        aEn: "Almost never. It only comes close when your campaign loses a lot of impression share to budget, that is, when the money runs out before the day is over. If you already buy almost all the demand for your core searches, the extra money buys more expensive or less relevant searches and the cost of the additional customer rises.",
+      },
+      {
+        q: "¿Subir el presupuesto reinicia el aprendizaje de la campaña?",
+        qEn: "Does raising the budget reset the campaign's learning?",
+        a: "Según la documentación de Smart Bidding de Google, los cambios de presupuesto no borran el historial ni activan por sí solos el estado de aprendizaje; ese estado aparece por cambios estructurales y nunca dura más de 7 días. Aun así, conviene subir por escalones y evaluar cada uno durante dos ciclos de conversión o dos semanas, lo que sea más largo.",
+        aEn: "According to Google's Smart Bidding documentation, budget changes do not erase history or trigger the learning status on their own; that status appears after structural changes and never lasts more than 7 days. Even so, it is wise to raise in steps and evaluate each one over two conversion cycles or two weeks, whichever is longer.",
+      },
+      {
+        q: "¿Cómo sé cuál es mi techo de presupuesto?",
+        qEn: "How do I know my budget ceiling?",
+        a: "Calcula el costo del cliente adicional de cada escalón: la inversión extra dividida entre los clientes extra que trajo. Tu techo con esa estrategia está donde ese costo se acerca al margen que te deja un cliente. El techo no lo decide la plataforma, lo decide tu margen.",
+        aEn: "Calculate the cost of the additional customer for each step: the extra spend divided by the extra customers it brought. Your ceiling with that strategy is where that cost approaches the margin a customer leaves you. The ceiling is not decided by the platform, it is decided by your margin.",
+      },
+      {
+        q: "¿Qué es la cuota de impresiones perdida por presupuesto?",
+        qEn: "What is search lost impression share (budget)?",
+        a: "Es el porcentaje de veces que tu anuncio pudo haber aparecido y no apareció porque tu presupuesto diario ya se había gastado. Si es alto en una campaña rentable, es la señal más clara de que subir presupuesto ahí traerá clientes a un costo parecido al actual.",
+        aEn: "It is the percentage of times your ad could have shown and did not because your daily budget had already been spent. If it is high on a profitable campaign, it is the clearest signal that raising the budget there will bring customers at a cost similar to the current one.",
+      },
+      {
+        q: "¿Por qué al escalar llegan más prospectos pero menos ventas?",
+        qEn: "Why do I get more leads but fewer sales when I scale?",
+        a: "Porque la puja automática optimiza hacia la conversión que le reportas. Si reportas formularios, con más presupuesto encuentra formularios más baratos y de peor calidad. La solución es importar a Google Ads qué prospectos se calificaron y cuáles compraron, para que optimice hacia clientes y no hacia mensajes.",
+        aEn: "Because automated bidding optimizes toward the conversion you report. If you report forms, with more budget it finds cheaper, lower-quality forms. The solution is importing into Google Ads which leads qualified and which bought, so it optimizes toward customers and not toward messages.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "scale google ads budget",
+        "increase google ads budget",
+        "google ads cost per acquisition",
+        "lost impression share budget",
+        "offline conversion import"
+      ],
+      keywordsEs: [
+        "escalar google ads",
+        "aumentar presupuesto google ads",
+        "costo por cliente google ads",
+        "cuota de impresiones perdida por presupuesto",
+        "conversiones offline google ads"
+      ],
+    },
+  },
+  {
+    slug: "equipo-ventas-no-cierra-leads",
+    title: "Your Sales Team Doesn't Close Marketing Leads: How to Tell Whether the Ads or the Follow-Up Is Failing",
+    titleEs: "Tu equipo de ventas no cierra los leads de marketing: cómo saber si falla la pauta o el seguimiento",
+    category: "Automation",
+    categoryEs: "Automatización",
+    excerpt: "Marketing says it sends good leads, sales says they are junk. Four tests to find out who is right with data instead of opinions, and what gets fixed in the ads and what in the process.",
+    excerptEs: "Marketing dice que manda buenos prospectos, ventas dice que son basura. Cuatro pruebas para saber quién tiene razón con datos y no con opiniones, y qué se arregla en la pauta y qué en el proceso.",
+    readingTime: 8,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "If your company already receives **dozens or hundreds of inquiries a month** and the close rate does not move, this conversation almost certainly exists: marketing says it sends good leads and sales says they are junk. Both may be right, and it is almost never settled with opinions. It is settled with **four tests** you can run in two weeks: listen to a sample of leads, measure how long they wait for a reply, count how many attempts are made before discarding them and compare the close rate by campaign. What comes out tells you where to put the money.",
+    ledeEs: "Si tu empresa ya recibe **decenas o cientos de solicitudes al mes** y la tasa de cierre no se mueve, casi seguro existe esta conversación: marketing dice que manda prospectos buenos y ventas dice que son basura. Los dos pueden tener razón, y casi nunca se resuelve con opiniones. Se resuelve con **cuatro pruebas** que puedes hacer en dos semanas: escuchar una muestra de prospectos, medir cuánto tardan en recibir respuesta, contar cuántos intentos se hacen antes de descartarlos y comparar la tasa de cierre por campaña. Lo que salga de ahí te dice dónde poner el dinero.",
+    sections: [
+      {
+        id: "la-discusion-de-siempre",
+        heading: "The usual argument, and why it does not settle itself",
+        headingEs: "La discusión de siempre, y por qué no se resuelve sola",
+        body: [
+          "The problem has two sides that look the same from outside. If the ads bring in out-of-profile people, sales wastes time and stops replying quickly. If sales replies late or does not insist, good leads go cold and look bad. In both cases the result is the same: many [[leads|lead]], few sales, and each department convinced the other is to blame.",
+          "What makes it hard is that nobody is measuring the same thing. Marketing measures forms and cost per form. Sales remembers the ten worst leads of the week. Neither has the number that matters: **out of every 100 leads, how many were the right profile, how many got a timely reply and how many bought**. The four tests below build that number."
+        ],
+        bodyEs: [
+          "El problema tiene dos lados que se ven igual desde fuera. Si la pauta trae gente fuera de perfil, ventas pierde tiempo y deja de contestar rápido. Si ventas contesta tarde o no insiste, los prospectos buenos se enfrían y parecen malos. En los dos casos el resultado es el mismo: muchos [[leads|lead]], pocas ventas, y cada área convencida de que la culpa es de la otra.",
+          "Lo que lo hace difícil es que nadie está midiendo lo mismo. Marketing mide formularios y costo por formulario. Ventas recuerda los diez peores prospectos de la semana. Ninguno de los dos tiene el dato que importa: **de cada 100 prospectos, cuántos eran del perfil correcto, cuántos recibieron respuesta a tiempo y cuántos compraron**. Las cuatro pruebas de abajo construyen ese dato."
+        ],
+      },
+      {
+        id: "prueba-1-escuchar",
+        heading: "Test 1: listen to a sample of 30 leads",
+        headingEs: "Prueba 1: escucha una muestra de 30 prospectos",
+        body: [
+          "Take the last 30 leads from ads, not the ones sales chooses, and classify them one by one by reading the form, the WhatsApp chat or listening to the call. Use only four categories: **out of profile** (could not buy: other city, other service, no budget, salesperson), **in profile, never contacted** (nobody reached them), **in profile, poorly handled** (late reply, no follow-up or no proposal) and **in profile, lost for a legitimate reason** (price, timing, chose someone else).",
+          "If more than half falls into out of profile, the problem is in the ads or the page: targeting, keywords, message or a form that lets anyone through. If most are in profile but in the never contacted or poorly handled categories, **the problem is in the follow-up**, and more ad budget will only produce more wasted leads. Thirty is small for statistics, but enough to know where to look."
+        ],
+        bodyEs: [
+          "Toma los últimos 30 prospectos de pauta, no los que elija ventas, y clasifícalos uno por uno leyendo el formulario, el chat de WhatsApp o escuchando la llamada. Usa solo cuatro categorías: **fuera de perfil** (no podía comprar: otra ciudad, otro servicio, sin presupuesto, vendedor), **dentro de perfil sin contacto** (nadie le llegó a hablar), **dentro de perfil mal atendido** (se le contestó tarde, sin seguimiento o sin propuesta) y **dentro de perfil perdido por razón legítima** (precio, tiempo, eligió a otro).",
+          "Si más de la mitad cae en fuera de perfil, el problema está en la pauta o en la página: segmentación, palabras clave, mensaje o un formulario que deja pasar a cualquiera. Si la mayoría está dentro de perfil pero en las categorías de sin contacto o mal atendido, **el problema está en el seguimiento**, y más presupuesto en pauta solo va a producir más prospectos desperdiciados. Treinta es poco para estadística, pero suficiente para saber hacia dónde mirar."
+        ],
+      },
+      {
+        id: "prueba-2-tiempo",
+        heading: "Test 2: measure how long the first reply takes",
+        headingEs: "Prueba 2: mide cuánto tarda la primera respuesta",
+        body: [
+          "This is the most uncomfortable test and the one that explains the most money. Fill out, or ask someone you trust to fill out, three forms and send three WhatsApp messages at different times, as if you were a customer. Write down how long the first human reply took and what it said.",
+          "For comparison: in 2026, Workato published a study in which it filled out demo requests at **114 B2B companies**. More than 99% did not reply in the first five minutes; the average time to receive a personalized email was **11 hours 54 minutes**, only 31% called by phone and those calls took **14 hours 29 minutes** on average. Almost one in five companies never replied by email. These are companies that paid to generate that request.",
+          "And the cost of being slow has been measured for years. The 2011 Harvard Business Review study of 2,241 US companies found that those who replied within an hour were **nearly seven times more likely to qualify the lead** than those who replied an hour later, and that the average reply took 42 hours. If your test shows more than an hour during business hours, you have already found a leak, and we cover it in depth in [replying quickly to your leads](/blog/responder-rapido-a-tus-leads)."
+        ],
+        bodyEs: [
+          "Esta es la prueba más incómoda y la que más dinero explica. Llena tú mismo, o pide a alguien de confianza que llene, tres formularios y mande tres mensajes de WhatsApp en distintos horarios, como si fuera un cliente. Anota cuánto tardó la primera respuesta humana y qué decía.",
+          "Para tener contra qué comparar: en 2026, Workato publicó un estudio en el que llenó solicitudes de demo en **114 empresas B2B**. Más del 99% no respondió en los primeros cinco minutos; el promedio para recibir un correo personalizado fue de **11 horas con 54 minutos**, solo 31% llamó por teléfono y esas llamadas tardaron en promedio **14 horas con 29 minutos**. Casi una de cada cinco empresas nunca respondió por correo. Son empresas que pagaron por generar esa solicitud.",
+          "Y el costo de tardar está medido desde hace años. El estudio de Harvard Business Review de 2011, con 2,241 empresas en Estados Unidos, encontró que quienes respondían en menos de una hora tenían **casi siete veces más probabilidad de calificar al prospecto** que quienes respondían una hora después, y que la respuesta promedio tardaba 42 horas. Si tu prueba da más de una hora en horario laboral, ya encontraste una fuga, y lo tratamos a fondo en [responder rápido a tus leads](/blog/responder-rapido-a-tus-leads)."
+        ],
+        chart: {
+          title: "How long 114 B2B companies took to answer a demo request",
+          titleEs: "Cuánto tardaron 114 empresas B2B en responder una solicitud de demo",
+          source: "Workato, B2B Lead Response Times: What We Learned from 114 Companies (published March 2026). Average hours; the phone figure only counts the 31% of companies that did call.",
+          sourceEs: "Workato, B2B Lead Response Times: What We Learned from 114 Companies (publicado en marzo de 2026). Horas promedio; la llamada solo cuenta al 31% de empresas que sí llamó.",
+          bars: [
+            { label: "Personalized email, average", labelEs: "Correo personalizado, promedio", value: 11.9, display: "11 h 54 min", displayEs: "11 h 54 min" },
+            { label: "No lead routing tool", labelEs: "Sin herramienta de asignación de leads", value: 13, display: "≈13 h", displayEs: "≈13 h" },
+            { label: "Phone call, average", labelEs: "Llamada telefónica, promedio", value: 14.5, display: "14 h 29 min", displayEs: "14 h 29 min" },
+          ],
+        },
+      },
+      {
+        id: "prueba-3-intentos",
+        heading: "Test 3: count the attempts before discarding",
+        headingEs: "Prueba 3: cuenta los intentos antes de descartar",
+        body: [
+          "Ask each salesperson, and then verify it in the CRM or the chats, how many times they try to contact a lead before giving up. The honest answer at many companies is **one or two**. One unanswered message and the lead goes on the \"did not answer\" list, which at month end someone presents as proof that the ads bring junk.",
+          "A lead who filled out a form on a Tuesday at 11 a.m. may be in a meeting, driving or comparing with two other suppliers. A reasonable sequence combines channels and days: call and WhatsApp the same day, an email with useful information on day two, another attempt on day four and a closing one after a week. What matters is not the exact sequence but that it **exists, is written down and is followed**, and that almost always requires automated reminders; we detail it in [automating sales follow-up](/blog/automatizar-seguimiento-de-ventas)."
+        ],
+        bodyEs: [
+          "Pregunta a cada vendedor, y luego verifícalo en el CRM o en los chats, cuántas veces intenta contactar a un prospecto antes de darlo por perdido. La respuesta honesta en muchas empresas es **una o dos**. Un mensaje sin respuesta y el prospecto pasa a la lista de \"no contestó\", que a fin de mes alguien presenta como prueba de que la pauta trae basura.",
+          "Un prospecto que llenó un formulario un martes a las 11 de la mañana puede estar en una junta, manejando o comparando con otros dos proveedores. Una secuencia razonable combina canales y días: llamada y WhatsApp el mismo día, un correo con información útil al segundo día, otro intento al cuarto y uno de cierre a la semana. Lo importante no es la secuencia exacta sino que **exista, esté escrita y se cumpla**, y eso casi siempre requiere automatizar los recordatorios; lo detallamos en [automatizar el seguimiento de ventas](/blog/automatizar-seguimiento-de-ventas)."
+        ],
+      },
+      {
+        id: "prueba-4-por-campana",
+        heading: "Test 4: compare close rate by campaign",
+        headingEs: "Prueba 4: compara la tasa de cierre por campaña",
+        body: [
+          "If your CRM records which campaign each lead came from and what happened to it, pull the close rate by source for the last three months. A pattern almost always appears: one or two campaigns bring leads that close well, and others bring a lot of volume that almost never buys. That pattern is the best evidence you will get, because it does not depend on anyone's opinion.",
+          "If you cannot pull it because leads arrive in an email inbox, on personal WhatsApp accounts or in a spreadsheet with no source, that is the first fix, before any ad change. Connecting forms, ads and WhatsApp to a [[CRM|crm]] with the source saved is a project of days, not months; we explain it in [how to connect your forms to the CRM](/blog/conectar-formularios-a-crm)."
+        ],
+        bodyEs: [
+          "Si tu CRM registra de qué campaña vino cada prospecto y qué pasó con él, saca la tasa de cierre por fuente de los últimos tres meses. Casi siempre aparece un patrón: una o dos campañas traen prospectos que cierran bien, y otras traen mucho volumen que casi nunca compra. Ese patrón es la mejor evidencia que vas a tener, porque no depende de la opinión de nadie.",
+          "Si no lo puedes sacar porque los prospectos llegan a un correo, a WhatsApp personales o a una hoja de cálculo sin origen, ese es el primer arreglo, antes que cualquier cambio de pauta. Conectar formularios, anuncios y WhatsApp a un [[CRM|crm]] con el origen guardado es un proyecto de días, no de meses; lo explicamos en [cómo conectar tus formularios al CRM](/blog/conectar-formularios-a-crm)."
+        ],
+      },
+      {
+        id: "que-arreglar-donde",
+        heading: "What gets fixed in the ads and what in the process",
+        headingEs: "Qué se arregla en la pauta y qué se arregla en el proceso",
+        body: [
+          "With the four tests done, the decision stops being political. This table summarizes the most common symptoms and where the cause is."
+        ],
+        bodyEs: [
+          "Con las cuatro pruebas hechas, la decisión deja de ser política. Esta tabla resume los síntomas más comunes y dónde está la causa."
+        ],
+        diagram: {
+          kind: "table",
+          title: "Symptom, likely cause and fix",
+          titleEs: "Síntoma, causa probable y arreglo",
+          note: "Based on the four tests in this article. A company can have more than one symptom at once; fix first the one that affects the most in-profile leads.",
+          noteEs: "Basado en las cuatro pruebas de este artículo. Una empresa puede tener más de un síntoma a la vez; arregla primero el que afecta a más prospectos dentro de perfil.",
+          columns: [
+            {
+              label: "Likely cause",
+              labelEs: "Causa probable",
+            },
+            {
+              label: "Fix",
+              labelEs: "Arreglo",
+            }
+          ],
+          rows: [
+            {
+              label: "More than half out of profile",
+              labelEs: "Más de la mitad fuera de perfil",
+              cells: [
+                {
+                  text: "Ads or page: broad keywords, loose targeting, ambiguous message.",
+                  textEs: "Pauta o página: palabras clave amplias, segmentación floja, mensaje ambiguo.",
+                },
+                {
+                  text: "Negatives, filters in the form (area, volume, budget) and a message that says who it is for and who it is not for.",
+                  textEs: "Negativas, filtros en el formulario (zona, volumen, presupuesto) y un mensaje que diga para quién es y para quién no.",
+                }
+              ],
+            },
+            {
+              label: "In profile, but nobody reached them",
+              labelEs: "Dentro de perfil, pero nadie les habló",
+              cells: [
+                {
+                  text: "Process: leads do not reach a person with clear ownership.",
+                  textEs: "Proceso: los prospectos no llegan a una persona con responsabilidad clara.",
+                },
+                {
+                  text: "Automatic assignment, instant notification and one owner per shift.",
+                  textEs: "Asignación automática, notificación inmediata y un responsable por turno.",
+                }
+              ],
+            },
+            {
+              label: "Reply takes more than an hour",
+              labelEs: "Respuesta de más de una hora",
+              cells: [
+                {
+                  text: "Process and capacity.",
+                  textEs: "Proceso y capacidad.",
+                },
+                {
+                  text: "A useful instant automatic reply, plus human contact within the first hour during business hours.",
+                  textEs: "Respuesta automática útil al instante, más contacto humano en la primera hora en horario laboral.",
+                }
+              ],
+            },
+            {
+              label: "One or two attempts, then discarded",
+              labelEs: "Uno o dos intentos y se descarta",
+              cells: [
+                {
+                  text: "Process: no written sequence.",
+                  textEs: "Proceso: no hay secuencia escrita.",
+                },
+                {
+                  text: "A 5 to 7 touch sequence over two weeks with automatic reminders.",
+                  textEs: "Secuencia de 5 a 7 toques en dos semanas con recordatorios automáticos.",
+                }
+              ],
+            },
+            {
+              label: "One campaign closes and another does not",
+              labelEs: "Una campaña cierra y otra no",
+              cells: [
+                {
+                  text: "Ads: the second attracts a different intent.",
+                  textEs: "Pauta: la segunda atrae otra intención.",
+                },
+                {
+                  text: "Move budget to the one that closes and report sales to Google so it optimizes toward customers.",
+                  textEs: "Mover presupuesto a la que cierra y reportar ventas a Google para que optimice hacia clientes.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "acuerdo-marketing-ventas",
+        heading: "The agreement that keeps you from having the same argument again",
+        headingEs: "El acuerdo que evita volver a la misma discusión",
+        body: [
+          "Companies that break this cycle sign, even on a single sheet, a simple agreement between marketing and sales. It has three parts: **what a qualified lead is** (with concrete criteria: area, customer type, volume, timeframe), **what sales commits to do with each one** (maximum first-reply time and number of attempts) and **what data goes back to marketing** (what happened to each lead, recorded in the CRM).",
+          "That third part is what closes the loop. When sales marks in the CRM which leads qualified and which bought, that information can be sent back to Google Ads and Meta so they optimize toward real customers and not toward forms. It is also the condition for growing: there is no point in [scaling your Google Ads budget](/blog/escalar-presupuesto-google-ads) while you do not know how many of today's leads are being lost along the way."
+        ],
+        bodyEs: [
+          "Las empresas que salen de este ciclo firman, aunque sea en una hoja, un acuerdo simple entre marketing y ventas. Tiene tres partes: **qué es un prospecto calificado** (con criterios concretos: zona, tipo de cliente, volumen, plazo), **qué se compromete ventas a hacer con cada uno** (tiempo máximo de primera respuesta y número de intentos) y **qué datos regresan a marketing** (qué pasó con cada prospecto, registrado en el CRM).",
+          "Esa tercera parte es la que cierra el círculo. Cuando ventas marca en el CRM qué prospectos se calificaron y cuáles compraron, esa información se puede regresar a Google Ads y a Meta para que optimicen hacia clientes reales y no hacia formularios. Es también la condición para crecer: no tiene sentido [escalar el presupuesto de Google Ads](/blog/escalar-presupuesto-google-ads) mientras no sabes cuántos de los prospectos de hoy se están perdiendo en el camino."
+        ],
+      }
+    ],
+    gradient: "from-zinc-700 to-neutral-950",
+    faq: [
+      {
+        q: "¿Cómo sé si los leads de mi pauta son malos?",
+        qEn: "How do I know whether my ad leads are bad?",
+        a: "Clasifica una muestra de 30 prospectos recientes en cuatro grupos: fuera de perfil, dentro de perfil sin contacto, dentro de perfil mal atendido y dentro de perfil perdido por razón legítima. Si más de la mitad está fuera de perfil, el problema es de pauta o página. Si la mayoría está dentro de perfil pero sin contacto o mal atendida, el problema es de seguimiento.",
+        aEn: "Classify a sample of 30 recent leads into four groups: out of profile, in profile never contacted, in profile poorly handled and in profile lost for a legitimate reason. If more than half is out of profile, the problem is the ads or the page. If most are in profile but never contacted or poorly handled, the problem is the follow-up.",
+      },
+      {
+        q: "¿Cuánto debería tardar mi equipo en responder un prospecto?",
+        qEn: "How long should my team take to reply to a lead?",
+        a: "En horario laboral, menos de una hora para el primer contacto humano, y una respuesta automática útil al instante. El estudio de Harvard Business Review de 2011 encontró que responder en menos de una hora hace casi siete veces más probable calificar al prospecto que hacerlo una hora después.",
+        aEn: "During business hours, under an hour for the first human contact, plus a useful instant automatic reply. The 2011 Harvard Business Review study found that replying within an hour makes qualifying the lead nearly seven times more likely than replying an hour later.",
+      },
+      {
+        q: "¿Cuántas veces hay que intentar contactar a un prospecto?",
+        qEn: "How many times should you try to contact a lead?",
+        a: "Más de dos. Una secuencia razonable es de cinco a siete toques en unas dos semanas, combinando llamada, WhatsApp y correo en distintos días y horarios. Lo importante es que la secuencia esté escrita y se cumpla, idealmente con recordatorios automáticos.",
+        aEn: "More than two. A reasonable sequence is five to seven touches over about two weeks, combining calls, WhatsApp and email on different days and at different times. What matters is that the sequence is written down and followed, ideally with automatic reminders.",
+      },
+      {
+        q: "¿Qué datos necesito para comparar campañas por ventas y no por formularios?",
+        qEn: "What data do I need to compare campaigns by sales instead of forms?",
+        a: "Que cada prospecto quede registrado en un CRM con su origen (campaña, anuncio o canal) y con su resultado (calificado, propuesta, venta o perdido y por qué). Con tres meses de ese registro puedes sacar la tasa de cierre por campaña y regresar las ventas a Google Ads.",
+        aEn: "That each lead is recorded in a CRM with its source (campaign, ad or channel) and its outcome (qualified, proposal, sale, or lost and why). With three months of that record you can pull close rate by campaign and send sales back to Google Ads.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "leads not closing",
+        "sales close rate",
+        "lead quality",
+        "lead response time",
+        "sales and marketing alignment"
+      ],
+      keywordsEs: [
+        "leads que no cierran",
+        "tasa de cierre de ventas",
+        "calidad de leads",
+        "tiempo de respuesta a prospectos",
+        "marketing y ventas alineados"
+      ],
+    },
+  },
+  {
+    slug: "dejar-de-depender-de-referidos-b2b",
+    title: "How a B2B Company Can Stop Depending on Referrals Without Filling Up With Tire-Kickers",
+    titleEs: "Cómo dejar de depender de referidos en una empresa B2B sin llenarte de curiosos",
+    category: "Marketing Strategy",
+    categoryEs: "Estrategia de Marketing",
+    excerpt: "Referrals bring good customers, but you cannot schedule them. What changed in how a B2B buyer researches, how to build a website that filters instead of attracting anyone, and how to measure whether the new channel works.",
+    excerptEs: "Los referidos traen buenos clientes, pero no se pueden programar. Qué cambió en cómo investiga un comprador B2B, cómo construir una web que filtre en lugar de atraer a cualquiera, y cómo medir si el canal nuevo funciona.",
+    readingTime: 7,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "If more than 70% of your new sales come from referrals, you have a healthy business and a risk almost nobody measures: **you cannot decide when the next customer arrives**. One quarter five arrive, the next none, and the day a large customer leaves there is no channel to replace them. Opening a digital channel does not mean chasing likes or answering 40 messages from people who only want a price. It means building something that **does what a good referral does**: reach the right person with trust already earned and keep out whoever is not your customer.",
+    ledeEs: "Si más del 70% de tus ventas nuevas llegan por recomendación, tienes un negocio sano y un riesgo que casi nadie mide: **no puedes decidir cuándo llega el siguiente cliente**. Un trimestre llegan cinco, el siguiente ninguno, y el día que un cliente grande se va no hay un canal que lo reemplace. Abrir un canal digital no significa salir a pedir likes ni contestar 40 mensajes de gente que solo quiere precio. Significa construir algo que **haga lo mismo que hace un buen referido**: llegar a la persona correcta con la confianza ya ganada y dejar fuera a quien no es tu cliente.",
+    sections: [
+      {
+        id: "el-techo-de-los-referidos",
+        heading: "The ceiling of referrals",
+        headingEs: "El techo de los referidos",
+        body: [
+          "Referrals have three virtues no ad matches: they arrive with trust, they are almost always the right profile and they close fast. But they have three limits that become serious when the company wants to grow. **They do not scale**: your network of customers and contacts grows slowly. **They cannot be scheduled**: you cannot ask for more referrals in the month you need them. And **they concentrate**: many companies living off recommendations depend on two or three customers who generate half the revenue and half the referrals.",
+          "The question is not whether to drop referrals, which remain your best channel, but how to add a second channel you can switch on and measure. And to design it well you have to understand how the buyer who was referred to you researches today, because even when they arrive by referral, **they almost always look you up before calling**."
+        ],
+        bodyEs: [
+          "Los referidos tienen tres virtudes que ningún anuncio iguala: llegan con confianza, casi siempre son del perfil correcto y cierran rápido. Pero tienen tres límites que se vuelven graves cuando la empresa quiere crecer. **No escalan**: tu red de clientes y conocidos crece despacio. **No se programan**: no puedes pedir más referidos el mes que te hacen falta. Y **se concentran**: muchas empresas que viven de recomendaciones dependen de dos o tres clientes que generan la mitad de la facturación y de las recomendaciones.",
+          "La pregunta no es si dejar los referidos, que siguen siendo tu mejor canal, sino cómo agregar un segundo canal que puedas encender y medir. Y para diseñarlo bien hay que entender cómo investiga hoy el comprador que te recomendaron, porque aunque llegue por referido, **casi siempre te busca antes de llamarte**."
+        ],
+      },
+      {
+        id: "como-investiga-el-comprador",
+        heading: "How a B2B buyer researches today",
+        headingEs: "Cómo investiga hoy un comprador B2B",
+        body: [
+          "In June 2025 Gartner published a survey of 632 B2B buyers in which **61% said they prefer a rep-free buying experience**, and 73% said they actively avoid suppliers who send irrelevant outreach. In the same survey, 69% reported **inconsistencies between what the supplier's website says and what its salespeople say**. In other words: the buyer researches alone, judges you by what they find and distrusts you when your website and your salesperson do not tell the same story.",
+          "In May 2026 Gartner added another piece with a survey of 645 buyers, conducted between August and September 2025: **45% used generative AI during their purchase**, mainly to gather information on suppliers, and they used seven information sources on average. But **69% prefer to validate with a salesperson** what the AI told them, and 51% think they are more likely to find misleading information from AI than from a salesperson.",
+          "Translated to your company: before the first call, your buyer has already searched your name on Google, reviewed your website, maybe asked ChatGPT for suppliers of what you do in Baja California and compared you with two others. **If on that journey they find no evidence that you know how to do what they need, the call never happens**, not even when they came recommended."
+        ],
+        bodyEs: [
+          "Gartner publicó en junio de 2025 una encuesta a 632 compradores B2B en la que **61% dijo preferir una experiencia de compra sin vendedor**, y 73% dijo que evita activamente a los proveedores que les mandan mensajes irrelevantes. En la misma encuesta, 69% reportó **inconsistencias entre lo que dice la web del proveedor y lo que dicen sus vendedores**. Es decir: el comprador investiga solo, te juzga por lo que encuentra y desconfía cuando tu web y tu vendedor no cuentan la misma historia.",
+          "En mayo de 2026 Gartner agregó otra pieza con una encuesta a 645 compradores, levantada entre agosto y septiembre de 2025: **45% usó IA generativa durante su compra**, sobre todo para recopilar información de proveedores, y usaron en promedio siete fuentes de información. Pero **69% prefiere validar con un vendedor** lo que le dijo la IA, y 51% cree que es más probable encontrar información engañosa en la IA que con un vendedor.",
+          "Traducido a tu empresa: antes de la primera llamada, tu comprador ya buscó tu nombre en Google, revisó tu web, quizá le preguntó a ChatGPT por proveedores de lo que haces en Baja California y comparó con otros dos. **Si en ese recorrido no encuentra evidencia de que sabes hacer lo que necesita, la llamada nunca ocurre**, ni siquiera cuando venía recomendado."
+        ],
+      },
+      {
+        id: "web-que-filtra",
+        heading: "A website that filters instead of attracting anyone",
+        headingEs: "Una web que filtra en lugar de atraer a cualquiera",
+        body: [
+          "The most common fear of a B2B company with good customers is that the digital channel will bring tire-kickers. It happens when the website talks in the abstract (\"comprehensive quality solutions\") and anyone feels invited to ask. It is avoided by saying, clearly and on the first screen, **who you work for and who you do not**.",
+          "A B2B website that filters has five elements. **Sectors and customer sizes served**, by name when contracts allow and by description when they do not (\"medical device plant in Tijuana, 800 employees\"). **Concrete capabilities**: what you do, with what equipment, at what volumes, in what timeframes. **A minimum or a range**: minimum order, projects from a certain amount or typical implementation time; it scares off whoever does not qualify and reassures whoever does. **The working process**, step by step, so the buyer knows what to expect. And **cases with measurable results**.",
+          "The form filters too. Asking for company type, estimated volume, required date and a corporate email reduces requests, but the ones that arrive are worth more. If the form is so short anyone can fill it out in ten seconds, anyone will."
+        ],
+        bodyEs: [
+          "El miedo más común de una empresa B2B con buenos clientes es que el canal digital traiga curiosos. Pasa cuando la web habla en abstracto (\"soluciones integrales de calidad\") y cualquiera se siente invitado a preguntar. Se evita diciendo, con claridad y en la primera pantalla, **para quién trabajas y para quién no**.",
+          "Una web B2B que filtra tiene cinco elementos. **Sectores y tamaños de cliente atendidos**, con nombre cuando los contratos lo permiten y con descripción cuando no (\"planta de dispositivos médicos en Tijuana, 800 empleados\"). **Capacidades concretas**: qué haces, con qué equipo, en qué volúmenes, en qué tiempos. **Un mínimo o un rango**: pedido mínimo, proyecto desde cierto monto o tiempo típico de implementación; ahuyenta al que no califica y tranquiliza al que sí. **El proceso de trabajo**, paso por paso, para que el comprador sepa qué esperar. Y **casos con resultado medible**.",
+          "El formulario también filtra. Pedir tipo de empresa, volumen estimado, fecha requerida y correo corporativo reduce las solicitudes, pero las que llegan valen más. Si el formulario es tan corto que cualquiera lo llena en diez segundos, lo va a llenar cualquiera."
+        ],
+      },
+      {
+        id: "contenido-que-responde",
+        heading: "Content that answers what procurement asks",
+        headingEs: "Contenido que responde lo que pregunta compras",
+        body: [
+          "The content that brings B2B customers is not the content that talks about your company, it is the content that **answers the questions a buyer asks before looking for a supplier**: what it costs in honest ranges, how long it takes, which standards apply, what mistakes to avoid, how to compare options. It is what the buyer types into Google and asks AI, and it is what a salesperson answers in the first meeting. Written once and well, it works every day.",
+          "For AI to cite you, content has to be specific and verifiable: figures with sources, specifications, ranges and conditions. We explain it in [what GEO is and how to show up in AI answers](/blog/que-es-geo-aparecer-en-ia) and in [how ChatGPT chooses whom to recommend](/blog/como-recomienda-chatgpt-a-tu-negocio)."
+        ],
+        bodyEs: [
+          "El contenido que trae clientes B2B no es el que habla de tu empresa, es el que **responde las preguntas que el comprador hace antes de buscar proveedor**: cuánto cuesta en rangos honestos, cuánto tarda, qué normas aplican, qué errores evitar, cómo comparar opciones. Es lo que el comprador escribe en Google y le pregunta a la IA, y es lo que un vendedor responde en la primera junta. Escrito una vez y bien, trabaja todos los días.",
+          "Para que la IA te cite, el contenido tiene que ser específico y verificable: cifras con fuente, especificaciones, rangos y condiciones. Lo explicamos en [qué es GEO y cómo aparecer en las respuestas de la IA](/blog/que-es-geo-aparecer-en-ia) y en [cómo elige ChatGPT a quién recomendar](/blog/como-recomienda-chatgpt-a-tu-negocio)."
+        ],
+      },
+      {
+        id: "canales-en-orden",
+        heading: "Which channels to open, and in what order",
+        headingEs: "Qué canales abrir, y en qué orden",
+        body: [
+          "For a high-ticket B2B company in Baja California, this is the order that usually delivers results soonest without bringing junk volume."
+        ],
+        bodyEs: [
+          "Para una empresa B2B con ticket alto en Baja California, este es el orden que suele dar resultados más pronto sin traer volumen basura."
+        ],
+        diagram: {
+          kind: "flow",
+          title: "A second B2B channel in four steps",
+          titleEs: "Un segundo canal B2B en cuatro pasos",
+          note: "Suggested order; timing depends on sector and competition. Steps 1 and 2 are a condition for steps 3 and 4 to work.",
+          noteEs: "Orden sugerido; los tiempos dependen del sector y la competencia. Los pasos 1 y 2 son condición para que los 3 y 4 funcionen.",
+          steps: [
+            {
+              label: "1. A website that proves and filters",
+              labelEs: "1. Web que demuestra y filtra",
+              detail: "Sectors, capabilities, minimums, process and cases. It is also what the referred buyer checks.",
+              detailEs: "Sectores, capacidades, mínimos, proceso y casos. Es lo que revisa también el que llega por referido.",
+            },
+            {
+              label: "2. Measurement and response",
+              labelEs: "2. Medición y respuesta",
+              detail: "Every request goes into a CRM with its source and gets a human reply within an hour during business hours.",
+              detailEs: "Cada solicitud entra a un CRM con su origen y recibe respuesta humana en menos de una hora en horario laboral.",
+            },
+            {
+              label: "3. Search with supplier intent",
+              labelEs: "3. Búsqueda con intención de proveedor",
+              detail: "Google Ads on exact process + city terms, with negatives for jobs, students and definitions.",
+              detailEs: "Google Ads en términos exactos de proceso + ciudad, con negativas para empleo, estudiantes y definiciones.",
+            },
+            {
+              label: "4. Content and target accounts",
+              labelEs: "4. Contenido y cuentas objetivo",
+              detail: "Articles that answer what procurement asks, and LinkedIn toward a short list of companies that can actually buy from you.",
+              detailEs: "Artículos que responden lo que pregunta compras, y LinkedIn hacia una lista corta de empresas que sí pueden comprarte.",
+            }
+          ],
+        },
+      },
+      {
+        id: "como-medir",
+        heading: "How to measure whether it is working",
+        headingEs: "Cómo medir si está funcionando",
+        body: [
+          "The metric that matters is **what percentage of your new sales comes from channels other than referrals**, reviewed quarterly. If today it is 10% and in a year it is 35%, you reduced your dependence even if referrals keep growing. Beneath that metric, track three: qualified requests per month, close rate of those requests against that of referrals, and sales cycle length.",
+          "Expect the digital channel to close less than referrals at first: it arrives without the borrowed trust of whoever recommended you. If the gap is huge, check the follow-up before blaming the channel; we explain it in [why your team does not close marketing leads](/blog/equipo-ventas-no-cierra-leads). And do not measure in the first month. In high-ticket B2B, sales cycles of 30 to 90 days are normal, so any serious evaluation starts after the first quarter.",
+          "One last thing almost nobody does: **ask every new customer how they found you and what they checked before calling**. You will often discover that the referral existed, but that the website was what convinced them to call."
+        ],
+        bodyEs: [
+          "La métrica que importa es **qué porcentaje de tus ventas nuevas viene de canales que no son referidos**, revisada por trimestre. Si hoy es 10% y en un año es 35%, bajaste tu dependencia aunque los referidos sigan creciendo. Debajo de esa métrica, sigue tres: solicitudes calificadas por mes, tasa de cierre de esas solicitudes contra la de los referidos, y ciclo de venta.",
+          "Espera que el canal digital cierre menos que los referidos al principio: llega sin la confianza prestada de quien recomendó. Si la diferencia es enorme, revisa el seguimiento antes de culpar al canal; lo explicamos en [por qué tu equipo no cierra los leads de marketing](/blog/equipo-ventas-no-cierra-leads). Y no midas en el primer mes. En B2B con ticket alto, los ciclos de venta de 30 a 90 días son normales, así que cualquier evaluación seria empieza después del primer trimestre.",
+          "Una última cosa que casi nadie hace: **pregúntale a cada cliente nuevo cómo te encontró y qué revisó antes de llamarte**. Muchas veces vas a descubrir que el referido existió, pero que la web fue lo que lo convenció de marcar."
+        ],
+      }
+    ],
+    gradient: "from-slate-800 to-zinc-950",
+    faq: [
+      {
+        q: "¿El marketing digital sirve para empresas B2B con ticket alto?",
+        qEn: "Does digital marketing work for high-ticket B2B companies?",
+        a: "Sí, pero no como en consumo masivo. En B2B el objetivo no es volumen, es que la persona correcta te encuentre con evidencia suficiente para pedir una cotización. Una web que demuestra capacidades, Google Ads en términos con intención de proveedor y contenido que responde lo que pregunta compras suelen funcionar mejor que las redes sociales.",
+        aEn: "Yes, but not as in mass consumer markets. In B2B the goal is not volume, it is for the right person to find you with enough evidence to request a quote. A website that proves capabilities, Google Ads on supplier-intent terms and content that answers what procurement asks usually work better than social media.",
+      },
+      {
+        q: "¿Cómo evito que la web me llene de solicitudes basura?",
+        qEn: "How do I keep the website from filling me with junk requests?",
+        a: "Di en la primera pantalla para quién trabajas y para quién no, publica mínimos o rangos, y usa un formulario que pida tipo de empresa, volumen estimado, fecha requerida y correo corporativo. Recibirás menos solicitudes, pero de mejor calidad.",
+        aEn: "Say on the first screen who you work for and who you do not, publish minimums or ranges, and use a form that asks for company type, estimated volume, required date and a corporate email. You will receive fewer requests, but of better quality.",
+      },
+      {
+        q: "¿Qué porcentaje de compradores B2B prefiere comprar sin vendedor?",
+        qEn: "What percentage of B2B buyers prefer to buy without a salesperson?",
+        a: "En la encuesta de Gartner publicada en junio de 2025, con 632 compradores B2B, el 61% dijo preferir una experiencia de compra sin vendedor. En otra encuesta publicada en mayo de 2026, el 69% dijo que prefiere validar con un vendedor la información que le dio la IA.",
+        aEn: "In the Gartner survey published in June 2025, with 632 B2B buyers, 61% said they prefer a rep-free buying experience. In another survey published in May 2026, 69% said they prefer to validate with a salesperson the information AI gave them.",
+      },
+      {
+        q: "¿En cuánto tiempo da resultados un canal digital B2B?",
+        qEn: "How long does a B2B digital channel take to deliver results?",
+        a: "Google Ads en términos con intención de proveedor puede traer solicitudes desde las primeras semanas. El contenido y el posicionamiento orgánico suelen tardar varios meses. Como los ciclos de venta B2B de ticket alto suelen durar de 30 a 90 días, una evaluación seria empieza después del primer trimestre.",
+        aEn: "Google Ads on supplier-intent terms can bring requests within the first weeks. Content and organic rankings usually take several months. Since high-ticket B2B sales cycles typically last 30 to 90 days, a serious evaluation starts after the first quarter.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "stop relying on referrals",
+        "b2b marketing",
+        "get b2b clients",
+        "b2b lead generation",
+        "b2b website that converts"
+      ],
+      keywordsEs: [
+        "dejar de depender de referidos",
+        "marketing b2b",
+        "conseguir clientes b2b",
+        "generación de leads b2b",
+        "web b2b que convierte"
+      ],
+    },
+  },
+  {
+    slug: "cuando-invertir-sistema-web-a-medida",
+    title: "When to Replace Spreadsheets and WhatsApp With a Custom System: Signals, Cost and Return",
+    titleEs: "Cuándo reemplazar Excel y WhatsApp por un sistema a medida: señales, costo y retorno",
+    category: "Automation",
+    categoryEs: "Automatización",
+    excerpt: "The shared spreadsheet works until it stops working. The signs that it is already costing you money, how to calculate how much, when an off-the-shelf tool fits and when a custom one does, and what to prepare before getting a quote.",
+    excerptEs: "La hoja de cálculo compartida funciona hasta que deja de funcionar. Las señales de que ya te está costando dinero, cómo calcular cuánto, cuándo conviene un software comercial y cuándo uno a medida, y qué preparar antes de cotizar.",
+    readingTime: 7,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "Almost every growing company goes through the same stage: operations live in **a spreadsheet edited by five people**, in WhatsApp groups and in the memory of whoever has been there longest. It works until an order is duplicated, a quote goes out with the old price or someone quits and takes half a process with them. A custom system is not for everyone, and sometimes off-the-shelf software solves the same thing for less. This guide helps you decide with numbers: **what the mess costs you today, which alternative fits and what to prepare** so the project does not get out of hand.",
+    ledeEs: "Casi todas las empresas que crecen pasan por la misma etapa: la operación vive en **una hoja de cálculo que editan cinco personas**, en grupos de WhatsApp y en la memoria de quien lleva más años. Funciona hasta que un pedido se duplica, una cotización sale con el precio viejo o alguien renuncia y se lleva medio proceso en la cabeza. Un sistema a medida no es para todos, y a veces un software comercial resuelve lo mismo por menos. Esta guía te ayuda a decidir con números: **cuánto te cuesta hoy el desorden, qué alternativa conviene y qué preparar** para que el proyecto no se te vaya de las manos.",
+    sections: [
+      {
+        id: "senales",
+        heading: "Seven signs the spreadsheet is already costing you",
+        headingEs: "Siete señales de que la hoja de cálculo ya te está costando",
+        body: [
+          "**There are versions.** \"Quotes_final_v3_good.xlsx\" is the classic sign: nobody knows which one is right. **Several people enter the same data twice**, once in the sheet and once in the invoice or accounting system. **Order status is asked over WhatsApp** instead of looked up. **Monthly reports take days** because someone gathers data from five places by hand.",
+          "**There are errors that reach the customer**: an old price, a miscopied date, an order nobody filled. **When someone is out, part of the operation stops**, because only that person knows where everything is. And the seventh, the most expensive: **you cannot answer basic business questions** (how much you sold per customer, which product has the best margin, how many quotes close) without an afternoon of work.",
+          "If you recognize three or more, the problem is no longer a tool problem, it is a cost problem. And it is worth calculating before quoting any solution."
+        ],
+        bodyEs: [
+          "**Hay versiones.** \"Cotizaciones_final_v3_bueno.xlsx\" es la señal más clásica: nadie sabe cuál es la buena. **Varias personas capturan lo mismo dos veces**, una en la hoja y otra en la factura o en el sistema contable. **El estatus de un pedido se pregunta por WhatsApp** en lugar de consultarse. **Los reportes del mes tardan días** porque alguien junta datos de cinco lugares a mano.",
+          "**Hay errores que llegan al cliente**: un precio viejo, una fecha mal copiada, un pedido que nadie surtió. **Cuando alguien falta, una parte de la operación se detiene**, porque solo esa persona sabe dónde está cada cosa. Y la séptima, la más cara: **no puedes contestar preguntas básicas del negocio** (cuánto vendiste por cliente, qué producto deja más margen, cuántas cotizaciones se cierran) sin una tarde de trabajo.",
+          "Si reconoces tres o más, el problema ya no es de herramienta, es de costo. Y vale la pena calcularlo antes de cotizar cualquier solución."
+        ],
+      },
+      {
+        id: "los-errores-son-normales",
+        heading: "Spreadsheet errors are not carelessness, they are statistics",
+        headingEs: "Los errores en hojas de cálculo no son descuido, son estadística",
+        body: [
+          "Raymond Panko, a researcher at the University of Hawaii, has spent decades studying spreadsheet errors. In his review of audits of real spreadsheets, the most recent audits in his compilation (1997 onward) found errors in **91% of 54 spreadsheets reviewed**, and overall in at least 86% of the spreadsheets audited. His conclusion is that human error in spreadsheets is neither rare nor anyone's fault in particular: **it is the normal rate** when many people enter and copy data by hand.",
+          "A well-built system does not eliminate human error, but it reduces it where it costs the most: **it validates data on entry** (a price cannot be blank, a date cannot precede the order), **it captures once** and distributes the information where it is needed, and **it keeps a log** of who changed what and when."
+        ],
+        bodyEs: [
+          "Raymond Panko, investigador de la Universidad de Hawái, lleva décadas estudiando errores en hojas de cálculo. En su revisión de auditorías de hojas reales, las auditorías más recientes de su recopilación (de 1997 en adelante) encontraron errores en **el 91% de 54 hojas revisadas**, y en general, en al menos 86% de las hojas auditadas. Su conclusión es que el error humano en hojas de cálculo no es raro ni culpa de alguien en particular: **es la tasa normal** cuando muchas personas capturan y copian datos a mano.",
+          "Un sistema bien hecho no elimina el error humano, pero lo reduce en los puntos donde más cuesta: **valida los datos al capturarlos** (un precio no puede quedar vacío, una fecha no puede ser anterior al pedido), **captura una sola vez** y reparte la información a donde se necesita, y **deja registro** de quién cambió qué y cuándo."
+        ],
+      },
+      {
+        id: "calcula-el-costo",
+        heading: "Calculate what the mess costs you today",
+        headingEs: "Calcula cuánto te cuesta hoy el desorden",
+        body: [
+          "The calculation does not have to be perfect, it has to be honest. Add three items. **Hours of duplicate entry and searching**: ask each person how many hours a week they spend copying data from one place to another or looking for information, and multiply by their hourly cost. **Errors**: how many orders, quotes or invoices went wrong last quarter and what each cost in rework, discounts and credit notes. **Lost opportunities**: quotes with no follow-up or customers who left because of a mistake.",
+          "An example with round numbers: four people who lose 5 hours a week each, at a cost of $150 per hour, add up to **$3,000 a week, about $12,000 a month**, in time alone. If on top of that two $40,000 quotes with a 30% margin are lost each month for lack of follow-up, that is **$24,000 in margin per month**. With those numbers, a $60,000 to $100,000 system pays for itself in a few months. With smaller numbers, maybe not, and it is better to know beforehand."
+        ],
+        bodyEs: [
+          "El cálculo no tiene que ser perfecto, tiene que ser honesto. Suma tres partidas. **Horas de captura duplicada y búsqueda**: pregunta a cada persona cuántas horas a la semana pasa copiando datos de un lado a otro o buscando información, y multiplícalas por su costo por hora. **Errores**: cuántos pedidos, cotizaciones o facturas salieron mal el último trimestre y cuánto costó cada uno entre reprocesos, descuentos y notas de crédito. **Oportunidades perdidas**: cotizaciones sin seguimiento o clientes que se fueron por un error.",
+          "Un ejemplo con números redondos: cuatro personas que pierden 5 horas a la semana cada una, con un costo de $150 por hora, son **$3,000 a la semana, unos $12,000 al mes**, solo en tiempo. Si además se pierden dos cotizaciones al mes de $40,000 con 30% de margen por falta de seguimiento, son **$24,000 de margen al mes**. Con esos números, un sistema de $60,000 a $100,000 se paga en pocos meses. Con números más chicos, quizá no, y es mejor saberlo antes."
+        ],
+      },
+      {
+        id: "comercial-o-a-medida",
+        heading: "Off-the-shelf software or a custom system",
+        headingEs: "Software comercial o sistema a medida",
+        body: [
+          "Before building, ask whether someone already built it. For standard processes, such as accounting, payroll, invoicing, point of sale or a typical sales [[CRM|crm]], **off-the-shelf software almost always wins**: it is cheaper up front, already proven and updates itself. A custom system makes sense when your advantage lies precisely in the process no standard software handles well."
+        ],
+        bodyEs: [
+          "Antes de construir, pregúntate si alguien ya lo construyó. Para procesos estándar, como contabilidad, nómina, facturación, punto de venta o un [[CRM|crm]] de ventas típico, **casi siempre conviene un software comercial**: es más barato al inicio, ya está probado y se actualiza solo. El sistema a medida conviene cuando tu ventaja está justo en el proceso que ningún software estándar resuelve bien."
+        ],
+        diagram: {
+          kind: "table",
+          title: "When each option fits",
+          titleEs: "Cuándo conviene cada opción",
+          note: "General criteria. Many companies end up with a combination: off-the-shelf software for the standard parts and a custom build that connects everything and handles their own process.",
+          noteEs: "Criterios generales. Muchas empresas terminan con una combinación: software comercial para lo estándar y un desarrollo a medida que conecta todo y resuelve su proceso propio.",
+          columns: [
+            {
+              label: "Off-the-shelf software",
+              labelEs: "Software comercial",
+            },
+            {
+              label: "Custom system",
+              labelEs: "Sistema a medida",
+            }
+          ],
+          rows: [
+            {
+              label: "Your process",
+              labelEs: "Tu proceso",
+              cells: [
+                {
+                  text: "Is like most of your industry's.",
+                  textEs: "Es como el de la mayoría de tu industria.",
+                },
+                {
+                  text: "Is different and is part of why customers choose you.",
+                  textEs: "Es distinto y es parte de por qué te eligen.",
+                }
+              ],
+            },
+            {
+              label: "Cost",
+              labelEs: "Costo",
+              cells: [
+                {
+                  text: "Lower up front; you pay per user every month, forever.",
+                  textEs: "Menor al inicio; pagas por usuario cada mes, para siempre.",
+                },
+                {
+                  text: "Higher up front; lower monthly maintenance and no per-user fee.",
+                  textEs: "Mayor al inicio; mantenimiento mensual menor y sin cobro por usuario.",
+                }
+              ],
+            },
+            {
+              label: "Time to use it",
+              labelEs: "Tiempo para usarlo",
+              cells: [
+                {
+                  text: "Days or weeks.",
+                  textEs: "Días o semanas.",
+                },
+                {
+                  text: "Weeks or months, depending on scope.",
+                  textEs: "Semanas o meses, según el alcance.",
+                }
+              ],
+            },
+            {
+              label: "Adaptation",
+              labelEs: "Adaptación",
+              cells: [
+                {
+                  text: "You adapt to the software.",
+                  textEs: "Tú te adaptas al software.",
+                },
+                {
+                  text: "The software adapts to you.",
+                  textEs: "El software se adapta a ti.",
+                }
+              ],
+            },
+            {
+              label: "Main risk",
+              labelEs: "Riesgo principal",
+              cells: [
+                {
+                  text: "Paying for features you do not use and being unable to do what you do need.",
+                  textEs: "Pagar por funciones que no usas y no poder hacer lo que sí necesitas.",
+                },
+                {
+                  text: "Scope growing out of control or depending on a single vendor.",
+                  textEs: "Que el alcance crezca sin control o depender de un solo proveedor.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "cuanto-cuesta",
+        heading: "What a custom system costs",
+        headingEs: "Cuánto cuesta un sistema a medida",
+        body: [
+          "The range is huge because \"system\" can mean a quoting panel or a platform with a customer portal, roles and reports. As a reference from our own published prices: an **automated website** with scheduling, a basic lead CRM, a simple quoting tool and a leads panel starts at **$59,500 MXN for implementation**, and a **commercial system** with login and roles, a full admin panel, customer portal, structured database, document history and reports starts at **$94,900 MXN**. Multi-user or multi-branch platforms are quoted separately.",
+          "What moves the price most is not the technology, it is **how many different processes it covers, how many user types it has and how many systems it must connect to** (invoicing, accounting, WhatsApp, payments). A project that tries to solve the whole company at once costs more, takes longer and fails more often. One that starts with the process that hurts most and grows in stages usually turns out better."
+        ],
+        bodyEs: [
+          "El rango es enorme porque \"sistema\" puede significar un panel de cotizaciones o una plataforma con portal de clientes, roles y reportes. Como referencia de nuestros propios precios publicados: una **web automatizada** con agenda, CRM básico de prospectos, cotizador simple y panel de leads parte de **$59,500 MXN de implementación**, y un **sistema comercial** con login y roles, panel administrativo completo, portal de clientes, base de datos estructurada, historial de documentos y reportes parte de **$94,900 MXN**. Las plataformas multiusuario o multisucursal se cotizan aparte.",
+          "Lo que más mueve el precio no es la tecnología, es **cuántos procesos distintos cubre, cuántos tipos de usuario tiene y con cuántos sistemas se tiene que conectar** (facturación, contabilidad, WhatsApp, pagos). Un proyecto que intenta resolver toda la empresa de una vez es más caro, tarda más y falla más. Uno que empieza por el proceso que más duele y crece por etapas suele salir mejor."
+        ],
+      },
+      {
+        id: "riesgos-y-contrato",
+        heading: "What the contract has to say",
+        headingEs: "Lo que tiene que decir el contrato",
+        body: [
+          "A custom system ties you to whoever built it unless you protect yourself in the contract. Ask in writing for five things: **that the code and data are yours**, with access to the repository; **where it is hosted** and whose name the account is in; **documentation** good enough for another team to continue; **what monthly maintenance includes** and what is billed separately; and **how scope changes are handled**, with price and timeline before doing them.",
+          "If the system will connect to AI tools, also ask that the connection not depend on a single model provider; we explain it in [connecting AI without being tied to one provider](/blog/conectar-ia-sin-amarrarte-a-un-proveedor)."
+        ],
+        bodyEs: [
+          "Un sistema a medida te ata a quien lo construyó si no lo cuidas desde el contrato. Pide por escrito cinco cosas: **que el código y los datos son tuyos**, con acceso al repositorio; **dónde se aloja** y a nombre de quién está la cuenta; **documentación** suficiente para que otro equipo pueda continuar; **qué incluye el mantenimiento** mensual y qué se cobra aparte; y **cómo se manejan los cambios de alcance**, con precio y plazo antes de hacerlos.",
+          "Si el sistema va a conectarse con herramientas de IA, pide además que la conexión no dependa de un solo proveedor de modelos; lo explicamos en [conectar la IA sin quedar amarrado a un proveedor](/blog/conectar-ia-sin-amarrarte-a-un-proveedor)."
+        ],
+      },
+      {
+        id: "que-preparar",
+        heading: "What to prepare before asking for a quote",
+        headingEs: "Qué preparar antes de pedir una cotización",
+        body: [
+          "The best way to get a useful quote, and not a number pulled out of the air, is to arrive with three things. **The process drawn out**, even by hand: what happens from the moment an order or a lead comes in until it is paid, who does each step and where each piece of data is stored. **The three problems costing the most money today**, with the calculation you did above. And **real examples**: the current spreadsheet, a quote, a report that is done by hand today.",
+          "With that, any serious provider can propose a limited first stage, with a fixed price and a date. If someone quotes you the whole system without having seen your process, be suspicious. And if after doing the calculation it turns out the mess costs you little, the best investment may be tidying up the spreadsheet and [automating just one or two tasks](/blog/que-automatizar-en-mi-negocio)."
+        ],
+        bodyEs: [
+          "La mejor forma de recibir una cotización útil, y no un número al aire, es llegar con tres cosas. **El proceso dibujado**, aunque sea a mano: qué pasa desde que entra un pedido o un prospecto hasta que se cobra, quién hace cada paso y dónde se guarda cada dato. **Los tres problemas que más dinero cuestan hoy**, con el cálculo que hiciste arriba. Y **ejemplos reales**: la hoja de cálculo actual, una cotización, un reporte que hoy se hace a mano.",
+          "Con eso, cualquier proveedor serio puede proponerte una primera etapa acotada, con precio cerrado y fecha. Si alguien te cotiza el sistema completo sin haber visto tu proceso, desconfía. Y si después de hacer el cálculo resulta que el desorden te cuesta poco, la mejor inversión quizá sea ordenar la hoja y [automatizar solo una o dos tareas](/blog/que-automatizar-en-mi-negocio)."
+        ],
+      }
+    ],
+    gradient: "from-slate-700 to-neutral-900",
+    faq: [
+      {
+        q: "¿Cuándo conviene dejar Excel por un sistema?",
+        qEn: "When is it worth leaving spreadsheets for a system?",
+        a: "Cuando varias personas capturan lo mismo dos veces, hay versiones del mismo archivo, los errores llegan al cliente o no puedes contestar preguntas básicas del negocio sin horas de trabajo. Si reconoces tres o más señales, calcula cuánto te cuesta en horas, errores y oportunidades perdidas antes de decidir.",
+        aEn: "When several people enter the same data twice, there are versions of the same file, errors reach the customer or you cannot answer basic business questions without hours of work. If you recognize three or more signs, calculate what it costs you in hours, errors and lost opportunities before deciding.",
+      },
+      {
+        q: "¿Es mejor un software comercial o un sistema a medida?",
+        qEn: "Is off-the-shelf software or a custom system better?",
+        a: "Para procesos estándar como contabilidad, nómina, facturación o punto de venta, casi siempre conviene un software comercial. El sistema a medida conviene cuando tu proceso es distinto al de tu industria y es parte de tu ventaja, o cuando necesitas conectar varias herramientas en un solo flujo.",
+        aEn: "For standard processes such as accounting, payroll, invoicing or point of sale, off-the-shelf software almost always wins. A custom system fits when your process differs from your industry's and is part of your advantage, or when you need to connect several tools into a single workflow.",
+      },
+      {
+        q: "¿Cuánto cuesta un sistema web a medida en México?",
+        qEn: "How much does a custom web system cost in Mexico?",
+        a: "Depende del alcance. Como referencia de los precios publicados de Aphelion, una web automatizada con agenda, CRM básico y cotizador parte de $59,500 MXN de implementación, y un sistema comercial con roles, panel administrativo, portal de clientes y reportes parte de $94,900 MXN. Las plataformas multiusuario se cotizan aparte.",
+        aEn: "It depends on scope. As a reference from Aphelion's published prices, an automated website with scheduling, a basic CRM and a quoting tool starts at $59,500 MXN for implementation, and a commercial system with roles, an admin panel, a customer portal and reports starts at $94,900 MXN. Multi-user platforms are quoted separately.",
+      },
+      {
+        q: "¿Qué debo pedir en el contrato de un desarrollo a medida?",
+        qEn: "What should I ask for in a custom development contract?",
+        a: "Que el código y los datos sean tuyos con acceso al repositorio, saber dónde se aloja y a nombre de quién, documentación suficiente para que otro equipo continúe, qué incluye el mantenimiento y cómo se cotizan los cambios de alcance antes de hacerlos.",
+        aEn: "That the code and data are yours with repository access, knowing where it is hosted and in whose name, documentation good enough for another team to continue, what maintenance includes and how scope changes are quoted before being made.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "custom business system",
+        "replace spreadsheets business",
+        "custom software mexico",
+        "custom web system cost",
+        "business process automation"
+      ],
+      keywordsEs: [
+        "sistema a medida",
+        "reemplazar excel en mi empresa",
+        "software a la medida méxico",
+        "cuánto cuesta un sistema web",
+        "automatizar procesos empresa"
+      ],
+    },
+  },
+  {
+    slug: "conseguir-clientes-eeuu-desde-mexico",
+    title: "How to Win US Clients From Mexico: Website, Payments, Invoicing and Trust",
+    titleEs: "Cómo conseguir clientes en Estados Unidos desde México: web, cobro, factura y confianza",
+    category: "Marketing Strategy",
+    categoryEs: "Estrategia de Marketing",
+    excerpt: "Selling services to the US from Mexico is not solved by translating the website. The language structure Google recommends, how to charge and invoice a foreign client, the form they will ask you for and the trust signals that close the deal.",
+    excerptEs: "Vender servicios a Estados Unidos desde México no se resuelve traduciendo la página. La estructura de idiomas que Google recomienda, cómo cobrar y facturar a un cliente extranjero, el formulario que te van a pedir y las señales de confianza que cierran.",
+    readingTime: 7,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "If your company already serves Mexican clients well and wants to charge in dollars, the obstacle is almost never service quality. It is everything around the sale: **an English page Google does not index, a client who does not know whether they can pay you without tax problems, a W-8BEN-E form nobody in your office knows** and a reply that arrives the next day because their afternoon is your night. This guide covers the commercial, technical and administrative side of selling to the US from Mexico, with what Google, the SAT and the IRS say, not what gets repeated in forums.",
+    ledeEs: "Si tu empresa ya atiende bien a clientes en México y quiere cobrar en dólares, el obstáculo casi nunca es la calidad del servicio. Es todo lo que rodea la venta: **una página en inglés que Google no indexa, un cliente que no sabe si te puede pagar sin problemas fiscales, un formulario W-8BEN-E que nadie en tu oficina conoce** y una respuesta que llega al día siguiente porque su tarde es tu noche. Esta guía cubre lo comercial, lo técnico y lo administrativo de venderle a Estados Unidos desde México, con lo que dicen Google, el SAT y el IRS, no con lo que se repite en foros.",
+    sections: [
+      {
+        id: "la-frontera-es-ventaja",
+        heading: "The border is an advantage that gets wasted",
+        headingEs: "La frontera es una ventaja que se desperdicia",
+        body: [
+          "A Baja California company sells to the US with advantages no supplier in Asia or central Mexico has: **the same time zone as California**, close enough for a same-day visit, bilingual staff and knowledge of how US clients operate. Baja California exported **US$15.91 billion in the third quarter of 2026 alone**, according to INEGI, fifth in the country. Trade with the US already exists; what many companies lack is the digital and administrative layer to access it without intermediaries.",
+          "This guide applies to services in general: engineering, contract manufacturing, software, design, production, maintenance, healthcare. If you are an industrial supplier, in [the bilingual website of an industrial supplier](/blog/web-bilingue-proveedor-industrial) we detail which pages your site needs to receive quote requests."
+        ],
+        bodyEs: [
+          "Una empresa de Baja California le vende a Estados Unidos con ventajas que ningún proveedor en Asia o en el centro del país tiene: **la misma zona horaria que California**, cercanía para una visita en el día, personal bilingüe y conocimiento de cómo opera el cliente estadounidense. Baja California exportó **US$15,910 millones solo en el tercer trimestre de 2026**, según el INEGI, el quinto lugar nacional. El comercio con Estados Unidos ya existe; lo que falta en muchas empresas es la capa digital y administrativa para entrar a él sin intermediarios.",
+          "Esta guía aplica a servicios en general: ingeniería, manufactura por contrato, software, diseño, producción, mantenimiento, salud. Si eres proveedor industrial, en [la web bilingüe de un proveedor industrial](/blog/web-bilingue-proveedor-industrial) detallamos qué páginas necesita tu sitio para recibir cotizaciones."
+        ],
+      },
+      {
+        id: "estructura-de-idiomas",
+        heading: "The language structure Google actually recommends",
+        headingEs: "La estructura de idiomas que Google sí recomienda",
+        body: [
+          "Google's guide for multilingual sites compares four ways to separate languages: a country domain (example.us), a subdomain (en.example.com), a subfolder (example.com/en/) and a URL parameter (example.com?lang=en). On the last one, Google is direct: **it does not recommend it**, because URL-based segmentation is difficult and users do not recognize the language from the address. The subfolder is the simplest, lowest-maintenance option for most.",
+          "There are two more rules in that same guide that many bilingual sites break. **Do not automatically redirect based on the browser language or the visitor's location**: Google usually crawls from the US without specifying a language, so it may never see your Spanish version, or the other way around. And **do not adapt content by IP**: Google considers it unreliable. The right approach is one fixed URL per language, visible links to switch language and hreflang tags connecting each page to its equivalent.",
+          "The other mistake is content: word-for-word translation. The US buyer searches with their own terms (\"contract manufacturing Tijuana\", \"bilingual call center Mexico\", \"nearshore software team\"), not the literal translation of yours. The English page is researched and written for that buyer, ideally reviewed by someone who works in English every day."
+        ],
+        bodyEs: [
+          "La guía de Google para sitios multilingües compara cuatro formas de separar idiomas: un dominio por país (ejemplo.us), un subdominio (en.ejemplo.com), una subcarpeta (ejemplo.com/en/) y un parámetro en la dirección (ejemplo.com?lang=en). Sobre la última, Google es directo: **no la recomienda**, porque es difícil segmentar por URL y el usuario no reconoce el idioma en la dirección. La subcarpeta es la opción más sencilla y de menor mantenimiento para la mayoría.",
+          "Hay otras dos reglas de esa misma guía que muchas páginas bilingües rompen. **No redirijas automáticamente según el idioma del navegador o la ubicación del visitante**: Google suele rastrear desde Estados Unidos sin indicar idioma, así que puede no ver nunca tu versión en español, o al revés. Y **no adaptes el contenido según la IP**: Google la considera poco confiable. Lo correcto es tener una URL fija por idioma, enlaces visibles para cambiar de idioma y etiquetas hreflang que conecten cada página con su equivalente.",
+          "El otro error es de contenido: traducir palabra por palabra. El comprador en Estados Unidos busca con sus términos (\"contract manufacturing Tijuana\", \"bilingual call center Mexico\", \"nearshore software team\"), no con la traducción literal de los tuyos. La página en inglés se investiga y se escribe para ese comprador, idealmente revisada por alguien que trabaje en inglés todos los días."
+        ],
+      },
+      {
+        id: "cobrar-y-facturar",
+        heading: "How to charge and invoice a US client",
+        headingEs: "Cómo cobrar y facturar a un cliente en Estados Unidos",
+        body: [
+          "**The invoice.** You issue a CFDI like for any client, but your client has no Mexican tax ID. For foreigners you use the **generic RFC XEXX010101000**, and the invoice carries the client's tax residence details. Your invoicing system must support it; if it does not, change it before closing your first sale.",
+          "**VAT.** This is where the most expensive mistake lives. Not every service you provide to a foreigner carries 0% VAT. Article 29, section IV of the Mexican VAT Law lists **a closed list** of services considered exported when used abroad, including technical assistance, advertising, commissions, maquila, filming and certain information technology services, and the regulation requires conditions such as the client being a foreign resident with no establishment in Mexico and the payment coming from a foreign account. **If your service is not on the list, or you do not meet the conditions, you charge 16% VAT** even if your client is in San Diego. Your accountant defines this for your specific case, not a blog post; what we do tell you is to settle it before quoting, because it changes your price by 16%.",
+          "**Getting paid.** US clients are used to paying by ACH or wire transfer, by card or through payment platforms, and almost never to a peso account. A dollar account at your Mexican bank or a US receiving account through a platform reduces friction. Quote in dollars, define who pays transfer fees and make the payment terms clear in the proposal, because many corporations pay at 30, 45 or 60 days."
+        ],
+        bodyEs: [
+          "**La factura.** Le emites un CFDI como a cualquier cliente, pero tu cliente no tiene RFC mexicano. Para extranjeros se usa el **RFC genérico XEXX010101000**, y el comprobante lleva los datos de residencia fiscal del cliente. Tu sistema de facturación debe permitirlo; si no, cámbialo antes de cerrar tu primera venta.",
+          "**El IVA.** Aquí está el error más caro. No todo servicio que le das a un extranjero lleva IVA al 0%. La Ley del IVA, en su artículo 29, fracción IV, enumera **una lista cerrada** de servicios que se consideran exportados cuando se aprovechan en el extranjero, entre ellos asistencia técnica, publicidad, comisiones, maquila, filmación y ciertos servicios de tecnologías de la información, y el reglamento pide condiciones como que el cliente sea residente en el extranjero sin establecimiento en México y que el pago venga de una cuenta en el extranjero. **Si tu servicio no está en la lista, o no cumples las condiciones, cobras IVA al 16%** aunque tu cliente esté en San Diego. Esto lo define tu contador con tu caso específico, no un artículo de blog; lo que sí te decimos es que lo resuelvas antes de cotizar, porque cambia tu precio en 16%.",
+          "**El cobro.** Los clientes en Estados Unidos están acostumbrados a pagar por transferencia ACH o wire, por tarjeta o por plataformas de pago, y casi nunca a una cuenta en pesos. Una cuenta en dólares en tu banco mexicano o una cuenta de cobro en Estados Unidos a través de una plataforma reduce la fricción. Pon el precio en dólares, define quién paga las comisiones de transferencia y deja claro en la propuesta el plazo de pago, porque muchos corporativos pagan a 30, 45 o 60 días."
+        ],
+      },
+      {
+        id: "w8bene",
+        heading: "The form they will ask you for: W-8BEN-E",
+        headingEs: "El formulario que te van a pedir: W-8BEN-E",
+        body: [
+          "When a US company onboards a supplier, its accounts payable department asks for a tax form. US suppliers are asked for a W-9; **a foreign company is asked for the W-8BEN-E** (or the W-8BEN if you are an individual). It is an IRS form in which you declare that you are a foreign entity, your country of tax residence and, where applicable, the benefits of the tax treaty between Mexico and the US.",
+          "It is not sent to the IRS: it is given to the client, who keeps it to justify why they are not withholding tax from you. If you do not provide it, the client may withhold part of the payment or simply not onboard you. Having it filled out and reviewed by your accountant before the first sale is the difference between starting on Monday or in three weeks. And a proposal that says \"we can send you our W-8BEN-E today\" tells the buyer you have done this before."
+        ],
+        bodyEs: [
+          "Cuando una empresa estadounidense da de alta a un proveedor, su área de cuentas por pagar pide un formulario fiscal. A los proveedores de Estados Unidos les piden el W-9; **a una empresa extranjera le piden el W-8BEN-E** (o el W-8BEN si eres persona física). Es un formulario del IRS en el que declaras que eres una entidad extranjera, tu país de residencia fiscal y, cuando aplica, los beneficios del tratado fiscal entre México y Estados Unidos.",
+          "No se manda al IRS: se le entrega al cliente, que lo conserva para justificar por qué no te retiene impuestos. Si no lo entregas, el cliente puede retenerte una parte del pago o simplemente no darte de alta. Tenerlo llenado y revisado por tu contador antes de la primera venta es la diferencia entre empezar el lunes o en tres semanas. Y que tu propuesta diga \"podemos enviarles nuestro W-8BEN-E hoy mismo\" le dice al comprador que ya has hecho esto antes."
+        ],
+      },
+      {
+        id: "senales-de-confianza",
+        heading: "The trust signals that close at a distance",
+        headingEs: "Las señales de confianza que cierran a distancia",
+        body: [
+          "A buyer who does not know you and cannot visit in the first week evaluates you by what they find. These are the signals that weigh most, in order."
+        ],
+        bodyEs: [
+          "Un comprador que no te conoce y que no puede visitarte la primera semana te evalúa por lo que encuentra. Estas son las señales que más pesan, en orden."
+        ],
+        diagram: {
+          kind: "table",
+          title: "What a US buyer checks and what they expect to find",
+          titleEs: "Lo que revisa un comprador de Estados Unidos y lo que espera encontrar",
+          note: "Based on supplier onboarding processes and experience selling services to clients in California. Not all apply to every industry.",
+          noteEs: "Basado en procesos de alta de proveedores y en la experiencia vendiendo servicios a clientes en California. No todas aplican a todos los giros.",
+          columns: [
+            {
+              label: "What they often see from Mexican suppliers",
+              labelEs: "Lo que suele ver en proveedores mexicanos",
+            },
+            {
+              label: "What they expect",
+              labelEs: "Lo que espera",
+            }
+          ],
+          rows: [
+            {
+              label: "Contact",
+              labelEs: "Contacto",
+              cells: [
+                {
+                  text: "Gmail address, phone with Mexican area code only.",
+                  textEs: "Correo de Gmail, teléfono solo con lada de México.",
+                },
+                {
+                  text: "Email on your domain, a number they can dial without international charges and hours in their time zone.",
+                  textEs: "Correo con tu dominio, un número que pueda marcar sin costo internacional y horario en su zona.",
+                }
+              ],
+            },
+            {
+              label: "Evidence",
+              labelEs: "Evidencia",
+              cells: [
+                {
+                  text: "Stock photos and a list of services.",
+                  textEs: "Fotos de banco de imágenes y una lista de servicios.",
+                },
+                {
+                  text: "Real photos of the team and facilities, cases with results and clients by sector.",
+                  textEs: "Fotos reales del equipo y las instalaciones, casos con resultados y clientes por sector.",
+                }
+              ],
+            },
+            {
+              label: "Certifications and insurance",
+              labelEs: "Certificaciones y seguros",
+              cells: [
+                {
+                  text: "Mentioned, but cannot be verified.",
+                  textEs: "Se mencionan, pero no se pueden comprobar.",
+                },
+                {
+                  text: "Downloadable, current certificates, and liability insurance where applicable.",
+                  textEs: "Certificados descargables y vigentes, y seguro de responsabilidad civil cuando aplica.",
+                }
+              ],
+            },
+            {
+              label: "Response",
+              labelEs: "Respuesta",
+              cells: [
+                {
+                  text: "The next day, in Spanish or machine-translated English.",
+                  textEs: "Al día siguiente, en español o en inglés de traductor.",
+                },
+                {
+                  text: "The same business day, in professional English, with a clear proposal.",
+                  textEs: "El mismo día hábil, en inglés profesional, con una propuesta clara.",
+                }
+              ],
+            },
+            {
+              label: "Paperwork",
+              labelEs: "Papeles",
+              cells: [
+                {
+                  text: "They have to ask how invoicing and payment work.",
+                  textEs: "Hay que preguntar cómo se factura y se paga.",
+                },
+                {
+                  text: "W-8BEN-E ready, price in dollars, payment method and terms in the proposal.",
+                  textEs: "W-8BEN-E listo, precio en dólares, forma de pago y plazo en la propuesta.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "como-atraer",
+        heading: "How to attract the first clients",
+        headingEs: "Cómo atraer a los primeros clientes",
+        body: [
+          "**Google Ads in English, targeted by area.** It is the fastest way to find out whether demand exists. Start with very specific terms for your service plus a reference to Mexico or the border, in the areas you can really serve (San Diego, Los Angeles, Phoenix), during their business hours. Measure quote requests, not clicks.",
+          "**Content that answers the US buyer's question.** \"What X costs in Mexico compared with the US\", \"how working with a supplier in Tijuana works\", \"what happens with customs and taxes\". These are the doubts that stall the decision, and answering them on your site positions you on Google and in AI answers.",
+          "**Your current clients.** Many Mexican companies already serve subsidiaries or plants of US corporations. Asking your contact at the Tijuana plant to introduce you to the purchasing department in the US is still, by far, the shortest path."
+        ],
+        bodyEs: [
+          "**Google Ads en inglés, segmentado por zona.** Es la forma más rápida de saber si hay demanda. Empieza con términos muy específicos de tu servicio más la referencia a México o a la frontera, en las zonas donde realmente puedes atender (San Diego, Los Ángeles, Phoenix), en horario laboral de allá. Mide cotizaciones, no clics.",
+          "**Contenido que responde la pregunta del comprador estadounidense.** \"Cuánto cuesta X en México comparado con Estados Unidos\", \"cómo funciona trabajar con un proveedor en Tijuana\", \"qué pasa con aduanas e impuestos\". Son las dudas que frenan la decisión, y responderlas en tu sitio te posiciona en Google y en las respuestas de la IA.",
+          "**Tus clientes actuales.** Muchas empresas mexicanas ya atienden filiales o plantas de corporativos estadounidenses. Pedirle a tu contacto en la planta de Tijuana que te presente con el área de compras en Estados Unidos sigue siendo, por mucho, el camino más corto."
+        ],
+      }
+    ],
+    gradient: "from-neutral-700 to-stone-900",
+    faq: [
+      {
+        q: "¿Puedo usar ?lang=en para la versión en inglés de mi página?",
+        qEn: "Can I use ?lang=en for the English version of my site?",
+        a: "Funciona técnicamente si cada versión tiene su propia URL y etiquetas hreflang, pero la guía de Google para sitios multilingües clasifica los parámetros en la URL como opción no recomendada. Una subcarpeta como /en/ es más sencilla de mantener y de entender para usuarios y buscadores.",
+        aEn: "It works technically if each version has its own URL and hreflang tags, but Google's guide for multilingual sites classifies URL parameters as not recommended. A subfolder such as /en/ is simpler to maintain and easier for users and search engines to understand.",
+      },
+      {
+        q: "¿Le cobro IVA a un cliente de Estados Unidos?",
+        qEn: "Do I charge VAT to a US client?",
+        a: "Depende del servicio. El artículo 29, fracción IV de la Ley del IVA permite la tasa de 0% solo para una lista cerrada de servicios aprovechados en el extranjero y bajo condiciones, como que el cliente no tenga establecimiento en México y pague desde una cuenta en el extranjero. Si tu servicio no está en la lista, se cobra 16%. Confírmalo con tu contador antes de cotizar.",
+        aEn: "It depends on the service. Article 29, section IV of the VAT Law allows the 0% rate only for a closed list of services used abroad and under conditions, such as the client having no establishment in Mexico and paying from a foreign account. If your service is not on the list, 16% applies. Confirm it with your accountant before quoting.",
+      },
+      {
+        q: "¿Qué RFC uso para facturarle a un extranjero?",
+        qEn: "Which RFC do I use to invoice a foreigner?",
+        a: "El RFC genérico para residentes en el extranjero, XEXX010101000, junto con los datos de residencia fiscal del cliente en el comprobante.",
+        aEn: "The generic RFC for foreign residents, XEXX010101000, along with the client's tax residence details on the invoice.",
+      },
+      {
+        q: "¿Qué es el W-8BEN-E y quién lo llena?",
+        qEn: "What is the W-8BEN-E and who fills it out?",
+        a: "Es un formulario del IRS que una empresa extranjera entrega a su cliente en Estados Unidos para declarar que es extranjera y su residencia fiscal, y en su caso los beneficios del tratado fiscal. No se envía al IRS: lo conserva el cliente. Lo llena tu empresa, idealmente revisado por tu contador.",
+        aEn: "It is an IRS form a foreign company gives its US client to declare that it is foreign and its tax residence, and where applicable the tax treaty benefits. It is not sent to the IRS: the client keeps it. Your company fills it out, ideally reviewed by your accountant.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "get us clients from mexico",
+        "sell services to the us from mexico",
+        "invoice foreign client mexico",
+        "w-8ben-e mexican company",
+        "bilingual website hreflang"
+      ],
+      keywordsEs: [
+        "conseguir clientes en estados unidos",
+        "vender servicios a estados unidos desde méxico",
+        "facturar a cliente extranjero",
+        "w-8ben-e méxico",
+        "página web bilingüe hreflang"
+      ],
+    },
+  },
+  {
+    slug: "como-ser-proveedor-de-una-maquiladora",
+    title: "How to Become a Supplier to a Maquiladora in Baja California: Onboarding, Paperwork and What Procurement Checks",
+    titleEs: "Cómo ser proveedor de una maquiladora en Baja California: el proceso de alta, los papeles y qué revisa compras",
+    category: "Marketing Strategy",
+    categoryEs: "Estrategia de Marketing",
+    excerpt: "Before the first purchase order there is a filter many local suppliers do not pass: REPSE, compliance opinions, certifications, insurance and an audit. What they will ask for, in what order, and how your digital presence helps you reach that stage.",
+    excerptEs: "Antes de la primera orden de compra hay un filtro que muchos proveedores locales no pasan: REPSE, opiniones de cumplimiento, certificaciones, seguros y una auditoría. Qué te van a pedir, en qué orden, y cómo tu presencia digital te ayuda a llegar a esa etapa.",
+    readingTime: 6,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "Around **1,100 IMMEX establishments with some 383,000 employees** operate in Baja California, according to INEGI figures for October 2026. Each one buys services and materials from local suppliers: maintenance, machining, packaging, transport, calibration, industrial cleaning, civil works, automation. The problem for suppliers is usually not technical capability, but that **the first purchase order comes after an onboarding process** that asks for paperwork, certifications and evidence many do not have ready. This guide explains that process from procurement's side, so you arrive prepared.",
+    ledeEs: "En Baja California operan alrededor de **1,100 establecimientos IMMEX con unos 383,000 empleados**, según las cifras del INEGI a octubre de 2026. Cada uno compra servicios y materiales a proveedores locales: mantenimiento, maquinado, empaque, transporte, calibración, limpieza industrial, obra civil, automatización. El problema para el proveedor no suele ser la capacidad técnica, sino que **la primera orden de compra llega después de un proceso de alta** que pide papeles, certificaciones y pruebas que muchos no tienen listos. Esta guía explica ese proceso desde el lado de compras, para que llegues preparado.",
+    sections: [
+      {
+        id: "como-compra-una-planta",
+        heading: "How a plant buys, and why it is slow at first",
+        headingEs: "Cómo compra una planta, y por qué es lenta al principio",
+        body: [
+          "A maquiladora does not buy like a local business. Each new supplier is a risk to its operations: if the supplier fails, the line stops, the end customer complains and someone at the plant has to explain it. That is why procurement, and for critical services also quality, safety and engineering, **prefers the supplier it already knows even if it costs more**, and only opens the door to a new one when the current one fails, raises prices or cannot keep up, or when there is a new line or a new plant.",
+          "That has two practical consequences. First: **you have to be visible when the door opens**, which can be any Tuesday when the current supplier let them down. Second: when they call, **you have to pass the filter quickly**. A supplier that takes three weeks to gather documents loses the opportunity to one that sends them the same day."
+        ],
+        bodyEs: [
+          "Una maquiladora no compra como un negocio local. Cada proveedor nuevo es un riesgo para su operación: si el proveedor falla, la línea se detiene, el cliente final reclama y alguien en la planta tiene que explicarlo. Por eso el área de compras, y en servicios críticos también calidad, seguridad e ingeniería, **prefiere al proveedor que ya conoce aunque sea más caro**, y solo abre la puerta a uno nuevo cuando el actual falla, sube precios o no da abasto, o cuando hay una línea o una planta nueva.",
+          "Eso tiene dos consecuencias prácticas. La primera: **tienes que estar visible cuando se abre la puerta**, que puede ser un martes cualquiera en que el proveedor actual quedó mal. La segunda: cuando te llamen, **tienes que pasar el filtro rápido**. Un proveedor que tarda tres semanas en juntar documentos pierde la oportunidad con uno que los manda el mismo día."
+        ],
+      },
+      {
+        id: "las-etapas",
+        heading: "The typical stages of supplier onboarding",
+        headingEs: "Las etapas típicas del alta de proveedor",
+        body: [
+          "Each company has its own process, and corporations run it through portals like SAP Ariba or Coupa, but the sequence almost always looks like this."
+        ],
+        bodyEs: [
+          "Cada empresa tiene su propio proceso, y las corporativas lo manejan en portales como SAP Ariba o Coupa, pero la secuencia casi siempre se parece a esta."
+        ],
+        diagram: {
+          kind: "flow",
+          title: "From first contact to the first purchase order",
+          titleEs: "Del primer contacto a la primera orden de compra",
+          note: "Typical sequence; timing and requirements vary by company and by how critical the service is to the production line.",
+          noteEs: "Secuencia típica; los tiempos y requisitos varían por empresa y por qué tan crítico es el servicio para la línea de producción.",
+          steps: [
+            {
+              label: "1. Search or referral",
+              labelEs: "1. Búsqueda o referencia",
+              detail: "Procurement searches Google, directories or asks other plants in the park. This is where it is decided whether you show up.",
+              detailEs: "Compras busca en Google, en directorios o pregunta a otras plantas del parque. Aquí se decide si apareces.",
+            },
+            {
+              label: "2. Quick review",
+              labelEs: "2. Revisión rápida",
+              detail: "They check your website, your capabilities and whether you serve their sector. If there is no evidence, it ends here.",
+              detailEs: "Revisan tu web, tus capacidades y si atiendes su sector. Si no hay evidencia, aquí terminas.",
+            },
+            {
+              label: "3. Questionnaire and documents",
+              labelEs: "3. Cuestionario y documentos",
+              detail: "Tax data, compliance opinions, REPSE if applicable, certifications, insurance, bank account.",
+              detailEs: "Datos fiscales, opiniones de cumplimiento, REPSE si aplica, certificaciones, seguros, cuenta bancaria.",
+            },
+            {
+              label: "4. Evaluation or audit",
+              labelEs: "4. Evaluación o auditoría",
+              detail: "For critical services, a visit to your facilities and a review of quality and safety processes.",
+              detailEs: "Para servicios críticos, visita a tus instalaciones, revisión de procesos de calidad y seguridad.",
+            },
+            {
+              label: "5. Trial and approval",
+              labelEs: "5. Prueba y alta",
+              detail: "A first job or trial batch. If it goes well, they approve you and start measuring you.",
+              detailEs: "Un primer trabajo o lote de prueba. Si sale bien, te dan de alta y empiezan a medirte.",
+            }
+          ],
+        },
+      },
+      {
+        id: "los-papeles",
+        heading: "The paperwork they will ask for",
+        headingEs: "Los papeles que te van a pedir",
+        body: [
+          "**Tax status certificate (constancia de situación fiscal)** and details for setup in their system. **A positive SAT tax compliance opinion**, and increasingly those from **IMSS and INFONAVIT**. Many plants ask for them at onboarding and then every month or quarter; if your opinion comes out negative because of a pending filing, payment stops.",
+          "**REPSE registration, if you provide specialized services with your own staff.** Since the 2021 subcontracting reform, companies that place their own workers at a third party's disposal for a specialized service, which is not the client's main activity, must be registered in the STPS Registry of Specialized Service Providers. Registration lasts three years. The plant has strong reasons to demand it: if it hires a specialized service provider without REPSE, the SAT can deny the expense deduction and the VAT credit, and the plant can become jointly liable for the supplier's labor obligations. On-site maintenance, industrial cleaning and security usually fall here; if your case is unclear, review it with a labor lawyer.",
+          "**Liability insurance**, with coverage sometimes set by the client, especially if your staff will work inside the plant. **A non-disclosure agreement**, almost always before they show you a drawing. And for on-site staff: **IMSS registrations, safety training certificates** (the STPS standards that apply to your work, such as working at heights or in confined spaces) and personal protective equipment."
+        ],
+        bodyEs: [
+          "**Constancia de situación fiscal** y datos para el alta en su sistema. **Opinión de cumplimiento de obligaciones fiscales del SAT en sentido positivo**, y cada vez con más frecuencia las del **IMSS y el INFONAVIT**. Muchas plantas las piden al darte de alta y luego cada mes o cada trimestre; si tu opinión sale negativa por una declaración pendiente, el pago se detiene.",
+          "**Registro en el REPSE, si prestas servicios especializados con tu personal.** Desde la reforma de subcontratación de 2021, las empresas que ponen trabajadores propios a disposición de un tercero para un servicio especializado, que no es la actividad principal del cliente, deben estar inscritas en el Registro de Prestadoras de Servicios Especializados de la STPS. El registro dura tres años. La planta tiene razones de peso para exigirlo: si contrata a un proveedor de servicios especializados sin REPSE, el SAT puede negarle la deducción del gasto y el acreditamiento del IVA, y puede quedar como responsable solidaria de las obligaciones laborales del proveedor. Mantenimiento en sitio, limpieza industrial y seguridad suelen caer aquí; si tu caso no es claro, revísalo con un abogado laboral.",
+          "**Seguro de responsabilidad civil**, con una suma asegurada que a veces define el cliente, sobre todo si tu personal va a trabajar dentro de la planta. **Acuerdo de confidencialidad**, casi siempre antes de que te enseñen un plano. Y para personal en sitio: **altas en el IMSS, constancias de capacitación en seguridad** (las normas de la STPS que apliquen a tu trabajo, como trabajos en altura o espacios confinados) y equipo de protección personal."
+        ],
+      },
+      {
+        id: "certificaciones",
+        heading: "Which certification each sector asks for",
+        headingEs: "Qué certificación pide cada sector",
+        body: [
+          "Not every supplier needs a certification, but in direct supply, the kind that touches the product, it is usually a requirement. Knowing which one your sector asks for tells you whether you can compete already or how far you have to go."
+        ],
+        bodyEs: [
+          "No todos los proveedores necesitan certificación, pero en proveeduría directa, la que toca el producto, suele ser requisito. Saber cuál pide tu sector te dice si ya puedes competir o cuánto camino te falta."
+        ],
+        diagram: {
+          kind: "table",
+          title: "Most common quality certifications by sector",
+          titleEs: "Certificaciones de calidad más comunes por sector",
+          note: "General reference. Indirect service suppliers (cleaning, building maintenance, staff transport) often do not need certification, but do need labor and safety compliance.",
+          noteEs: "Referencia general. Los proveedores de servicios indirectos (limpieza, mantenimiento de edificios, transporte de personal) muchas veces no necesitan certificación, pero sí cumplimiento laboral y de seguridad.",
+          columns: [
+            {
+              label: "Usual standard",
+              labelEs: "Norma habitual",
+            },
+            {
+              label: "What it tells the buyer",
+              labelEs: "Qué le dice al comprador",
+            }
+          ],
+          rows: [
+            {
+              label: "General / manufacturing",
+              labelEs: "General / manufactura",
+              cells: [
+                {
+                  text: "ISO 9001",
+                  textEs: "ISO 9001",
+                },
+                {
+                  text: "That you have a documented, audited quality system.",
+                  textEs: "Que tienes un sistema de calidad documentado y auditado.",
+                }
+              ],
+            },
+            {
+              label: "Medical devices",
+              labelEs: "Dispositivos médicos",
+              cells: [
+                {
+                  text: "ISO 13485",
+                  textEs: "ISO 13485",
+                },
+                {
+                  text: "That you control traceability and documentation at the level the medical industry requires.",
+                  textEs: "Que controlas trazabilidad y documentación al nivel que exige la industria médica.",
+                }
+              ],
+            },
+            {
+              label: "Automotive",
+              labelEs: "Automotriz",
+              cells: [
+                {
+                  text: "IATF 16949",
+                  textEs: "IATF 16949",
+                },
+                {
+                  text: "That you work with the automotive sector's quality tools.",
+                  textEs: "Que trabajas con las herramientas de calidad del sector automotriz.",
+                }
+              ],
+            },
+            {
+              label: "Aerospace",
+              labelEs: "Aeroespacial",
+              cells: [
+                {
+                  text: "AS9100",
+                  textEs: "AS9100",
+                },
+                {
+                  text: "That you meet the additional aerospace safety and traceability requirements.",
+                  textEs: "Que cumples los requisitos adicionales de seguridad y trazabilidad aeroespacial.",
+                }
+              ],
+            },
+            {
+              label: "Foreign trade / logistics",
+              labelEs: "Comercio exterior / logística",
+              cells: [
+                {
+                  text: "OEA in Mexico, C-TPAT in the US",
+                  textEs: "OEA en México, C-TPAT en EE. UU.",
+                },
+                {
+                  text: "That your supply chain meets customs security standards.",
+                  textEs: "Que tu cadena de suministro cumple estándares de seguridad aduanera.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "despues-del-alta",
+        heading: "After onboarding: they will measure you",
+        headingEs: "Después del alta: te van a medir",
+        body: [
+          "Being onboarded does not guarantee orders. Plants rate their suppliers with indicators, and the one that weighs most is almost always **on-time delivery**. In direct supply they also measure **quality**, often in defective parts per million, and **responsiveness to problems**: how fast you reply, how you document a failure and how you prevent it from happening again. With that rating they decide who gets more work and who stops getting calls.",
+          "That is why an industrial supplier's best marketing is what it already has: **delivering and being able to prove it**. Ask your current clients for your supplier rating and, if it is good and they allow it, use it as evidence with the next one."
+        ],
+        bodyEs: [
+          "Darte de alta no garantiza órdenes. Las plantas califican a sus proveedores con indicadores, y el que más pesa casi siempre es **la entrega a tiempo**. En proveeduría directa también miden **la calidad**, muchas veces en partes defectuosas por millón, y **la respuesta ante problemas**: qué tan rápido contestas, cómo documentas una falla y cómo evitas que se repita. Con esa calificación deciden a quién mandan más trabajo y a quién dejan de llamar.",
+          "Por eso el mejor marketing de un proveedor industrial es el que ya tiene: **cumplir y poder demostrarlo**. Pide a tus clientes actuales tu calificación como proveedor y, si es buena y te dejan, úsala como evidencia ante el siguiente."
+        ],
+      },
+      {
+        id: "donde-entra-lo-digital",
+        heading: "Where your digital presence comes in",
+        headingEs: "Dónde entra tu presencia digital",
+        body: [
+          "In stages 1 and 2 of the process. When procurement urgently looks for a new supplier, it types what it needs plus the city into Google (\"CNC machining Tijuana\", \"instrument calibration Mexicali\", \"substation maintenance Ensenada\"). If you show up with a page describing that specific capability, with equipment, tolerances, sectors served and lead times, you move to stage 3. If your website is a generic \"industrial services\" page, you do not.",
+          "Two tools speed up stage 3: a [capabilities sheet](/blog/hoja-de-capacidades-industrial) procurement can download and circulate internally, and a **ready onboarding package** in a shared folder with all current documents, which you can send the same day they ask. In [industrial marketing in Tijuana](/blog/marketing-industrial-tijuana) we explain how to structure capability pages so you get found on Google."
+        ],
+        bodyEs: [
+          "En las etapas 1 y 2 del proceso. Cuando compras busca un proveedor nuevo con urgencia, escribe en Google lo que necesita más la ciudad (\"maquinado CNC Tijuana\", \"calibración de instrumentos Mexicali\", \"mantenimiento de subestaciones Ensenada\"). Si apareces con una página que describe esa capacidad específica, con equipo, tolerancias, sectores atendidos y tiempos, pasas a la etapa 3. Si tu web es una página genérica de \"servicios industriales\", no.",
+          "Dos herramientas aceleran la etapa 3: una [hoja de capacidades](/blog/hoja-de-capacidades-industrial) que compras pueda descargar y circular internamente, y un **paquete de alta listo** en una carpeta compartida con todos los documentos vigentes, que puedas mandar el mismo día que te los piden. En [marketing industrial en Tijuana](/blog/marketing-industrial-tijuana) explicamos cómo estructurar las páginas de capacidad para que te encuentren en Google."
+        ],
+      }
+    ],
+    gradient: "from-stone-800 to-neutral-950",
+    faq: [
+      {
+        q: "¿Qué documentos piden las maquiladoras para dar de alta a un proveedor?",
+        qEn: "What documents do maquiladoras ask for to onboard a supplier?",
+        a: "Normalmente constancia de situación fiscal, opinión de cumplimiento positiva del SAT y cada vez más las del IMSS e INFONAVIT, registro en el REPSE si prestas servicios especializados con tu personal, seguro de responsabilidad civil, acuerdo de confidencialidad, datos bancarios y, según el sector, certificaciones de calidad como ISO 9001.",
+        aEn: "Usually a tax status certificate, a positive SAT compliance opinion and increasingly IMSS and INFONAVIT ones, REPSE registration if you provide specialized services with your own staff, liability insurance, a non-disclosure agreement, bank details and, depending on the sector, quality certifications such as ISO 9001.",
+      },
+      {
+        q: "¿Necesito REPSE para ser proveedor de una planta?",
+        qEn: "Do I need REPSE to supply a plant?",
+        a: "Solo si pones trabajadores propios a disposición de la planta para prestar un servicio especializado que no es su actividad principal, como suele pasar con mantenimiento en sitio, limpieza industrial o seguridad. Si solo vendes productos o fabricas en tus instalaciones, normalmente no. El registro dura tres años. Si tu caso no es claro, confírmalo con un abogado laboral.",
+        aEn: "Only if you place your own workers at the plant's disposal to provide a specialized service that is not its main activity, as usually happens with on-site maintenance, industrial cleaning or security. If you only sell products or manufacture at your own facilities, usually not. Registration lasts three years. If your case is unclear, confirm it with a labor lawyer.",
+      },
+      {
+        q: "¿Cuántas maquiladoras hay en Baja California?",
+        qEn: "How many maquiladoras are there in Baja California?",
+        a: "Según el INEGI, a octubre de 2026 había 6,445 establecimientos IMMEX en el país, y Baja California concentraba el 17.1%, alrededor de 1,100, con cerca del 12% del personal ocupado del programa, unas 383,000 personas.",
+        aEn: "According to INEGI, as of October 2026 there were 6,445 IMMEX establishments in the country, and Baja California held 17.1%, around 1,100, with about 12% of the program's employees, some 383,000 people.",
+      },
+      {
+        q: "¿Necesito ISO 9001 para venderle a una maquiladora?",
+        qEn: "Do I need ISO 9001 to sell to a maquiladora?",
+        a: "Para proveeduría directa, la que toca el producto, suele ser requisito, y algunos sectores piden normas específicas como ISO 13485 en dispositivos médicos, IATF 16949 en automotriz o AS9100 en aeroespacial. Para servicios indirectos muchas veces no se pide, pero sí cumplimiento fiscal, laboral y de seguridad.",
+        aEn: "For direct supply, the kind that touches the product, it is usually required, and some sectors ask for specific standards such as ISO 13485 for medical devices, IATF 16949 for automotive or AS9100 for aerospace. For indirect services it is often not required, but tax, labor and safety compliance are.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "become a maquiladora supplier",
+        "supplier onboarding maquiladora",
+        "industrial suppliers baja california",
+        "repse suppliers mexico",
+        "tijuana supplier development"
+      ],
+      keywordsEs: [
+        "cómo ser proveedor de una maquiladora",
+        "alta de proveedores maquiladora",
+        "proveedores industriales baja california",
+        "repse proveedores",
+        "proveeduría tijuana"
+      ],
+    },
+  },
+  {
+    slug: "hoja-de-capacidades-industrial",
+    title: "Your Plant's Capabilities Sheet: What It Must Include So You Stop Losing Quotes",
+    titleEs: "La hoja de capacidades de tu planta: qué debe incluir para no perder cotizaciones",
+    category: "Web Design",
+    categoryEs: "Diseño Web",
+    excerpt: "Before sending you an RFQ, procurement and engineering check whether you can make the part or deliver the service. The capabilities sheet, or line card, answers that question in two minutes. What to include, what to leave out, and why it also has to be on your website as text.",
+    excerptEs: "Antes de mandarte un RFQ, compras e ingeniería revisan si puedes hacer la pieza o el servicio. La hoja de capacidades, o line card, es lo que responde esa pregunta en dos minutos. Qué incluir, qué omitir, y por qué también tiene que estar en tu web como texto.",
+    readingTime: 6,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "Many plants and shops lose quotes before knowing they existed. The purchasing engineer had a drawing, searched for suppliers, opened your site and did not find **which machines you have, which materials you work, which tolerances you hold or which volumes you handle**. They moved on. The tool that prevents this is called a capabilities sheet, or *line card*: a one- or two-page document that answers, without a phone call, whether you can do what the buyer needs. Here is what to include, how to write it so engineering understands it and not just procurement, and why a scanned PDF is not enough.",
+    ledeEs: "Muchas plantas y talleres pierden cotizaciones antes de saber que existían. El ingeniero de compras tenía un plano, buscó proveedores, abrió tu sitio y no encontró **qué máquinas tienes, qué materiales trabajas, qué tolerancias sostienes ni qué volúmenes manejas**. Pasó al siguiente. La herramienta que evita eso se llama hoja de capacidades, o *line card*: un documento de una o dos páginas que responde, sin llamada de por medio, si puedes hacer lo que el comprador necesita. Aquí está qué incluir, cómo escribirla para que la entienda ingeniería y no solo compras, y por qué un PDF escaneado no basta.",
+    sections: [
+      {
+        id: "para-que-sirve",
+        heading: "What it is for, and who reads it",
+        headingEs: "Para qué sirve, y quién la lee",
+        body: [
+          "The capabilities sheet has two readers with different questions. **Procurement** wants to know whether you are a viable supplier: location, size, certifications, sectors served, lead times and whether you invoice the way they need. **Engineering or quality** wants to know whether you can technically do it: processes, equipment, materials, tolerances, inspection. A sheet that speaks to only one of them falls short.",
+          "Its job is not to sell, it is to **keep you from being ruled out**. A good buyer circulates your sheet internally, compares it with two others and decides who gets the RFQ. If yours answers the questions and the others do not, you have won the first filter without anyone calling you."
+        ],
+        bodyEs: [
+          "La hoja de capacidades tiene dos lectores con preguntas distintas. **Compras** quiere saber si eres un proveedor viable: ubicación, tamaño, certificaciones, sectores atendidos, tiempos de entrega y si facturas como necesitan. **Ingeniería o calidad** quiere saber si técnicamente puedes: procesos, equipo, materiales, tolerancias, inspección. Una hoja que solo le habla a uno de los dos se queda a medias.",
+          "Su trabajo no es vender, es **evitar que te descarten**. Un buen comprador circula tu hoja internamente, la compara con otras dos y decide a quién mandarle el RFQ. Si la tuya responde las preguntas y las otras no, ganaste el primer filtro sin que nadie te haya llamado."
+        ],
+      },
+      {
+        id: "que-incluir",
+        heading: "What to include, section by section",
+        headingEs: "Qué incluir, sección por sección",
+        body: [
+          "A solid capabilities sheet fits on one or two pages and follows roughly this order. Whatever you cannot state precisely, better leave out."
+        ],
+        bodyEs: [
+          "Una hoja de capacidades sólida cabe en una o dos páginas y sigue más o menos este orden. Lo que no puedas afirmar con precisión, mejor no lo pongas."
+        ],
+        diagram: {
+          kind: "table",
+          title: "Contents of an industrial capabilities sheet",
+          titleEs: "Contenido de una hoja de capacidades industrial",
+          note: "Generic examples from a machine shop; adapt the fields to your process. Use verifiable units and ranges, not adjectives.",
+          noteEs: "Ejemplos genéricos de un taller de maquinado; adapta los campos a tu proceso. Usa unidades y rangos verificables, no adjetivos.",
+          columns: [
+            {
+              label: "What to put",
+              labelEs: "Qué poner",
+            },
+            {
+              label: "Example",
+              labelEs: "Ejemplo",
+            }
+          ],
+          rows: [
+            {
+              label: "Company details",
+              labelEs: "Datos de la empresa",
+              cells: [
+                {
+                  text: "Location, plant square meters, employees, years operating, shifts.",
+                  textEs: "Ubicación, metros de planta, empleados, años operando, turnos.",
+                },
+                {
+                  text: "Tijuana, 2,400 m², 45 people, two shifts.",
+                  textEs: "Tijuana, 2,400 m², 45 personas, dos turnos.",
+                }
+              ],
+            },
+            {
+              label: "Processes",
+              labelEs: "Procesos",
+              cells: [
+                {
+                  text: "What you do, named the way engineering searches for it.",
+                  textEs: "Lo que haces, nombrado como lo busca ingeniería.",
+                },
+                {
+                  text: "3- and 5-axis CNC milling, CNC turning, wire EDM.",
+                  textEs: "Fresado CNC de 3 y 5 ejes, torneado CNC, electroerosión por hilo.",
+                }
+              ],
+            },
+            {
+              label: "Equipment",
+              labelEs: "Equipo",
+              cells: [
+                {
+                  text: "Main machines with make, model and work envelope.",
+                  textEs: "Máquinas principales con marca, modelo y área de trabajo.",
+                },
+                {
+                  text: "List with quantity and travel for each machine.",
+                  textEs: "Lista con cantidad y recorrido de cada máquina.",
+                }
+              ],
+            },
+            {
+              label: "Materials",
+              labelEs: "Materiales",
+              cells: [
+                {
+                  text: "What you routinely work with.",
+                  textEs: "Lo que trabajas de forma habitual.",
+                },
+                {
+                  text: "6061 and 7075 aluminum, 303 and 316 stainless steel, engineering plastics.",
+                  textEs: "Aluminio 6061 y 7075, acero inoxidable 303 y 316, plásticos de ingeniería.",
+                }
+              ],
+            },
+            {
+              label: "Tolerances and sizes",
+              labelEs: "Tolerancias y tamaños",
+              cells: [
+                {
+                  text: "What you hold in production, not what you achieved once.",
+                  textEs: "Lo que sostienes en producción, no lo que lograste una vez.",
+                },
+                {
+                  text: "Part size range and typical tolerance.",
+                  textEs: "Rango de tamaño de pieza y tolerancia típica.",
+                }
+              ],
+            },
+            {
+              label: "Inspection and quality",
+              labelEs: "Inspección y calidad",
+              cells: [
+                {
+                  text: "Measuring equipment, certifications, documents you deliver.",
+                  textEs: "Equipo de medición, certificaciones, documentos que entregas.",
+                },
+                {
+                  text: "Coordinate measuring machine, ISO 9001, first article reports.",
+                  textEs: "Máquina de medición por coordenadas, ISO 9001, reportes de primera pieza.",
+                }
+              ],
+            },
+            {
+              label: "Volumes and lead times",
+              labelEs: "Volúmenes y tiempos",
+              cells: [
+                {
+                  text: "From prototype to what volume, and typical lead times.",
+                  textEs: "Desde prototipo hasta qué volumen, y tiempos típicos.",
+                },
+                {
+                  text: "Prototypes and batches from 10 to 5,000 parts.",
+                  textEs: "Prototipos y lotes de 10 a 5,000 piezas.",
+                }
+              ],
+            },
+            {
+              label: "Sectors and contact",
+              labelEs: "Sectores y contacto",
+              cells: [
+                {
+                  text: "Industries served and where to send an RFQ.",
+                  textEs: "Industrias atendidas y a quién mandar un RFQ.",
+                },
+                {
+                  text: "Medical devices, aerospace; quotes email and direct phone.",
+                  textEs: "Dispositivos médicos, aeroespacial; correo de cotizaciones y teléfono directo.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "errores",
+        heading: "The mistakes that get you ruled out",
+        headingEs: "Los errores que hacen que te descarten",
+        body: [
+          "**Adjectives instead of data.** \"High precision\", \"world-class quality\" and \"cutting-edge technology\" tell an engineer nothing. A tolerance, a machine model or a certification with a registration number do.",
+          "**Overpromising.** If you list a tolerance you only achieved on a test part, the first batch will give you away, and at a plant that is not forgotten. List what you hold in production. **Listing everything.** A sheet with 40 processes looks like a broker's. If you subcontract something, say so: \"heat treatment and coatings through qualified suppliers\".",
+          "**No date or version.** Equipment changes. A five-year-old sheet listing a machine you already sold breeds distrust. Date it and update it whenever you buy equipment or change certifications. **Spanish only.** If you sell or want to sell to plants of US corporations, the English version is not optional; often whoever approves the supplier is on the other side of the border."
+        ],
+        bodyEs: [
+          "**Adjetivos en lugar de datos.** \"Alta precisión\", \"calidad de clase mundial\" y \"tecnología de punta\" no le dicen nada a un ingeniero. Una tolerancia, un modelo de máquina o una certificación con número de registro sí.",
+          "**Prometer de más.** Si pones una tolerancia que solo lograste en una pieza de prueba, el primer lote te va a delatar, y en una planta eso no se olvida. Pon lo que sostienes en producción. **Listar todo.** Una hoja con 40 procesos parece de intermediario. Si subcontratas algo, dilo así: \"tratamientos térmicos y recubrimientos a través de proveedores calificados\".",
+          "**Sin fecha ni versión.** El equipo cambia. Una hoja de hace cinco años con una máquina que ya vendiste genera desconfianza. Ponle fecha y actualízala cada vez que compras equipo o cambias de certificación. **Solo en español.** Si le vendes o le quieres vender a plantas de corporativos estadounidenses, la versión en inglés no es opcional; muchas veces quien aprueba al proveedor está del otro lado."
+        ],
+      },
+      {
+        id: "pdf-y-web",
+        heading: "The PDF gets shared; the website gets found",
+        headingEs: "El PDF se comparte; la web se encuentra",
+        body: [
+          "The PDF sheet lets procurement download it, email it and file it in the supplier record. But if it only exists as a PDF, and even worse as a PDF scanned as an image, **Google and AI tools cannot reliably read its content**, and nobody will find you searching \"wire EDM Tijuana\".",
+          "That is why the same information has to live on your site as text, ideally with **one page per process or capability**: what you do, with which equipment, in which materials, with which tolerances, for which sectors, with real photos of your plant. The PDF is downloaded from that same page. That way you cover both paths: the buyer who finds you on Google and the one who gets you by referral and wants the document.",
+          "Photos matter more than they seem. An engineer recognizes a stock photo in seconds and reads it as you having no plant or not wanting to show it. Real photos of your machines, your inspection area and parts you have made, when confidentiality agreements allow, are worth more than any text."
+        ],
+        bodyEs: [
+          "La hoja en PDF sirve para que compras la descargue, la mande por correo y la guarde en el expediente del proveedor. Pero si solo existe como PDF, y peor aún si es un PDF escaneado como imagen, **Google y las herramientas de IA no pueden leer su contenido** de forma confiable, y nadie te va a encontrar buscando \"electroerosión por hilo Tijuana\".",
+          "Por eso la misma información tiene que vivir en tu sitio como texto, idealmente con **una página por proceso o capacidad**: qué haces, con qué equipo, en qué materiales, con qué tolerancias, para qué sectores, con fotos reales de tu planta. El PDF se descarga desde esa misma página. Así cubres los dos caminos: el comprador que te encuentra en Google y el que te recibe por recomendación y quiere el documento.",
+          "Las fotos importan más de lo que parece. Un ingeniero reconoce una foto de banco de imágenes en segundos y la interpreta como que no tienes planta o no la quieres mostrar. Fotos reales de tus máquinas, tu área de inspección y piezas que has hecho, cuando los acuerdos de confidencialidad lo permiten, valen más que cualquier texto."
+        ],
+      },
+      {
+        id: "nda-y-casos",
+        heading: "How to show experience when your clients have NDAs",
+        headingEs: "Cómo mostrar experiencia cuando tus clientes tienen NDA",
+        body: [
+          "In manufacturing almost every major client requires confidentiality, which leaves many suppliers unable to show anything. The way out is **describing without naming**: the sector, the type of part or service, the technical challenge and the result. \"Aluminum component for a medical device, tight tolerance, monthly batches of 2,000 parts with an inspection report per batch, for a plant in Tijuana\" says almost everything the buyer needs without breaking any agreement.",
+          "If a client does allow you to use its name or logo, ask for it in writing. A single well-known one opens more doors than ten descriptions. And if you want to see all this applied at a real industrial company, in [the bilingual website of an industrial supplier](/blog/web-bilingue-proveedor-industrial) we show the Velport case. What they will ask you for after this stage we explain in [how to become a maquiladora supplier](/blog/como-ser-proveedor-de-una-maquiladora)."
+        ],
+        bodyEs: [
+          "En manufactura casi todos los clientes importantes piden confidencialidad, y eso deja a muchos proveedores sin poder mostrar nada. La salida es **describir sin nombrar**: el sector, el tipo de pieza o servicio, el reto técnico y el resultado. \"Componente de aluminio para dispositivo médico, tolerancia ajustada, lotes mensuales de 2,000 piezas con reporte de inspección por lote, para una planta en Tijuana\" dice casi todo lo que el comprador necesita sin romper ningún acuerdo.",
+          "Si algún cliente sí te permite usar su nombre o su logotipo, pídeselo por escrito. Uno solo bien conocido abre más puertas que diez descripciones. Y si quieres ver cómo se ve todo esto aplicado en una empresa industrial real, en [la web bilingüe de un proveedor industrial](/blog/web-bilingue-proveedor-industrial) mostramos el caso de Velport. Lo que te van a pedir después de esta etapa lo explicamos en [cómo ser proveedor de una maquiladora](/blog/como-ser-proveedor-de-una-maquiladora)."
+        ],
+      }
+    ],
+    gradient: "from-neutral-800 to-zinc-950",
+    faq: [
+      {
+        q: "¿Qué es una line card o hoja de capacidades?",
+        qEn: "What is a line card or capabilities sheet?",
+        a: "Es un documento de una o dos páginas que resume lo que una planta o taller puede hacer: procesos, equipo, materiales, tolerancias, inspección, certificaciones, volúmenes, tiempos y sectores atendidos. Compras e ingeniería la usan para decidir si mandarte una solicitud de cotización.",
+        aEn: "It is a one- or two-page document summarizing what a plant or shop can do: processes, equipment, materials, tolerances, inspection, certifications, volumes, lead times and sectors served. Procurement and engineering use it to decide whether to send you a request for quote.",
+      },
+      {
+        q: "¿Basta con tener la hoja de capacidades en PDF?",
+        qEn: "Is it enough to have the capabilities sheet as a PDF?",
+        a: "No. El PDF sirve para compartirla, pero si solo existe así, sobre todo si es un escaneo, Google y las herramientas de IA no leen su contenido de forma confiable. La misma información debe estar en tu sitio como texto, idealmente con una página por proceso, y el PDF descargable desde ahí.",
+        aEn: "No. The PDF is for sharing, but if it only exists that way, especially as a scan, Google and AI tools do not reliably read its content. The same information should be on your site as text, ideally one page per process, with the PDF downloadable from there.",
+      },
+      {
+        q: "¿Cómo muestro experiencia si mis clientes tienen acuerdos de confidencialidad?",
+        qEn: "How do I show experience if my clients have confidentiality agreements?",
+        a: "Describe sin nombrar: sector, tipo de pieza o servicio, reto técnico, volumen y resultado, sin revelar el nombre del cliente. Si algún cliente permite usar su nombre o logotipo, pide la autorización por escrito.",
+        aEn: "Describe without naming: sector, type of part or service, technical challenge, volume and result, without revealing the client's name. If a client allows you to use its name or logo, get the authorization in writing.",
+      },
+      {
+        q: "¿Cada cuánto debo actualizar la hoja de capacidades?",
+        qEn: "How often should I update the capabilities sheet?",
+        a: "Cada vez que compres o vendas equipo, cambies certificaciones o empieces a atender un sector nuevo, y al menos una vez al año. Ponle fecha y número de versión para que el comprador sepa que está vigente.",
+        aEn: "Whenever you buy or sell equipment, change certifications or start serving a new sector, and at least once a year. Date it and give it a version number so the buyer knows it is current.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "capabilities sheet",
+        "industrial line card",
+        "plant capabilities",
+        "industrial rfq",
+        "machining supplier tijuana"
+      ],
+      keywordsEs: [
+        "hoja de capacidades",
+        "line card industrial",
+        "capacidades de planta",
+        "cotizaciones industriales rfq",
+        "proveedor de maquinado tijuana"
+      ],
+    },
+  },
+  {
+    slug: "video-dron-plantas-industriales-b2b",
+    title: "Drone Video for Industrial Plants, Ports and Builders: How to Use It to Sell B2B",
+    titleEs: "Video con dron para plantas industriales, puertos y constructoras: cómo usarlo para vender B2B",
+    category: "Video & Drone",
+    categoryEs: "Video y Drone",
+    excerpt: "In an industrial sale the buyer wants to see the plant before visiting it. What to film to prove capability and not just look nice, what cannot be filmed, how to coordinate safety and permits, and where to use the footage so it shortens the sales cycle.",
+    excerptEs: "En una venta industrial el comprador quiere ver la planta antes de visitarla. Qué grabar para demostrar capacidad y no solo verse bonito, qué no se puede filmar, cómo coordinar seguridad y permisos, y dónde usar el material para que acorte el ciclo de venta.",
+    readingTime: 5,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "When a buyer from Monterrey, Querétaro or California evaluates a supplier in Baja California, their first question is not answered by a PDF: **does this company really have the plant, the equipment and the order it claims?** That used to be settled with a trip. Today, a well-planned two-minute video, with aerial shots showing scale and floor shots showing the process, **replaces the first visit** and leaves the in-person visit for when there is serious interest. The difference between an industrial video that sells and one that only looks nice is in what gets filmed, not in the drone.",
+    ledeEs: "Cuando un comprador de Monterrey, Querétaro o California evalúa a un proveedor en Baja California, su primera pregunta no se responde con un PDF: **¿esta empresa de verdad tiene la planta, el equipo y el orden que dice?** Antes, eso se resolvía con un viaje. Hoy, un video bien planeado de dos minutos, con tomas aéreas que muestran la escala y tomas en piso que muestran el proceso, **sustituye la primera visita** y deja la visita presencial para cuando ya hay interés serio. La diferencia entre un video industrial que vende y uno que solo se ve bonito está en qué se graba, no en el dron.",
+    sections: [
+      {
+        id: "que-demuestra",
+        heading: "What the buyer needs to see",
+        headingEs: "Lo que el comprador necesita ver",
+        body: [
+          "An industrial sales video has to answer four buyer questions, in this order. **How big is it?** The aerial shot is the only honest way to show scale: the whole building, the yard, the loading docks, proximity to the border crossing or the port. **How orderly is it?** Marked aisles, clean areas, signage, controlled inventory; a quality engineer reads it in three seconds. **What equipment does it have?** Machines running, not switched off. **Who runs it?** Staff in protective gear, documented processes, inspection.",
+          "The drone answers the first question better than any other tool. The other three are answered on the floor, handheld or stabilized. A good industrial video combines both and spends no more than a few seconds on each aerial shot: **the buyer does not buy views, they buy capability**."
+        ],
+        bodyEs: [
+          "Un video industrial para ventas tiene que responder cuatro preguntas del comprador, en este orden. **¿Qué tan grande es?** La toma aérea es la única forma honesta de mostrar la escala: la nave completa, el patio, los andenes, la cercanía a la garita o al puerto. **¿Qué tan ordenado es?** Pasillos marcados, áreas limpias, señalización, inventario controlado; un ingeniero de calidad lo lee en tres segundos. **¿Qué equipo tiene?** Las máquinas trabajando, no apagadas. **¿Quién lo opera?** Personal con equipo de protección, procesos documentados, inspección.",
+          "El dron resuelve la primera pregunta mejor que cualquier otra herramienta. Las otras tres se resuelven en piso, con cámara en mano o estabilizada. Un video industrial bueno combina las dos y no pasa más de unos segundos en cada toma aérea: **el comprador no compra vistas, compra capacidad**."
+        ],
+      },
+      {
+        id: "lista-de-tomas",
+        heading: "A shot list that sells",
+        headingEs: "Una lista de tomas que vende",
+        body: [
+          "The shot list is written before filming, with someone from the plant who knows the process. This is a base that works for manufacturing, shipyards, logistics and construction."
+        ],
+        bodyEs: [
+          "La lista de tomas se escribe antes de grabar, con alguien de la planta que conozca el proceso. Esta es una base que funciona para manufactura, astilleros, logística y construcción."
+        ],
+        diagram: {
+          kind: "table",
+          title: "Shots for a 90 to 120 second industrial sales video",
+          titleEs: "Tomas para un video industrial de ventas de 90 a 120 segundos",
+          note: "Suggested order. Floor shots are filmed with real staff and processes, during the hours the plant is running.",
+          noteEs: "Orden sugerido. Las tomas en piso se graban con el personal y los procesos reales, en el horario en que la planta está operando.",
+          columns: [
+            {
+              label: "What to film",
+              labelEs: "Qué grabar",
+            },
+            {
+              label: "What it answers",
+              labelEs: "Qué responde",
+            }
+          ],
+          rows: [
+            {
+              label: "Location aerial",
+              labelEs: "Aérea de ubicación",
+              cells: [
+                {
+                  text: "The plant in context: industrial park, roads, border crossing or port.",
+                  textEs: "La planta en su contexto: parque industrial, vialidades, garita o puerto.",
+                },
+                {
+                  text: "Logistics and proximity.",
+                  textEs: "Logística y cercanía.",
+                }
+              ],
+            },
+            {
+              label: "Scale aerial",
+              labelEs: "Aérea de escala",
+              cells: [
+                {
+                  text: "The whole building, yards, docks, storage areas.",
+                  textEs: "La nave completa, patios, andenes, áreas de almacenaje.",
+                },
+                {
+                  text: "Installed capacity.",
+                  textEs: "Capacidad instalada.",
+                }
+              ],
+            },
+            {
+              label: "Floor process",
+              labelEs: "Proceso en piso",
+              cells: [
+                {
+                  text: "The main machines running, in medium and close shots.",
+                  textEs: "Las máquinas principales trabajando, con planos medios y detalle.",
+                },
+                {
+                  text: "What equipment you have and that it works.",
+                  textEs: "Qué equipo tienes y que funciona.",
+                }
+              ],
+            },
+            {
+              label: "Quality and inspection",
+              labelEs: "Calidad e inspección",
+              cells: [
+                {
+                  text: "Measuring area, inspection, documentation.",
+                  textEs: "Área de medición, inspección, documentación.",
+                },
+                {
+                  text: "That you control what you deliver.",
+                  textEs: "Que controlas lo que entregas.",
+                }
+              ],
+            },
+            {
+              label: "Safety and order",
+              labelEs: "Seguridad y orden",
+              cells: [
+                {
+                  text: "Staff in protective gear, signage, clean areas.",
+                  textEs: "Personal con equipo de protección, señalización, áreas limpias.",
+                },
+                {
+                  text: "That you are not a risk to their supply chain.",
+                  textEs: "Que no eres un riesgo para su cadena.",
+                }
+              ],
+            },
+            {
+              label: "Shipping or delivery",
+              labelEs: "Embarque o entrega",
+              cells: [
+                {
+                  text: "Loading, packing, product leaving or finished vessel.",
+                  textEs: "Carga, empaque, salida de producto o barco terminado.",
+                },
+                {
+                  text: "That you deliver all the way.",
+                  textEs: "Que cumples hasta el final.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "que-no-filmar",
+        heading: "What cannot be filmed",
+        headingEs: "Lo que no se puede filmar",
+        body: [
+          "At a plant that manufactures for third parties, **many things are confidential**: customer parts, drawings on screens, proprietary processes, customer logos on boxes or pallets. Before filming, agree with the plant manager and, if needed, the customer on which areas and products can be shown. In editing, the footage is checked frame by frame so no label or screen slips through. A video that exposes a customer can cost you the contract.",
+          "**Safety rules too.** The film crew follows plant rules like any contractor: induction, protective equipment, restricted areas and pedestrian routes. The drone does not fly over people at work or inside buildings with moving overhead cranes, and it is coordinated with the safety officer.",
+          "**And airspace.** Commercial drone operations are supervised by the AFAC, Mexico's civil aviation authority. Many Tijuana industrial parks and Ensenada port areas are near airports or restricted facilities, so exact coordinates are checked before quoting and, if needed, the permit is handled as a separate step. We explain it in [drone regulation in Mexico](/blog/regulacion-de-drones-en-mexico)."
+        ],
+        bodyEs: [
+          "En una planta que maquila para terceros, **muchas cosas son confidenciales**: piezas de clientes, planos en pantallas, procesos propietarios, logotipos de clientes en cajas o tarimas. Antes de grabar, define con el gerente de planta y, si hace falta, con el cliente, qué áreas y qué productos se pueden mostrar. En edición se revisa cuadro por cuadro que no se cuele una etiqueta o una pantalla. Un video que expone a un cliente te puede costar el contrato.",
+          "**La seguridad también manda.** El equipo de grabación sigue las reglas de la planta como cualquier contratista: inducción, equipo de protección, áreas restringidas y rutas peatonales. El dron no vuela sobre personas trabajando ni dentro de naves con grúas viajeras en movimiento, y se coordina con el responsable de seguridad.",
+          "**Y el espacio aéreo.** La operación comercial de drones la supervisa la AFAC. Muchos parques industriales de Tijuana y zonas portuarias de Ensenada están cerca de aeropuertos o instalaciones con restricciones, así que las coordenadas exactas se revisan antes de cotizar y, si hace falta, el permiso se gestiona como un paso aparte. Lo explicamos en [la regulación de drones en México](/blog/regulacion-de-drones-en-mexico)."
+        ],
+      },
+      {
+        id: "donde-usarlo",
+        heading: "Where to use the footage so it shortens the sale",
+        headingEs: "Dónde usar el material para que acorte la venta",
+        body: [
+          "**On your site's homepage**, a short, silent 10 to 20 second clip with the scale shot and the process. It is the first thing a buyer arriving from Google or a referral sees, and it says more than three paragraphs.",
+          "**In every major proposal or quote**, a private link to the full video. In a tender where three suppliers send PDFs, the one who sends a two-minute walkthrough sticks in the committee's memory. **In the supplier audit**, as a preliminary walkthrough, so the in-person visit focuses on technical matters.",
+          "**On LinkedIn and at trade shows**, 30 to 45 second cuts in vertical and horizontal formats. And for builders and developers, the same principle over time: documenting progress for investors and clients who are not on site, as we detail in [what documenting a construction project with a drone costs](/blog/costo-documentar-obra-con-dron)."
+        ],
+        bodyEs: [
+          "**En la portada de tu sitio**, un clip corto y silencioso de 10 a 20 segundos con la toma de escala y el proceso. Es lo primero que ve el comprador que llega desde Google o desde una recomendación, y comunica más que tres párrafos.",
+          "**En cada propuesta o cotización importante**, un enlace privado al video completo. En una licitación donde tres proveedores mandan PDF, el que manda un recorrido de dos minutos se queda en la memoria del comité. **En la auditoría de proveedor**, como recorrido previo, para que la visita presencial se concentre en lo técnico.",
+          "**En LinkedIn y en ferias**, cortes de 30 a 45 segundos en formato vertical y horizontal. Y para constructoras y desarrolladores, el mismo principio aplicado en el tiempo: documentar el avance para inversionistas y clientes que no están en sitio, como detallamos en [cuánto cuesta documentar una obra con dron](/blog/costo-documentar-obra-con-dron)."
+        ],
+      },
+      {
+        id: "costo",
+        heading: "What it costs and what to prepare",
+        headingEs: "Cuánto cuesta y qué preparar",
+        body: [
+          "As a reference from our published prices, a drone production starts at **$4,500 MXN** for a session of up to one hour with an edited 30 to 45 second video and aerial photos, and a four-visit follow-up costs **$14,900 MXN**. An industrial sales video with a script, floor and aerial shots and several output versions usually needs more time on site and advanced editing, and is quoted according to the plant. There is no travel charge from Ensenada and the Valle; Tijuana and Mexicali carry a distance charge.",
+          "To get the most from the session, prepare three things: **the plant running** during filming, not on a shutdown day; **one person from the plant** who accompanies the crew and knows what can be shown; and **the list of what is confidential**, agreed in advance. With that, a well-planned day gives you footage for a year of proposals, website and social media."
+        ],
+        bodyEs: [
+          "Como referencia de nuestros precios publicados, una producción con dron parte de **$4,500 MXN** por una sesión de hasta una hora con un video editado de 30 a 45 segundos y fotografías aéreas, y un seguimiento de cuatro visitas cuesta **$14,900 MXN**. Un video industrial de ventas con guion, tomas en piso y aéreas, y varias versiones de salida suele requerir más tiempo en sitio y edición avanzada, y se cotiza según la planta. Desde Ensenada y el Valle no se cobra traslado; a Tijuana y Mexicali se suma un cargo por distancia.",
+          "Para que la sesión rinda, prepara tres cosas: **la planta operando** en el horario de la grabación, no en día de paro; **una persona de la planta** que acompañe y sepa qué se puede mostrar; y **la lista de lo confidencial** acordada antes. Con eso, una jornada bien planeada te da material para un año de propuestas, sitio web y redes."
+        ],
+      }
+    ],
+    gradient: "from-zinc-700 to-neutral-950",
+    faq: [
+      {
+        q: "¿Cuánto debe durar un video industrial para ventas?",
+        qEn: "How long should an industrial sales video be?",
+        a: "La versión principal funciona bien entre 90 segundos y 2 minutos. Para la portada del sitio conviene un clip silencioso de 10 a 20 segundos, y para LinkedIn y ferias, cortes de 30 a 45 segundos.",
+        aEn: "The main version works well between 90 seconds and 2 minutes. For the website homepage a silent 10 to 20 second clip works best, and for LinkedIn and trade shows, 30 to 45 second cuts.",
+      },
+      {
+        q: "¿Se necesita permiso para volar un dron sobre una planta industrial?",
+        qEn: "Do you need a permit to fly a drone over an industrial plant?",
+        a: "Depende de la ubicación. La operación comercial de drones la supervisa la AFAC, y si la planta está cerca de un aeropuerto o de una instalación con restricción, el vuelo requiere coordinación previa. Además se necesita la autorización de la propia planta y seguir sus reglas de seguridad.",
+        aEn: "It depends on the location. Commercial drone operations are supervised by the AFAC, and if the plant is near an airport or a restricted facility, the flight requires prior coordination. You also need the plant's own authorization and must follow its safety rules.",
+      },
+      {
+        q: "¿Qué no se debe mostrar en un video de una maquiladora?",
+        qEn: "What should not be shown in a video of a maquiladora?",
+        a: "Piezas o productos de clientes, planos o pantallas con información técnica, procesos propietarios y logotipos de clientes en cajas, tarimas o documentos, salvo autorización expresa. Conviene acordar por escrito qué se puede filmar antes de la sesión y revisar la edición cuadro por cuadro.",
+        aEn: "Customer parts or products, drawings or screens with technical information, proprietary processes and customer logos on boxes, pallets or documents, unless expressly authorized. It is best to agree in writing what can be filmed before the session and check the edit frame by frame.",
+      },
+      {
+        q: "¿Dónde se usa un video industrial para que genere ventas?",
+        qEn: "Where should an industrial video be used to generate sales?",
+        a: "En la portada del sitio web, como enlace privado en propuestas y licitaciones, como recorrido previo a una auditoría de proveedor, y en cortes para LinkedIn y ferias. Su función principal es sustituir la primera visita presencial.",
+        aEn: "On the website homepage, as a private link in proposals and tenders, as a preliminary walkthrough before a supplier audit, and in cuts for LinkedIn and trade shows. Its main job is to replace the first in-person visit.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "industrial drone video",
+        "corporate video industrial plant",
+        "maquiladora video",
+        "shipyard drone footage",
+        "b2b video tijuana ensenada"
+      ],
+      keywordsEs: [
+        "video industrial con dron",
+        "video corporativo planta industrial",
+        "video para maquiladora",
+        "dron para astilleros",
+        "video b2b tijuana ensenada"
+      ],
+    },
+  },
+  {
+    slug: "automatizar-citas-ia-clinicas-laboratorios",
+    title: "How to Automate Appointments, Questions and Follow-Up at High-Volume Clinics and Labs",
+    titleEs: "Cómo automatizar citas, dudas y seguimiento en clínicas y laboratorios con mucho volumen",
+    category: "Medical Marketing",
+    categoryEs: "Marketing Médico",
+    excerpt: "When a clinic or lab receives dozens of messages a day, the bottleneck is not medical, it is the front desk. What to automate and what to leave in human hands, what WhatsApp messages cost since October 2026, and what Mexico's data protection law requires with health information.",
+    excerptEs: "Cuando una clínica o un laboratorio recibe decenas de mensajes al día, el cuello de botella no es médico, es la recepción. Qué automatizar y qué dejar en manos humanas, cuánto cuestan los mensajes de WhatsApp desde octubre de 2026, y qué exige la ley de datos personales con información de salud.",
+    readingTime: 7,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "At a specialty clinic or a lab with several branches, **most incoming messages are the same ten questions**: hours, location, the price of a test, whether fasting is required, whether a certain insurance is accepted, whether there is an appointment tomorrow. A receptionist answering that all day cannot attend to whoever is in front of her, and at night nobody answers. Automating is not putting in a robot that diagnoses: it is **taking repetitive work off your team**, confirming and reminding appointments to reduce no-shows, and letting people handle what does need judgment. This guide explains how to do it with numbers and without getting into trouble with health data.",
+    ledeEs: "En una clínica de especialidad o un laboratorio con varias sucursales, **la mayoría de los mensajes que llegan son las mismas diez preguntas**: horarios, ubicación, precio de un estudio, si hay que ir en ayunas, si aceptan cierto seguro, si hay cita mañana. Una recepcionista que contesta eso todo el día no alcanza a atender a quien está frente a ella, y en la noche nadie contesta. Automatizar no es poner un robot que diagnostique: es **quitarle a tu equipo el trabajo repetitivo**, confirmar y recordar citas para bajar las inasistencias, y dejar que las personas atiendan lo que sí necesita criterio. Esta guía explica cómo hacerlo con números y sin meterte en problemas con los datos de salud.",
+    sections: [
+      {
+        id: "donde-se-pierde",
+        heading: "Where patients are lost before they arrive",
+        headingEs: "Dónde se pierden pacientes antes de llegar",
+        body: [
+          "There are three leaks almost every high-volume clinic shares. **The first is response**: a patient who writes at 9 p.m. asking about a test and gets an answer at 10 a.m. the next day has often already booked elsewhere. **The second is no-shows**: a systematic review published in 2018 in the journal Health Policy, which analyzed 105 studies, found an average **no-show rate of 23%**, ranging from 13% to 43% by region. **The third is follow-up**: the patient who asked about a procedure and whom nobody wrote to again.",
+          "All three have something in common: **they are not medical problems, they are operational problems**, and all three can be tackled with automation without touching clinical work. Do the math at your clinic: if you book 600 appointments a month and one in five does not show, that is 120 empty slots. Each one is a specialist's or a machine's time you counted in your head and not in the till."
+        ],
+        bodyEs: [
+          "Hay tres fugas que casi todas las clínicas con volumen comparten. **La primera es la respuesta**: un paciente que escribe a las 9 de la noche preguntando por un estudio y recibe respuesta a las 10 de la mañana del día siguiente muchas veces ya agendó en otro lado. **La segunda es la inasistencia**: una revisión sistemática publicada en 2018 en la revista Health Policy, que analizó 105 estudios, encontró una tasa promedio de **23% de citas no cumplidas**, con variaciones de 13% a 43% según la región. **La tercera es el seguimiento**: el paciente que pidió informes de un procedimiento y nadie le volvió a escribir.",
+          "Las tres tienen algo en común: **no son problemas médicos, son problemas de operación**, y las tres se pueden atacar con automatización sin tocar el trabajo clínico. Haz la cuenta en tu clínica: si das 600 citas al mes y una de cada cinco no llega, son 120 espacios vacíos. Cada uno es tiempo de un especialista o de un equipo que cobraste en tu cabeza y no en la caja."
+        ],
+      },
+      {
+        id: "que-automatizar",
+        heading: "What to automate and what must stay human",
+        headingEs: "Qué automatizar y qué debe seguir siendo humano",
+        body: [
+          "The rule is simple: **automate what has a correct answer and requires no clinical judgment**, and everything else goes to a person, quickly and with the conversation's context. A well-configured assistant does not diagnose, does not interpret results and does not recommend treatments; it informs, schedules and hands off."
+        ],
+        bodyEs: [
+          "La regla es simple: **se automatiza lo que tiene una respuesta correcta y no requiere juicio clínico**, y todo lo demás pasa a una persona, rápido y con el contexto de la conversación. Un asistente bien configurado no diagnostica, no interpreta resultados y no recomienda tratamientos; informa, agenda y deriva."
+        ],
+        diagram: {
+          kind: "table",
+          title: "Splitting tasks at a clinic or lab",
+          titleEs: "Reparto de tareas en una clínica o laboratorio",
+          note: "Suggested split. The assistant must have explicit instructions to hand off any symptom, emergency, result or clinical question to a person, and to give no diagnoses.",
+          noteEs: "Reparto sugerido. El asistente debe tener instrucciones explícitas de derivar a una persona cualquier síntoma, urgencia, resultado o duda clínica, y de no dar diagnósticos.",
+          columns: [
+            {
+              label: "Automated",
+              labelEs: "Automatizado",
+            },
+            {
+              label: "Team member",
+              labelEs: "Persona del equipo",
+            }
+          ],
+          rows: [
+            {
+              label: "Frequent questions",
+              labelEs: "Dudas frecuentes",
+              cells: [
+                {
+                  text: "Hours, branches, published prices, test preparation, payment methods, in Spanish and English.",
+                  textEs: "Horarios, sucursales, precios publicados, preparación para estudios, formas de pago, en español e inglés.",
+                },
+                {
+                  text: "Cases that do not fit the loaded answers.",
+                  textEs: "Casos que no encajan en las respuestas cargadas.",
+                }
+              ],
+            },
+            {
+              label: "Scheduling",
+              labelEs: "Agenda",
+              cells: [
+                {
+                  text: "Offer available slots, book, reschedule and cancel.",
+                  textEs: "Ofrecer horarios disponibles, agendar, reprogramar y cancelar.",
+                },
+                {
+                  text: "Surgeries, procedures needing prior assessment, combined schedules.",
+                  textEs: "Cirugías, procedimientos con valoración previa, agendas combinadas.",
+                }
+              ],
+            },
+            {
+              label: "Reminders",
+              labelEs: "Recordatorios",
+              cells: [
+                {
+                  text: "Confirmation on booking, reminder one or two days before and the same day, with preparation.",
+                  textEs: "Confirmación al agendar, recordatorio uno o dos días antes y el mismo día, con preparación.",
+                },
+                {
+                  text: "A call to those who do not confirm high-value appointments.",
+                  textEs: "Llamada a quien no confirma en citas de alto valor.",
+                }
+              ],
+            },
+            {
+              label: "Commercial follow-up",
+              labelEs: "Seguimiento comercial",
+              cells: [
+                {
+                  text: "A message to those who asked for information and did not book, on set days.",
+                  textEs: "Mensaje a quien pidió informes y no agendó, en días definidos.",
+                },
+                {
+                  text: "A call from the patient coordinator for procedures.",
+                  textEs: "Llamada del coordinador de pacientes para procedimientos.",
+                }
+              ],
+            },
+            {
+              label: "Health",
+              labelEs: "Salud",
+              cells: [
+                {
+                  text: "Nothing. Only detect the keyword and hand off.",
+                  textEs: "Nada. Solo detectar la palabra clave y derivar.",
+                },
+                {
+                  text: "Symptoms, emergencies, results, treatment questions.",
+                  textEs: "Síntomas, urgencias, resultados, dudas sobre tratamiento.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "recordatorios",
+        heading: "Reminders that actually reduce no-shows",
+        headingEs: "Recordatorios que sí bajan las inasistencias",
+        body: [
+          "A generic reminder (\"this is a reminder of your appointment\") helps little. One that works has three parts: **the specific appointment** (day, time, branch, with whom), **the preparation** (fasting, documents, arrive 15 minutes early) and **an easy action**: confirm, reschedule or cancel with a single reply. An early cancellation is not bad news: it is a slot you can offer again.",
+          "For lab tests, the reminder with preparation prevents another problem: the patient who arrives without fasting and has to be rebooked. For procedures with a deposit, a message the day before with the location and instructions reduces last-minute calls. When the appointment is high-value and the patient does not confirm, automation does not solve it alone: it creates the task for someone to call. The same ideas applied to salons and spas are in [no-show appointments](/blog/citas-que-no-llegan-salon)."
+        ],
+        bodyEs: [
+          "Un recordatorio genérico (\"le recordamos su cita\") ayuda poco. Uno que funciona tiene tres partes: **la cita concreta** (día, hora, sucursal, con quién), **la preparación** (ayuno, documentos, llegar 15 minutos antes) y **una acción fácil**: confirmar, reprogramar o cancelar con una respuesta. La cancelación anticipada no es una mala noticia: es un espacio que puedes volver a ofrecer.",
+          "Para estudios de laboratorio, el recordatorio con la preparación evita otro problema: el paciente que llega sin ayuno y hay que reagendar. Para procedimientos con anticipo, un mensaje el día anterior con la ubicación y las indicaciones reduce las llamadas de última hora. Cuando la cita es de alto valor y el paciente no confirma, la automatización no lo resuelve sola: genera la tarea para que alguien llame. Las mismas ideas aplicadas a salones y spas están en [citas que no llegan](/blog/citas-que-no-llegan-salon)."
+        ],
+      },
+      {
+        id: "cuanto-cuesta-whatsapp",
+        heading: "What WhatsApp messages cost",
+        headingEs: "Cuánto cuestan los mensajes de WhatsApp",
+        body: [
+          "If automation runs on WhatsApp, what matters is whether you use the free app on a phone or the WhatsApp Business platform, the [[API|whatsapp-api]] that connects WhatsApp to calendars, CRMs and assistants. With the app there is no per-message charge, but you cannot automate seriously or have several people answer the same number in an orderly way.",
+          "With the API, Meta charges per message. Since October 2026 service messages count too, and according to the rate tables cited by platform providers, in Mexico they cost around **US$0.0085 per message**, the same as utility templates such as an appointment reminder; marketing templates rose to about US$0.0397. On top of that comes whatever your platform provider charges and, if you use an AI assistant, the model's cost. We detail it in [WhatsApp now charges for replies](/blog/whatsapp-cobra-mensajes-de-servicio). For a clinic, the figure is almost always less than the value of a single recovered appointment per month, but it is worth calculating with your real volume before signing up."
+        ],
+        bodyEs: [
+          "Si la automatización va por WhatsApp, lo que importa es si usas la app gratuita en un celular o la plataforma de WhatsApp Business, la [[API|whatsapp-api]] que conecta WhatsApp con agendas, CRMs y asistentes. Con la app no hay cobro por mensaje, pero tampoco puedes automatizar en serio ni tener a varias personas contestando el mismo número con orden.",
+          "Con la API, Meta cobra por mensaje. Desde octubre de 2026 también los mensajes de servicio cuentan, y según las tablas de tarifas que citan proveedores de la plataforma, en México cuestan alrededor de **US$0.0085 por mensaje**, igual que las plantillas de utilidad, como un recordatorio de cita; las de marketing subieron a cerca de US$0.0397. A eso se suma lo que cobre tu proveedor de la plataforma y, si usas un asistente con IA, el costo del modelo. Lo detallamos en [WhatsApp ya cobra por responder](/blog/whatsapp-cobra-mensajes-de-servicio). Para una clínica, el número casi siempre es menor que el valor de una sola cita recuperada al mes, pero conviene calcularlo con tu volumen real antes de contratar."
+        ],
+      },
+      {
+        id: "datos-de-salud",
+        heading: "Health data has stricter rules",
+        headingEs: "Los datos de salud tienen reglas más estrictas",
+        body: [
+          "On March 20, 2025, Mexico published the new **Federal Law on the Protection of Personal Data Held by Private Parties**, which took effect the next day; the Secretariat of Anti-corruption and Good Government replaced the INAI as the authority. The law classifies information about present or future health as **sensitive personal data**, and your [[privacy notice|aviso-de-privacidad]] must identify which sensitive data you process and why. If data is collected electronically, such as in a chat, you must provide a simplified notice saying where to read the full one.",
+          "In practice: **the assistant should not ask for more health data than needed to book**; conversations should live on a platform with controlled access, not on personal phones; and if you use an AI provider, check what it does with the data and where it stores it. In [WhatsApp for clinics](/blog/whatsapp-para-clinicas) we explain how to handle this day to day. If you have doubts about your case, consult a data protection lawyer."
+        ],
+        bodyEs: [
+          "El 20 de marzo de 2025 se publicó la nueva **Ley Federal de Protección de Datos Personales en Posesión de los Particulares**, que entró en vigor al día siguiente; la Secretaría Anticorrupción y Buen Gobierno sustituyó al INAI como autoridad. La ley clasifica la información sobre el estado de salud presente o futuro como **dato personal sensible**, y tu [[aviso de privacidad|aviso-de-privacidad]] debe identificar qué datos sensibles tratas y para qué. Si los datos se recaban por medios electrónicos, como un chat, hay que dar un aviso simplificado que diga dónde consultar el completo.",
+          "En la práctica: **el asistente no debe pedir más datos de salud de los necesarios para agendar**; las conversaciones deben quedar en una plataforma con acceso controlado, no en celulares personales; y si usas un proveedor de IA, revisa qué hace con los datos y dónde los guarda. En [WhatsApp para clínicas](/blog/whatsapp-para-clinicas) explicamos cómo manejar esto en el día a día. Si tienes dudas sobre tu caso, consúltalo con un abogado en protección de datos."
+        ],
+      },
+      {
+        id: "como-implementar",
+        heading: "How to implement it without disrupting the clinic",
+        headingEs: "Cómo implementarlo sin desordenar la clínica",
+        body: [
+          "**Start with the real questions.** Export a month of conversations and classify them. The ten most frequent questions are your first answer base, written and approved by medical leadership. **Connect to your real calendar**: an assistant offering slots that do not exist is worse than no assistant. If your schedule is on paper or in a spreadsheet, that is the first project, and in [what gets quoted when implementing an online scheduling system](/blog/agenda-en-linea-para-clinicas) we explain what it includes.",
+          "**Define the human handoff** with clear rules: health or emergency keywords, patient frustration, or two replies that did not resolve the question. **Measure four numbers** every month: first response time, percentage of conversations resolved without a person, no-show rate and appointments booked after hours. On platforms we have built for the health sector, like HAIMA Blood Bank's, with a public donation flow and an internal staff panel, the lesson is the same: **technology works when the process was already clear**; automating a messy process only makes it messy faster."
+        ],
+        bodyEs: [
+          "**Empieza por las preguntas reales.** Exporta un mes de conversaciones y clasifícalas. Las diez preguntas más frecuentes son tu primera base de respuestas, escritas y aprobadas por la dirección médica. **Conecta con tu agenda real**: un asistente que ofrece horarios que no existen es peor que no tener asistente. Si tu agenda está en papel o en una hoja de cálculo, ese es el primer proyecto, y en [qué se cotiza al implementar una agenda en línea](/blog/agenda-en-linea-para-clinicas) explicamos qué incluye.",
+          "**Define el traspaso a humano** con reglas claras: palabras clave de salud o urgencia, molestia del paciente, o dos respuestas que no resolvieron. **Mide cuatro números** cada mes: tiempo de primera respuesta, porcentaje de conversaciones resueltas sin persona, tasa de inasistencia y citas agendadas fuera de horario. En plataformas que hemos construido para el sector salud, como la de HAIMA Banco de Sangre, con flujo público de donación y panel interno para el personal, la lección es la misma: **la tecnología funciona cuando el proceso ya estaba claro**; automatizar un proceso desordenado solo lo desordena más rápido."
+        ],
+      }
+    ],
+    gradient: "from-slate-800 to-zinc-950",
+    vertical: "clinicas",
+    faq: [
+      {
+        q: "¿Un asistente de IA puede dar información médica a pacientes?",
+        qEn: "Can an AI assistant give medical information to patients?",
+        a: "No debe diagnosticar, interpretar resultados ni recomendar tratamientos. Sí puede informar horarios, sucursales, precios publicados y preparación para estudios aprobados por la dirección médica, agendar citas y derivar a una persona cualquier síntoma, urgencia o duda clínica.",
+        aEn: "It should not diagnose, interpret results or recommend treatments. It can share hours, branches, published prices and test preparation approved by medical leadership, book appointments and hand off to a person any symptom, emergency or clinical question.",
+      },
+      {
+        q: "¿Cuál es la tasa promedio de inasistencia a citas médicas?",
+        qEn: "What is the average no-show rate for medical appointments?",
+        a: "Una revisión sistemática publicada en 2018 en Health Policy, que analizó 105 estudios, encontró un promedio de 23%, con variaciones de 13% a 43% según la región. Los recordatorios con la cita concreta, la preparación y una forma fácil de confirmar o reprogramar ayudan a reducirla.",
+        aEn: "A systematic review published in 2018 in Health Policy, which analyzed 105 studies, found an average of 23%, ranging from 13% to 43% by region. Reminders with the specific appointment, the preparation and an easy way to confirm or reschedule help reduce it.",
+      },
+      {
+        q: "¿Cuánto cuesta mandar recordatorios de cita por WhatsApp?",
+        qEn: "How much does it cost to send appointment reminders on WhatsApp?",
+        a: "Con la app gratuita no hay cobro por mensaje, pero no se puede automatizar en serio. Con la API de WhatsApp Business, Meta cobra por mensaje; según las tablas que citan proveedores de la plataforma, una plantilla de utilidad como un recordatorio cuesta alrededor de US$0.0085 en México, más lo que cobre tu proveedor.",
+        aEn: "With the free app there is no per-message charge, but you cannot automate seriously. With the WhatsApp Business API, Meta charges per message; according to rate tables cited by platform providers, a utility template such as a reminder costs around US$0.0085 in Mexico, plus whatever your provider charges.",
+      },
+      {
+        q: "¿Los datos de salud en un chat son datos sensibles?",
+        qEn: "Is health data in a chat sensitive data?",
+        a: "Sí. La Ley Federal de Protección de Datos Personales en Posesión de los Particulares, publicada el 20 de marzo de 2025, clasifica la información sobre el estado de salud como dato personal sensible. Tu aviso de privacidad debe identificarlos y el asistente no debe pedir más datos de salud de los necesarios para agendar.",
+        aEn: "Yes. The Federal Law on the Protection of Personal Data Held by Private Parties, published on March 20, 2025, classifies health information as sensitive personal data. Your privacy notice must identify it and the assistant should not ask for more health data than needed to book.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "automate clinic appointments",
+        "ai assistant for clinics",
+        "whatsapp appointment reminders",
+        "medical appointment no-shows",
+        "lab automation patient messaging"
+      ],
+      keywordsEs: [
+        "automatizar citas clínica",
+        "agente de ia para clínicas",
+        "recordatorios de citas whatsapp",
+        "inasistencias citas médicas",
+        "automatización laboratorio clínico"
+      ],
+    },
+  },
+  {
+    slug: "filtrar-pacientes-turismo-medico-alto-ticket",
+    title: "Why Your Medical Tourism Campaigns Attract Price Shoppers, and How to Filter US Patients",
+    titleEs: "Por qué tus campañas de turismo médico atraen cazaprecios, y cómo filtrar pacientes de Estados Unidos",
+    category: "Medical Marketing",
+    categoryEs: "Marketing Médico",
+    excerpt: "Medical tourism in Tijuana changed: less bariatric surgery because of GLP-1 drugs, more specialties and patients who compare more. How to stop competing on price, prequalify before WhatsApp and build the trust a patient about to cross the border needs.",
+    excerptEs: "El turismo médico en Tijuana cambió: menos bariátrica por los medicamentos GLP-1, más especialidades y pacientes que comparan más. Cómo dejar de competir por precio, precalificar antes del WhatsApp y construir la confianza que pide un paciente que va a cruzar la frontera.",
+    readingTime: 6,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "If your clinic in Tijuana or Mexicali still advertises the way it did in 2022, with a big price and \"all-inclusive\" in the headline, you have probably noticed: **many messages, many price questions and few patients who reach the consultation**. The market changed. Baja Health Cluster reported declines of around 40% in 2025, and by mid-2026 its president estimated bariatric surgery had dropped 50% to 70% because of GLP-1 medications. The clinics still growing are not the cheapest: they are the ones that **filter better and build trust before the first call**.",
+    ledeEs: "Si tu clínica en Tijuana o Mexicali sigue anunciándose como en 2022, con un precio en grande y \"all-inclusive\" en el título, probablemente ya lo notaste: **muchos mensajes, muchas preguntas de precio y pocos pacientes que llegan a la valoración**. El mercado cambió. Baja Health Cluster reportó caídas de alrededor de 40% en 2025, y a mediados de 2026 su presidente estimaba que la cirugía bariátrica había bajado entre 50% y 70% por el uso de medicamentos GLP-1. Las clínicas que siguen creciendo no son las más baratas: son las que **filtran mejor y construyen confianza antes de la primera llamada**.",
+    sections: [
+      {
+        id: "que-cambio",
+        heading: "What changed in Baja California medical tourism",
+        headingEs: "Qué cambió en el turismo médico de Baja California",
+        body: [
+          "Volume is still huge: in July 2026 the state coordinator of Health and Wellness Tourism spoke of **between 2.8 and 3 million patients a year** and some 7,500 people crossing every day for care. But the mix changed. In September 2025, Baja Health Cluster reported a decline of around 40% in Tijuana so far that year, with causes its president, Fabián Walters, described as multifactorial: political changes, inflation, perception of the city and crossing time, which can cost a patient a full day.",
+          "In July 2026, Walters explained another fundamental change: bariatric surgery fell 50% to 70% because of growing use of GLP-1 weight-control drugs, while internal medicine, general surgery, assisted reproduction, ophthalmology and orthopedics grew, and patients arrived from Canada, Europe and South Africa. **Dentistry remained the top reason to visit.** If your clinic depended on a single high-volume, low-price procedure, the model of advertising on price stopped working."
+        ],
+        bodyEs: [
+          "El volumen sigue siendo enorme: el coordinador estatal de Turismo de Salud y Bienestar habló en julio de 2026 de **entre 2.8 y 3 millones de pacientes al año** y unas 7,500 personas cruzando cada día para atenderse. Pero la mezcla cambió. En septiembre de 2025, Baja Health Cluster reportó una caída de alrededor de 40% en Tijuana en lo que iba del año, con causas que su presidente, Fabián Walters, describió como multifactoriales: cambios políticos, inflación, la percepción de la ciudad y el tiempo de cruce, que puede costarle al paciente un día completo.",
+          "En julio de 2026, el mismo Walters explicó otro cambio de fondo: la cirugía bariátrica cayó entre 50% y 70% por el uso creciente de medicamentos GLP-1 para el control de peso, mientras crecían la medicina interna, la cirugía general, la reproducción asistida, la oftalmología y la ortopedia, y llegaban pacientes de Canadá, Europa y Sudáfrica. **Odontología seguía siendo el primer motivo de visita.** Si tu clínica dependía de un solo procedimiento de alto volumen y bajo precio, el modelo de anunciarse por precio dejó de funcionar."
+        ],
+      },
+      {
+        id: "por-que-cazaprecios",
+        heading: "Why the price ad attracts the wrong patient",
+        headingEs: "Por qué el anuncio de precio atrae al paciente equivocado",
+        body: [
+          "An ad that competes on price attracts, by design, the most price-sensitive segment. That patient writes to five clinics, asks for the quote on WhatsApp, compares the number and picks the cheapest or none. Your coordinator spends hours in conversations that were never going to close, and the cost per patient who does arrive rises even if the cost per message looks low.",
+          "The more valuable patient behaves differently. They are going to cross a border for surgery, so **their main question is not how much it costs but whether they can trust you**: who operates, where, what happens if something goes wrong, how recovery works, who answers when they get home. A campaign for that patient is designed around those questions, and price appears as a transparent range, not as the hook."
+        ],
+        bodyEs: [
+          "Un anuncio que compite por precio atrae, por diseño, al segmento más sensible al precio. Ese paciente escribe a cinco clínicas, pide la cotización por WhatsApp, compara el número y elige la más barata o ninguna. Tu coordinador gasta horas en conversaciones que no iban a cerrar, y el costo por paciente que sí llega sube aunque el costo por mensaje se vea bajo.",
+          "El paciente que vale más se comporta distinto. Va a cruzar una frontera para operarse, así que **su pregunta principal no es cuánto cuesta, sino si puede confiar**: quién lo opera, dónde, qué pasa si algo sale mal, cómo se recupera, quién le contesta cuando regresa a casa. Una campaña para ese paciente se diseña alrededor de esas preguntas, y el precio aparece como un rango transparente, no como el gancho."
+        ],
+      },
+      {
+        id: "confianza",
+        heading: "The page that builds trust at a distance",
+        headingEs: "La página que construye confianza a distancia",
+        body: [
+          "The page the ad lands on carries almost all the weight. These are the elements that most move a US patient's decision, and what they see when they are missing."
+        ],
+        bodyEs: [
+          "La página a la que llega el anuncio carga casi todo el peso. Estos son los elementos que más mueven la decisión de un paciente estadounidense, y lo que ve cuando faltan."
+        ],
+        diagram: {
+          kind: "table",
+          title: "Procedure page for US patients",
+          titleEs: "Página de procedimiento para pacientes de Estados Unidos",
+          note: "Every claim must be verifiable. Testimonials and clinical photos require written consent, and health services advertising in Mexico is regulated by the General Health Law and its advertising regulation.",
+          noteEs: "Toda afirmación debe ser verificable. Los testimonios y las fotos clínicas requieren consentimiento por escrito, y la publicidad de servicios de salud en México está regulada por la Ley General de Salud y su reglamento en materia de publicidad.",
+          columns: [
+            {
+              label: "What to include",
+              labelEs: "Qué poner",
+            },
+            {
+              label: "Why it matters",
+              labelEs: "Por qué pesa",
+            }
+          ],
+          rows: [
+            {
+              label: "Who operates",
+              labelEs: "Quién opera",
+              cells: [
+                {
+                  text: "The specialist's name, specialty license, board certification, training and a video of the doctor speaking English.",
+                  textEs: "Nombre del especialista, cédula de especialidad, certificación de consejo, formación y video del médico hablando en inglés.",
+                },
+                {
+                  text: "It is any serious patient's first question.",
+                  textEs: "Es la primera pregunta de cualquier paciente serio.",
+                }
+              ],
+            },
+            {
+              label: "Where",
+              labelEs: "Dónde",
+              cells: [
+                {
+                  text: "The hospital where the procedure is performed, its certifications and real photos.",
+                  textEs: "Hospital donde se realiza el procedimiento, sus certificaciones y fotos reales.",
+                },
+                {
+                  text: "Separates an established clinic from one operating without structure.",
+                  textEs: "Separa a la clínica establecida de la que opera sin estructura.",
+                }
+              ],
+            },
+            {
+              label: "Full process",
+              labelEs: "Proceso completo",
+              cells: [
+                {
+                  text: "Assessment, transport from the border, lodging, recovery days, remote follow-up.",
+                  textEs: "Valoración, traslado desde la frontera, hospedaje, días de recuperación, seguimiento a distancia.",
+                },
+                {
+                  text: "The patient needs to picture the whole trip.",
+                  textEs: "El paciente necesita imaginar el viaje completo.",
+                }
+              ],
+            },
+            {
+              label: "Price range",
+              labelEs: "Rango de precio",
+              cells: [
+                {
+                  text: "\"From X USD\" with what is and is not included.",
+                  textEs: "\"Desde X USD\" con lo que incluye y lo que no.",
+                },
+                {
+                  text: "Filters out those without budget and builds trust with those who have it.",
+                  textEs: "Filtra a quien no tiene presupuesto y genera confianza en quien sí.",
+                }
+              ],
+            },
+            {
+              label: "What happens if something goes wrong",
+              labelEs: "Qué pasa si algo sale mal",
+              cells: [
+                {
+                  text: "Safety protocols, complications plan, contact after returning home.",
+                  textEs: "Protocolos de seguridad, plan de complicaciones, contacto después de regresar.",
+                },
+                {
+                  text: "It is the fear nobody says out loud and everyone has.",
+                  textEs: "Es el miedo que nadie dice en voz alta y todos tienen.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "precalificar",
+        heading: "Prequalify before WhatsApp",
+        headingEs: "Precalificar antes del WhatsApp",
+        body: [
+          "Instead of a button that opens WhatsApp with \"Hi, I want information\", use a short questionnaire before contact: **procedure of interest, approximate dates, city of origin, whether they already have an assessment or prior tests and how they plan to pay**. For procedures with clinical criteria, one or two basic questions your medical team defines, without asking for more health data than necessary.",
+          "You will get fewer contacts, and that is fine. The ones who arrive have context, and your coordinator can reply with a concrete proposal instead of starting from scratch. Reply quickly, in professional English and in their time zone: a San Diego patient who asks on a Saturday will not wait until Monday. And plan the follow-up: a surgery decision is not made in one message, and in [how to attract US patients](/blog/como-atraer-pacientes-de-estados-unidos) we detail a follow-up sequence that does not pressure."
+        ],
+        bodyEs: [
+          "En lugar de un botón que abre WhatsApp con \"Hola, quiero información\", usa un cuestionario corto antes del contacto: **procedimiento de interés, fechas aproximadas, ciudad de origen, si ya tiene una valoración o estudios previos y cómo planea pagar**. Para procedimientos con criterios clínicos, una o dos preguntas básicas que tu equipo médico defina, sin pedir más datos de salud de los necesarios.",
+          "Vas a recibir menos contactos, y eso está bien. Los que lleguen tienen contexto, y tu coordinador puede responder con una propuesta concreta en lugar de empezar de cero. Responde rápido, en inglés profesional y en su horario: un paciente de San Diego que pregunta un sábado no espera al lunes. Y planea el seguimiento: una decisión de cirugía no se toma en un mensaje, y en [cómo captar pacientes de Estados Unidos](/blog/como-atraer-pacientes-de-estados-unidos) detallamos una secuencia de seguimiento que no presiona."
+        ],
+      },
+      {
+        id: "campanas",
+        heading: "How to structure the campaigns",
+        headingEs: "Cómo estructurar las campañas",
+        body: [
+          "**Google Ads in English for immediate intent.** The patient searching for the procedure name plus \"Tijuana\" or \"Mexico\" is already deciding. Split campaigns by procedure and by area: Southern California, Arizona and other markets behave differently. Exclude job, education and \"cheap\" terms if you do not want that patient. Keep in mind that Google restricts ads for some health services and Meta limits targeting by health conditions; check before designing the campaign.",
+          "**Meta to educate and retarget**, not to close cold. Video of the doctor explaining the procedure, who is a good candidate and what recovery is like, shown to people who already visited your page. **Measure patients, not messages**: record in your [[CRM|crm]] which campaign each patient who reached assessment and procedure came from, and move budget with that data. With a smaller, more selective market, every misallocated dollar weighs more.",
+          "If your ads are also shown in Mexico, remember that health services advertising has its own requirements; we explain them in [specialty clinic marketing without breaking COFEPRIS rules](/blog/marketing-clinicas-especialidad-cofepris)."
+        ],
+        bodyEs: [
+          "**Google Ads en inglés para intención inmediata.** El paciente que busca el nombre del procedimiento más \"Tijuana\" o \"Mexico\" ya está decidiendo. Separa campañas por procedimiento y por zona: el sur de California, Arizona y otros mercados se comportan distinto. Excluye términos de empleo, de estudios y de \"cheap\" si no quieres a ese paciente. Ten en cuenta que Google restringe los anuncios de algunos servicios de salud y Meta limita la segmentación por condiciones de salud; revísalo antes de diseñar la campaña.",
+          "**Meta para educar y hacer remarketing**, no para cerrar en frío. Video del médico explicando el procedimiento, quién es buen candidato y cómo es la recuperación, mostrado a quien ya visitó tu página. **Mide pacientes, no mensajes**: registra en tu [[CRM|crm]] de qué campaña vino cada paciente que llegó a valoración y a procedimiento, y mueve el presupuesto con ese dato. Con un mercado más chico y más selectivo, cada dólar mal asignado pesa más.",
+          "Si tus anuncios también se ven en México, recuerda que la publicidad de servicios de salud tiene requisitos propios; los explicamos en [marketing para clínicas de especialidad sin violar COFEPRIS](/blog/marketing-clinicas-especialidad-cofepris)."
+        ],
+      }
+    ],
+    gradient: "from-slate-700 to-neutral-900",
+    vertical: "clinicas",
+    faq: [
+      {
+        q: "¿Por qué bajó el turismo médico en Tijuana?",
+        qEn: "Why did medical tourism in Tijuana decline?",
+        a: "Baja Health Cluster reportó en septiembre de 2025 una caída de alrededor de 40% con causas multifactoriales: cambios políticos, inflación, percepción de la ciudad y tiempos de cruce. En julio de 2026 su presidente estimó que la cirugía bariátrica cayó entre 50% y 70% por el uso de medicamentos GLP-1, mientras crecían otras especialidades.",
+        aEn: "In September 2025 Baja Health Cluster reported a decline of around 40% with multifactorial causes: political changes, inflation, perception of the city and border crossing times. In July 2026 its president estimated bariatric surgery fell 50% to 70% because of GLP-1 drug use, while other specialties grew.",
+      },
+      {
+        q: "¿Debo mostrar precios en dólares en mi página?",
+        qEn: "Should I show prices in dollars on my site?",
+        a: "Un rango transparente, como \"desde X USD\" con lo que incluye y lo que no, suele funcionar mejor que esconder el precio o usarlo como gancho. Filtra a quien no tiene presupuesto y genera confianza en el paciente serio.",
+        aEn: "A transparent range, such as \"from X USD\" with what is and is not included, usually works better than hiding the price or using it as a hook. It filters out those without budget and builds trust with serious patients.",
+      },
+      {
+        q: "¿Google Ads o Meta Ads para pacientes de Estados Unidos?",
+        qEn: "Google Ads or Meta Ads for US patients?",
+        a: "Google Ads en inglés captura a quien ya busca el procedimiento y está decidiendo. Meta funciona mejor para educar y hacer remarketing con video del médico y testimonios autorizados. Las dos plataformas tienen restricciones para anuncios de salud que conviene revisar antes de lanzar.",
+        aEn: "Google Ads in English captures people already searching for the procedure and deciding. Meta works better for education and retargeting with doctor videos and authorized testimonials. Both platforms have health ad restrictions worth checking before launching.",
+      },
+      {
+        q: "¿Qué preguntas debe tener un formulario de precalificación?",
+        qEn: "What questions should a prequalification form include?",
+        a: "Procedimiento de interés, fechas aproximadas, ciudad de origen, si ya tiene valoración o estudios previos y cómo planea pagar, más una o dos preguntas clínicas básicas definidas por el equipo médico, sin pedir más datos de salud de los necesarios.",
+        aEn: "Procedure of interest, approximate dates, city of origin, whether they already have an assessment or prior tests and how they plan to pay, plus one or two basic clinical questions defined by the medical team, without asking for more health data than necessary.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "tijuana medical tourism marketing",
+        "us patients mexico clinic",
+        "medical tourism ads",
+        "qualify clinic leads",
+        "clinic marketing tijuana"
+      ],
+      keywordsEs: [
+        "turismo médico tijuana marketing",
+        "pacientes de estados unidos",
+        "campañas turismo médico",
+        "filtrar leads clínica",
+        "marketing para clínicas en tijuana"
+      ],
+    },
+  },
+  {
+    slug: "marketing-clinicas-especialidad-cofepris",
+    title: "Specialty Clinic Marketing Without Breaking COFEPRIS Rules: What the Law Says and What Ignoring It Costs",
+    titleEs: "Marketing para clínicas de especialidad sin violar COFEPRIS: lo que dice la ley y cuánto cuesta ignorarla",
+    category: "Medical Marketing",
+    categoryEs: "Marketing Médico",
+    excerpt: "Plastic surgery, fertility, ophthalmology, bariatrics: the specialties that invest most in advertising are the most exposed. What Mexico's General Health Law requires in every ad, when a notice is needed and when a permit, the fines calculated with the current UMA and how to grow without promises you cannot keep.",
+    excerptEs: "Cirugía plástica, fertilidad, oftalmología, bariátrica: las especialidades que más invierten en publicidad son las más expuestas. Qué exige la Ley General de Salud en cada anuncio, cuándo se necesita aviso y cuándo permiso, las multas calculadas con la UMA vigente y cómo crecer sin promesas que no puedes sostener.",
+    readingTime: 6,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "A cosmetic surgery, fertility or ophthalmology clinic that invests seriously in Meta and Google is also the most visible to the health authority and to competitors who file complaints. The problem is almost never bad faith: it is a post saying \"guaranteed results\", a video without the doctor's license number or an ad that ran without the filing it needed. **Mexico's General Health Law sets fines of up to 2,000 UMA, about 234,620 pesos, for not showing the doctor's professional details in advertising, and from 6,000 to 12,000 times for advertising that does not meet its requirements.** This guide explains what the law requires, when you need a notice and when a permit, and how to market in a way that grows without crossing the line.",
+    ledeEs: "Una clínica de cirugía estética, fertilidad u oftalmología que invierte en serio en Meta y Google también es la más visible para la autoridad sanitaria y para la competencia que denuncia. El problema casi nunca es mala fe: es una publicación con \"resultados garantizados\", un video sin la cédula del médico o un anuncio que salió sin el trámite que le correspondía. **La Ley General de Salud fija multas de hasta 2,000 UMA, unos $234,620 pesos, por no mostrar los datos profesionales del médico en la publicidad, y de 6,000 a 12,000 veces por publicidad que no cumple sus requisitos.** Esta guía explica qué exige la ley, cuándo necesitas aviso y cuándo permiso, y cómo hacer marketing que crece sin cruzar la línea.",
+    sections: [
+      {
+        id: "que-exige-cada-anuncio",
+        heading: "What the law requires in every ad",
+        headingEs: "Lo que exige la ley en cada anuncio",
+        body: [
+          "Two articles of Mexico's General Health Law explain most of the problems. **Article 83** requires those practicing professional activities in medicine to display the institution that issued their degree and their professional license number, and to include those same details in their documents, stationery **and in the advertising they run**. That includes your website, your ads and your promotional social media posts.",
+          "**Article 306** sets the requirements for all advertising the law regulates: the information must be **verifiable**, the message must be guiding and educational, and it must not induce behaviors or practices harmful to health. In practice, that rules out absolute promises: \"guaranteed results\", \"risk-free\", \"painless\", \"the best surgeon in Mexico\" or a before-and-after that does not represent a typical result."
+        ],
+        bodyEs: [
+          "Dos artículos de la Ley General de Salud explican la mayoría de los problemas. El **artículo 83** obliga a quienes ejercen actividades profesionales en el campo de la medicina a mostrar la institución que les expidió el título y el número de su cédula profesional, y a consignar esos mismos datos en sus documentos, papelería **y en la publicidad que realicen**. Eso incluye tu sitio web, tus anuncios y tus publicaciones promocionales en redes.",
+          "El **artículo 306** fija los requisitos de toda publicidad regulada por la ley: la información debe ser **comprobable**, el mensaje debe tener contenido orientador y educativo, y no debe inducir a conductas o prácticas nocivas para la salud. En la práctica, eso deja fuera las promesas absolutas: \"resultados garantizados\", \"sin riesgos\", \"sin dolor\", \"el mejor cirujano de México\" o un antes y después que no representa un resultado típico."
+        ],
+      },
+      {
+        id: "multas",
+        heading: "The fines, in pesos",
+        headingEs: "Las multas, en pesos",
+        body: [
+          "Penalties under the General Health Law are expressed in multiples of the UMA (Unit of Measurement and Update). INEGI set the **2026 UMA at 117.31 pesos per day**, in force since February 1, 2026; it updates every February, so in 2027 the amounts will rise. With that value, this is what the fines that most apply to an advertising clinic look like."
+        ],
+        bodyEs: [
+          "Las sanciones de la Ley General de Salud se expresan en veces la Unidad de Medida y Actualización. El INEGI fijó la **UMA de 2026 en $117.31 pesos diarios**, vigente desde el 1 de febrero de 2026; se actualiza cada febrero, así que en 2027 los montos subirán. Con ese valor, así se ven las multas que más le aplican a una clínica que se anuncia."
+        ],
+        chart: {
+          title: "General Health Law fines with the 2026 UMA",
+          titleEs: "Multas de la Ley General de Salud con la UMA de 2026",
+          source: "General Health Law, articles 419 (up to 2,000 UMA, covers article 83) and 421 (6,000 to 12,000 times, covers article 306), calculated with INEGI's 2026 daily UMA (117.31 pesos). Article 421 is worded in minimum wages; since the 2016 de-indexation reform the UMA applies to fines.",
+          sourceEs: "Ley General de Salud, artículos 419 (hasta 2,000 UMA, incluye el artículo 83) y 421 (de 6,000 a 12,000 veces, incluye el artículo 306), calculadas con la UMA diaria de 2026 publicada por el INEGI ($117.31). El artículo 421 se expresa en salarios mínimos; para multas se aplica la UMA desde la reforma de desindexación de 2016.",
+          bars: [
+            { label: "Art. 83: up to 2,000 UMA", labelEs: "Art. 83: hasta 2,000 UMA", value: 234620, display: "$234,620", displayEs: "$234,620" },
+            { label: "Art. 306: minimum, 6,000 times", labelEs: "Art. 306: mínimo, 6,000 veces", value: 703860, display: "$703,860", displayEs: "$703,860" },
+            { label: "Art. 306: maximum, 12,000 times", labelEs: "Art. 306: máximo, 12,000 veces", value: 1407720, display: "$1,407,720", displayEs: "$1,407,720" },
+          ],
+        },
+      },
+      {
+        id: "aviso-o-permiso",
+        heading: "Notice or permit: it depends on who advertises",
+        headingEs: "Aviso o permiso: depende de quién anuncia",
+        body: [
+          "The General Health Law's advertising regulation distinguishes two filings, and the difference depends on who advertises and what. **A doctor advertising their own professional practice files a notice (aviso)** (article 86), and the detail almost everyone gets backwards is in article 87: for professional activities, that notice is filed **within the five days before the campaign starts, not after**.",
+          "**A clinic advertising health services as an establishment needs a permit (permiso)** (article 79), which excepts services provided individually. And **beautification services and procedures require a permit** with no such exception, which matters to any aesthetic clinic. Filings are made with COFEPRIS on its digital platform, with the establishment registered beforehand. Since criteria change and every case has nuances, confirm the current filing with COFEPRIS or a specialized lawyer before launching a large campaign."
+        ],
+        bodyEs: [
+          "El Reglamento de la Ley General de Salud en materia de publicidad distingue dos trámites, y la diferencia depende de quién anuncia y qué anuncia. **El médico que anuncia su propio ejercicio profesional presenta un aviso** (artículo 86), y el detalle que casi todos invierten está en el artículo 87: para actividades profesionales, ese aviso se presenta **dentro de los cinco días previos al inicio de la difusión, no después**.",
+          "**La clínica que anuncia servicios de salud como establecimiento necesita permiso** (artículo 79), que exceptúa a los servicios otorgados en forma individual. Y **los servicios y procedimientos de embellecimiento requieren permiso** sin esa excepción, lo que importa a cualquier clínica de estética. Los trámites se realizan ante la COFEPRIS en su plataforma digital, con el establecimiento previamente dado de alta. Como los criterios cambian y cada caso tiene matices, confirma el trámite vigente con la COFEPRIS o con un abogado especializado antes de lanzar una campaña grande."
+        ],
+      },
+      {
+        id: "lo-que-si-funciona",
+        heading: "Marketing that works within the law",
+        headingEs: "Marketing que sí funciona dentro de la ley",
+        body: [
+          "The good news is that what the law requires and what converts a specialty patient look very much alike. A patient about to invest in surgery, fertility treatment or eye surgery **does not buy promises, they buy trust**, and trust is built with verifiable information.",
+          "**Clinical education instead of guarantees.** Who is and is not a good candidate, what the procedure is like step by step, real recovery times, honestly explained risks, the technology you use and why. That content complies with article 306 and is exactly what a patient searches on Google and asks AI. Google is also especially strict with health content; we explain it in [E-E-A-T in medical content](/blog/eeat-contenido-medico).",
+          "**Professional details always visible.** The doctor's name, professional and specialty license numbers, the institution that issued the degree, the specialty board certification and, where applicable, the notice or permit number. In your site footer, on each doctor's page and on promotional pieces. **Testimonials and photos with written consent**, representing typical results, without identifiable faces unless the patient expressly authorized it."
+        ],
+        bodyEs: [
+          "La buena noticia es que lo que la ley exige y lo que convierte a un paciente de especialidad se parecen mucho. Un paciente que va a invertir en una cirugía, un tratamiento de fertilidad o una cirugía de ojos **no compra promesas, compra confianza**, y la confianza se construye con información verificable.",
+          "**Educación clínica en lugar de garantías.** Quién es buen candidato y quién no, cómo es el procedimiento paso a paso, tiempos reales de recuperación, riesgos explicados con honestidad, tecnología que usas y por qué. Ese contenido cumple con el artículo 306 y es exactamente lo que busca un paciente en Google y le pregunta a la IA. Google, además, es especialmente estricto con el contenido de salud; lo explicamos en [E-E-A-T en contenido médico](/blog/eeat-contenido-medico).",
+          "**Los datos profesionales siempre visibles.** Nombre del médico, cédula profesional y de especialidad, institución que expidió el título, certificación del consejo de su especialidad y, cuando aplique, el número de aviso o permiso. En el pie de tu sitio, en la página de cada médico y en las piezas promocionales. **Testimonios y fotos con consentimiento por escrito**, que representen resultados típicos, sin rostros identificables si el paciente no lo autorizó expresamente."
+        ],
+      },
+      {
+        id: "plataformas",
+        heading: "Meta and Google have their own rules",
+        headingEs: "Meta y Google tienen sus propias reglas",
+        body: [
+          "Complying with Mexican law does not guarantee your ad passes on the platforms, and vice versa. **Meta** restricts targeting by health conditions and rejects images that show body parts in ways that create negative self-perception, which is common in before-and-after ads. **Google** limits advertising for certain health services and requires certifications in some categories. An ad account suspended for repeat violations can take weeks to recover, in the middle of peak season.",
+          "In [Google Ads for doctors](/blog/google-ads-para-medicos-restricciones) we review the restrictions that most hold clinics back, and in [social media for doctors](/blog/redes-sociales-para-doctores) what to post and what not to. The practical rule: **design each piece to pass all three reviews at once**, the law's, Meta's and Google's, instead of fixing it after rejection."
+        ],
+        bodyEs: [
+          "Cumplir con la ley mexicana no garantiza que tu anuncio pase en las plataformas, y al revés. **Meta** restringe la segmentación por condiciones de salud y rechaza imágenes que muestran partes del cuerpo de forma que genere una autopercepción negativa, algo frecuente en anuncios de antes y después. **Google** limita la publicidad de ciertos servicios de salud y exige certificaciones en algunas categorías. Una cuenta publicitaria suspendida por reincidencia puede tardar semanas en recuperarse, en plena temporada.",
+          "En [Google Ads para médicos](/blog/google-ads-para-medicos-restricciones) revisamos las restricciones que más frenan a las clínicas, y en [redes sociales para doctores](/blog/redes-sociales-para-doctores) qué sí y qué no publicar. La regla práctica: **diseña cada pieza para pasar las tres revisiones a la vez**, la de la ley, la de Meta y la de Google, en lugar de corregir después del rechazo."
+        ],
+      },
+      {
+        id: "checklist",
+        heading: "Checklist before publishing",
+        headingEs: "Lista de revisión antes de publicar",
+        body: [
+          "Before launching a campaign, a video or a procedure page, check: do the doctor's name, professional and specialty license numbers and the issuing institution appear? Can every claim be verified? Is there any absolute word (guaranteed, risk-free, painless, the best)? Do testimonials and photos have written consent? Was the corresponding notice or permit filed, and on time? Does the piece meet the health policies of the platform where it will run?",
+          "If every answer is yes, your risk drops considerably and, incidentally, your ad probably converts better. If your clinic also serves US patients, in [how to filter medical tourism patients](/blog/filtrar-pacientes-turismo-medico-alto-ticket) we explain how to build trust at a distance without competing on price."
+        ],
+        bodyEs: [
+          "Antes de lanzar una campaña, un video o una página de procedimiento, revisa: ¿aparecen el nombre del médico, su cédula profesional y de especialidad y la institución que expidió el título? ¿Cada afirmación se puede comprobar? ¿Hay alguna palabra absoluta (garantizado, sin riesgo, sin dolor, el mejor)? ¿Los testimonios y fotos tienen consentimiento por escrito? ¿Se presentó el aviso o el permiso que corresponde, y en el plazo? ¿La pieza cumple las políticas de salud de la plataforma donde va a correr?",
+          "Si todas las respuestas son sí, tu riesgo baja mucho y, de paso, tu anuncio probablemente convierte mejor. Si tu clínica también atiende pacientes de Estados Unidos, en [cómo filtrar pacientes de turismo médico](/blog/filtrar-pacientes-turismo-medico-alto-ticket) explicamos cómo construir confianza a distancia sin competir por precio."
+        ],
+      }
+    ],
+    gradient: "from-neutral-700 to-stone-900",
+    vertical: "clinicas",
+    faq: [
+      {
+        q: "¿Cuánto es la multa de COFEPRIS por publicidad médica sin requisitos?",
+        qEn: "What is the COFEPRIS fine for non-compliant medical advertising?",
+        a: "Con la UMA de 2026 ($117.31 diarios), no mostrar en la publicidad la institución que expidió el título y la cédula del médico (artículo 83) puede costar hasta 2,000 UMA, unos $234,620 pesos. La publicidad que no cumple los requisitos del artículo 306, como información no comprobable, se sanciona con 6,000 a 12,000 veces, entre unos $703,860 y $1,407,720 pesos. La UMA se actualiza cada febrero.",
+        aEn: "With the 2026 UMA (117.31 pesos per day), failing to show in advertising the institution that issued the doctor's degree and their license number (article 83) can cost up to 2,000 UMA, about 234,620 pesos. Advertising that does not meet article 306 requirements, such as unverifiable information, carries 6,000 to 12,000 times, between about 703,860 and 1,407,720 pesos. The UMA updates every February.",
+      },
+      {
+        q: "¿Un médico necesita aviso o permiso de COFEPRIS para anunciarse?",
+        qEn: "Does a doctor need a COFEPRIS notice or permit to advertise?",
+        a: "Según el Reglamento de la Ley General de Salud en materia de publicidad, el médico que anuncia su ejercicio profesional individual presenta un aviso, dentro de los cinco días previos al inicio de la difusión. La clínica que anuncia servicios de salud como establecimiento necesita permiso, y los servicios de embellecimiento siempre requieren permiso. Confirma tu caso con la COFEPRIS o un abogado especializado.",
+        aEn: "Under the General Health Law's advertising regulation, a doctor advertising their individual professional practice files a notice, within the five days before the campaign starts. A clinic advertising health services as an establishment needs a permit, and beautification services always require a permit. Confirm your case with COFEPRIS or a specialized lawyer.",
+      },
+      {
+        q: "¿Puedo poner \"resultados garantizados\" en un anuncio médico?",
+        qEn: "Can I say \"guaranteed results\" in a medical ad?",
+        a: "No es recomendable. El artículo 306 de la Ley General de Salud exige que la información de la publicidad sea comprobable, y ningún procedimiento médico puede garantizar un resultado. Además, las plataformas suelen rechazar ese tipo de promesas.",
+        aEn: "It is not advisable. Article 306 of the General Health Law requires advertising information to be verifiable, and no medical procedure can guarantee a result. Platforms also tend to reject that kind of promise.",
+      },
+      {
+        q: "¿Qué datos deben aparecer en la publicidad de un médico?",
+        qEn: "Which details must appear in a doctor's advertising?",
+        a: "El artículo 83 de la Ley General de Salud pide la institución que expidió el título y el número de cédula profesional. Es buena práctica agregar la cédula de especialidad, la certificación del consejo correspondiente y, cuando aplique, el número de aviso o permiso de publicidad.",
+        aEn: "Article 83 of the General Health Law requires the institution that issued the degree and the professional license number. It is good practice to add the specialty license, the corresponding board certification and, where applicable, the advertising notice or permit number.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "cofepris medical advertising",
+        "cofepris fines",
+        "cofepris advertising notice",
+        "specialty clinic marketing mexico",
+        "cosmetic surgery advertising mexico"
+      ],
+      keywordsEs: [
+        "cofepris publicidad médica",
+        "multas cofepris 2026",
+        "aviso de publicidad cofepris",
+        "marketing para clínicas de especialidad",
+        "publicidad cirugía estética méxico"
+      ],
+    },
+  },
+  {
+    slug: "generar-clientes-contratistas-energia-solar",
+    title: "Qualified Quote Requests for Commercial Solar, Construction and Contractors: How to Filter Before Sending Engineers",
+    titleEs: "Cotizaciones calificadas para energía solar comercial, construcción y contratistas: cómo filtrar antes de mandar a ingeniería",
+    category: "Paid Ads",
+    categoryEs: "Publicidad",
+    excerpt: "In technical projects, the expensive lead is not the one that costs a lot on Google: it is the one that sends an engineer on a site visit that was never going to close. How to separate segments, what to ask in the form and how to use the CFE tariff and the tax deduction as both a filter and an argument.",
+    excerptEs: "En proyectos técnicos, el lead caro no es el que cuesta mucho en Google: es el que te hace mandar a un ingeniero a una visita que nunca iba a cerrar. Cómo separar segmentos, qué pedir en el formulario y cómo usar la tarifa de CFE y la deducción fiscal como filtro y como argumento.",
+    readingTime: 6,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "If your company installs solar systems for businesses and industry, builds industrial buildings or does construction for companies, you know this waste: **an engineer or estimator loses half a day on a site survey for someone who wanted four panels for their house** or was just comparing prices. In technical projects, the cost of a bad lead is not the click, it is the engineering hour. The solution is not paying less per lead, it is **filtering before the lead reaches engineering**: campaigns separated by segment, a form that asks for what defines feasibility and an argument that speaks the CFO's language.",
+    ledeEs: "Si tu empresa instala sistemas solares para comercios e industria, construye naves o hace obra para empresas, conoces este desperdicio: **un ingeniero o un estimador pierde medio día en un levantamiento para alguien que quería cuatro paneles para su casa** o que solo estaba comparando precios. En proyectos técnicos, el costo de un mal prospecto no es el clic, es la hora de ingeniería. La solución no es pagar menos por prospecto, es **filtrar antes de que llegue a ingeniería**: campañas separadas por segmento, un formulario que pida lo que define la viabilidad y un argumento que hable el idioma del director financiero.",
+    sections: [
+      {
+        id: "el-costo-real",
+        heading: "The real cost of a bad lead",
+        headingEs: "El costo real de un mal prospecto",
+        body: [
+          "Do the math at your company. If a technical site survey takes four hours of an engineer's time plus travel, and your engineer costs, all-in, 400 pesos an hour, each visit to an unqualified lead costs you about 1,600 pesos plus fuel, not counting the proposal someone puts together afterwards. **Ten useless visits a month add up to 16,000 pesos**, usually more than you paid for those leads on Google.",
+          "That is why in this business the metric that matters is not cost per lead but **cost per quotable project** and **cost per closed project**. A longer form that halves the leads but doubles the ones worth visiting is an improvement, even if the agency report looks worse."
+        ],
+        bodyEs: [
+          "Haz la cuenta en tu empresa. Si un levantamiento técnico consume cuatro horas de un ingeniero más traslado, y tu ingeniero cuesta, con todo, $400 la hora, cada visita a un prospecto que no califica te cuesta unos $1,600 más gasolina, sin contar la propuesta que alguien arma después. **Diez visitas inútiles al mes son $16,000**, normalmente más de lo que pagaste por esos prospectos en Google.",
+          "Por eso en este giro la métrica que importa no es el costo por prospecto sino **el costo por proyecto cotizable** y **el costo por proyecto cerrado**. Un formulario más largo que reduce los prospectos a la mitad pero duplica los que sí vale la pena visitar es una mejora, aunque el reporte de la agencia se vea peor."
+        ],
+      },
+      {
+        id: "separar-segmentos",
+        heading: "Separate segments from the ad onward",
+        headingEs: "Separa los segmentos desde el anuncio",
+        body: [
+          "The most common mistake is a single \"solar panels\" campaign that attracts everyone. The household on the high-consumption residential tariff (DAC), the shop on low voltage and the plant on medium voltage search with different words, decide differently and are worth different amounts. They need different campaigns, ads and pages.",
+          "For the commercial and industrial segment, the ad must say who it is for: \"projects for businesses on the GDMTO and GDMTH tariffs\", \"industrial buildings and construction for companies\". That single line cuts clicks from people who do not qualify. On Google, use terms with business intent (\"solar panels for businesses Tijuana\", \"industrial solar energy Mexicali\") and add negatives such as \"house\", \"price of one panel\", \"kit\", \"used\", \"jobs\" and similar. In [why your construction company quotes a lot and closes little](/blog/constructora-cotiza-mucho-cierra-poco) we apply the same principle to construction."
+        ],
+        bodyEs: [
+          "El error más común es una sola campaña de \"paneles solares\" que atrae a todos. El hogar en tarifa doméstica de alto consumo (DAC), el comercio en baja tensión y la planta en media tensión buscan con palabras distintas, deciden distinto y valen distinto. Necesitan campañas, anuncios y páginas distintas.",
+          "Para el segmento comercial e industrial, el anuncio debe decir para quién es: \"proyectos para empresas en tarifa GDMTO y GDMTH\", \"naves industriales y obra para empresas\". Esa sola línea baja los clics de quien no califica. En Google, usa términos con intención empresarial (\"paneles solares para empresas Tijuana\", \"energía solar industrial Mexicali\") y agrega como negativas \"casa\", \"precio de un panel\", \"kit\", \"usados\", \"empleo\" y similares. En [por qué tu constructora cotiza mucho y cierra poco](/blog/constructora-cotiza-mucho-cierra-poco) aplicamos el mismo principio al lado de la construcción."
+        ],
+      },
+      {
+        id: "el-recibo-como-filtro",
+        heading: "The CFE bill is the best filter",
+        headingEs: "El recibo de CFE es el mejor filtro",
+        body: [
+          "In commercial solar, the data point that defines whether a project is viable is on the electricity bill: **the tariff, the consumption and the demand**. Medium-voltage businesses with demand under 100 kW are usually on **GDMTO**, which charges energy the same at any hour; those at 100 kW or more move to **GDMTH**, which charges energy at different prices in base, intermediate and peak hours. The intermediate period includes the hours of highest solar radiation, exactly when a photovoltaic system generates, and that changes the savings calculation.",
+          "That is why asking for the bill in the form is not bureaucracy: it is the information your engineer needs to know, before leaving, whether the trip is worth it. You will get fewer requests, because many people do not want to upload a document, but the ones that arrive already carry half the diagnosis. If someone does not have the bill at hand, offer an alternative: tariff and approximate monthly spend, with the bill later."
+        ],
+        bodyEs: [
+          "En energía solar comercial, el dato que define si un proyecto es viable está en el recibo de luz: **la tarifa, el consumo y la demanda**. Las empresas en media tensión con demanda menor a 100 kW suelen estar en **GDMTO**, que cobra la energía igual a cualquier hora; las de 100 kW o más pasan a **GDMTH**, que cobra la energía con precios distintos en horario base, intermedio y punta. El horario intermedio incluye las horas de mayor radiación solar, justo cuando un sistema fotovoltaico genera, y eso cambia el cálculo de ahorro.",
+          "Por eso pedir el recibo en el formulario no es burocracia: es la información que tu ingeniero necesita para saber, antes de salir, si vale la pena ir. Vas a recibir menos solicitudes, porque mucha gente no quiere subir un documento, pero las que lleguen ya traen la mitad del diagnóstico. Si alguien no tiene el recibo a la mano, ofrece una alternativa: tarifa y gasto mensual aproximado, y el recibo después."
+        ],
+        diagram: {
+          kind: "flow",
+          title: "Three-step form for commercial and industrial projects",
+          titleEs: "Formulario en tres pasos para proyectos comerciales e industriales",
+          note: "For construction, swap the tariff and bill for project type, approximate square meters, site location and estimated start date.",
+          noteEs: "Para construcción, cambia la tarifa y el recibo por tipo de obra, metros cuadrados aproximados, ubicación del terreno y fecha estimada de inicio.",
+          steps: [
+            {
+              label: "1. Property type and tariff",
+              labelEs: "1. Tipo de inmueble y tarifa",
+              detail: "Commercial, industrial, agricultural or other. CFE tariff if known.",
+              detailEs: "Comercio, industria, agrícola u otro. Tarifa de CFE si la conoce.",
+            },
+            {
+              label: "2. Consumption",
+              labelEs: "2. Consumo",
+              detail: "Upload the CFE bill or enter the approximate monthly spend.",
+              detailEs: "Subir el recibo de CFE o escribir el gasto mensual aproximado.",
+            },
+            {
+              label: "3. Business contact",
+              labelEs: "3. Contacto corporativo",
+              detail: "Name, company, role, corporate email and phone. Property location.",
+              detailEs: "Nombre, empresa, puesto, correo corporativo y teléfono. Ubicación del inmueble.",
+            }
+          ],
+        },
+      },
+      {
+        id: "el-argumento-financiero",
+        heading: "The argument that closes with the CFO",
+        headingEs: "El argumento que cierra con el director financiero",
+        body: [
+          "In a commercial or industrial project, the approver is almost never the one who requested the quote. The plant manager contacts you, but the CFO decides, and they do not buy panels: they buy **return on investment, cash flow and risk**. Your page and your proposal have to speak to them.",
+          "Two pieces weigh a lot. The first is savings by time block on GDMTH, explained with the client's real bill and not with averages. The second is tax: section XIII of article 34 of Mexico's Income Tax Law allows **deducting 100% of the investment in machinery and equipment to generate energy from renewable sources**, on the condition that the equipment operates for at least five years. For a company paying income tax, that changes the payback period. The client's accountant defines the specific application, but mentioning it with its legal basis is what separates a technical proposal from an investment proposal.",
+          "A third point worth explaining carefully is regulatory: after the new 2025 Electricity Sector Law, system size defines the filing, and the National Energy Commission's rules for interconnected self-supply contemplate permits for plants of 0.7 to 20 MW. If your client is near those thresholds, your proposal should state which filing applies and who handles it."
+        ],
+        bodyEs: [
+          "En un proyecto comercial o industrial, quien aprueba casi nunca es quien pidió la cotización. El gerente de planta te contacta, pero el director financiero decide, y él no compra paneles: compra **retorno de inversión, flujo de caja y riesgo**. Tu página y tu propuesta tienen que hablarle a él.",
+          "Dos piezas pesan mucho. La primera es el ahorro por bloque horario en GDMTH, explicado con el recibo real del cliente y no con promedios. La segunda es fiscal: la Ley del Impuesto sobre la Renta, en la fracción XIII de su artículo 34, permite **deducir el 100% de la inversión en maquinaria y equipo para generar energía de fuentes renovables**, con la condición de que el equipo opere al menos cinco años. Para una empresa que paga ISR, eso cambia el periodo de recuperación. La aplicación concreta la define el contador del cliente, pero mencionarlo con su fundamento es lo que separa una propuesta técnica de una propuesta de inversión.",
+          "Un tercer punto que conviene explicar con cuidado es el regulatorio: tras la nueva Ley del Sector Eléctrico de 2025, el tamaño del sistema define el trámite, y las reglas de la Comisión Nacional de Energía para autoconsumo interconectado contemplan permisos para centrales de 0.7 a 20 MW. Si tu cliente está cerca de esos umbrales, tu propuesta debe decir qué trámite aplica y quién lo gestiona."
+        ],
+      },
+      {
+        id: "despues-del-formulario",
+        heading: "What happens after the form",
+        headingEs: "Lo que pasa después del formulario",
+        body: [
+          "An industrial lead who uploaded their bill is expecting a serious reply, not a \"thanks, we will contact you shortly\". Set a threshold: those above a certain consumption or square footage go straight to a sales engineer's calendar with a same-day call; those below receive useful information and an option suited to their size, or an honest recommendation that it is not worth it for them. That honesty sells too: today's small shop is tomorrow's plant, or a referral to an acquaintance.",
+          "Record everything in a [[CRM|crm]]: source, tariff, consumption, whether it was visited, quoted and closed. With three months of data you know which campaign brings projects and which only brings browsers, and you can send those sales back to Google so it optimizes toward projects instead of forms, as we explain in [how to scale your Google Ads budget](/blog/escalar-presupuesto-google-ads)."
+        ],
+        bodyEs: [
+          "Un prospecto industrial que subió su recibo está esperando una respuesta seria, no un \"gracias, en breve lo contactamos\". Define un umbral: los que superan cierto consumo o metraje pasan directo a la agenda de un ingeniero de ventas con una llamada el mismo día; los que no, reciben información útil y una opción adecuada a su tamaño, o una recomendación honesta de que no les conviene. Esa honestidad también vende: el comercio chico de hoy es la planta de mañana, o la recomendación a un conocido.",
+          "Registra todo en un [[CRM|crm]]: origen, tarifa, consumo, si se visitó, si se cotizó y si se cerró. Con tres meses de datos sabes qué campaña trae proyectos y cuál solo trae curiosos, y puedes regresar esas ventas a Google para que optimice hacia proyectos y no hacia formularios, como explicamos en [cómo escalar tu presupuesto de Google Ads](/blog/escalar-presupuesto-google-ads)."
+        ],
+      }
+    ],
+    gradient: "from-stone-800 to-neutral-950",
+    vertical: "construccion",
+    faq: [
+      {
+        q: "¿Pedir el recibo de CFE en el formulario reduce los prospectos?",
+        qEn: "Does asking for the CFE bill in the form reduce leads?",
+        a: "Sí, reduce el volumen, porque mucha gente no quiere subir un documento. Pero los que lo suben traen la tarifa, el consumo y la demanda, que son los datos que definen si el proyecto es viable, y le ahorran a tu ingeniero visitas que no iban a cerrar. Puedes ofrecer como alternativa escribir la tarifa y el gasto mensual aproximado.",
+        aEn: "Yes, it reduces volume, because many people do not want to upload a document. But those who do bring the tariff, consumption and demand, which are the data that define whether the project is viable, and they save your engineer visits that were never going to close. You can offer entering the tariff and approximate monthly spend as an alternative.",
+      },
+      {
+        q: "¿Cuál es la diferencia entre GDMTO y GDMTH?",
+        qEn: "What is the difference between GDMTO and GDMTH?",
+        a: "Las dos son tarifas de CFE para gran demanda en media tensión. GDMTO aplica normalmente a demandas menores a 100 kW y cobra la energía al mismo precio a cualquier hora. GDMTH aplica a demandas de 100 kW o más y cobra la energía con precios distintos en horario base, intermedio y punta.",
+        aEn: "Both are CFE tariffs for large demand on medium voltage. GDMTO usually applies to demand under 100 kW and charges energy at the same price at any hour. GDMTH applies to demand of 100 kW or more and charges energy at different prices in base, intermediate and peak hours.",
+      },
+      {
+        q: "¿Los paneles solares son deducibles para una empresa?",
+        qEn: "Are solar panels tax-deductible for a business?",
+        a: "La fracción XIII del artículo 34 de la Ley del Impuesto sobre la Renta permite deducir el 100% de la inversión en maquinaria y equipo para generar energía de fuentes renovables, con la condición de que opere al menos cinco años. La aplicación en cada caso la define el contador de la empresa.",
+        aEn: "Section XIII of article 34 of Mexico's Income Tax Law allows deducting 100% of the investment in machinery and equipment to generate energy from renewable sources, provided it operates for at least five years. The company's accountant defines how it applies in each case.",
+      },
+      {
+        q: "¿Qué canal funciona mejor para contratistas industriales?",
+        qEn: "Which channel works best for industrial contractors?",
+        a: "Google Ads en términos con intención empresarial, con negativas para el segmento residencial y campañas separadas por segmento, combinado con páginas que explican el retorno de inversión. El posicionamiento orgánico ayuda a mediano plazo y las recomendaciones de clientes siguen siendo muy valiosas.",
+        aEn: "Google Ads on business-intent terms, with negatives for the residential segment and campaigns separated by segment, combined with pages that explain the return on investment. Organic rankings help in the medium term and client referrals remain very valuable.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "leads for solar installers mexico",
+        "commercial solar marketing",
+        "qualified contractor leads",
+        "gdmth solar savings",
+        "solar tax deduction mexico business"
+      ],
+      keywordsEs: [
+        "clientes para empresa de paneles solares",
+        "marketing energía solar industrial",
+        "leads calificados contratistas",
+        "tarifa gdmth paneles solares",
+        "deducción paneles solares empresas"
+      ],
+    },
+  },
+  {
+    slug: "marketing-vinicolas-hoteles-valle-guadalupe",
+    title: "Marketing for Valle de Guadalupe Wineries, Boutique Hotels and Venues: How to Sell Directly to the Higher-Spending Visitor",
+    titleEs: "Marketing para vinícolas, hoteles boutique y venues del Valle de Guadalupe: cómo vender directo al visitante que gasta más",
+    category: "Marketing Strategy",
+    categoryEs: "Estrategia de Marketing",
+    excerpt: "The Valle received fewer visitors in 2025 and, according to operators, fewer groups but more spending per person in 2026. How to stop depending on tours and platforms, sell tastings, lodging and events directly, and show up when someone in California plans their weekend.",
+    excerptEs: "El Valle recibió menos visitantes en 2025 y, según los operadores, menos grupos pero más gasto por persona en 2026. Cómo dejar de depender de tours y plataformas, vender catas, hospedaje y eventos directo, y aparecer cuando alguien en California planea su fin de semana.",
+    readingTime: 6,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "The Valle de Guadalupe is living a paradox that changes how it pays to sell. In 2025, wine route transport operators estimated visitor declines of 30% to 40% due to the US economy, the exchange rate and safety perceptions. But at the close of 2026, Baja California's association of hosts and tour operators summed up the year this way: **\"there were fewer people, but there was greater economic spending\"**. Less volume, more spending per visitor. For a winery, a boutique hotel or a wedding venue, that means the strategy of filling up with cheap groups loses strength, and **attracting and selling directly to the higher-spending visitor** gains it.",
+    ledeEs: "El Valle de Guadalupe vive una paradoja que cambia cómo conviene venderse. En 2025, los transportistas de las rutas del vino estimaron caídas de 30% a 40% en visitantes por la economía de Estados Unidos, el tipo de cambio y la percepción de seguridad. Pero al cierre de 2026, la asociación de anfitriones y tour operadores de Baja California resumió el año así: **\"hubo menos gente, pero hubo mayor derrama económica\"**. Menos volumen, más gasto por visitante. Para una vinícola, un hotel boutique o un venue de bodas, eso significa que la estrategia de llenar con grupos baratos pierde fuerza, y gana la de **atraer y vender directo al visitante que gasta más**.",
+    sections: [
+      {
+        id: "el-contexto",
+        heading: "The context: less volume, more value",
+        headingEs: "El contexto: menos volumen, más valor",
+        body: [
+          "Baja California produces around **70% of Mexican wine**, according to the state's Provino Committee, which in December 2025 warned that the share had been falling from close to 90% because of water scarcity, land prices in the Valle and the growth of other states. The state reported 27.8 million visitors and tourism spending of 118.548 billion pesos in 2026, and the Valle remains its most visited destination.",
+          "The change in visitor type is what matters for marketing. According to the president of the Baja California Association of Hosts and Tour Operators, group arrivals fell in 2026, but visitors bought more services during their tours, and packages that used to be transport-only began to include activities. **The visitor who keeps coming wants experiences, and is willing to pay for them.** That visitor plans, compares and books online, often from California and in English."
+        ],
+        bodyEs: [
+          "Baja California produce alrededor del **70% del vino mexicano**, según el Comité Provino del estado, que en diciembre de 2025 advirtió que esa proporción venía bajando desde cerca de 90% por la escasez de agua, el precio de la tierra en el Valle y el crecimiento de otros estados. El estado reportó 27.8 millones de visitantes y un consumo turístico de $118,548 millones de pesos en 2026, y el Valle se mantiene como su destino más visitado.",
+          "El cambio en el tipo de visitante es lo que importa para el marketing. Según el presidente de la Asociación de Anfitriones y Tour Operadores de Baja California, en 2026 bajó la llegada de grupos, pero los visitantes compraron más servicios durante sus recorridos, y paquetes que antes eran solo transporte empezaron a incluir actividades. **El visitante que sigue viniendo quiere experiencias, y está dispuesto a pagarlas.** Ese visitante planea, compara y reserva en línea, muchas veces desde California y en inglés."
+        ],
+      },
+      {
+        id: "que-vender-directo",
+        heading: "What to sell directly, and why",
+        headingEs: "Qué vender directo, y por qué",
+        body: [
+          "Every time a booking goes through a platform or an intermediary, you pay a commission and, more importantly, **you lose the visitor's contact**. You cannot invite them to the harvest festival, offer them your wine club or tell them about the new vintage. Platforms are for being discovered; the long-term business is in what you sell directly."
+        ],
+        bodyEs: [
+          "Cada vez que una reserva pasa por una plataforma o un intermediario, pagas una comisión y, más importante, **pierdes el contacto del visitante**. No puedes invitarlo a la vendimia, ofrecerle tu club de vino ni avisarle de la nueva cosecha. Las plataformas sirven para que te descubran; el negocio de largo plazo está en lo que vendes directo."
+        ],
+        diagram: {
+          kind: "table",
+          title: "What to sell directly by type of business",
+          titleEs: "Qué vender directo según el tipo de negocio",
+          note: "Platforms and tours remain useful as a showcase; the goal is for the second visit, the referral and the repeat purchase to happen through your own channel.",
+          noteEs: "Las plataformas y los tours siguen siendo útiles como vitrina; el objetivo es que la segunda visita, la recomendación y la compra recurrente ocurran por tu canal.",
+          columns: [
+            {
+              label: "What to sell on your site",
+              labelEs: "Qué vender en tu sitio",
+            },
+            {
+              label: "What you gain by selling it directly",
+              labelEs: "Qué ganas al venderlo directo",
+            }
+          ],
+          rows: [
+            {
+              label: "Winery",
+              labelEs: "Vinícola",
+              cells: [
+                {
+                  text: "Private tastings with time slots, pairings, guided visits, wine shipping and a wine club.",
+                  textEs: "Catas privadas con horario, maridajes, visitas guiadas, envío de vino y club de vino.",
+                },
+                {
+                  text: "The visitor's email to sell wine all year, not just on the day of the visit.",
+                  textEs: "El correo del visitante para vender vino todo el año, no solo el día de la visita.",
+                }
+              ],
+            },
+            {
+              label: "Boutique hotel",
+              labelEs: "Hotel boutique",
+              cells: [
+                {
+                  text: "Rooms with a booking engine, packages with dinner or tastings, special dates.",
+                  textEs: "Habitaciones con motor de reservas, paquetes con cena o cata, fechas especiales.",
+                },
+                {
+                  text: "Lower commission and the guest relationship for the next stay.",
+                  textEs: "Menos comisión y la relación con el huésped para la siguiente estancia.",
+                }
+              ],
+            },
+            {
+              label: "Restaurant",
+              labelEs: "Restaurante",
+              cells: [
+                {
+                  text: "Reservations by time slot, seasonal menus, private events.",
+                  textEs: "Reservaciones con horario, menús de temporada, eventos privados.",
+                },
+                {
+                  text: "Predictable occupancy and contacts for events.",
+                  textEs: "Ocupación predecible y contacto para eventos.",
+                }
+              ],
+            },
+            {
+              label: "Wedding and event venue",
+              labelEs: "Venue de bodas y eventos",
+              cells: [
+                {
+                  text: "A dedicated page with capacity, nearby lodging, vendors, investment range and a form.",
+                  textEs: "Página dedicada con capacidad, hospedaje cercano, proveedores, rango de inversión y formulario.",
+                },
+                {
+                  text: "Qualified leads who already know whether they fit your price.",
+                  textEs: "Prospectos calificados que ya saben si caben en tu precio.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "aparecer-en-california",
+        heading: "Showing up when someone in California plans their weekend",
+        headingEs: "Aparecer cuando alguien en California planea su fin de semana",
+        body: [
+          "The San Diego or Los Angeles visitor searches in English and with their own vocabulary: \"wineries in Valle de Guadalupe\", \"boutique hotel Valle de Guadalupe\", \"private wine tasting Baja\", \"destination wedding venue Baja California\". They also ask ChatGPT or Gemini \"where to stay in Valle de Guadalupe\". To show up there you need **a real English version of your site**, written for that visitor, with its own URL per language, and content that answers their practical questions: how to cross, how long it takes from the border, whether to drive or hire transport, which season is best, what a tasting costs.",
+          "Your **Google Business Profile** weighs as much as your site: current photos, correct hours, a direct booking link and reviews answered in the language they were written in. For someone searching on their phone the same day, it is the first and sometimes the only thing they see. The step-by-step is in [how to optimize your Google Business Profile](/blog/optimizar-google-business-profile)."
+        ],
+        bodyEs: [
+          "El visitante de San Diego o Los Ángeles busca en inglés y con su vocabulario: \"wineries in Valle de Guadalupe\", \"boutique hotel Valle de Guadalupe\", \"private wine tasting Baja\", \"destination wedding venue Baja California\". También le pregunta a ChatGPT o a Gemini \"where to stay in Valle de Guadalupe\". Para aparecer ahí necesitas **una versión en inglés real de tu sitio**, escrita para ese visitante, con su propia URL por idioma, y contenido que responda sus dudas prácticas: cómo cruzar, cuánto se tarda desde la frontera, si conviene manejar o contratar transporte, qué temporada conviene, cuánto cuesta una cata.",
+          "Tu **perfil de Google Business** pesa tanto como tu sitio: fotos actuales, horarios correctos, enlace directo a reservar, y reseñas respondidas en el idioma en que se escribieron. Para quien busca en el celular el mismo día, es lo primero y a veces lo único que ve. En [cómo optimizar tu perfil de Google Business](/blog/optimizar-google-business-profile) está el paso a paso."
+        ],
+      },
+      {
+        id: "el-incentivo",
+        heading: "The incentive to book directly",
+        headingEs: "El incentivo para reservar directo",
+        body: [
+          "The visitor compares your price on your site with the platform's. If it is the same and the platform is easier, they book there. To move them to your channel you do not need to lower the price, you need **a benefit that costs little and is worth a lot**: a welcome glass, late checkout, a bottle in the room, priority tasting times, restaurant credit. And booking on your site must be just as easy: few steps, card payment, instant confirmation in their language.",
+          "In [direct bookings for hotels](/blog/reservas-directas-hotel) we detail how to balance platforms and your own channel without disappearing from them, and in [direct bookings for tours](/blog/reservas-directas-tours) how to do it with experiences."
+        ],
+        bodyEs: [
+          "El visitante compara tu precio en tu sitio con el de la plataforma. Si es el mismo y la plataforma es más fácil, reserva ahí. Para moverlo a tu canal no necesitas bajar el precio, necesitas **un beneficio que cueste poco y valga mucho**: una copa de bienvenida, salida tardía, una botella en la habitación, prioridad en horarios de cata, crédito en el restaurante. Y que reservar en tu sitio sea igual de fácil: pocos pasos, pago con tarjeta, confirmación inmediata en su idioma.",
+          "En [reservas directas para hoteles](/blog/reservas-directas-hotel) detallamos cómo equilibrar plataformas y canal propio sin desaparecer de ellas, y en [reservas directas para tours](/blog/reservas-directas-tours) cómo hacerlo con experiencias."
+        ],
+      },
+      {
+        id: "temporada-y-video",
+        heading: "Seasonality, video and the contact list",
+        headingEs: "Temporada, video y la base de contactos",
+        body: [
+          "**Plan ahead.** US long weekends, the Fiestas de la Vendimia harvest festival in August and wedding season are booked weeks or months in advance. Search campaigns and content must be live before the visitor decides, not after. **Show the place as it is.** The visitor is buying an experience they cannot try beforehand; video, especially aerial, shows them the vineyard, the architecture and the sunset they will experience. What to film so it turns into bookings we explain in [drone video for Valle hotels and wineries](/blog/video-con-dron-hoteles-vinicolas-valle-de-guadalupe).",
+          "**And build your contact list.** Every direct booking, every wine purchase and every tasting is an email address and permission to write again. A visitor who came once and receives a well-made invitation to the harvest festival or a wine release is worth more than ten new visitors who arrive on a tour and are never seen again. In a year with less volume, that list is what keeps occupancy up."
+        ],
+        bodyEs: [
+          "**Planea con anticipación.** Los fines de semana largos de Estados Unidos, las Fiestas de la Vendimia en agosto y la temporada de bodas se reservan con semanas o meses de anticipación. Las campañas de búsqueda y el contenido deben estar activos antes de que el visitante decida, no cuando ya decidió. **Muestra el lugar como es.** El visitante compra una experiencia que no puede probar antes; el video, sobre todo el aéreo, le muestra el viñedo, la arquitectura y el atardecer que va a vivir. Qué grabar para que convierta en reservas lo explicamos en [video con dron para hoteles y vinícolas del Valle](/blog/video-con-dron-hoteles-vinicolas-valle-de-guadalupe).",
+          "**Y construye tu base de contactos.** Cada reserva directa, cada compra de vino y cada cata es un correo y un permiso para volver a escribir. Un visitante que vino una vez y recibe una invitación bien hecha a la vendimia o a la liberación de un vino vale más que diez visitantes nuevos que llegan en un tour y no vuelves a ver. En un año con menos volumen, esa base es lo que mantiene la ocupación."
+        ],
+      }
+    ],
+    gradient: "from-neutral-800 to-zinc-950",
+    vertical: "hospedaje",
+    faq: [
+      {
+        q: "¿Cómo atraer turistas de California al Valle de Guadalupe?",
+        qEn: "How do you attract California tourists to the Valle de Guadalupe?",
+        a: "Con una versión en inglés real de tu sitio, escrita para ese visitante y con su propia URL, contenido que responda sus dudas prácticas como el cruce, el traslado y la temporada, un perfil de Google Business completo, campañas de búsqueda en inglés activas antes de las fechas clave y video que muestre el lugar como es.",
+        aEn: "With a real English version of your site, written for that visitor and with its own URL, content that answers practical questions such as crossing, transport and seasons, a complete Google Business Profile, English search campaigns live before key dates and video showing the place as it is.",
+      },
+      {
+        q: "¿Conviene salirse de Booking o Airbnb?",
+        qEn: "Is it worth leaving Booking or Airbnb?",
+        a: "No necesariamente. Las plataformas sirven para que te descubran. El objetivo es que el visitante que te encuentra ahí tenga una razón para reservar directo la siguiente vez, y que quien busca tu nombre en Google llegue primero a tu sitio con un beneficio exclusivo.",
+        aEn: "Not necessarily. Platforms are for being discovered. The goal is for visitors who find you there to have a reason to book directly next time, and for people searching your name on Google to reach your site first with an exclusive benefit.",
+      },
+      {
+        q: "¿Bajaron los visitantes al Valle de Guadalupe?",
+        qEn: "Did visitors to the Valle de Guadalupe decline?",
+        a: "En 2025, los transportistas de las rutas del vino estimaron caídas de 30% a 40%. Al cierre de 2026, la Asociación de Anfitriones y Tour Operadores de Baja California reportó menos grupos pero mayor derrama, porque los visitantes compraron más servicios durante sus recorridos.",
+        aEn: "In 2025, wine route transport operators estimated declines of 30% to 40%. At the close of 2026, the Baja California Association of Hosts and Tour Operators reported fewer groups but greater spending, because visitors bought more services during their tours.",
+      },
+      {
+        q: "¿Qué debe tener la página de un venue de bodas para recibir prospectos calificados?",
+        qEn: "What should a wedding venue page include to get qualified leads?",
+        a: "Capacidad de invitados, opciones de hospedaje cercano, proveedores incluidos o recomendados, fechas disponibles, un rango de inversión en la moneda del cliente y un formulario que pida fecha, número de invitados y presupuesto aproximado, con respuesta rápida por correo y WhatsApp.",
+        aEn: "Guest capacity, nearby lodging options, included or recommended vendors, available dates, an investment range in the client's currency and a form asking for date, guest count and approximate budget, with a quick reply by email and WhatsApp.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "winery marketing mexico",
+        "valle de guadalupe marketing",
+        "boutique hotel direct bookings",
+        "destination wedding venue baja",
+        "wine tourism ensenada"
+      ],
+      keywordsEs: [
+        "marketing para vinícolas",
+        "marketing valle de guadalupe",
+        "reservas directas hotel boutique",
+        "venue de bodas baja california",
+        "turismo del vino ensenada"
+      ],
+    },
+  },
+  {
+    slug: "marketing-digital-despachos-corporativos",
+    title: "Digital Marketing for Law Firms, Notaries and Corporate Accounting Firms, Without Looking Cheap",
+    titleEs: "Marketing digital para despachos de abogados, notarías y firmas contables corporativas, sin verse barato",
+    category: "Marketing Strategy",
+    categoryEs: "Estrategia de Marketing",
+    excerpt: "A corporate firm cannot advertise with discounts or viral videos without losing the seriousness a board of directors expects. Why technical authority pays off more than ads in professional services, what to publish, how to filter inquiries and what to watch with confidentiality.",
+    excerptEs: "Un despacho corporativo no puede anunciarse con descuentos ni videos virales sin perder la seriedad que espera un consejo de administración. Por qué la autoridad técnica rinde más que el anuncio en servicios profesionales, qué publicar, cómo filtrar consultas y qué cuidar con la confidencialidad.",
+    readingTime: 5,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "A CFO looking for someone to defend them in a tax audit, a foreign company that needs to set up its subsidiary in Tijuana or a group about to buy an industrial property does not choose a firm from an ad. They choose on **trust**, and trust in professional services is built by showing you know, before the first meeting. That is why marketing that works for a corporate law firm, a notary or an accounting firm does not look like a restaurant's: **it looks like publishing your partners' judgment** where the client researches their problem, which today is Google and, increasingly, artificial intelligence.",
+    ledeEs: "Un director financiero que busca quién le defienda una revisión del SAT, una empresa extranjera que necesita constituir su filial en Tijuana o un grupo que va a comprar un inmueble industrial no eligen despacho por un anuncio. Eligen por **confianza**, y la confianza en servicios profesionales se construye mostrando que sabes, antes de la primera junta. Por eso el marketing que funciona para un despacho corporativo, una notaría o una firma contable no se parece al de un restaurante: **se parece a publicar el criterio de tus socios** en el lugar donde el cliente investiga su problema, que hoy es Google y, cada vez más, la inteligencia artificial.",
+    sections: [
+      {
+        id: "por-que-no-el-anuncio",
+        heading: "Why ads pay off less than authority",
+        headingEs: "Por qué el anuncio rinde menos que la autoridad",
+        body: [
+          "Legal services are among the most expensive in search advertising. As a reference from the most measured market, the US, the LocaliQ and WordStream benchmark study of 256 attorney and legal services campaigns, with data from April 2022 to March 2023, found a **median cost per lead of US$111** and a cost per click of US$9.21, with tax law above US$120 per lead. In Mexico costs are lower, but the logic is the same: competing on ads alone in professional services is expensive and attracts many people looking for a free consultation.",
+          "The other problem is image. A firm that advertises \"first consultation free\" and seasonal promotions tells the board it competes on price. The corporate client is not looking for the cheapest firm; they are looking for **the one that understands their problem better than anyone**. And that is demonstrated, not advertised."
+        ],
+        bodyEs: [
+          "Los servicios legales están entre los más caros en publicidad de búsqueda. Como referencia del mercado más medido, el de Estados Unidos, el estudio de referencias de LocaliQ y WordStream con 256 campañas de abogados y servicios legales, con datos de abril de 2022 a marzo de 2023, encontró un **costo por prospecto mediano de US$111** y un costo por clic de US$9.21, con derecho fiscal arriba de US$120 por prospecto. En México los costos son menores, pero la lógica es la misma: competir solo con anuncios en servicios profesionales es caro y atrae a muchos que buscan una consulta gratuita.",
+          "El otro problema es de imagen. Un despacho que se anuncia con \"primera consulta gratis\" y promociones de temporada le dice al consejo de administración que compite por precio. El cliente corporativo no busca el despacho más barato; busca **el que entiende su problema mejor que nadie**. Y eso se demuestra, no se anuncia."
+        ],
+      },
+      {
+        id: "contenido-que-demuestra",
+        heading: "Content that demonstrates judgment",
+        headingEs: "Contenido que demuestra criterio",
+        body: [
+          "The centerpiece is a **technical analysis signed by a partner**, on a change that affects your clients: a tax reform, a new law, an authority's criterion, a foreign trade change. When a CFO searches \"SAT tax substance\" or \"what changes in the tax package\" and finds a rigorous analysis, with legal basis and examples, **they arrive at the first meeting knowing who you are**.",
+          "There are examples of this kind of content on our own blog, written for business owners: [tax substance: why a stamped CFDI is no longer enough](/blog/materialidad-fiscal-cfdi-no-basta) and [2027 tax package: what changes on January 1](/blog/paquete-fiscal-2027-que-cambia). A firm can do it with far more authority, because it has the experience of real cases and the signature of the person who will handle the matter.",
+          "For that content to work on Google and in AI answers it has to be **specific and verifiable**: articles, publication dates, criteria, amounts, deadlines and examples. AI engines cite what they can check; we explain it in [what GEO is](/blog/que-es-geo-aparecer-en-ia). Two in-depth analyses a month pay off more than publishing something generic every day."
+        ],
+        bodyEs: [
+          "La pieza central es un **análisis técnico firmado por un socio**, sobre un cambio que afecta a tus clientes: una reforma fiscal, una nueva ley, un criterio de la autoridad, un cambio en comercio exterior. Cuando un director financiero busca \"materialidad fiscal SAT\" o \"qué cambia en el paquete fiscal\" y encuentra un análisis riguroso, con fundamento y ejemplos, **llega a la primera junta sabiendo quién eres**.",
+          "Hay ejemplos de este tipo de contenido en nuestro propio blog, escritos para dueños de negocio: [materialidad fiscal: por qué un CFDI timbrado ya no basta](/blog/materialidad-fiscal-cfdi-no-basta) y [paquete fiscal 2027: qué cambia el 1 de enero](/blog/paquete-fiscal-2027-que-cambia). Un despacho puede hacerlo con mucho más autoridad, porque tiene la experiencia de casos reales y la firma de quien va a llevar el asunto.",
+          "Para que ese contenido funcione en Google y en las respuestas de la IA tiene que ser **específico y verificable**: artículos, fechas de publicación, criterios, montos, plazos y ejemplos. Los motores de IA citan lo que pueden comprobar; lo explicamos en [qué es GEO](/blog/que-es-geo-aparecer-en-ia). Dos análisis profundos al mes rinden más que publicar algo genérico todos los días."
+        ],
+      },
+      {
+        id: "el-sitio",
+        heading: "A sober site, organized by practice area",
+        headingEs: "Un sitio sobrio, organizado por áreas de práctica",
+        body: [
+          "A corporate firm's site does not need effects, it needs **order and evidence**. These are the elements that weigh most when a corporate client evaluates whom to call."
+        ],
+        bodyEs: [
+          "El sitio de un despacho corporativo no necesita efectos, necesita **orden y evidencia**. Estos son los elementos que más pesan cuando un cliente corporativo evalúa a quién llamar."
+        ],
+        diagram: {
+          kind: "table",
+          title: "What a corporate firm's site must have",
+          titleEs: "Qué debe tener el sitio de un despacho corporativo",
+          note: "Never publish client or matter information without express authorization. Cases can be described in general terms, without details that would identify the client.",
+          noteEs: "Nunca publiques información de clientes o asuntos sin autorización expresa. Los casos se pueden describir en términos generales, sin datos que permitan identificar al cliente.",
+          columns: [
+            {
+              label: "What to include",
+              labelEs: "Qué incluir",
+            },
+            {
+              label: "What it tells the client",
+              labelEs: "Qué le dice al cliente",
+            }
+          ],
+          rows: [
+            {
+              label: "Practice areas",
+              labelEs: "Áreas de práctica",
+              cells: [
+                {
+                  text: "One page per area (tax, corporate, employer-side labor, real estate, foreign trade), with the problems you solve.",
+                  textEs: "Una página por área (fiscal, corporativo, laboral patronal, inmobiliario, comercio exterior), con los problemas que resuelves.",
+                },
+                {
+                  text: "That you have specialists, not generalists.",
+                  textEs: "Que tienes especialistas, no generalistas.",
+                }
+              ],
+            },
+            {
+              label: "Partner profiles",
+              labelEs: "Perfiles de socios",
+              cells: [
+                {
+                  text: "Education, license, track record, areas, publications and a real photo.",
+                  textEs: "Formación, cédula, trayectoria, áreas, publicaciones y foto real.",
+                },
+                {
+                  text: "Who will handle their matter.",
+                  textEs: "Quién va a llevar su asunto.",
+                }
+              ],
+            },
+            {
+              label: "Publications",
+              labelEs: "Publicaciones",
+              cells: [
+                {
+                  text: "Dated, signed analyses of changes affecting your clients.",
+                  textEs: "Análisis fechados y firmados sobre cambios que afectan a tus clientes.",
+                },
+                {
+                  text: "That you are up to date and can explain it.",
+                  textEs: "Que estás al día y sabes explicarlo.",
+                }
+              ],
+            },
+            {
+              label: "Experience",
+              labelEs: "Experiencia",
+              cells: [
+                {
+                  text: "Types of matters and sectors served, without names or identifying details.",
+                  textEs: "Tipos de asuntos y sectores atendidos, sin nombres ni datos identificables.",
+                },
+                {
+                  text: "That you have already solved problems like theirs.",
+                  textEs: "Que ya resolviste problemas como el suyo.",
+                }
+              ],
+            },
+            {
+              label: "Filtered contact",
+              labelEs: "Contacto filtrado",
+              cells: [
+                {
+                  text: "A form that separates business from personal inquiries and asks for topic, company and urgency.",
+                  textEs: "Formulario que separe consultas empresariales de personales y pida tema, empresa y urgencia.",
+                },
+                {
+                  text: "That your time is for corporate matters.",
+                  textEs: "Que tu tiempo es para asuntos corporativos.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "filtrar-consultas",
+        heading: "Filtering inquiries without losing clients",
+        headingEs: "Filtrar consultas sin perder clientes",
+        body: [
+          "Many firms' fear of digital marketing is getting flooded with personal inquiries outside their practice: divorces, alimony, individual dismissals. It is solved in two places. **In the content**, by writing for the client you want: an analysis of how to defend a substance audit attracts companies, not individuals. **In the form**, by asking for the company name, type of matter, area and urgency, and stating clearly what you handle and what you do not.",
+          "For inquiries outside your practice, a courteous reply with a referral to a colleague protects your reputation and often comes back as a referral. And for those that are, speed matters as much as in any other business: a company with a tax audit on its hands will not wait until Monday."
+        ],
+        bodyEs: [
+          "El miedo de muchos despachos al marketing digital es llenarse de consultas personales fuera de su práctica: divorcios, pensiones, despidos individuales. Se resuelve en dos lugares. **En el contenido**, escribiendo para el cliente que quieres: un análisis sobre la defensa de una revisión de materialidad atrae a empresas, no a particulares. **En el formulario**, pidiendo razón social, tipo de asunto, área y urgencia, y diciendo con claridad qué atiendes y qué no.",
+          "Para las consultas que no son de tu práctica, una respuesta cortés con una recomendación a un colega cuida tu reputación y, muchas veces, regresa como referencia. Y para las que sí lo son, la velocidad importa tanto como en cualquier otro negocio: una empresa con una revisión del SAT encima no espera al lunes."
+        ],
+      },
+      {
+        id: "linkedin-y-distribucion",
+        heading: "LinkedIn and distributing judgment",
+        headingEs: "LinkedIn y la distribución del criterio",
+        body: [
+          "The analysis lives on your site, which is where Google finds it and where authority accumulates. **LinkedIn is the distribution channel**: an executive summary posted by the partner who wrote it, linking to the full analysis, reaches directors and managers who were not searching but recognize the problem. An email newsletter to clients and contacts when there is a relevant change does the same with people who already know you.",
+          "Paid advertising has its place, but as a complement: very narrow search campaigns on terms with corporate intent (\"corporate tax defense Tijuana\", \"setting up a foreign company in Mexico\") and promotion of your best analyses to director profiles on LinkedIn. **The ad amplifies the authority you already built; it does not replace it.**"
+        ],
+        bodyEs: [
+          "El análisis vive en tu sitio, que es donde lo encuentra Google y donde se acumula la autoridad. **LinkedIn es el canal de distribución**: un resumen ejecutivo publicado por el socio que lo escribió, con el enlace al análisis completo, llega a directores y gerentes que no estaban buscando, pero que reconocen el problema. Un boletín por correo a clientes y contactos cuando hay un cambio relevante cumple la misma función con quien ya te conoce.",
+          "La publicidad pagada tiene su lugar, pero como complemento: campañas de búsqueda muy acotadas en términos con intención corporativa (\"defensa fiscal empresas Tijuana\", \"constitución de empresa extranjera en México\") y promoción de tus mejores análisis a perfiles de directores en LinkedIn. **El anuncio amplifica la autoridad que ya construiste; no la sustituye.**"
+        ],
+      }
+    ],
+    gradient: "from-zinc-700 to-neutral-950",
+    faq: [
+      {
+        q: "¿Un despacho de abogados debe anunciarse en Google Ads?",
+        qEn: "Should a law firm advertise on Google Ads?",
+        a: "Puede hacerlo como complemento, con campañas muy acotadas en términos con intención corporativa. Como canal principal suele ser caro: en Estados Unidos, el estudio de LocaliQ y WordStream encontró un costo por prospecto mediano de US$111 en servicios legales. La autoridad técnica publicada en tu sitio suele rendir más a largo plazo.",
+        aEn: "It can, as a complement, with very narrow campaigns on corporate-intent terms. As the main channel it tends to be expensive: in the US, the LocaliQ and WordStream study found a median cost per lead of US$111 in legal services. Technical authority published on your site usually pays off more in the long run.",
+      },
+      {
+        q: "¿Qué debe publicar un despacho corporativo en su blog?",
+        qEn: "What should a corporate firm publish on its blog?",
+        a: "Análisis técnicos fechados y firmados por socios sobre cambios que afectan a sus clientes: reformas fiscales, nuevas leyes, criterios de la autoridad o cambios en comercio exterior, con fundamento, montos, plazos y ejemplos. Dos análisis profundos al mes rinden más que contenido genérico diario.",
+        aEn: "Dated technical analyses signed by partners on changes affecting their clients: tax reforms, new laws, authority criteria or foreign trade changes, with legal basis, amounts, deadlines and examples. Two in-depth analyses a month pay off more than generic daily content.",
+      },
+      {
+        q: "¿Cómo evito llenarme de consultas personales que no atiendo?",
+        qEn: "How do I avoid being flooded with personal inquiries I do not handle?",
+        a: "Escribe contenido para el cliente corporativo que quieres y usa un formulario que pida razón social, tipo de asunto, área y urgencia, diciendo claramente qué atiendes y qué no. Para las consultas fuera de tu práctica, una respuesta cortés con una recomendación cuida tu reputación.",
+        aEn: "Write content for the corporate client you want and use a form that asks for company name, type of matter, area and urgency, clearly stating what you handle and what you do not. For inquiries outside your practice, a courteous reply with a referral protects your reputation.",
+      },
+      {
+        q: "¿Puedo publicar casos de clientes en el sitio del despacho?",
+        qEn: "Can I publish client cases on the firm's site?",
+        a: "Solo con autorización expresa del cliente. Sin ella, describe los tipos de asuntos y sectores atendidos en términos generales, sin nombres ni detalles que permitan identificar al cliente o el asunto.",
+        aEn: "Only with the client's express authorization. Without it, describe the types of matters and sectors served in general terms, without names or details that could identify the client or the matter.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "law firm marketing mexico",
+        "accounting firm marketing",
+        "notary marketing mexico",
+        "corporate clients law firm",
+        "seo for lawyers mexico"
+      ],
+      keywordsEs: [
+        "marketing para despachos de abogados",
+        "marketing para firmas contables",
+        "marketing para notarías",
+        "clientes corporativos despacho",
+        "seo para abogados méxico"
+      ],
+    },
+  },
+  {
+    slug: "como-empezar-marketing-negocio-90-dias",
+    title: "How to Start Your Business's Marketing in 2027: The Real Order of the First 90 Days",
+    titleEs: "Cómo empezar el marketing de tu negocio en 2027: el orden real de los primeros 90 días",
+    category: "Marketing Strategy",
+    categoryEs: "Estrategia de Marketing",
+    excerpt: "Opening accounts on every network, ordering a logo and paying for ads on day one is the most common way to burn money. The order that works for a business starting out or finally deciding to go digital, month by month, with what each step costs.",
+    excerptEs: "Abrir cuentas en todas las redes, mandar a hacer un logo y pagar anuncios el primer día es la forma más común de quemar dinero. El orden que sí funciona para un negocio que arranca o que por fin decide digitalizarse, mes por mes, con lo que cuesta cada paso.",
+    readingTime: 6,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "January is the month when the most businesses decide \"this time for real\" to sort out their marketing, and also the month when the most money is wasted doing it in the wrong order. The pattern repeats: logo, accounts on five networks, daily posts for three weeks, unmeasured ads and, by March, fatigue and the conclusion that \"digital marketing does not work for my industry\". **Order matters more than budget.** This guide proposes 90 days in three stages: first make sure people can find and contact you, then make sure you can measure and respond, and only then pay to bring people in.",
+    ledeEs: "Enero es el mes en que más negocios deciden \"ahora sí\" ordenar su marketing, y también el mes en que más dinero se desperdicia haciéndolo en el orden equivocado. El patrón se repite: logo, cuentas en cinco redes, publicaciones diarias durante tres semanas, anuncios sin medir y, para marzo, cansancio y la conclusión de que \"el marketing digital no funciona para mi giro\". **El orden importa más que el presupuesto.** Esta guía propone 90 días en tres etapas: primero que te puedan encontrar y contactar, después que puedas medir y responder, y solo entonces pagar por traer gente.",
+    sections: [
+      {
+        id: "por-que-el-orden",
+        heading: "Why order matters more than budget",
+        headingEs: "Por qué el orden importa más que el presupuesto",
+        body: [
+          "The Mexican customer already lives on their phone. According to INEGI's 2025 ENDUTIH survey, **86.1% of the population aged 6 and over uses the internet**, 97.3% of those users connect with a smartphone, **90.6% of smartphone users use instant messaging** and 37.3% of internet users bought something online. That means your customer will search for you, message you and compare you from their phone, before calling or visiting.",
+          "If you pay for ads before there is a place to find you, a clear way to contact you and someone who replies on time, you are paying for people to arrive at a closed door. That is why the order is: **be findable, be contactable, be able to measure, and then amplify**."
+        ],
+        bodyEs: [
+          "El cliente mexicano ya vive en el celular. Según la ENDUTIH 2025 del INEGI, el **86.1% de la población de 6 años o más usa internet**, el 97.3% de esos usuarios se conecta con un smartphone, el **90.6% de los usuarios de smartphone usa mensajería instantánea** y el 37.3% de los usuarios de internet compró algo en línea. Eso significa que tu cliente te va a buscar, te va a escribir y te va a comparar desde el teléfono, antes de llamarte o visitarte.",
+          "Si pagas anuncios antes de que exista un lugar donde encontrarte, una forma clara de contactarte y alguien que conteste a tiempo, estás pagando para que la gente llegue a una puerta cerrada. Por eso el orden es: **ser encontrable, ser contactable, poder medir, y después amplificar**."
+        ],
+      },
+      {
+        id: "mes-1",
+        heading: "Month 1: be found and contactable",
+        headingEs: "Mes 1: que te encuentren y te puedan contactar",
+        body: [
+          "**A complete Google Business Profile.** It is free and it is the first thing someone searching for your industry in your city sees: correct category, hours, real photos, service area, phone, WhatsApp and a link to your site. Ask your first customers for reviews from day one. The step-by-step is in [how to optimize your Google Business Profile](/blog/optimizar-google-business-profile).",
+          "**A simple website on your own domain.** It does not need twenty sections; it needs to say what you do, for whom, where, roughly what it costs or from how much, and how to contact you, with a WhatsApp button and a form. In [website or just social media?](/blog/pagina-web-o-redes-sociales) we explain why social networks do not replace it. **One or two networks, not five**: the one your customer uses, with a complete profile and a few posts showing your real work. Two well-tended networks beat five abandoned ones.",
+          "**WhatsApp Business set up**, with a catalog, a welcome message, an away message and quick replies for the most common questions. All of this can be done in a month, and almost all of it is free or cheap. What it costs is time and decision."
+        ],
+        bodyEs: [
+          "**Perfil de Google Business, completo.** Es gratis y es lo primero que ve quien busca tu giro en tu ciudad: categoría correcta, horario, fotos reales, zona de servicio, teléfono, WhatsApp y enlace a tu sitio. Pide reseñas a tus primeros clientes desde el primer día. El paso a paso está en [cómo optimizar tu perfil de Google Business](/blog/optimizar-google-business-profile).",
+          "**Una página web sencilla con tu propio dominio.** No necesita veinte secciones; necesita decir qué haces, para quién, dónde, cuánto cuesta aproximadamente o desde cuánto, y cómo contactarte, con un botón de WhatsApp y un formulario. En [¿página web o solo redes sociales?](/blog/pagina-web-o-redes-sociales) explicamos por qué las redes no la sustituyen. **Una o dos redes, no cinco**: la que usa tu cliente, con un perfil completo y algunas publicaciones que muestren tu trabajo real. Mejor dos redes atendidas que cinco abandonadas.",
+          "**WhatsApp Business configurado**, con catálogo, mensaje de bienvenida, mensaje de ausencia y respuestas rápidas para las preguntas más comunes. Todo esto se puede hacer en un mes, y casi todo es gratis o barato. Lo que cuesta es tiempo y decisión."
+        ],
+      },
+      {
+        id: "mes-2",
+        heading: "Month 2: measure and respond",
+        headingEs: "Mes 2: medir y responder",
+        body: [
+          "**Decide what counts as a result.** For a doctor's office it is an appointment; for a workshop, a quote; for a shop, a sale. Set up measurement of those events on your site (form submitted, WhatsApp click, call) with Google Analytics and, if you will advertise, with Google tags and the Meta [[pixel|pixel]]. If you do not measure it now, in month 3 you will pay for ads without knowing which one works.",
+          "**Record where each customer comes from.** A simple sheet or a free [[CRM|crm]]: date, name, how they found you, what they asked for, whether they bought. It seems minor, but in three months it tells you which channel brings customers and which only brings messages. **And define how you will reply**: who answers, how fast and with what information. A Harvard Business Review study found that replying within an hour makes qualifying a lead nearly seven times more likely than replying an hour later. For a new business, response speed is your advantage over the big players."
+        ],
+        bodyEs: [
+          "**Decide qué cuenta como resultado.** Para un consultorio es una cita; para un taller, una cotización; para una tienda, una venta. Configura en tu sitio la medición de esos eventos (formulario enviado, clic a WhatsApp, llamada) con Google Analytics y, si vas a anunciarte, con las etiquetas de Google y el [[píxel|pixel]] de Meta. Si no lo mides ahora, en el mes 3 vas a pagar anuncios sin saber cuál funciona.",
+          "**Registra de dónde llega cada cliente.** Una hoja sencilla o un [[CRM|crm]] gratuito: fecha, nombre, cómo te encontró, qué pidió, si compró. Parece poco, pero en tres meses te dice qué canal trae clientes y cuál solo trae mensajes. **Y define cómo vas a contestar**: quién responde, en cuánto tiempo y con qué información. Un estudio de Harvard Business Review encontró que responder en menos de una hora hace casi siete veces más probable calificar a un prospecto que hacerlo una hora después. En un negocio que arranca, la velocidad de respuesta es tu ventaja contra los grandes."
+        ],
+      },
+      {
+        id: "mes-3",
+        heading: "Month 3: amplify what already works",
+        headingEs: "Mes 3: amplificar lo que ya funciona",
+        body: [
+          "Now, yes, ads, but with a small budget and a single question: **what does it cost me to get a customer through this channel?** If your customer searches for what you sell (a plumber, a dentist, an accounting firm), start with Google Ads on clear-intent searches in your area. If your product is appealing when seen (food, clothing, decor, experiences), start with Meta. In [Google Ads vs Meta Ads](/blog/google-ads-vs-meta-ads) we develop that decision.",
+          "Run the campaign for at least four weeks before judging it, check weekly which searches or ads generate contacts, and cross-reference with your customer record. At the end of month 3 you will have something almost no business has in January: **a real number for the cost of a customer** and a clear idea of which channel deserves more money."
+        ],
+        bodyEs: [
+          "Ahora sí, anuncios, pero con poco presupuesto y una sola pregunta: **¿cuánto me cuesta conseguir un cliente por este canal?** Si tu cliente busca lo que vendes (un plomero, un dentista, un despacho contable), empieza con Google Ads en búsquedas con intención clara en tu zona. Si tu producto se antoja al verlo (comida, ropa, decoración, experiencias), empieza con Meta. En [Google Ads vs Meta Ads](/blog/google-ads-vs-meta-ads) desarrollamos esa decisión.",
+          "Corre la campaña al menos cuatro semanas antes de juzgarla, revisa cada semana qué búsquedas o qué anuncios generan contactos, y cruza con tu registro de clientes. Al final del mes 3 vas a tener algo que casi ningún negocio tiene en enero: **un número real del costo de un cliente** y una idea clara de qué canal merece más dinero."
+        ],
+        diagram: {
+          kind: "table",
+          title: "The first 90 days, summarized",
+          titleEs: "Los primeros 90 días, resumidos",
+          note: "Suggested order for a local business starting out or going digital. A business with more budget can shorten the timeline, but not skip the order.",
+          noteEs: "Orden sugerido para un negocio local que arranca o que se digitaliza. Un negocio con más presupuesto puede acortar los tiempos, pero no saltarse el orden.",
+          columns: [
+            {
+              label: "What to do",
+              labelEs: "Qué hacer",
+            },
+            {
+              label: "How to know it is done",
+              labelEs: "Cómo saber que quedó",
+            }
+          ],
+          rows: [
+            {
+              label: "Month 1: findable",
+              labelEs: "Mes 1: encontrable",
+              cells: [
+                {
+                  text: "Google Business Profile, site on your own domain, one or two networks, WhatsApp Business.",
+                  textEs: "Perfil de Google Business, sitio con dominio propio, una o dos redes, WhatsApp Business.",
+                },
+                {
+                  text: "Someone searching for your industry in your city finds you and can message you in one click.",
+                  textEs: "Alguien que busca tu giro en tu ciudad te encuentra y puede escribirte en un clic.",
+                }
+              ],
+            },
+            {
+              label: "Month 2: measurable",
+              labelEs: "Mes 2: medible",
+              cells: [
+                {
+                  text: "Contact tracking, customer source record, response rule.",
+                  textEs: "Medición de contactos, registro de origen de clientes, regla de respuesta.",
+                },
+                {
+                  text: "You can say how many contacts arrived and from where, and all got a timely reply.",
+                  textEs: "Puedes decir cuántos contactos llegaron y de dónde, y todos recibieron respuesta a tiempo.",
+                }
+              ],
+            },
+            {
+              label: "Month 3: amplified",
+              labelEs: "Mes 3: amplificado",
+              cells: [
+                {
+                  text: "One small-budget campaign on the channel your customer uses.",
+                  textEs: "Una campaña con presupuesto pequeño en el canal que usa tu cliente.",
+                },
+                {
+                  text: "You know your cost per customer on that channel.",
+                  textEs: "Conoces tu costo por cliente en ese canal.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "lo-que-no-hacer",
+        heading: "What is best not done in January",
+        headingEs: "Lo que conviene no hacer en enero",
+        body: [
+          "**Do not start with the perfect logo.** A simple, consistent identity is enough to start; a full brand makes sense once you know who your customer is. **Do not hire a 30-posts-a-month package** if you still have nowhere to receive and measure the people those posts attract. **Do not copy a big brand's strategy**: they buy reach; you need customers this month.",
+          "And above all, **do not measure success by followers or likes**. Measure it by contacts, appointments, quotes and sales. If you want to see what each piece of this plan costs in pesos, we break it down in [what it costs to launch a digital business in Mexico](/blog/cuanto-cuesta-lanzar-negocio-digital-mexico), and if your starting budget is tight, in [where to put your first 10,000 pesos of marketing](/blog/donde-invertir-primeros-10-mil-marketing). For the full-year plan, with commercial dates, there is the [2027 marketing plan](/blog/plan-de-marketing-2027)."
+        ],
+        bodyEs: [
+          "**No empieces por el logo perfecto.** Una identidad sencilla y consistente basta para arrancar; una marca completa tiene sentido cuando ya sabes quién es tu cliente. **No contrates un paquete de 30 publicaciones al mes** si todavía no tienes dónde recibir y medir a la gente que esas publicaciones atraigan. **No copies la estrategia de una marca grande**: ellos compran alcance; tú necesitas clientes este mes.",
+          "Y sobre todo, **no midas el éxito por seguidores ni por likes**. Mídelo por contactos, citas, cotizaciones y ventas. Si quieres ver cuánto cuesta cada pieza de este plan en pesos, lo desglosamos en [cuánto cuesta lanzar un negocio digital en México](/blog/cuanto-cuesta-lanzar-negocio-digital-mexico), y si tu presupuesto inicial es corto, en [dónde meter tus primeros $10,000 de marketing](/blog/donde-invertir-primeros-10-mil-marketing). Para el plan del año completo, con fechas comerciales, está el [plan de marketing 2027](/blog/plan-de-marketing-2027)."
+        ],
+      }
+    ],
+    gradient: "from-slate-800 to-zinc-950",
+    faq: [
+      {
+        q: "¿Por dónde empiezo el marketing de un negocio nuevo?",
+        qEn: "Where do I start marketing a new business?",
+        a: "Por ser encontrable y contactable: perfil de Google Business completo, una página sencilla con dominio propio, una o dos redes que use tu cliente y WhatsApp Business configurado. Después, medición y una regla de respuesta. Los anuncios van al final, cuando ya puedes medir qué traen.",
+        aEn: "By being findable and contactable: a complete Google Business Profile, a simple site on your own domain, one or two networks your customer uses and WhatsApp Business set up. Then measurement and a response rule. Ads come last, once you can measure what they bring.",
+      },
+      {
+        q: "¿Cuánto tiempo tarda en dar resultados el marketing digital?",
+        qEn: "How long does digital marketing take to deliver results?",
+        a: "El perfil de Google Business y una página bien hecha pueden traer contactos en semanas. Los anuncios generan contactos desde los primeros días, pero conviene correrlos al menos cuatro semanas antes de juzgarlos. El posicionamiento orgánico tarda meses.",
+        aEn: "A Google Business Profile and a well-built page can bring contacts within weeks. Ads generate contacts from the first days, but it is best to run them at least four weeks before judging. Organic rankings take months.",
+      },
+      {
+        q: "¿En cuántas redes sociales debe estar un negocio que empieza?",
+        qEn: "How many social networks should a new business be on?",
+        a: "En una o dos: las que usa tu cliente. Es mejor tener dos redes con perfil completo y publicaciones constantes que cinco abandonadas, que transmiten descuido.",
+        aEn: "One or two: the ones your customer uses. Two networks with complete profiles and consistent posts are better than five abandoned ones, which signal neglect.",
+      },
+      {
+        q: "¿Qué debo medir en los primeros meses?",
+        qEn: "What should I measure in the first months?",
+        a: "Contactos (formularios, clics a WhatsApp y llamadas), de dónde llegó cada cliente, cuántos compraron y el costo por cliente de cada canal pagado. Seguidores y likes no dicen si el negocio está creciendo.",
+        aEn: "Contacts (forms, WhatsApp clicks and calls), where each customer came from, how many bought and the cost per customer of each paid channel. Followers and likes do not tell you whether the business is growing.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "how to start marketing a business",
+        "marketing for a new business",
+        "90-day marketing plan",
+        "digitize my business mexico",
+        "digital marketing first steps"
+      ],
+      keywordsEs: [
+        "cómo empezar el marketing de mi negocio",
+        "marketing para negocio nuevo",
+        "plan de marketing 90 días",
+        "digitalizar mi negocio 2027",
+        "primeros pasos marketing digital"
+      ],
+    },
+  },
+  {
+    slug: "cuanto-cuesta-lanzar-negocio-digital-mexico",
+    title: "What Does It Cost to Launch a Digital Business in Mexico in 2027? A Peso-by-Peso Breakdown",
+    titleEs: "¿Cuánto cuesta lanzar un negocio digital en México en 2027? Desglose peso por peso",
+    category: "Marketing Strategy",
+    categoryEs: "Estrategia de Marketing",
+    excerpt: "Incorporating, registering with the SAT, getting a domain and website, accepting cards and running your first ads. What is free, what costs money and how much, with sources and dates, and the costs almost nobody includes in the starting budget.",
+    excerptEs: "Constituir la empresa, darte de alta en el SAT, tener dominio y página, cobrar con tarjeta y hacer tus primeros anuncios. Qué es gratis, qué cuesta y cuánto, con fuentes y fechas, y los costos que casi nadie incluye en el presupuesto inicial.",
+    readingTime: 7,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "The question \"how much do I need to start?\" is almost always answered with a made-up number. The honest answer is that **several pieces are free** (incorporating an SAS online, the e.firma, the Google profile, WhatsApp Business), others are cheap but recurring (domain, email, invoicing platform) and the ones that weigh most are the most underestimated: **the website, the first months of advertising and the commission for accepting cards**. This breakdown uses published prices and official sources with dates, so you can build your own budget instead of copying someone else's.",
+    ledeEs: "La pregunta \"¿cuánto necesito para empezar?\" casi siempre se responde con un número inventado. La respuesta honesta es que **varias piezas son gratuitas** (constituir una SAS en línea, la e.firma, el perfil de Google, WhatsApp Business), otras son baratas pero recurrentes (dominio, correo, plataforma de facturación) y las que más pesan son las que más se subestiman: **la página, la publicidad de los primeros meses y la comisión por cobrar con tarjeta**. Este desglose usa precios publicados y fuentes oficiales con fecha, para que armes tu propio presupuesto en lugar de copiar el de alguien más.",
+    sections: [
+      {
+        id: "lo-legal",
+        heading: "Legal and tax: cheaper than you think",
+        headingEs: "Lo legal y fiscal: más barato de lo que crees",
+        body: [
+          "**Individual or company.** Many businesses start as individuals with business activity, and for small incomes the Simplified Trust Regime (RESICO) is usually attractive: with the 2027 tax package, **the RESICO ceiling for individuals rises from 3.5 to 5 million pesos** of annual income. We explain it in [2027 tax package](/blog/paquete-fiscal-2027-que-cambia). Which regime suits you is defined by your accountant, not a blog.",
+          "**If you want a company, the SAS is incorporated free online.** The Simplified Stock Company is created on the Ministry of Economy's portal, without a notary, with each partner's valid e.firma and the name authorization, which is also free. Its partners must be individuals, and it has an annual income cap updated each year: **for 2026 it was 7,678,849.94 pesos**, according to the agreement published in the Official Gazette on December 26, 2025. If you exceed it, you must convert it into another type of company.",
+          "**The e.firma and SAT registration are free.** What does cost money is the **accountant**, and it is not worth skimping on: since 2026, the Federal Tax Code requires every invoice to cover a real transaction, and an administrative mistake can suspend your ability to invoice. Budget a monthly accounting fee from the first month. **Invoicing** can be free with the SAT's invoicing service, although most end up using a paid platform for convenience and integration with their point of sale."
+        ],
+        bodyEs: [
+          "**Persona física o empresa.** Muchos negocios arrancan como persona física con actividad empresarial, y para ingresos chicos el Régimen Simplificado de Confianza suele ser atractivo: con el paquete fiscal 2027, **el tope de RESICO para personas físicas sube de 3.5 a 5 millones de pesos** de ingresos al año. Lo explicamos en [paquete fiscal 2027](/blog/paquete-fiscal-2027-que-cambia). Qué régimen te conviene lo define tu contador, no un blog.",
+          "**Si quieres una empresa, la SAS se constituye gratis en línea.** La Sociedad por Acciones Simplificada se crea en el portal de la Secretaría de Economía, sin notario, con la e.firma vigente de cada socio y la autorización de uso del nombre, que también se tramita sin costo. Sus socios deben ser personas físicas, y tiene un tope de ingresos anuales que se actualiza cada año: **para 2026 fue de $7,678,849.94**, según el acuerdo publicado en el DOF el 26 de diciembre de 2025. Si lo rebasas, debes transformarla en otro tipo de sociedad.",
+          "**La e.firma y el alta en el SAT no cuestan.** Lo que sí cuesta es el **contador**, y no conviene ahorrárselo: desde 2026, el Código Fiscal exige que cada factura ampare una operación real, y un error administrativo puede suspender tu capacidad de facturar. Presupuesta un pago mensual de contabilidad desde el primer mes. **Facturar** puede ser gratis con el servicio de facturación del SAT, aunque la mayoría termina usando una plataforma de pago por comodidad e integración con su punto de venta."
+        ],
+      },
+      {
+        id: "presencia",
+        heading: "Digital presence: domain, email, website and profile",
+        headingEs: "Presencia digital: dominio, correo, página y perfil",
+        body: [
+          "**Domain.** A .mx typically costs 200 to 400 pesos a year and a .com 250 to 450; registering both to protect your brand costs under 1,000 pesos a year. In [how to choose the right domain](/blog/como-elegir-un-dominio) we explain how to pick it. **Email on your domain**: it is paid per user per month on Google Workspace or Microsoft 365; check the current price, but count on a monthly cost for each person who needs email.",
+          "**Website.** This is the piece with the widest range. A page you build yourself on a site builder costs little in money and a lot in time. As a reference from our published prices, a **presence site starts at 9,900 pesos for implementation plus 190 pesos a month**, and a lead-generation site, with tracking, a campaign landing page and a qualification form, starts at 34,900 plus 590 a month. The full breakdown by site type is in [what a website costs in Mexico](/blog/cuanto-cuesta-una-pagina-web-en-mexico).",
+          "**Google Business Profile and WhatsApp Business: free.** They are the two pieces with the best cost-benefit ratio on the whole list, and many companies still have them incomplete."
+        ],
+        bodyEs: [
+          "**Dominio.** Un .mx cuesta típicamente entre $200 y $400 al año y un .com entre $250 y $450; registrar los dos para proteger tu marca cuesta menos de $1,000 al año. En [cómo elegir el dominio correcto](/blog/como-elegir-un-dominio) explicamos cómo escogerlo. **Correo con tu dominio**: se paga por usuario al mes en Google Workspace o Microsoft 365; revisa el precio vigente, pero cuenta con un costo mensual por cada persona que necesite correo.",
+          "**Página web.** Es la pieza con más rango. Una página que hace tú mismo en un constructor cuesta poco en dinero y mucho en tiempo. Como referencia de nuestros precios publicados, un **sitio de presencia parte de $9,900 de implementación más $190 al mes**, y un sitio pensado para captar prospectos, con medición, página para campañas y formulario de calificación, parte de $34,900 más $590 al mes. El desglose completo por tipo de sitio está en [cuánto cuesta una página web en México](/blog/cuanto-cuesta-una-pagina-web-en-mexico).",
+          "**Perfil de Google Business y WhatsApp Business: gratis.** Son las dos piezas con mejor relación costo-beneficio de toda la lista, y aun así muchas empresas las tienen incompletas."
+        ],
+      },
+      {
+        id: "cobrar",
+        heading: "Getting paid: the cost charged on every sale",
+        headingEs: "Cobrar: el costo que se paga en cada venta",
+        body: [
+          "If you will accept cards, the terminal is the least of it: **what weighs is the commission**, because it is charged on every sale forever. With prices published by Clip on December 18, 2026: charging with a phone via Tap to Pay cost **2.99% + 1 peso + VAT** per transaction, and its promotional rate for physical terminals was **2.59% + 1 peso + VAT**, advertised as valid until year end; its most basic terminal was 299 pesos on sale, list price 499. Check current rates when you sign up, because promotions change.",
+          "The detail almost nobody calculates: **VAT is charged on the commission**. Clip's own calculator shows it on a 1,000-peso sale at the 2.59% rate: commission of 26.90, VAT on the commission of 4.30, and you receive 968.80. That is 31.20, a 3.12% effective rate. If your margin is thin, that difference matters. We take it apart in [what a terminal really charges](/blog/cuanto-cobra-realmente-una-terminal), and if you plan to offer interest-free installments, first read [what interest-free installments really cost](/blog/cuanto-cuestan-los-meses-sin-intereses)."
+        ],
+        bodyEs: [
+          "Si vas a aceptar tarjetas, la terminal es lo de menos: **lo que pesa es la comisión**, porque se cobra en cada venta para siempre. Con precios publicados por Clip el 18 de diciembre de 2026: cobrar con el celular por Tap to Pay costaba **2.99% + $1 + IVA** por transacción, y su tarifa promocional para terminales físicas era de **2.59% + $1 + IVA**, anunciada como vigente hasta fin de año; su terminal más básica estaba en $299 con descuento, de lista $499. Revisa las tarifas vigentes cuando contrates, porque las promociones cambian.",
+          "El detalle que casi nadie calcula: **el IVA se cobra sobre la comisión**. La propia calculadora de Clip lo muestra en una venta de $1,000 con la tarifa de 2.59%: comisión de $26.90, IVA de la comisión de $4.30, y recibes $968.80. Son $31.20, un 3.12% efectivo. Si tu margen es delgado, esa diferencia importa. La desarmamos en [cuánto cobra realmente una terminal](/blog/cuanto-cobra-realmente-una-terminal), y si vas a ofrecer meses sin intereses, lee antes [cuánto cuestan realmente los meses sin intereses](/blog/cuanto-cuestan-los-meses-sin-intereses)."
+        ],
+      },
+      {
+        id: "publicidad",
+        heading: "Advertising: the most underestimated budget",
+        headingEs: "Publicidad: el presupuesto que más se subestima",
+        body: [
+          "Advertising is paid directly to Google or Meta and has no fixed price: it depends on your industry, area and competition. What we can tell you is how to think about it. **The first budget is not for selling, it is for learning what a customer costs you.** It needs to be enough to generate several dozen contacts in a month; with less, you will not know whether it worked or you got lucky. In [what Google Ads costs in Mexico](/blog/cuanto-cuesta-google-ads-en-mexico) and [how much to invest in Facebook and Instagram](/blog/cuanto-invertir-en-facebook-ads) we give ranges by industry.",
+          "If you hire someone to run the campaigns, their fee is separate from the ad spend. As a reference, our monthly marketing packages range from 6,450 to 32,500 pesos, with ad spend paid directly to the platforms."
+        ],
+        bodyEs: [
+          "La publicidad se paga directo a Google o a Meta y no tiene un precio fijo: depende de tu giro, tu zona y tu competencia. Lo que sí podemos decirte es cómo pensarla. **El primer presupuesto no es para vender, es para aprender cuánto te cuesta un cliente.** Necesita ser suficiente para generar varias decenas de contactos en un mes; con menos, no sabrás si funcionó o tuviste suerte. En [cuánto cuesta Google Ads en México](/blog/cuanto-cuesta-google-ads-en-mexico) y [cuánto invertir en Facebook e Instagram](/blog/cuanto-invertir-en-facebook-ads) damos rangos por giro.",
+          "Si contratas a alguien que maneje las campañas, su honorario es aparte de la inversión publicitaria. Como referencia, nuestros paquetes mensuales de marketing van de $6,450 a $32,500, con la pauta pagada directo a las plataformas."
+        ],
+      },
+      {
+        id: "resumen",
+        heading: "The starting budget, summarized",
+        headingEs: "El presupuesto inicial, resumido",
+        body: [
+          "This table brings the pieces together. The amounts are dated references; your real budget depends on your industry and how much you do yourself."
+        ],
+        bodyEs: [
+          "Esta tabla junta las piezas. Los montos son referencias con fecha; tu presupuesto real depende de tu giro y de cuánto hagas tú mismo."
+        ],
+        diagram: {
+          kind: "table",
+          title: "Costs to launch a digital business in Mexico",
+          titleEs: "Costos para lanzar un negocio digital en México",
+          note: "Prices and caps verified in the sources cited in the article as of December 2026. Payment commissions and platform prices change; confirm them when signing up.",
+          noteEs: "Precios y topes verificados en las fuentes citadas en el artículo a diciembre de 2026. Las comisiones por cobro y los precios de plataformas cambian; confírmalos al contratar.",
+          columns: [
+            {
+              label: "Cost",
+              labelEs: "Costo",
+            },
+            {
+              label: "How often",
+              labelEs: "Cada cuánto",
+            }
+          ],
+          rows: [
+            {
+              label: "SAS incorporation, e.firma, SAT registration",
+              labelEs: "Constitución de SAS, e.firma, alta en el SAT",
+              cells: [
+                {
+                  text: "Free",
+                  textEs: "Gratis",
+                },
+                {
+                  text: "Once",
+                  textEs: "Una vez",
+                }
+              ],
+            },
+            {
+              label: "Accountant",
+              labelEs: "Contador",
+              cells: [
+                {
+                  text: "Monthly fee, depending on transaction volume",
+                  textEs: "Pago mensual, según volumen de operaciones",
+                },
+                {
+                  text: "Monthly",
+                  textEs: "Mensual",
+                }
+              ],
+            },
+            {
+              label: "Domain .mx and .com",
+              labelEs: "Dominio .mx y .com",
+              cells: [
+                {
+                  text: "Under 1,000 pesos for both",
+                  textEs: "Menos de $1,000 los dos",
+                },
+                {
+                  text: "Yearly",
+                  textEs: "Anual",
+                }
+              ],
+            },
+            {
+              label: "Email on your domain",
+              labelEs: "Correo con dominio",
+              cells: [
+                {
+                  text: "Per user",
+                  textEs: "Por usuario",
+                },
+                {
+                  text: "Monthly",
+                  textEs: "Mensual",
+                }
+              ],
+            },
+            {
+              label: "Website",
+              labelEs: "Página web",
+              cells: [
+                {
+                  text: "From 9,900 + 190 a month (Aphelion reference)",
+                  textEs: "Desde $9,900 + $190 al mes (referencia Aphelion)",
+                },
+                {
+                  text: "Once + monthly",
+                  textEs: "Una vez + mensual",
+                }
+              ],
+            },
+            {
+              label: "Google Business and WhatsApp Business",
+              labelEs: "Google Business y WhatsApp Business",
+              cells: [
+                {
+                  text: "Free",
+                  textEs: "Gratis",
+                },
+                {
+                  text: "—",
+                  textEs: "—",
+                }
+              ],
+            },
+            {
+              label: "Card payments",
+              labelEs: "Cobro con tarjeta",
+              cells: [
+                {
+                  text: "Terminal from a few hundred pesos; commission per sale plus VAT on the commission",
+                  textEs: "Terminal desde unos cientos de pesos; comisión por venta más IVA sobre la comisión",
+                },
+                {
+                  text: "Every sale",
+                  textEs: "En cada venta",
+                }
+              ],
+            },
+            {
+              label: "Advertising",
+              labelEs: "Publicidad",
+              cells: [
+                {
+                  text: "Enough to generate several dozen contacts a month",
+                  textEs: "Lo suficiente para generar varias decenas de contactos al mes",
+                },
+                {
+                  text: "Monthly",
+                  textEs: "Mensual",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "lo-que-nadie-incluye",
+        heading: "The costs almost nobody includes",
+        headingEs: "Los costos que casi nadie incluye",
+        body: [
+          "**Your time.** Answering messages, posting, serving customers and keeping the books is work, and if you do it, something else stops getting done. **Real photos** of your product, premises or team: a business with stock photos looks generic. **Renewals**: domain, invoicing platform, tools, site maintenance. **And the cushion**: the first months almost never go as the spreadsheet says.",
+          "If your budget is tight, you do not need everything at once. The order we recommend for the first three months is in [how to start your business's marketing in 90 days](/blog/como-empezar-marketing-negocio-90-dias), and how to split a small budget, in [where to put your first 10,000 pesos](/blog/donde-invertir-primeros-10-mil-marketing)."
+        ],
+        bodyEs: [
+          "**Tu tiempo.** Contestar mensajes, publicar, atender clientes y llevar números es trabajo, y si lo haces tú, deja de hacerse otra cosa. **Fotos reales** de tu producto, tu local o tu equipo: un negocio con fotos de banco de imágenes parece genérico. **Renovaciones**: dominio, plataforma de facturación, herramientas, mantenimiento del sitio. **Y el colchón**: los primeros meses casi nunca salen como en la hoja de cálculo.",
+          "Si tu presupuesto es corto, no necesitas todo a la vez. El orden que recomendamos para los primeros tres meses está en [cómo empezar el marketing de tu negocio en 90 días](/blog/como-empezar-marketing-negocio-90-dias), y cómo repartir un presupuesto chico, en [dónde meter tus primeros $10,000](/blog/donde-invertir-primeros-10-mil-marketing)."
+        ],
+      }
+    ],
+    gradient: "from-slate-700 to-neutral-900",
+    faq: [
+      {
+        q: "¿Cuánto cuesta constituir una empresa en México?",
+        qEn: "How much does it cost to incorporate a company in Mexico?",
+        a: "Una Sociedad por Acciones Simplificada se constituye gratis en línea en el portal de la Secretaría de Economía, sin notario, con la e.firma de cada socio y la autorización del nombre. Sus socios deben ser personas físicas y tiene un tope de ingresos anual; para 2026 fue de $7,678,849.94. Otros tipos de sociedad requieren notario o corredor y tienen costo.",
+        aEn: "A Simplified Stock Company is incorporated free online on the Ministry of Economy's portal, without a notary, with each partner's e.firma and the name authorization. Its partners must be individuals and it has an annual income cap; for 2026 it was 7,678,849.94 pesos. Other company types require a notary or broker and have a cost.",
+      },
+      {
+        q: "¿Cuánto cobra una terminal por cada venta?",
+        qEn: "How much does a terminal charge per sale?",
+        a: "Depende del proveedor y de la promoción vigente. Con precios publicados por Clip el 18 de diciembre de 2026, la terminal física tenía una tarifa promocional de 2.59% + $1 + IVA y el cobro con celular 2.99% + $1 + IVA. El IVA se calcula sobre la comisión, así que el costo efectivo es mayor que el porcentaje anunciado.",
+        aEn: "It depends on the provider and the current promotion. With prices published by Clip on December 18, 2026, the physical terminal had a promotional rate of 2.59% + 1 peso + VAT and phone payments 2.99% + 1 peso + VAT. VAT is calculated on the commission, so the effective cost is higher than the advertised percentage.",
+      },
+      {
+        q: "¿Cuánto cuesta un dominio en México?",
+        qEn: "How much does a domain cost in Mexico?",
+        a: "Un .mx cuesta típicamente entre $200 y $400 al año y un .com entre $250 y $450. Registrar los dos para proteger tu marca cuesta menos de $1,000 al año.",
+        aEn: "A .mx typically costs 200 to 400 pesos a year and a .com 250 to 450. Registering both to protect your brand costs under 1,000 pesos a year.",
+      },
+      {
+        q: "¿Cuánto debo invertir en publicidad al empezar?",
+        qEn: "How much should I invest in advertising when starting?",
+        a: "Lo suficiente para generar varias decenas de contactos en un mes, porque el objetivo del primer presupuesto es aprender cuánto te cuesta un cliente. El monto depende de tu giro, tu zona y tu competencia, y se paga directo a Google o a Meta, aparte del honorario de quien maneje las campañas.",
+        aEn: "Enough to generate several dozen contacts in a month, because the goal of the first budget is learning what a customer costs you. The amount depends on your industry, area and competition, and it is paid directly to Google or Meta, separate from the fee of whoever runs the campaigns.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "cost to start a business in mexico",
+        "launch digital business cost mexico",
+        "free sas incorporation mexico",
+        "website and domain cost mexico",
+        "card terminal fees mexico"
+      ],
+      keywordsEs: [
+        "cuánto cuesta abrir un negocio en méxico",
+        "costo de lanzar negocio digital",
+        "constituir sas gratis",
+        "cuánto cuesta una página web y dominio",
+        "comisión terminal clip"
+      ],
+    },
+  },
+  {
+    slug: "donde-invertir-primeros-10-mil-marketing",
+    title: "Website, Google Maps or Instagram: Where to Put Your First 10,000 Pesos of Marketing",
+    titleEs: "Página web, Google Maps o Instagram: dónde meter tus primeros 10 mil pesos de marketing",
+    category: "Marketing Strategy",
+    categoryEs: "Estrategia de Marketing",
+    excerpt: "With a tight budget you cannot do everything, and spreading it a little across everything is the surest way to see no results. How to decide based on how your customer looks for you, three concrete splits for different businesses and what to do for free before spending a peso.",
+    excerptEs: "Con un presupuesto corto no se puede hacer todo, y repartirlo un poco en cada cosa es la forma más segura de no ver resultados. Cómo decidir según cómo te busca tu cliente, tres repartos concretos para distintos giros y lo que conviene hacer gratis antes de gastar un peso.",
+    readingTime: 5,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "Ten thousand pesos is not enough for a professional website, three months of ads and a photo shoot all at once. And the temptation with a small budget is to spread it: a little website, a little advertising, a little design. **That split almost always ends in three half-done things that produce nothing measurable.** The right decision depends on a single question: **does your customer search for you, or do they have to discover you?** If they search, your money goes where they search. If they have to discover you, it goes where they spend their time. This guide helps you decide and gives you three concrete splits.",
+    ledeEs: "Diez mil pesos no alcanzan para una página profesional, tres meses de anuncios y una sesión de fotos al mismo tiempo. Y la tentación con un presupuesto chico es repartirlo: un poco de página, un poco de anuncios, un poco de diseño. **Ese reparto casi siempre termina en tres cosas a medias que no producen nada medible.** La decisión correcta depende de una sola pregunta: **¿tu cliente te busca o te tiene que descubrir?** Si te busca, tu dinero va a donde busca. Si te tiene que descubrir, va a donde pasa el tiempo. Esta guía te ayuda a decidir y te da tres repartos concretos.",
+    sections: [
+      {
+        id: "primero-lo-gratis",
+        heading: "Before spending: what is free and pays off most",
+        headingEs: "Antes de gastar: lo que es gratis y rinde más",
+        body: [
+          "There are three pieces that cost no money and that many businesses pay for ads without having sorted out. **The Google Business Profile**, complete, with the right category, hours, real photos, service area and reviews: for any local business it is the first thing that shows up when someone searches for your industry nearby. **WhatsApp Business**, with a catalog, a welcome message and quick replies. And **a response rule**: who answers and how fast.",
+          "If those three things are not sorted out, every peso you spend on advertising pays off less, because the people who arrive do not find what they are looking for or get no reply. Sort them out first; it is a week of work."
+        ],
+        bodyEs: [
+          "Hay tres piezas que no cuestan dinero y que muchos negocios pagan anuncios sin haber resuelto. **El perfil de Google Business**, completo, con categoría correcta, horario, fotos reales, zona de servicio y reseñas: para cualquier negocio local es lo primero que aparece cuando alguien busca tu giro cerca. **WhatsApp Business**, con catálogo, mensaje de bienvenida y respuestas rápidas. Y **una regla de respuesta**: quién contesta y en cuánto tiempo.",
+          "Si esas tres cosas no están resueltas, cualquier peso que gastes en publicidad rinde menos, porque la gente que llega no encuentra lo que busca o no recibe respuesta. Resuélvelas primero; es una semana de trabajo."
+        ],
+      },
+      {
+        id: "la-pregunta",
+        heading: "The deciding question: are you searched for or discovered?",
+        headingEs: "La pregunta que decide: ¿te buscan o te descubren?",
+        body: [
+          "**If your customer searches for you**, because they have a concrete problem, the money goes to search: Google Ads on clear-intent searches in your area, and a page to land on. That is the case for plumbers, workshops, doctors, dentists, firms, business services, locksmiths, repairs. Nobody discovers a dentist on Instagram on a random Tuesday; they search for one when their tooth hurts.",
+          "**If your customer has to discover you**, because what you sell is appealing when seen, the money goes where they spend their time: Meta (Instagram and Facebook), with good visual content. That is the case for restaurants, cafés, clothing, decor, cakes, experiences, beauty. Nobody searches Google for \"a beautiful cake I do not know about\"; they see it on Instagram and want it. In [Google Ads vs Meta Ads](/blog/google-ads-vs-meta-ads) we develop the difference, and in [where to advertise based on your industry](/blog/donde-anunciarte-segun-tu-giro) we apply it by industry."
+        ],
+        bodyEs: [
+          "**Si tu cliente te busca**, porque tiene un problema concreto, el dinero va a búsqueda: Google Ads en búsquedas con intención clara en tu zona, y una página a donde llegar. Es el caso de plomeros, talleres, consultorios, dentistas, despachos, servicios a empresas, cerrajeros, reparaciones. Nadie descubre a un dentista en Instagram un martes cualquiera; lo busca cuando le duele la muela.",
+          "**Si tu cliente te tiene que descubrir**, porque lo que vendes se antoja al verlo, el dinero va a donde pasa el tiempo: Meta (Instagram y Facebook), con buen contenido visual. Es el caso de restaurantes, cafeterías, ropa, decoración, pasteles, experiencias, belleza. Nadie busca en Google \"un pastel bonito que no conozco\"; lo ve en Instagram y se le antoja. En [Google Ads vs Meta Ads](/blog/google-ads-vs-meta-ads) desarrollamos la diferencia y en [dónde anunciarte según tu giro](/blog/donde-anunciarte-segun-tu-giro) la aplicamos por industria."
+        ],
+      },
+      {
+        id: "tres-repartos",
+        heading: "Three concrete splits",
+        headingEs: "Tres repartos concretos",
+        body: [
+          "These splits assume you have already sorted out the free pieces. They are starting points, not formulas: adjust them with what you learn in the first month."
+        ],
+        bodyEs: [
+          "Estos repartos asumen que ya resolviste lo gratuito. Son puntos de partida, no fórmulas: ajústalos con lo que aprendas en el primer mes."
+        ],
+        diagram: {
+          kind: "table",
+          title: "How to split 10,000 pesos by type of business",
+          titleEs: "Cómo repartir 10 mil pesos según el tipo de negocio",
+          note: "Suggested splits for a first month or first two months. Ad spend is paid directly to Google or Meta. If you already have a working website, that entire amount can go to advertising.",
+          noteEs: "Repartos sugeridos para un primer mes o primeros dos meses. La pauta se paga directo a Google o Meta. Si ya tienes una página que funciona, todo ese monto puede ir a publicidad.",
+          columns: [
+            {
+              label: "Split",
+              labelEs: "Reparto",
+            },
+            {
+              label: "Why",
+              labelEs: "Por qué",
+            }
+          ],
+          rows: [
+            {
+              label: "Service people search for (clinic, workshop, firm)",
+              labelEs: "Servicio que te buscan (consultorio, taller, despacho)",
+              cells: [
+                {
+                  text: "A simple one-section page you build yourself or at low cost, and the rest in Google search ads in your area.",
+                  textEs: "Página sencilla de una sola sección hecha por ti o de bajo costo, y el resto en Google Ads de búsqueda en tu zona.",
+                },
+                {
+                  text: "You buy people who are already searching. The page only has to explain, build trust and make contact easy.",
+                  textEs: "Compras a la gente que ya está buscando. La página solo tiene que explicar, dar confianza y facilitar el contacto.",
+                }
+              ],
+            },
+            {
+              label: "Product that sells on sight (food, fashion, beauty)",
+              labelEs: "Producto que se antoja (comida, moda, belleza)",
+              cells: [
+                {
+                  text: "Part on good-quality real photos and videos, and the rest on Meta ads toward your area.",
+                  textEs: "Una parte en fotos y videos reales de buena calidad, y el resto en anuncios de Meta hacia tu zona.",
+                },
+                {
+                  text: "On Meta, content competes. An ad with bad photos underperforms no matter the budget.",
+                  textEs: "En Meta compite el contenido. Un anuncio con fotos malas no rinde aunque tenga presupuesto.",
+                }
+              ],
+            },
+            {
+              label: "B2B or high-ticket business",
+              labelEs: "Negocio B2B o de ticket alto",
+              cells: [
+                {
+                  text: "Everything on a page that proves capability, with cases and a qualified form; advertising later.",
+                  textEs: "Todo en una página que demuestre capacidad, con casos y formulario calificado; la publicidad, después.",
+                },
+                {
+                  text: "Your buyer researches before calling. Without evidence, advertising brings visits that do not convert.",
+                  textEs: "Tu comprador investiga antes de llamar. Sin evidencia, la publicidad trae visitas que no se convierten.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "la-pagina",
+        heading: "And the professional website?",
+        headingEs: "¿Y la página web profesional?",
+        body: [
+          "Let us be honest with the numbers: a professional website built by an agency costs, as a reference from our published prices, from 9,900 pesos for implementation plus 190 a month. **With 10,000 pesos total, that is almost your entire budget**, and you would have nothing left to bring people in. For most businesses starting with this amount, the sequence that makes sense is different: first a simple page you can build yourself or at low cost, advertising to learn what works, and the professional website once you have customers and know what it needs to say.",
+          "The exception is a B2B or high-ticket business: there the customer researches before contacting you, and a weak page rules you out before advertising can help. In that case, investing everything in the page first is the right decision. In [website or just social media?](/blog/pagina-web-o-redes-sociales) we explain why relying only on social networks is risky in the medium term."
+        ],
+        bodyEs: [
+          "Seamos honestos con los números: un sitio profesional hecho por una agencia cuesta, como referencia de nuestros precios publicados, desde $9,900 de implementación más $190 al mes. **Con 10 mil pesos en total, eso es casi todo tu presupuesto**, y te quedarías sin dinero para traer gente. Para la mayoría de los negocios que arrancan con este monto, la secuencia que conviene es otra: primero una página sencilla que puedas hacer tú o con poco costo, publicidad para aprender qué funciona, y la página profesional cuando ya tengas clientes y sepas qué necesita decir.",
+          "La excepción es el negocio B2B o de ticket alto: ahí el cliente investiga antes de contactarte, y una página débil te descarta antes de que la publicidad sirva. En ese caso, invertir todo en la página primero es la decisión correcta. En [¿página web o solo redes sociales?](/blog/pagina-web-o-redes-sociales) explicamos por qué depender solo de redes es arriesgado a mediano plazo."
+        ],
+      },
+      {
+        id: "como-medir",
+        heading: "How to know whether your 10,000 pesos worked",
+        headingEs: "Cómo saber si tus 10 mil pesos funcionaron",
+        body: [
+          "Before spending, define what counts as a result: appointments, quotes, orders or sales. Write down where each customer came from during the month. At the end, divide what you spent on advertising by the customers who came from it: **that is your cost per customer**, the most valuable number you can have in your first month. If it is lower than what a customer leaves you, you found something worth repeating with more budget. If it is higher, adjust the message, area or channel before investing again.",
+          "What you should not use to judge: followers, likes, reach or impressions. They are useful to whoever runs the campaign, but they do not tell you whether your business is selling more. If you want the full plan for the first months, it is in [how to start your business's marketing in 90 days](/blog/como-empezar-marketing-negocio-90-dias)."
+        ],
+        bodyEs: [
+          "Antes de gastar, define qué cuenta como resultado: citas, cotizaciones, pedidos o ventas. Anota de dónde llegó cada cliente durante el mes. Al final, divide lo que gastaste en publicidad entre los clientes que vinieron de ahí: **ese es tu costo por cliente**, el número más valioso que puedes tener en tu primer mes. Si es menor que lo que te deja un cliente, encontraste algo que vale la pena repetir con más presupuesto. Si es mayor, ajusta el mensaje, la zona o el canal antes de volver a invertir.",
+          "Lo que no debes usar para juzgar: seguidores, likes, alcance o impresiones. Son útiles para quien opera la campaña, pero no te dicen si tu negocio está vendiendo más. Si quieres ver el plan completo de los primeros meses, está en [cómo empezar el marketing de tu negocio en 90 días](/blog/como-empezar-marketing-negocio-90-dias)."
+        ],
+      }
+    ],
+    gradient: "from-neutral-700 to-stone-900",
+    faq: [
+      {
+        q: "¿Qué conviene más con poco presupuesto, página web o anuncios?",
+        qEn: "With a small budget, is a website or ads better?",
+        a: "Depende de cómo te busca tu cliente. Si tu negocio es un servicio que la gente busca cuando tiene un problema, conviene una página sencilla y la mayor parte en Google Ads de búsqueda. Si vendes algo que se antoja al verlo, conviene invertir en buen contenido y anuncios en Meta. Si eres B2B o de ticket alto, la página primero.",
+        aEn: "It depends on how your customer looks for you. If your business is a service people search for when they have a problem, a simple page and most of the budget in Google search ads makes sense. If you sell something appealing on sight, invest in good content and Meta ads. If you are B2B or high-ticket, the website first.",
+      },
+      {
+        q: "¿Sirve Google Maps para conseguir clientes?",
+        qEn: "Does Google Maps help get customers?",
+        a: "Sí, sobre todo para negocios locales. El perfil de Google Business es gratuito y aparece cuando alguien busca tu giro cerca. Completo, con fotos reales, horario correcto y reseñas, suele ser la pieza con mejor relación costo-beneficio para empezar.",
+        aEn: "Yes, especially for local businesses. The Google Business Profile is free and shows up when someone searches for your industry nearby. Complete, with real photos, correct hours and reviews, it is usually the most cost-effective piece to start with.",
+      },
+      {
+        q: "¿Puedo hacer mi página web yo mismo al principio?",
+        qEn: "Can I build my website myself at first?",
+        a: "Sí. Para un negocio que empieza con poco presupuesto, una página sencilla que diga qué haces, para quién, dónde y cómo contactarte basta para recibir a la gente de los anuncios. La página profesional tiene más sentido cuando ya tienes clientes y sabes qué necesita decir.",
+        aEn: "Yes. For a business starting with a small budget, a simple page saying what you do, for whom, where and how to contact you is enough to receive people from ads. A professional website makes more sense once you have customers and know what it needs to say.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "where to invest small marketing budget",
+        "marketing with small budget mexico",
+        "website or instagram for business",
+        "google maps for business",
+        "first advertising budget"
+      ],
+      keywordsEs: [
+        "dónde invertir en marketing con poco presupuesto",
+        "marketing con 10 mil pesos",
+        "página web o instagram",
+        "google maps para negocios",
+        "primer presupuesto de publicidad"
+      ],
+    },
+  },
+  {
+    slug: "dejar-de-vender-solo-por-whatsapp-instagram",
+    title: "How to Stop Selling Only Through WhatsApp and Instagram Without Losing Customers in the Switch",
+    titleEs: "Cómo dejar de vender solo por WhatsApp e Instagram sin perder a tus clientes en el cambio",
+    category: "Automation",
+    categoryEs: "Automatización",
+    excerpt: "Selling by message works until the business grows: orders lost in the chat, a restricted account, a phone nobody else can answer. The real risks of depending on platforms you do not own and a plan to add your own channel without scaring off those who already buy from you.",
+    excerptEs: "Vender por mensaje funciona hasta que el negocio crece: pedidos que se pierden en el chat, una cuenta restringida, un celular que nadie más puede contestar. Los riesgos reales de depender de plataformas que no son tuyas y un plan para agregar canal propio sin espantar a quien ya te compra.",
+    readingTime: 5,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "Many businesses in Mexico were born selling over WhatsApp and Instagram, and it makes sense: according to INEGI's 2025 ENDUTIH survey, **90.6% of smartphone users use instant messaging and 80.4% use social networks**. The problem is not using those channels, it is **depending only on them**. When the business grows, orders get lost between conversations, only one person knows where everything is, there is no way to see how much you sold per customer, and the day Meta restricts your account, your business disappears with it. This guide explains how to add a channel of your own **without taking away your customer's convenience of messaging you**.",
+    ledeEs: "Muchos negocios en México nacieron vendiendo por WhatsApp e Instagram, y tiene sentido: según la ENDUTIH 2025 del INEGI, **el 90.6% de los usuarios de smartphone usa mensajería instantánea y el 80.4% usa redes sociales**. El problema no es usar esos canales, es **depender solo de ellos**. Cuando el negocio crece, los pedidos se pierden entre conversaciones, solo una persona sabe dónde está cada cosa, no hay forma de ver cuánto vendiste por cliente, y el día que Meta restringe tu cuenta, tu negocio desaparece con ella. Esta guía explica cómo agregar un canal propio **sin quitarle a tu cliente la comodidad de escribirte**.",
+    sections: [
+      {
+        id: "los-riesgos",
+        heading: "The risks of selling only on platforms you do not own",
+        headingEs: "Los riesgos de vender solo en plataformas que no son tuyas",
+        body: [
+          "**The account is not yours.** Instagram, Facebook and WhatsApp belong to Meta, and Meta can restrict or suspend an account because of reports, an automated system error or breaking a policy you did not know about. Getting it back can take days or weeks, and meanwhile you have no way to tell your customers where to find you.",
+          "**The reach is not yours either.** Having 10,000 followers does not mean 10,000 people see your post; the algorithm decides. **The data is not organized.** Your customer history lives in conversations: you cannot tell who bought what, when they last bought or who stopped buying. **And Google does not find you**: someone searching for what you sell in your city does not land on an Instagram profile as easily as on a web page."
+        ],
+        bodyEs: [
+          "**La cuenta no es tuya.** Instagram, Facebook y WhatsApp son de Meta, y Meta puede restringir o suspender una cuenta por reportes, por un error de sus sistemas automáticos o por infringir una política que no conocías. Recuperarla puede tomar días o semanas, y mientras tanto no tienes forma de avisarle a tus clientes dónde encontrarte.",
+          "**El alcance tampoco es tuyo.** Que tengas 10,000 seguidores no significa que 10,000 personas vean tu publicación; el algoritmo decide. **Los datos no están ordenados.** Tu historial de clientes vive en conversaciones: no puedes saber quién compró qué, cuándo fue la última vez o quién dejó de comprar. **Y no te encuentran en Google**: quien busca lo que vendes en tu ciudad no llega a un perfil de Instagram con la misma facilidad que a una página."
+        ],
+      },
+      {
+        id: "senales",
+        heading: "The signs the chat has outgrown you",
+        headingEs: "Las señales de que ya te quedó chico el chat",
+        body: [
+          "If you recognize several, the chat is already costing you sales. **Orders get lost** or filled wrong because they were in a three-day-old message. **You answer the same questions** about price, availability and shipping dozens of times a day. **Only you can answer**, because everything is on your phone. **Customers ask and do not come back**, and you have no way to follow up. **You do not know how much you sold** last week without checking conversation by conversation."
+        ],
+        bodyEs: [
+          "Si reconoces varias, el chat ya te está costando ventas. **Se pierden pedidos** o se surten mal porque estaban en un mensaje de hace tres días. **Contestas las mismas preguntas** de precio, disponibilidad y envío decenas de veces al día. **Solo tú puedes contestar**, porque todo está en tu celular. **Los clientes preguntan y no regresan**, y no tienes forma de darles seguimiento. **No sabes cuánto vendiste** la semana pasada sin revisar conversación por conversación."
+        ],
+      },
+      {
+        id: "el-plan",
+        heading: "The plan: add, do not replace",
+        headingEs: "El plan: agregar, no reemplazar",
+        body: [
+          "The most common mistake when \"going professional\" is forcing the customer to change overnight: \"we no longer take orders on WhatsApp, go to the website\". That customer leaves for someone who does reply. What works is **adding your own channel that makes buying easier**, and letting the customer adopt it because it suits them."
+        ],
+        bodyEs: [
+          "El error más común al \"profesionalizarse\" es obligar al cliente a cambiar de golpe: \"ya no tomamos pedidos por WhatsApp, entra a la página\". Ese cliente se va con quien sí le contesta. La forma que funciona es **agregar un canal propio que haga más fácil comprar**, y dejar que el cliente lo adopte porque le conviene."
+        ],
+        diagram: {
+          kind: "flow",
+          title: "Moving from the chat to your own channel in four stages",
+          titleEs: "Pasar del chat a un canal propio en cuatro etapas",
+          note: "Each stage is kept until it works before moving to the next. WhatsApp remains a service channel throughout.",
+          noteEs: "Cada etapa se mantiene hasta que funciona antes de pasar a la siguiente. WhatsApp sigue siendo un canal de atención en todas.",
+          steps: [
+            {
+              label: "1. Organize the WhatsApp you already have",
+              labelEs: "1. Ordena el WhatsApp que ya tienes",
+              detail: "WhatsApp Business with a catalog, labels by order status, quick replies and an away message.",
+              detailEs: "WhatsApp Business con catálogo, etiquetas por estado del pedido, respuestas rápidas y mensaje de ausencia.",
+            },
+            {
+              label: "2. A page with what people ask most",
+              labelEs: "2. Una página con lo que más preguntan",
+              detail: "Catalog or services with prices, delivery areas, hours and FAQs, with a WhatsApp button.",
+              detailEs: "Catálogo o servicios con precios, zonas de entrega, horarios y preguntas frecuentes, con botón a WhatsApp.",
+            },
+            {
+              label: "3. Make it possible to order or book there",
+              labelEs: "3. Que se pueda pedir o agendar ahí",
+              detail: "Cart, order form or online booking, with payment and automatic confirmation by WhatsApp or email.",
+              detailEs: "Carrito, formulario de pedido o agenda en línea, con pago y confirmación automática por WhatsApp o correo.",
+            },
+            {
+              label: "4. Your customers in a database you own",
+              labelEs: "4. Tus clientes en una base propia",
+              detail: "Every order is recorded with contact details and consent to write to them again.",
+              detailEs: "Cada pedido queda registrado con datos de contacto y consentimiento para volver a escribirle.",
+            }
+          ],
+        },
+      },
+      {
+        id: "la-pagina-que-ayuda",
+        heading: "A page that helps sell, not one that gets in the way",
+        headingEs: "Una página que ayuda a vender, no que estorba",
+        body: [
+          "The page does not compete with WhatsApp; **it takes work off it**. If 70% of the messages you get are \"how much is it?\", \"do you have size M?\", \"do you deliver to Rosarito?\" and \"what time do you open?\", a page that answers that clearly reduces repetitive messages and leaves the chat for what needs human attention: specific questions, special orders, undecided customers.",
+          "Put your page link in your Instagram profile, your Google Business Profile, your WhatsApp welcome message and every quick reply where it applies: \"here is the full catalog with prices\". If you sell online, in [what an online store costs in Mexico](/blog/cuanto-cuesta-una-tienda-en-linea-en-mexico) we break down the options, and if you are a restaurant, in [how to connect WhatsApp orders to your point of sale](/blog/pedidos-por-whatsapp-punto-de-venta-restaurante) we explain how to stop entering orders twice."
+        ],
+        bodyEs: [
+          "La página no compite con el WhatsApp; **le quita trabajo**. Si el 70% de los mensajes que recibes son \"¿cuánto cuesta?\", \"¿tienen talla M?\", \"¿llegan a Rosarito?\" y \"¿a qué hora abren?\", una página que responde eso con claridad reduce los mensajes repetitivos y deja el chat para lo que necesita atención humana: dudas específicas, pedidos especiales, clientes indecisos.",
+          "Pon el enlace de tu página en tu perfil de Instagram, en tu perfil de Google Business, en el mensaje de bienvenida de WhatsApp y en cada respuesta rápida donde aplique: \"aquí ves el catálogo completo con precios\". Si vendes en línea, en [cuánto cuesta una tienda en línea en México](/blog/cuanto-cuesta-una-tienda-en-linea-en-mexico) desglosamos las opciones, y si eres restaurante, en [cómo conectar los pedidos por WhatsApp con el punto de venta](/blog/pedidos-por-whatsapp-punto-de-venta-restaurante) explicamos cómo dejar de capturar pedidos dos veces."
+        ],
+      },
+      {
+        id: "cuando-dar-el-salto",
+        heading: "When to move to the WhatsApp API",
+        headingEs: "Cuándo pasar a la API de WhatsApp",
+        body: [
+          "The free WhatsApp Business app works fine for a small business. When you need **several people to answer the same number in an orderly way**, to connect WhatsApp to your ordering or booking system, or to use an assistant that replies at night, the next step is the WhatsApp Business platform, the [[API|whatsapp-api]]. It has a per-message cost and requires a provider, but it gives you a shared inbox, organized history and integrations. We explain it in [WhatsApp Business API](/blog/whatsapp-business-api), and what Meta charges since October 2026 is in [WhatsApp now charges for replies](/blog/whatsapp-cobra-mensajes-de-servicio).",
+          "And one precaution worth taking today, whatever stage you are at: **keep your contacts outside Meta**. A customer list with name, phone, email and what they bought, with their consent and your [[privacy notice|aviso-de-privacidad]], is what lets you keep selling if you ever lose the account. It is the difference between having followers and having customers."
+        ],
+        bodyEs: [
+          "La app gratuita de WhatsApp Business funciona bien para un negocio pequeño. Cuando necesitas que **varias personas contesten el mismo número con orden**, conectar WhatsApp a tu sistema de pedidos o agenda, o usar un asistente que conteste de noche, el siguiente paso es la plataforma de WhatsApp Business, la [[API|whatsapp-api]]. Tiene costo por mensaje y requiere un proveedor, pero te da una bandeja compartida, historial ordenado e integraciones. Lo explicamos en [WhatsApp Business API](/blog/whatsapp-business-api) y lo que cobra Meta desde octubre de 2026 está en [WhatsApp ya cobra por responder](/blog/whatsapp-cobra-mensajes-de-servicio).",
+          "Y una precaución que conviene tomar hoy, sin importar en qué etapa estés: **guarda tus contactos fuera de Meta**. Una lista de clientes con nombre, teléfono, correo y lo que compraron, con su consentimiento y tu [[aviso de privacidad|aviso-de-privacidad]], es lo que te permite seguir vendiendo si algún día pierdes la cuenta. Es la diferencia entre tener seguidores y tener clientes."
+        ],
+      }
+    ],
+    gradient: "from-stone-800 to-neutral-950",
+    faq: [
+      {
+        q: "¿Es malo vender solo por WhatsApp e Instagram?",
+        qEn: "Is it bad to sell only through WhatsApp and Instagram?",
+        a: "No es malo para empezar, pero es arriesgado a medida que creces: las cuentas pueden restringirse, el alcance depende del algoritmo, tus datos de clientes viven en conversaciones y quien te busca en Google no te encuentra con facilidad. Conviene agregar un canal propio sin quitar el chat.",
+        aEn: "It is not bad to start with, but it gets risky as you grow: accounts can be restricted, reach depends on the algorithm, your customer data lives in conversations and people searching on Google do not find you easily. It is wise to add your own channel without removing the chat.",
+      },
+      {
+        q: "¿Cómo paso a vender en mi página sin perder clientes?",
+        qEn: "How do I move to selling on my website without losing customers?",
+        a: "Sin obligarlos a cambiar. Mantén WhatsApp como canal de atención, crea una página que responda lo que más preguntan y permita pedir o agendar, y comparte el enlace en tu perfil, en tu mensaje de bienvenida y en tus respuestas rápidas. El cliente lo adopta porque le resulta más cómodo.",
+        aEn: "Without forcing them to switch. Keep WhatsApp as a service channel, create a page that answers what people ask most and lets them order or book, and share the link in your profile, welcome message and quick replies. Customers adopt it because it is more convenient for them.",
+      },
+      {
+        q: "¿Qué pasa si Meta suspende mi cuenta de Instagram o WhatsApp?",
+        qEn: "What happens if Meta suspends my Instagram or WhatsApp account?",
+        a: "Puedes perder el contacto con tus clientes mientras se resuelve, que puede tardar días o semanas. Por eso conviene tener una página propia y una lista de clientes con nombre, teléfono y correo, guardada fuera de Meta, con su consentimiento y tu aviso de privacidad.",
+        aEn: "You may lose contact with your customers while it is resolved, which can take days or weeks. That is why it is wise to have your own website and a customer list with name, phone and email, kept outside Meta, with their consent and your privacy notice.",
+      },
+      {
+        q: "¿Cuándo conviene la API de WhatsApp en lugar de la app?",
+        qEn: "When is the WhatsApp API better than the app?",
+        a: "Cuando necesitas que varias personas contesten el mismo número con orden, conectar WhatsApp a tu sistema de pedidos o agenda, o usar un asistente automático. La API tiene costo por mensaje y requiere un proveedor.",
+        aEn: "When you need several people to answer the same number in an orderly way, to connect WhatsApp to your ordering or booking system, or to use an automated assistant. The API has a per-message cost and requires a provider.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "selling only on whatsapp",
+        "stop depending on instagram",
+        "move from whatsapp to website",
+        "sell online mexico",
+        "risks of selling on social media"
+      ],
+      keywordsEs: [
+        "vender solo por whatsapp",
+        "dejar de depender de instagram",
+        "pasar de whatsapp a página web",
+        "vender en línea méxico",
+        "riesgos vender en redes sociales"
+      ],
+    },
+  },
+  {
+    slug: "como-vender-en-la-cuesta-de-enero",
+    title: "January Slump 2027: How to Keep Selling Without Giving Away Your Margin in Discounts",
+    titleEs: "Cuesta de enero 2027: cómo mantener ventas sin regalar tu margen en descuentos",
+    category: "Marketing Strategy",
+    categoryEs: "Estrategia de Marketing",
+    excerpt: "In January consumers have spent their year-end bonus, face start-of-year expenses and think twice about every purchase. What January sales data says, who does have budget that month, and tactics that move sales without training customers to wait for discounts.",
+    excerptEs: "En enero el consumidor gastó el aguinaldo, tiene gastos de inicio de año y piensa dos veces cada compra. Qué dicen los datos de ventas de enero, a quién sí le sobra presupuesto en ese mes, y tácticas que mueven ventas sin entrenar a tus clientes a esperar descuentos.",
+    readingTime: 5,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "The January slump has a simple cause: most formal workers receive their year-end bonus before December 20, as Mexico's Federal Labor Law requires, spend it in December and arrive in January with start-of-year expenses and the first payday still far away. The typical business reaction is discounting, and it is the most expensive one: **it cuts your margin in exactly the month you sell less and teaches customers that waiting pays**. There are better ways to hold January, and they start with understanding that not all your customers are in the same situation that month.",
+    ledeEs: "La cuesta de enero tiene una causa sencilla: la mayoría de los trabajadores formales cobra su aguinaldo antes del 20 de diciembre, como marca la Ley Federal del Trabajo, lo gasta en diciembre y llega a enero con gastos de inicio de año y la primera quincena todavía lejos. La reacción típica de los negocios es el descuento, y es la más cara: **baja tu margen justo en el mes en que vendes menos y le enseña a tu cliente que esperar paga**. Hay mejores formas de sostener enero, y empiezan por entender que no todos tus clientes están en la misma situación ese mes.",
+    sections: [
+      {
+        id: "que-dicen-los-datos",
+        heading: "What January data says",
+        headingEs: "Qué dicen los datos de enero",
+        body: [
+          "In January 2026, ANTAD's stores grew **2.0% on a same-store basis** in nominal terms compared with January 2025, and department stores **fell 0.2%** same-store; their total growth was explained mostly by new openings. The figures are nominal, that is, before discounting inflation: in real terms, January retail barely moved. Supermarkets, which sell essentials, held up better than whatever can be postponed.",
+          "The lesson for a business: **in January people buy essentials and whatever has a clear reason to be bought now**. Whatever can wait, waits. Your job in January is not convincing everyone, it is finding those who do have a reason and giving them one more."
+        ],
+        bodyEs: [
+          "En enero de 2026, las tiendas de la ANTAD crecieron **2.0% a tiendas iguales** en términos nominales frente a enero de 2025, y las tiendas departamentales **cayeron 0.2%** a tiendas iguales; su crecimiento total se explicó sobre todo por aperturas nuevas. Las cifras son nominales, es decir, antes de descontar la inflación: en términos reales, el comercio de enero apenas se movió. El autoservicio, que vende lo necesario, aguantó mejor que lo que se puede posponer.",
+          "La lección para un negocio: **en enero se vende lo necesario y lo que tiene una razón clara para comprarse ahora**. Lo que se puede dejar para después, se deja para después. Tu trabajo en enero no es convencer a todos, es encontrar a quien sí tiene una razón y darle una más."
+        ],
+      },
+      {
+        id: "quien-si-compra",
+        heading: "Who does have budget in January",
+        headingEs: "A quién sí le sobra presupuesto en enero",
+        body: [
+          "**Companies.** January is when many companies start their annual budget. The manager who had no budget line for your service in December does in January. If you sell to companies, January is not a slump, it is a launch: it is the best month to quote what was left pending in November and December.",
+          "**People who made a resolution.** Health, exercise, learning something, organizing their home or finances, starting a business. Gyms, nutritionists, clinics, schools, courses, organizers and professional services have their best acquisition month in January; what to do to retain those customers we explain in [January marketing for gyms and clinics](/blog/marketing-enero-gimnasios-clinicas-retencion).",
+          "**People with a need that cannot wait.** A repair, paperwork, a medical urgency, back to school. **And your regular customers**, who already trust you and respond better to a personal invitation than to an ad."
+        ],
+        bodyEs: [
+          "**Las empresas.** Enero es el mes en que muchas empresas estrenan presupuesto anual. El gerente que en diciembre ya no tenía partida para tu servicio, en enero sí. Si vendes a empresas, enero no es cuesta, es arranque: es el mejor mes para cotizar lo que quedó pendiente en noviembre y diciembre.",
+          "**Quien hizo un propósito.** Salud, ejercicio, aprender algo, ordenar su casa o sus finanzas, arrancar un negocio. Gimnasios, nutriólogos, clínicas, escuelas, cursos, organizadores y servicios profesionales tienen en enero su mejor mes de captación; lo que hagas para retener a esos clientes lo explicamos en [marketing en enero para gimnasios y clínicas](/blog/marketing-enero-gimnasios-clinicas-retencion).",
+          "**Quien tiene una necesidad que no espera.** Una reparación, un trámite, una urgencia médica, un regreso a clases. **Y tus clientes de siempre**, que ya confían en ti y responden mejor a una invitación personal que a un anuncio."
+        ],
+      },
+      {
+        id: "por-que-no-descuentos",
+        heading: "Why discounting is the most expensive tactic",
+        headingEs: "Por qué el descuento es la táctica más cara",
+        body: [
+          "Do the math before announcing 20% off. If your gross margin is 40%, a 20% discount eats half of what each sale leaves you: **you need to sell twice as much just to break even**. In a month when demand is weak, that almost never happens. And the damage outlasts January: the customer who bought at a discount waits for the next one.",
+          "Interest-free installments look like a cost-free alternative, but they are not: the merchant pays a commission for each term. Before offering them, calculate what they cost you with your provider's numbers; we take it apart in [what interest-free installments really cost](/blog/cuanto-cuestan-los-meses-sin-intereses)."
+        ],
+        bodyEs: [
+          "Haz la cuenta antes de anunciar el 20% de descuento. Si tu margen bruto es de 40%, un descuento de 20% se come la mitad de lo que te deja cada venta: **necesitas vender el doble solo para quedarte igual**. En un mes donde la demanda está floja, eso casi nunca pasa. Y el daño dura más que enero: el cliente que compró con descuento espera el siguiente.",
+          "Los meses sin intereses parecen una alternativa sin costo, pero no lo son: el comercio paga una comisión por cada plazo. Antes de ofrecerlos, calcula cuánto te cuestan con los números de tu proveedor; lo desarmamos en [cuánto te cuestan realmente los meses sin intereses](/blog/cuanto-cuestan-los-meses-sin-intereses)."
+        ],
+        chart: {
+          title: "How much more you must sell to offset a discount, at a 40% gross margin",
+          titleEs: "Cuánto más hay que vender para compensar un descuento, con margen bruto de 40%",
+          source: "Arithmetic calculation: sales increase needed = margin ÷ (margin − discount) − 1, with a 40% gross margin. Excludes additional costs such as commissions or shipping.",
+          sourceEs: "Cálculo aritmético: aumento de ventas necesario = margen ÷ (margen − descuento) − 1, con margen bruto de 40%. No incluye costos adicionales como comisiones o envíos.",
+          bars: [
+            { label: "10% discount", labelEs: "Descuento de 10%", value: 33, display: "+33% sales", displayEs: "+33% de ventas" },
+            { label: "15% discount", labelEs: "Descuento de 15%", value: 60, display: "+60% sales", displayEs: "+60% de ventas" },
+            { label: "20% discount", labelEs: "Descuento de 20%", value: 100, display: "+100% sales", displayEs: "+100% de ventas" },
+            { label: "25% discount", labelEs: "Descuento de 25%", value: 167, display: "+167% sales", displayEs: "+167% de ventas" },
+          ],
+        },
+      },
+      {
+        id: "tacticas",
+        heading: "Tactics that move sales without giving away margin",
+        headingEs: "Tácticas que mueven ventas sin regalar margen",
+        body: [
+          "**Add value instead of cutting price.** A complementary product or service that costs you little and is worth a lot to the customer: free shipping above a certain amount, an extra session, an accessory, an included check-up. The list price does not move and the customer feels they win.",
+          "**Bundles and prepayment.** A bundle of several sessions, visits or services paid in advance with a clear benefit gives you cash flow in the hardest month and secures the customer for several months. **Make paying easier without lowering the price**: deposit plus balance, payments over two paydays or a monthly subscription, instead of a discount.",
+          "**Reactivate your customers.** Your 2026 customer list is worth more in January than any ad: a personal message to someone who has not returned in months, with a concrete reason to come back, converts better and costs almost nothing. **And sell the reason to buy now**: the resolution, the new budget, the upcoming season, the scheduled price increase. If you will advertise a promotion, make sure it complies with Profeco's requirements; we explain them in [Profeco requirements for a promotion](/blog/requisitos-profeco-promociones)."
+        ],
+        bodyEs: [
+          "**Agrega valor en lugar de quitar precio.** Un producto o servicio complementario que a ti te cuesta poco y al cliente le vale mucho: un envío gratis a partir de cierto monto, una sesión adicional, un accesorio, una revisión incluida. El precio de lista no se mueve y el cliente siente que gana.",
+          "**Paquetes y prepago.** Un paquete de varias sesiones, visitas o servicios pagado por adelantado con un beneficio claro te da flujo de caja en el mes más difícil y asegura al cliente por varios meses. **Facilita el pago sin bajar el precio**: anticipo más saldo, pagos en dos quincenas o suscripción mensual, en lugar de un descuento.",
+          "**Reactiva a tus clientes.** Tu lista de clientes de 2026 vale más en enero que cualquier anuncio: un mensaje personal a quien no ha regresado en meses, con una razón concreta para volver, convierte mejor y cuesta casi nada. **Y vende la razón para comprar ahora**: el propósito, el presupuesto nuevo, la temporada que viene, el aumento de precio programado. Si vas a anunciar una promoción, cuida que cumpla con lo que pide Profeco; lo explicamos en [requisitos de Profeco para una promoción](/blog/requisitos-profeco-promociones)."
+        ],
+      },
+      {
+        id: "la-publicidad-en-enero",
+        heading: "What to do with advertising in January",
+        headingEs: "Qué hacer con la publicidad en enero",
+        body: [
+          "Do not switch everything off. In many industries, January has less competition in ad auctions because several companies cut budgets, and people who do search have a real need. **Concentrate the budget on clear-intent searches** and on your current customers with remarketing, and cut whatever only generates reach. Measure by sales, not clicks: in January, a cheap click that does not buy is still money lost.",
+          "And use January for what there is no time for in other months: tidying up your tracking, cleaning your customer list, updating your Google profile and preparing campaigns from February onward. The [2027 marketing plan](/blog/plan-de-marketing-2027) has the year's commercial dates so you can plan without improvising."
+        ],
+        bodyEs: [
+          "No apagues todo. En muchos giros, enero tiene menos competencia en las subastas de anuncios porque varias empresas recortan presupuesto, y la gente que sí busca tiene una necesidad real. **Concentra el presupuesto en búsquedas con intención clara** y en tus clientes actuales con remarketing, y recorta lo que solo genera alcance. Mide por ventas, no por clics: en enero, un clic barato que no compra sigue siendo dinero perdido.",
+          "Y usa enero para lo que en otros meses no hay tiempo: ordenar tu medición, limpiar tu lista de clientes, actualizar tu perfil de Google y preparar las campañas de febrero en adelante. El [plan de marketing 2027](/blog/plan-de-marketing-2027) tiene las fechas comerciales del año para que planees sin improvisar."
+        ],
+      }
+    ],
+    gradient: "from-neutral-800 to-zinc-950",
+    faq: [
+      {
+        q: "¿Por qué bajan las ventas en enero?",
+        qEn: "Why do sales drop in January?",
+        a: "Porque la mayoría de los trabajadores formales cobra el aguinaldo antes del 20 de diciembre, lo gasta en diciembre y llega a enero con gastos de inicio de año. En enero de 2026, las tiendas de la ANTAD crecieron solo 2.0% nominal a tiendas iguales y las departamentales cayeron 0.2%.",
+        aEn: "Because most formal workers receive their year-end bonus before December 20, spend it in December and arrive in January with start-of-year expenses. In January 2026, ANTAD stores grew only 2.0% nominal on a same-store basis and department stores fell 0.2%.",
+      },
+      {
+        q: "¿Conviene dar descuentos en la cuesta de enero?",
+        qEn: "Is it worth discounting in the January slump?",
+        a: "Suele ser la táctica más cara. Con un margen bruto de 40%, un descuento de 20% obliga a duplicar las ventas solo para quedarte igual, y enseña al cliente a esperar descuentos. Conviene más agregar valor, ofrecer paquetes prepagados o facilitar el pago sin bajar el precio.",
+        aEn: "It is usually the most expensive tactic. With a 40% gross margin, a 20% discount forces you to double sales just to break even, and it teaches customers to wait for discounts. Adding value, offering prepaid bundles or making payment easier without lowering the price works better.",
+      },
+      {
+        q: "¿Quién compra en enero?",
+        qEn: "Who buys in January?",
+        a: "Empresas que estrenan presupuesto anual, personas con propósitos de año nuevo (salud, ejercicio, educación, finanzas), quienes tienen necesidades que no esperan, y tus clientes actuales, que responden mejor a una invitación personal que a un anuncio.",
+        aEn: "Companies starting their annual budget, people with New Year's resolutions (health, exercise, education, finances), those with needs that cannot wait, and your current customers, who respond better to a personal invitation than to an ad.",
+      },
+      {
+        q: "¿Debo bajar mi publicidad en enero?",
+        qEn: "Should I cut my advertising in January?",
+        a: "No necesariamente. Concentra el presupuesto en búsquedas con intención clara y en remarketing a tus clientes, recorta lo que solo genera alcance y mide por ventas. En muchos giros hay menos competencia en enero porque otras empresas recortan.",
+        aEn: "Not necessarily. Concentrate the budget on clear-intent searches and remarketing to your customers, cut what only generates reach and measure by sales. In many industries there is less competition in January because other companies cut back.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "january sales slump mexico",
+        "how to sell in january",
+        "january sales strategies",
+        "promotions without discounts",
+        "antad january sales"
+      ],
+      keywordsEs: [
+        "cuesta de enero ventas",
+        "cómo vender en enero",
+        "estrategias de venta enero 2027",
+        "promociones sin descuentos",
+        "ventas antad enero"
+      ],
+    },
+  },
+  {
+    slug: "resico-5-millones-mejoras-digitales",
+    title: "RESICO Rises to 5 Million in 2027: What a Growing Business Must Organize Digitally",
+    titleEs: "RESICO sube a 5 millones en 2027: lo que un negocio que crece debe ordenar en lo digital",
+    category: "Automation",
+    categoryEs: "Automatización",
+    excerpt: "The 2027 tax package gives individuals in RESICO more room, but it also lets the SAT change your regime without your asking. Why seeing your numbers every month matters now, and the system improvements that prevent surprises as the business grows.",
+    excerptEs: "El paquete fiscal 2027 le da más espacio a las personas físicas en RESICO, pero también deja que el SAT te cambie de régimen sin pedírtelo. Por qué ahora importa ver tus números cada mes, y las mejoras de sistemas que evitan sorpresas cuando el negocio crece.",
+    readingTime: 5,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "Starting in 2027, an individual can file under the Simplified Trust Regime (RESICO) with income of **up to 5 million pesos** in the prior year, instead of 3.5 million. For a business that was holding back invoicing to avoid falling out, it is breathing room. But the same decree added a sentence that changes how you need to manage yourself: **the tax authority may assign you the regime that corresponds to you without any request from you**. If your numbers only become clear when your accountant prepares the annual return, you will learn about a change after it happened. This guide is not tax advice; it is about **the systems that let you see your business in time** while you grow under the new ceiling.",
+    ledeEs: "A partir de 2027, una persona física puede tributar en el Régimen Simplificado de Confianza con ingresos de **hasta 5 millones de pesos** en el año anterior, en lugar de 3.5 millones. Para un negocio que venía frenando su facturación para no salirse, es aire. Pero el mismo decreto agregó una frase que cambia la forma de administrarse: **la autoridad fiscal puede asignarte el régimen que te corresponda sin que medie solicitud tuya**. Si tus números solo se vuelven claros cuando tu contador arma la declaración anual, te vas a enterar de un cambio después de que ocurrió. Esta guía no es asesoría fiscal; es sobre **los sistemas que te permiten ver tu negocio a tiempo** mientras creces dentro del nuevo techo.",
+    sections: [
+      {
+        id: "que-cambio",
+        heading: "What exactly changed",
+        headingEs: "Qué cambió exactamente",
+        body: [
+          "The decree reforming the Income Tax Law, published in the Official Gazette on November 13, 2026, amended article 113-E: individuals with business, professional or leasing activities may opt for RESICO as long as their prior-year income **did not exceed five million pesos**. The original 2021 decree said 3.5 million. **The rates did not change**: same brackets, only the ceiling moves.",
+          "Two rules travel with the ceiling. If your income **exceeds five million at any point in the year**, you leave RESICO starting the following month. And the new sentence: after describing what happens when you exceed the cap or fail to meet obligations, the text adds that **the tax authorities may assign the taxpayer the regime that corresponds, without any request from the taxpayer**. The full analysis of the decree is in [2027 tax package: what changes on January 1](/blog/paquete-fiscal-2027-que-cambia)."
+        ],
+        bodyEs: [
+          "El decreto que reforma la Ley del Impuesto sobre la Renta, publicado en el Diario Oficial el 13 de noviembre de 2026, modificó el artículo 113-E: las personas físicas con actividades empresariales, profesionales o de arrendamiento pueden optar por RESICO siempre que sus ingresos del ejercicio anterior **no hayan excedido cinco millones de pesos**. El decreto original de 2021 decía 3.5 millones. **Las tasas no cambiaron**: mismos escalones, solo se mueve el techo.",
+          "Dos reglas viajan con el techo. Si tus ingresos **exceden los cinco millones en cualquier momento del año**, sales de RESICO a partir del mes siguiente. Y la frase nueva: después de describir qué pasa al exceder el tope o incumplir obligaciones, el texto agrega que **las autoridades fiscales podrán asignar al contribuyente el régimen que le corresponda, sin que medie solicitud del contribuyente**. El análisis completo del decreto está en [paquete fiscal 2027: qué cambia el 1 de enero](/blog/paquete-fiscal-2027-que-cambia)."
+        ],
+      },
+      {
+        id: "por-que-importa-lo-digital",
+        heading: "Why this is a systems issue, not just a tax issue",
+        headingEs: "Por qué esto es un tema de sistemas, no solo de impuestos",
+        body: [
+          "The SAT sees your income in almost real time, because every invoice you issue goes through its systems. **The question is whether you see it just as fast.** A business that invoices from one platform, collects with a terminal, receives transfers and sells in cash, and pulls all of that together by hand once a year, does not know in May whether it will cross the ceiling in October.",
+          "On top of that comes a rule already in force since 2026: article 29-A of the Federal Tax Code requires every invoice to **cover a real transaction**, and one that does not is considered false. For a growing business, that means besides invoicing, you have to be able to **prove that what you invoiced happened**: contracts, deliveries, communications, evidence. We explain it in [tax substance: why a stamped CFDI is no longer enough](/blog/materialidad-fiscal-cfdi-no-basta)."
+        ],
+        bodyEs: [
+          "El SAT ve tus ingresos en tiempo casi real, porque cada factura que emites pasa por sus sistemas. **La pregunta es si tú los ves igual de rápido.** Un negocio que factura desde una plataforma, cobra con terminal, recibe transferencias y vende en efectivo, y que junta todo eso a mano una vez al año, no sabe en mayo si en octubre va a cruzar el tope.",
+          "A eso se suma una regla que ya estaba vigente desde 2026: el artículo 29-A del Código Fiscal exige que cada factura **ampare una operación real**, y la que no lo haga se considera falsa. Para un negocio que crece, eso significa que además de facturar, tienes que poder **demostrar que lo facturado ocurrió**: contratos, entregas, comunicaciones, evidencias. Lo explicamos en [materialidad fiscal: por qué un CFDI timbrado ya no basta](/blog/materialidad-fiscal-cfdi-no-basta)."
+        ],
+      },
+      {
+        id: "cinco-mejoras",
+        heading: "Five improvements worth making this year",
+        headingEs: "Cinco mejoras que conviene hacer este año",
+        body: [
+          "None requires a huge system. They all aim for the same thing: being able to see your numbers every month without depending on an afternoon of manual work."
+        ],
+        bodyEs: [
+          "Ninguna requiere un sistema enorme. Todas buscan lo mismo: que puedas ver tus números cada mes sin depender de una tarde de trabajo manual."
+        ],
+        diagram: {
+          kind: "table",
+          title: "Digital improvements for growing within RESICO",
+          titleEs: "Mejoras digitales para crecer dentro de RESICO",
+          note: "Tax decisions, such as which regime suits you or what to do as you approach the ceiling, are made by your accountant. These improvements give your accountant, and you, timely information.",
+          noteEs: "Las decisiones fiscales, como qué régimen te conviene o qué hacer si te acercas al tope, las define tu contador. Estas mejoras le dan a tu contador, y a ti, información a tiempo.",
+          columns: [
+            {
+              label: "What to do",
+              labelEs: "Qué hacer",
+            },
+            {
+              label: "What it prevents",
+              labelEs: "Qué evita",
+            }
+          ],
+          rows: [
+            {
+              label: "Invoicing connected to sales",
+              labelEs: "Facturación conectada a la venta",
+              cells: [
+                {
+                  text: "Have the invoice come from the same system where you record the sale or order, not entered separately.",
+                  textEs: "Que la factura salga del mismo sistema donde registras la venta o el pedido, no capturada aparte.",
+                },
+                {
+                  text: "Gaps between what was sold and what was invoiced, and double entry.",
+                  textEs: "Diferencias entre lo vendido y lo facturado, y doble captura.",
+                }
+              ],
+            },
+            {
+              label: "Income dashboard against the ceiling",
+              labelEs: "Tablero de ingresos contra el tope",
+              cells: [
+                {
+                  text: "A monthly report with year-to-date income and a year-end projection.",
+                  textEs: "Un reporte mensual con ingresos acumulados del año y proyección al cierre.",
+                },
+                {
+                  text: "Finding out about the ceiling after you crossed it.",
+                  textEs: "Enterarte del tope cuando ya lo cruzaste.",
+                }
+              ],
+            },
+            {
+              label: "Payment reconciliation",
+              labelEs: "Conciliación de cobros",
+              cells: [
+                {
+                  text: "Match terminal deposits, transfers and cash against invoices and sales.",
+                  textEs: "Cruzar depósitos de terminal, transferencias y efectivo con facturas y ventas.",
+                },
+                {
+                  text: "Income without invoices or invoices without payment that do not reconcile on the return.",
+                  textEs: "Ingresos sin factura o facturas sin cobro que no cuadran en la declaración.",
+                }
+              ],
+            },
+            {
+              label: "File per transaction",
+              labelEs: "Expediente por operación",
+              cells: [
+                {
+                  text: "Keep the quote, contract, delivery and communication for each significant sale in one place.",
+                  textEs: "Guardar cotización, contrato, entrega y comunicación de cada venta importante en un solo lugar.",
+                },
+                {
+                  text: "Being unable to prove an invoiced transaction happened.",
+                  textEs: "No poder demostrar que una operación facturada ocurrió.",
+                }
+              ],
+            },
+            {
+              label: "Customers and sales in a CRM",
+              labelEs: "Clientes y ventas en un CRM",
+              cells: [
+                {
+                  text: "Each customer's history, with what was quoted, sold and collected.",
+                  textEs: "Historial de cada cliente, con lo cotizado, vendido y cobrado.",
+                },
+                {
+                  text: "Depending on memory and WhatsApp conversations to know what happened.",
+                  textEs: "Depender de la memoria y de conversaciones de WhatsApp para saber qué pasó.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "los-cobros",
+        heading: "Payments: the most common blind spot",
+        headingEs: "Los cobros: el punto ciego más común",
+        body: [
+          "Many businesses know how much they sold, but not how much was deposited or when. Between commissions, withholdings, deposit timing and interest-free installments, **what reaches the bank does not match what the receipt says**, and that gap is what causes confusion when reconciling income. Knowing how and when each payment method deposits is part of seeing your numbers in time; we explain it in [when your sales money gets deposited](/blog/cuando-te-depositan-el-dinero-de-tus-ventas) and in [what a terminal really charges](/blog/cuanto-cobra-realmente-una-terminal)."
+        ],
+        bodyEs: [
+          "Muchos negocios saben cuánto vendieron, pero no cuánto les depositaron ni cuándo. Entre comisiones, retenciones, plazos de depósito y meses sin intereses, **lo que entra al banco no coincide con lo que dice el ticket**, y esa diferencia es la que confunde a la hora de cuadrar ingresos. Conocer cómo y cuándo te deposita cada medio de cobro es parte de ver tus números a tiempo; lo explicamos en [cuándo te depositan el dinero de tus ventas](/blog/cuando-te-depositan-el-dinero-de-tus-ventas) y en [cuánto cobra realmente una terminal](/blog/cuanto-cobra-realmente-una-terminal)."
+        ],
+      },
+      {
+        id: "cuando-invertir",
+        heading: "When it is worth investing in a system",
+        headingEs: "Cuándo vale la pena invertir en un sistema",
+        body: [
+          "If you invoice little, have a single payment method and your accountant gives you your numbers every month, you probably need nothing more than order. If you already have several people selling, several payment methods, inventory or recurring services, and your monthly reports take days, **the cost of the mess is already greater than the cost of fixing it**. In [when to replace spreadsheets and WhatsApp with a system](/blog/cuando-invertir-sistema-web-a-medida) we explain how to calculate it and how to choose between off-the-shelf and custom software.",
+          "The conversation with your accountant changes too. Instead of bringing a box of papers in March, you give them access to a monthly report. With that, the decision about what to do as you approach five million is made months ahead, not after the SAT has already changed your regime."
+        ],
+        bodyEs: [
+          "Si facturas poco, tienes un solo medio de cobro y tu contador te da tus números cada mes, probablemente no necesitas más que orden. Si ya tienes varias personas vendiendo, varios medios de cobro, inventario o servicios recurrentes, y tus reportes mensuales tardan días, **el costo del desorden ya es mayor que el de resolverlo**. En [cuándo reemplazar Excel y WhatsApp por un sistema](/blog/cuando-invertir-sistema-web-a-medida) explicamos cómo calcularlo y cómo decidir entre un software comercial y uno a medida.",
+          "La conversación con tu contador también cambia. En lugar de llevarle una caja de papeles en marzo, le das acceso a un reporte mensual. Con eso, la decisión sobre qué hacer si te acercas a los cinco millones se toma con meses de anticipación, no cuando el SAT ya te cambió de régimen."
+        ],
+      }
+    ],
+    gradient: "from-zinc-700 to-neutral-950",
+    faq: [
+      {
+        q: "¿Cuál es el tope de RESICO en 2027?",
+        qEn: "What is the RESICO ceiling in 2027?",
+        a: "Para personas físicas, cinco millones de pesos de ingresos en el ejercicio anterior, según el artículo 113-E reformado por el decreto publicado el 13 de noviembre de 2026. Antes era de 3.5 millones. Las tasas no cambiaron.",
+        aEn: "For individuals, five million pesos of income in the prior year, according to article 113-E as amended by the decree published on November 13, 2026. It used to be 3.5 million. The rates did not change.",
+      },
+      {
+        q: "¿Qué pasa si paso de cinco millones a mitad del año?",
+        qEn: "What happens if I exceed five million mid-year?",
+        a: "Según el artículo 113-E, si tus ingresos exceden cinco millones en cualquier momento del año, dejas de tributar en RESICO a partir del mes siguiente. La forma de manejarlo la define tu contador; por eso conviene ver tus ingresos acumulados cada mes.",
+        aEn: "Under article 113-E, if your income exceeds five million at any point in the year, you stop filing under RESICO starting the following month. How to handle it is up to your accountant; that is why it is wise to see your year-to-date income every month.",
+      },
+      {
+        q: "¿El SAT me puede cambiar de régimen sin que yo lo pida?",
+        qEn: "Can the SAT change my regime without my asking?",
+        a: "El texto reformado del artículo 113-E dice que las autoridades fiscales podrán asignar al contribuyente el régimen que le corresponda, sin que medie solicitud del contribuyente. Por eso es importante conocer tu situación antes que la autoridad.",
+        aEn: "The amended text of article 113-E says the tax authorities may assign the taxpayer the regime that corresponds, without any request from the taxpayer. That is why it is important to know your situation before the authority does.",
+      },
+      {
+        q: "¿Qué sistemas necesita un negocio en RESICO que está creciendo?",
+        qEn: "What systems does a growing RESICO business need?",
+        a: "Facturación conectada a la venta, un reporte mensual de ingresos acumulados contra el tope, conciliación de cobros por terminal, transferencia y efectivo, un expediente por operación importante y un CRM con el historial de clientes. No requiere un sistema enorme, sino información a tiempo.",
+        aEn: "Invoicing connected to sales, a monthly year-to-date income report against the ceiling, reconciliation of terminal, transfer and cash payments, a file for each significant transaction and a CRM with customer history. It does not require a huge system, just timely information.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "resico 5 million 2027",
+        "resico ceiling 2027",
+        "resico individuals mexico",
+        "invoicing growing business mexico",
+        "sat regime change"
+      ],
+      keywordsEs: [
+        "resico 5 millones 2027",
+        "tope resico 2027",
+        "resico personas físicas",
+        "facturación y crecimiento negocio",
+        "sat cambio de régimen"
+      ],
+    },
+  },
+  {
+    slug: "como-auditar-tu-agencia-de-marketing",
+    title: "How to Audit Your Marketing Agency in 15 Minutes, and When to Switch",
+    titleEs: "Cómo auditar a tu agencia de marketing en 15 minutos, y cuándo cambiar",
+    category: "Marketing Strategy",
+    categoryEs: "Estrategia de Marketing",
+    excerpt: "January is when contracts and retainers renew. A review you can do yourself: who owns your accounts, what they report to you, how ad spend is billed and whether tracking is reliable. And the signs it is time to switch, without losing what you already built.",
+    excerptEs: "Enero es cuando se renuevan contratos e igualas. Una revisión que puedes hacer tú mismo: de quién son tus cuentas, qué te reportan, cómo se cobra la pauta y si la medición es confiable. Y las señales de que es momento de cambiar, sin perder lo que ya construiste.",
+    readingTime: 5,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "If you pay an agency a monthly retainer and are not sure whether it is working, you are not alone, and you do not need to be an expert to find out. There are questions any business owner can answer in 15 minutes, and they say more than any report: **are the accounts in your name? Do they report customers or clicks? Do you know exactly how much of your money reaches Google and Meta?** This review is not about blame; it is about making the decision to renew or switch with information. And if you decide to switch, about not losing along the way the history you paid to build.",
+    ledeEs: "Si pagas una iguala mensual a una agencia y no estás seguro de si está funcionando, no estás solo, y no necesitas ser experto para averiguarlo. Hay preguntas que cualquier dueño de negocio puede responder en 15 minutos, y que dicen más que cualquier reporte: **¿las cuentas están a tu nombre? ¿Te reportan clientes o clics? ¿Sabes exactamente cuánto de tu dinero llega a Google y Meta?** Esta revisión no busca culpables; busca que tomes la decisión de renovar o cambiar con información. Y si decides cambiar, que no pierdas en el camino el historial que pagaste por construir.",
+    sections: [
+      {
+        id: "minuto-1-5",
+        heading: "Minutes 1 to 5: who owns your accounts?",
+        headingEs: "Minutos 1 a 5: ¿de quién son tus cuentas?",
+        body: [
+          "This is the most important part, and the one most businesses discover too late. Check that **you are the owner or administrator**, with your own email, of these accounts: Google Ads, the Meta business portfolio (formerly Business Manager) with your page, your Instagram account and your ad account, Google Analytics, Google Tag Manager, your Google Business Profile and **your domain registration**.",
+          "A serious agency works with access to your accounts, not with accounts of its own. If the ad account belongs to the agency, the day you leave you lose the campaign history, audiences and conversion data you paid to build, and you have to start from scratch. **If the domain is registered to the agency or a former employee**, your website and your email depend on someone else. If any of this is not in your name, ask for it in writing before any other conversation."
+        ],
+        bodyEs: [
+          "Esta es la parte más importante, y la que más negocios descubren tarde. Revisa que **tú seas propietario o administrador**, con tu propio correo, de estas cuentas: Google Ads, el portafolio comercial de Meta (antes Business Manager) con tu página, tu cuenta de Instagram y tu cuenta publicitaria, Google Analytics, Google Tag Manager, tu perfil de Google Business y **el registro de tu dominio**.",
+          "Una agencia seria trabaja con acceso a tus cuentas, no con cuentas suyas. Si la cuenta de anuncios es de la agencia, el día que te vas pierdes el historial de campañas, las audiencias y los datos de conversión que pagaste por construir, y tienes que empezar de cero. **Si el dominio está a nombre de la agencia o de un ex colaborador**, tu página y tu correo dependen de alguien más. Si algo de esto no está a tu nombre, pídelo por escrito antes de cualquier otra conversación."
+        ],
+      },
+      {
+        id: "minuto-6-10",
+        heading: "Minutes 6 to 10: what do they report and how is it billed?",
+        headingEs: "Minutos 6 a 10: ¿qué te reportan y cómo se cobra?",
+        body: [
+          "**Look at the latest report.** Does it talk about impressions, reach, clicks and followers, or about contacts, appointments, quotes and sales? The former are platform metrics, useful to whoever runs the campaigns. The latter are your business's. A good report connects the two: how much was invested, how many contacts arrived, how many became customers and what each cost. If your agency cannot tell you what a customer costs you, ask why.",
+          "**Check how ad spend is paid.** The most transparent setup is ad spend charged **directly to your card** on Google and Meta, with the agency's fee billed separately. If you pay the agency a single amount and it pays the platforms, ask to see the Google and Meta invoices: you have a right to know how much of your money reached the ads and how much stayed along the way."
+        ],
+        bodyEs: [
+          "**Mira el último reporte.** ¿Habla de impresiones, alcance, clics y seguidores, o de contactos, citas, cotizaciones y ventas? Las primeras son métricas de plataforma, útiles para quien opera las campañas. Las segundas son las de tu negocio. Un buen reporte conecta las dos: cuánto se invirtió, cuántos contactos llegaron, cuántos se convirtieron en clientes y cuánto costó cada uno. Si tu agencia no puede decirte cuánto te cuesta un cliente, pregunta por qué.",
+          "**Revisa cómo se paga la pauta.** Lo más transparente es que la inversión publicitaria se cobre **directo a tu tarjeta** en Google y Meta, y el honorario de la agencia por separado. Si pagas una sola cantidad a la agencia y ella paga las plataformas, pide ver las facturas de Google y Meta: tienes derecho a saber cuánto de tu dinero llegó a los anuncios y cuánto se quedó en el camino."
+        ],
+      },
+      {
+        id: "minuto-11-15",
+        heading: "Minutes 11 to 15: is tracking reliable?",
+        headingEs: "Minutos 11 a 15: ¿la medición es confiable?",
+        body: [
+          "**Run a test.** Fill out your website's form or click the WhatsApp button, and ask your agency whether it showed up as a conversion. If they do not know, or take days to find out, tracking is not reliable, and every budget decision is being made blind.",
+          "**Ask for the search terms report** from your Google Ads campaign for last month. These are the real searches you paid for. If you see many that have nothing to do with what you sell (jobs, free, another city, another service), nobody is reviewing or adding negative keywords. And ask **what changed in the account last month and why**. An agency that works actively has a concrete answer."
+        ],
+        bodyEs: [
+          "**Haz una prueba.** Llena el formulario de tu página o haz clic en el botón de WhatsApp, y pregunta a tu agencia si apareció como conversión. Si no saben, o tardan días en saberlo, la medición no es confiable, y todas las decisiones de presupuesto se están tomando a ciegas.",
+          "**Pide el informe de términos de búsqueda** de tu campaña de Google Ads del último mes. Son las búsquedas reales por las que pagaste. Si ves muchas que no tienen nada que ver con lo que vendes (empleos, gratis, otra ciudad, otro servicio), nadie está revisando ni agregando palabras negativas. Y pregunta **qué cambió en la cuenta el último mes y por qué**. Una agencia que trabaja activamente tiene una respuesta concreta."
+        ],
+        diagram: {
+          kind: "table",
+          title: "The 15-minute review, in one table",
+          titleEs: "La revisión de 15 minutos, en una tabla",
+          note: "If two or more points fail, a serious conversation with your agency or an external audit before renewing is worthwhile.",
+          noteEs: "Si fallan dos o más puntos, vale la pena una conversación seria con tu agencia o una auditoría externa antes de renovar.",
+          columns: [
+            {
+              label: "Healthy sign",
+              labelEs: "Señal sana",
+            },
+            {
+              label: "Warning sign",
+              labelEs: "Señal de alerta",
+            }
+          ],
+          rows: [
+            {
+              label: "Account ownership",
+              labelEs: "Propiedad de cuentas",
+              cells: [
+                {
+                  text: "All in your name, agency with access.",
+                  textEs: "Todas a tu nombre, la agencia con acceso.",
+                },
+                {
+                  text: "Accounts or domain in the agency's name.",
+                  textEs: "Cuentas o dominio a nombre de la agencia.",
+                }
+              ],
+            },
+            {
+              label: "Report",
+              labelEs: "Reporte",
+              cells: [
+                {
+                  text: "Contacts, customers and cost per customer.",
+                  textEs: "Contactos, clientes y costo por cliente.",
+                },
+                {
+                  text: "Only impressions, reach and followers.",
+                  textEs: "Solo impresiones, alcance y seguidores.",
+                }
+              ],
+            },
+            {
+              label: "Ad spend payment",
+              labelEs: "Pago de pauta",
+              cells: [
+                {
+                  text: "Directly to your card, fee separate.",
+                  textEs: "Directo a tu tarjeta, honorario aparte.",
+                },
+                {
+                  text: "A single amount without seeing platform invoices.",
+                  textEs: "Un solo monto sin ver facturas de plataformas.",
+                }
+              ],
+            },
+            {
+              label: "Tracking",
+              labelEs: "Medición",
+              cells: [
+                {
+                  text: "Your test shows up as a conversion.",
+                  textEs: "Tu prueba aparece como conversión.",
+                },
+                {
+                  text: "Nobody knows whether it registered.",
+                  textEs: "Nadie sabe si se registró.",
+                }
+              ],
+            },
+            {
+              label: "Active management",
+              labelEs: "Gestión activa",
+              cells: [
+                {
+                  text: "Clean search terms and explained changes.",
+                  textEs: "Términos de búsqueda limpios y cambios explicados.",
+                },
+                {
+                  text: "Irrelevant searches and \"everything is the same\".",
+                  textEs: "Búsquedas irrelevantes y \"todo sigue igual\".",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "cuando-cambiar",
+        heading: "When it is time to switch",
+        headingEs: "Cuándo es momento de cambiar",
+        body: [
+          "Not every weak result is the agency's fault. If your team takes hours to reply to leads, if your offer is not competitive or if the budget is too small for your market, switching agencies will not fix it; first check [whether the problem is in the ads or in the follow-up](/blog/equipo-ventas-no-cierra-leads).",
+          "It is time to switch when **the accounts are not yours and the agency will not transfer them**, when after several months **nobody can tell you what a customer costs you**, when **you cannot see how much reaches the platforms**, or when you ask for changes and the answer is always to wait. If you are thinking of doing it in-house or with a freelancer, in [agency, freelancer or in-house team](/blog/agencia-o-freelancer-marketing) we compare the options honestly."
+        ],
+        bodyEs: [
+          "No todo resultado flojo es culpa de la agencia. Si tu equipo tarda horas en contestar los prospectos, si tu oferta no es competitiva o si el presupuesto es demasiado chico para tu mercado, cambiar de agencia no lo va a resolver; revisa antes [si el problema está en la pauta o en el seguimiento](/blog/equipo-ventas-no-cierra-leads).",
+          "Sí es momento de cambiar cuando **las cuentas no son tuyas y la agencia no quiere transferirlas**, cuando después de varios meses **nadie puede decirte cuánto te cuesta un cliente**, cuando **no puedes ver cuánto llega a las plataformas**, o cuando pides cambios y la respuesta siempre es esperar. Si estás pensando en hacerlo internamente o con un freelancer, en [agencia, freelancer o equipo interno](/blog/agencia-o-freelancer-marketing) comparamos las opciones con honestidad."
+        ],
+      },
+      {
+        id: "como-cambiar",
+        heading: "How to switch without losing what was built",
+        headingEs: "Cómo cambiar sin perder lo construido",
+        body: [
+          "**First secure ownership**: make sure every account and the domain are in your name, with your email, before announcing you are leaving. **Then ask for documentation**: which campaigns exist, which audiences, which conversions are tracked and how, which tags are installed on your site. **Do not delete anything**: paused campaigns and audiences keep history the next agency can use. And if you can, **overlap a few weeks** so the transition does not leave your business without ads.",
+          "If you want a professional second opinion before deciding, a [Google Ads audit](/blog/auditoria-google-ads-tijuana) reviews the account in depth with data, without relying on what either side says."
+        ],
+        bodyEs: [
+          "**Primero asegura la propiedad**: que todas las cuentas y el dominio queden a tu nombre, con tu correo, antes de avisar que te vas. **Después pide la documentación**: qué campañas existen, qué audiencias, qué conversiones se miden y cómo, qué etiquetas hay instaladas en tu sitio. **No borres nada**: las campañas y audiencias pausadas conservan historial que la siguiente agencia puede aprovechar. Y si puedes, **traslapa unas semanas** para que la transición no deje tu negocio sin anuncios.",
+          "Si quieres una segunda opinión profesional antes de decidir, una [auditoría de Google Ads](/blog/auditoria-google-ads-tijuana) revisa la cuenta a fondo con datos, sin depender de lo que diga ninguna de las dos partes."
+        ],
+      }
+    ],
+    gradient: "from-slate-800 to-zinc-950",
+    faq: [
+      {
+        q: "¿Cómo sé si mi agencia de marketing está funcionando?",
+        qEn: "How do I know whether my marketing agency is working?",
+        a: "Revisa cuatro cosas: que las cuentas de anuncios, analítica y el dominio estén a tu nombre; que el reporte hable de contactos, clientes y costo por cliente, no solo de alcance; que la pauta se cobre directo a tu tarjeta o puedas ver las facturas de las plataformas; y que una conversión de prueba aparezca registrada.",
+        aEn: "Check four things: that the ad accounts, analytics and domain are in your name; that the report covers contacts, customers and cost per customer, not just reach; that ad spend is charged directly to your card or you can see the platform invoices; and that a test conversion shows up as recorded.",
+      },
+      {
+        q: "¿La cuenta de Google Ads debe estar a mi nombre o al de la agencia?",
+        qEn: "Should the Google Ads account be in my name or the agency's?",
+        a: "A tu nombre, con la agencia como usuario con acceso. Si la cuenta es de la agencia, al cambiar pierdes el historial de campañas, audiencias y conversiones que pagaste por construir.",
+        aEn: "In your name, with the agency as a user with access. If the account belongs to the agency, when you switch you lose the campaign, audience and conversion history you paid to build.",
+      },
+      {
+        q: "¿Cómo debe cobrarse la inversión en anuncios?",
+        qEn: "How should ad spend be billed?",
+        a: "Lo más transparente es que Google y Meta cobren la pauta directo a tu tarjeta y la agencia facture su honorario por separado. Si pagas todo a la agencia, pide ver las facturas de las plataformas para saber cuánto llegó a los anuncios.",
+        aEn: "The most transparent setup is for Google and Meta to charge ad spend directly to your card and the agency to bill its fee separately. If you pay everything to the agency, ask to see the platform invoices to know how much reached the ads.",
+      },
+      {
+        q: "¿Qué debo pedir antes de cambiar de agencia?",
+        qEn: "What should I ask for before switching agencies?",
+        a: "Que todas las cuentas y el dominio queden a tu nombre, la documentación de campañas, audiencias, conversiones y etiquetas instaladas, y que no se borre nada. Si puedes, traslapa unas semanas para no quedarte sin anuncios.",
+        aEn: "That all accounts and the domain are put in your name, documentation of campaigns, audiences, conversions and installed tags, and that nothing is deleted. If you can, overlap a few weeks so you are not left without ads.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "audit marketing agency",
+        "switch marketing agency",
+        "agency not delivering results",
+        "google ads account ownership",
+        "how to evaluate an agency"
+      ],
+      keywordsEs: [
+        "auditar agencia de marketing",
+        "cambiar de agencia de marketing",
+        "mi agencia no da resultados",
+        "propiedad cuenta google ads",
+        "cómo evaluar una agencia"
+      ],
+    },
+  },
+  {
+    slug: "marketing-enero-gimnasios-clinicas-retencion",
+    title: "January Marketing for Gyms, Nutritionists and Clinics: How to Retain New Year's Resolution Customers",
+    titleEs: "Marketing en enero para gimnasios, nutriólogos y clínicas: cómo retener a los clientes de propósito de año nuevo",
+    category: "Marketing Strategy",
+    categoryEs: "Estrategia de Marketing",
+    excerpt: "January fills gyms, nutrition practices and aesthetic clinics; February empties them. What research says about who keeps their resolutions, why the first month decides retention, and a concrete plan so January's customer is still around in April.",
+    excerptEs: "Enero llena gimnasios, consultorios de nutrición y clínicas estéticas; febrero los vacía. Qué dice la investigación sobre quién mantiene sus propósitos, por qué el primer mes decide la retención, y un plan concreto para que el cliente de enero siga en abril.",
+    readingTime: 5,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "For a gym, a training studio, a nutritionist or an aesthetic clinic, January is the best month of the year to win customers and the worst to get complacent. Customers arrive motivated, pay, attend for two weeks and disappear. **Winning customers in January is easy; what defines the year is how many are still there in March.** The good news is that research on New Year's resolutions offers concrete clues about who keeps them, and almost all of them can be turned into service and communication decisions during the first month.",
+    ledeEs: "Para un gimnasio, un estudio de entrenamiento, un nutriólogo o una clínica de estética, enero es el mejor mes del año para captar clientes y el peor para confiarse. El cliente llega motivado, paga, asiste dos semanas y desaparece. **Captar en enero es fácil; lo que define el año es cuántos siguen en marzo.** La buena noticia es que la investigación sobre propósitos de año nuevo da pistas concretas sobre quién los mantiene, y casi todas se pueden convertir en decisiones de servicio y de comunicación durante el primer mes.",
+    sections: [
+      {
+        id: "lo-que-dice-la-investigacion",
+        heading: "What research says about resolutions",
+        headingEs: "Lo que dice la investigación sobre los propósitos",
+        body: [
+          "The largest recent study on the topic, published in 2020 in the journal PLOS ONE by researchers at Stockholm University, followed more than a thousand people who made New Year's resolutions for a year. **Physical health was the most common category, at 33% of main resolutions.** After a year, **55% considered themselves successful** at keeping their resolution.",
+          "The most useful finding for a business is another one: resolutions framed as **something to achieve** (\"start training three times a week\") had a **58.9% success rate**, versus **47.1%** for those framed as something to avoid (\"stop eating sugar\"). In addition, the group that received moderate support, with information and follow-up throughout the year, did better than the groups with no support and with extended support. Supporting without overwhelming is exactly what a health business can offer."
+        ],
+        bodyEs: [
+          "El estudio más grande reciente sobre el tema, publicado en 2020 en la revista PLOS ONE por investigadores de la Universidad de Estocolmo, siguió durante un año a más de mil personas que hicieron propósitos de año nuevo. **La salud física fue la categoría más común, con 33% de los propósitos principales.** Al año, **55% se consideraba exitoso** en mantener su propósito.",
+          "El hallazgo más útil para un negocio es otro: los propósitos planteados como **algo que se quiere lograr** (\"empezar a entrenar tres veces por semana\") tuvieron **58.9% de éxito**, contra **47.1%** de los planteados como algo que se quiere evitar (\"dejar de comer azúcar\"). Además, el grupo que recibió un apoyo moderado, con información y seguimiento a lo largo del año, tuvo mejores resultados que los grupos sin apoyo y con apoyo intensivo. Acompañar sin abrumar es exactamente lo que un negocio de salud puede ofrecer."
+        ],
+        chart: {
+          title: "Success after one year by how the resolution was framed",
+          titleEs: "Éxito al año según cómo se planteó el propósito",
+          source: "Oscarsson, Carlbring, Andersson and Rozental, \"A large-scale experiment on New Year's resolutions\", PLOS ONE, 2020. Sample of 1,066 participants; self-reported success after one year.",
+          sourceEs: "Oscarsson, Carlbring, Andersson y Rozental, \"A large-scale experiment on New Year's resolutions\", PLOS ONE, 2020. Muestra de 1,066 participantes; éxito autorreportado a un año.",
+          bars: [
+            { label: "Approach-oriented goal", labelEs: "Propósito de lograr algo", value: 58.9, display: "58.9%", displayEs: "58.9%" },
+            { label: "All participants", labelEs: "Todos los participantes", value: 55, display: "55%", displayEs: "55%" },
+            { label: "Avoidance-oriented goal", labelEs: "Propósito de evitar algo", value: 47.1, display: "47.1%", displayEs: "47.1%" },
+          ],
+        },
+      },
+      {
+        id: "el-primer-mes",
+        heading: "The first month decides retention",
+        headingEs: "El primer mes decide la retención",
+        body: [
+          "The January customer does not leave because the service is bad. They leave because **the habit did not have time to form** before motivation dropped. The first weeks are the riskiest, and they are exactly the weeks when many businesses are busiest serving newcomers and least attentive to who stopped coming.",
+          "That is why retention does not start in February with a promotion to bring them back; it starts **the day the customer signs up**. Three questions at sign-up change everything else: what exactly do you want to achieve? Which days and times can you really come? What made you stop coming the last time you tried? With those answers you can plan their first month, and you have a reason to write to them that is not a sale."
+        ],
+        bodyEs: [
+          "El cliente de enero no se va porque el servicio sea malo. Se va porque **el hábito no alcanzó a formarse** antes de que la motivación bajara. Las primeras semanas son las de mayor riesgo, y son justo las semanas en que muchos negocios están más ocupados atendiendo a los nuevos y menos atentos a quién dejó de venir.",
+          "Por eso la retención no empieza en febrero con una promoción para que regresen; empieza **el día que el cliente se inscribe**. Tres preguntas en la inscripción cambian todo lo demás: ¿qué quieres lograr, en concreto? ¿Qué días y horarios puedes venir de verdad? ¿Qué te hizo dejar de venir la última vez que lo intentaste? Con esas respuestas puedes planear su primer mes, y tienes un motivo para escribirle que no es una venta."
+        ],
+      },
+      {
+        id: "plan-de-30-dias",
+        heading: "A 30-day plan for the new customer",
+        headingEs: "Un plan de 30 días para el cliente nuevo",
+        body: [
+          "This plan works for gyms and studios, and adapts easily to nutrition and session-based aesthetic treatments. The key is that every contact **helps the customer achieve what they came for**."
+        ],
+        bodyEs: [
+          "Este plan funciona para gimnasios y estudios, y se adapta con facilidad a nutrición y a tratamientos estéticos por sesiones. La clave es que cada contacto **ayude al cliente a lograr lo que vino a buscar**."
+        ],
+        diagram: {
+          kind: "table",
+          title: "A January customer's first 30 days",
+          titleEs: "Los primeros 30 días de un cliente de enero",
+          note: "WhatsApp messages require the customer's consent and, if you use the API, carry a per-message cost. Adjust timing to your service.",
+          noteEs: "Los mensajes por WhatsApp requieren el consentimiento del cliente y, si usas la API, tienen costo por mensaje. Ajusta los tiempos a tu servicio.",
+          columns: [
+            {
+              label: "What to do",
+              labelEs: "Qué hacer",
+            },
+            {
+              label: "Why",
+              labelEs: "Para qué",
+            }
+          ],
+          rows: [
+            {
+              label: "Day 1",
+              labelEs: "Día 1",
+              cells: [
+                {
+                  text: "A welcome with their written goal, their schedule and the first appointment or class booked.",
+                  textEs: "Bienvenida con su objetivo escrito, sus horarios y la primera cita o clase agendada.",
+                },
+                {
+                  text: "Turning intention into a concrete plan.",
+                  textEs: "Convertir la intención en un plan concreto.",
+                }
+              ],
+            },
+            {
+              label: "Week 1",
+              labelEs: "Semana 1",
+              cells: [
+                {
+                  text: "A guided session: starting routine, meal plan or protocol explained.",
+                  textEs: "Una sesión de acompañamiento: rutina inicial, plan de alimentación o protocolo explicado.",
+                },
+                {
+                  text: "So they do not feel lost or intimidated.",
+                  textEs: "Que no se sienta perdido ni intimidado.",
+                }
+              ],
+            },
+            {
+              label: "Week 2",
+              labelEs: "Semana 2",
+              cells: [
+                {
+                  text: "A personal message if they missed an appointment or have not come in several days.",
+                  textEs: "Mensaje personal si faltó a una cita o lleva varios días sin venir.",
+                },
+                {
+                  text: "Catching dropout while it can still be reversed.",
+                  textEs: "Detectar el abandono cuando todavía se puede revertir.",
+                }
+              ],
+            },
+            {
+              label: "Week 3",
+              labelEs: "Semana 3",
+              cells: [
+                {
+                  text: "First progress check: weight, measurements, strength, photos with consent.",
+                  textEs: "Primera medición de avance: peso, medidas, fuerza, fotos con consentimiento.",
+                },
+                {
+                  text: "So they see results before motivation drops.",
+                  textEs: "Que vea resultados antes de que baje la motivación.",
+                }
+              ],
+            },
+            {
+              label: "Day 30",
+              labelEs: "Día 30",
+              cells: [
+                {
+                  text: "Goal review and a proposal for the next month or package.",
+                  textEs: "Revisión del objetivo y propuesta del siguiente mes o paquete.",
+                },
+                {
+                  text: "Renewing based on progress, not a promotion.",
+                  textEs: "Renovar con base en el avance, no en una promoción.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "la-comunicacion",
+        heading: "How to communicate in January without attracting the wrong customer",
+        headingEs: "Cómo comunicar en enero sin atraer al cliente equivocado",
+        body: [
+          "January advertising usually competes on price: \"free sign-up\", \"three months for the price of one\". It attracts volume, but also the least committed customer. **Communicate support, not the discount**: \"your plan for the first 30 days\", \"we will be with you until your first goal\". And frame the message as something to achieve, which is what works best according to the research: \"train three times a week\" instead of \"quit being sedentary\".",
+          "If you are a clinic or medical practice, remember that health services advertising has rules: no guaranteed results or promises you cannot verify. We explain them in [clinic marketing without breaking COFEPRIS rules](/blog/marketing-clinicas-especialidad-cofepris) and in [social media for doctors](/blog/redes-sociales-para-doctores)."
+        ],
+        bodyEs: [
+          "La publicidad de enero suele competir por precio: \"inscripción gratis\", \"tres meses al precio de uno\". Atrae volumen, pero también al cliente con menor compromiso. **Comunica el acompañamiento, no el descuento**: \"tu plan para los primeros 30 días\", \"te acompañamos hasta tu primera meta\". Y plantea el mensaje como algo que lograr, que es lo que mejor funciona según la investigación: \"entrena tres veces por semana\" en lugar de \"deja el sedentarismo\".",
+          "Si eres clínica o consultorio, recuerda que la publicidad de servicios de salud tiene reglas: nada de resultados garantizados ni promesas que no puedas comprobar. Lo explicamos en [marketing para clínicas sin violar COFEPRIS](/blog/marketing-clinicas-especialidad-cofepris) y en [redes sociales para doctores](/blog/redes-sociales-para-doctores)."
+        ],
+      },
+      {
+        id: "medir-retencion",
+        heading: "Measure retention, not just sign-ups",
+        headingEs: "Mide la retención, no solo las inscripciones",
+        body: [
+          "The number that matters in January is not how many signed up, but **how many of those who signed up in January are still active at 30, 60 and 90 days**. Calculate it every month for the January group and compare it with other months. If you improve 90-day retention from one in three people to one in two, your year changes more than with any acquisition campaign.",
+          "For that you need to know who comes and who stopped coming, without checking by hand. A booking or attendance system with automatic reminders does most of the work; the same ideas applied to missed appointments are in [how to reduce no-shows at your salon, spa or barbershop](/blog/citas-que-no-llegan-salon). And if February arrives slower than expected, [how to sell in the January slump](/blog/como-vender-en-la-cuesta-de-enero) has tactics that do not depend on discounts."
+        ],
+        bodyEs: [
+          "El número que importa en enero no es cuántos se inscribieron, sino **cuántos de los inscritos en enero siguen activos a los 30, 60 y 90 días**. Calcúlalo cada mes para el grupo de enero y compáralo con el de otros meses. Si mejoras la retención a 90 días de una de cada tres personas a una de cada dos, tu año cambia más que con cualquier campaña de captación.",
+          "Para eso necesitas saber quién viene y quién dejó de venir, sin revisarlo a mano. Un sistema de agenda o de control de asistencia con recordatorios automáticos hace la mayor parte del trabajo; las mismas ideas aplicadas a citas que no llegan están en [cómo reducir las inasistencias en tu salón, spa o barbería](/blog/citas-que-no-llegan-salon). Y si febrero llega más lento de lo que esperabas, en [cómo vender en la cuesta de enero](/blog/como-vender-en-la-cuesta-de-enero) hay tácticas que no dependen del descuento."
+        ],
+      }
+    ],
+    gradient: "from-slate-700 to-neutral-900",
+    vertical: "belleza-bienestar",
+    faq: [
+      {
+        q: "¿Cuántas personas mantienen sus propósitos de año nuevo?",
+        qEn: "How many people keep their New Year's resolutions?",
+        a: "En el estudio publicado en PLOS ONE en 2020, con más de mil participantes, el 55% se consideró exitoso al año. Los propósitos planteados como algo que lograr tuvieron 58.9% de éxito, contra 47.1% de los planteados como algo que evitar.",
+        aEn: "In the study published in PLOS ONE in 2020, with more than a thousand participants, 55% considered themselves successful after a year. Resolutions framed as something to achieve had a 58.9% success rate, versus 47.1% for those framed as something to avoid.",
+      },
+      {
+        q: "¿Cómo retener a los clientes que llegan en enero al gimnasio?",
+        qEn: "How do you retain customers who join the gym in January?",
+        a: "Con un plan para los primeros 30 días: objetivo escrito y horarios desde la inscripción, una sesión de acompañamiento la primera semana, un mensaje personal si deja de venir, una medición de avance en la tercera semana y una revisión del objetivo al mes para renovar con base en el progreso.",
+        aEn: "With a plan for the first 30 days: a written goal and schedule from sign-up, a guided session in the first week, a personal message if they stop coming, a progress check in the third week and a goal review after a month to renew based on progress.",
+      },
+      {
+        q: "¿Conviene ofrecer inscripción gratis en enero?",
+        qEn: "Is it worth offering free sign-up in January?",
+        a: "Atrae volumen, pero también clientes con menor compromiso. Suele funcionar mejor comunicar el acompañamiento y un plan concreto para el primer mes, y medir cuántos inscritos siguen activos a los 30, 60 y 90 días.",
+        aEn: "It attracts volume, but also less committed customers. Communicating support and a concrete first-month plan usually works better, along with measuring how many sign-ups are still active at 30, 60 and 90 days.",
+      },
+      {
+        q: "¿Qué métrica debe seguir un gimnasio o clínica después de enero?",
+        qEn: "Which metric should a gym or clinic track after January?",
+        a: "La retención del grupo de enero: cuántos de los inscritos en enero siguen activos a los 30, 60 y 90 días, comparada con otros meses. Mejorarla suele tener más impacto en el año que cualquier campaña de captación.",
+        aEn: "January cohort retention: how many of those who signed up in January are still active at 30, 60 and 90 days, compared with other months. Improving it usually has more impact on the year than any acquisition campaign.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "gym marketing january",
+        "gym member retention",
+        "new year resolution customers",
+        "nutritionist marketing",
+        "aesthetic clinic client retention"
+      ],
+      keywordsEs: [
+        "marketing para gimnasios enero",
+        "retener clientes gimnasio",
+        "propósitos de año nuevo clientes",
+        "marketing para nutriólogos",
+        "retención de clientes clínica estética"
+      ],
+    },
+  },
+  {
+    slug: "que-es-geo-aparecer-en-ia",
+    title: "What GEO (Generative Engine Optimization) Is and How to Get AI to Mention Your Business",
+    titleEs: "Qué es GEO (Generative Engine Optimization) y cómo hacer que la IA mencione a tu negocio",
+    category: "SEO",
+    categoryEs: "SEO",
+    excerpt: "More and more people ask ChatGPT, Gemini or Google's summaries instead of checking ten links. What GEO is, what the study that coined the term found about what makes a page appear in those answers, how it is like and unlike SEO, and what to do on your site.",
+    excerptEs: "Cada vez más gente le pregunta a ChatGPT, Gemini o a los resúmenes de Google en lugar de revisar diez enlaces. Qué es GEO, qué encontró el estudio que acuñó el término sobre qué hace que una página aparezca en esas respuestas, en qué se parece y en qué no al SEO, y qué hacer en tu sitio.",
+    readingTime: 5,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "For twenty years, showing up online meant showing up in Google's top ten results. Today a growing share of searches ends in **an answer written by artificial intelligence**: Google's AI summaries, ChatGPT, Gemini, Perplexity. That answer mentions a handful of businesses and sources, and not the rest. **GEO, Generative Engine Optimization, is the work of making your content the one those engines use and cite.** The term comes from a specific academic study, and what it found is more useful and less mysterious than what many \"GEO experts\" sell.",
+    ledeEs: "Durante veinte años, aparecer en internet significó aparecer en los diez resultados de Google. Hoy una parte creciente de las búsquedas termina en **una respuesta escrita por una inteligencia artificial**: los resúmenes con IA de Google, ChatGPT, Gemini, Perplexity. Esa respuesta menciona a unos cuantos negocios y fuentes, y al resto no. **GEO, Generative Engine Optimization, es el trabajo de que tu contenido sea el que esos motores usan y citan.** El término viene de un estudio académico concreto, y lo que encontró es más útil y menos misterioso de lo que venden muchos \"expertos en GEO\".",
+    sections: [
+      {
+        id: "de-donde-viene",
+        heading: "Where the term comes from",
+        headingEs: "De dónde viene el término",
+        body: [
+          "The term was coined by a paper from researchers at Princeton University and IIT Delhi, published in 2023 and accepted at KDD 2024, one of the main data science conferences. They built a set of about **10,000 queries** on different topics, called GEO-bench, and tested which changes to a page's content made a generative engine use and cite it more in its answers.",
+          "Their main conclusion: with the right changes, a page's visibility in a generative engine's answers can **increase by up to 40%**, and each strategy's effectiveness varies by topic. In other words, there is no universal trick, but there are things that work consistently and things that do not."
+        ],
+        bodyEs: [
+          "El término lo acuñó un artículo de investigadores de la Universidad de Princeton y del IIT de Delhi, publicado en 2023 y aceptado en KDD 2024, una de las conferencias principales de ciencia de datos. Construyeron un conjunto de unas **10,000 consultas** de distintos temas, llamado GEO-bench, y probaron qué cambios en el contenido de una página hacían que un motor generativo la usara y la citara más en sus respuestas.",
+          "Su conclusión principal: con los cambios correctos, la visibilidad de una página en las respuestas de un motor generativo puede **aumentar hasta 40%**, y la efectividad de cada estrategia varía según el tema. Es decir, no hay un truco universal, pero sí hay cosas que funcionan de forma consistente y cosas que no funcionan."
+        ],
+      },
+      {
+        id: "que-funciona",
+        heading: "What worked, and what did not",
+        headingEs: "Qué funcionó, y qué no",
+        body: [
+          "The strategies with the best results in the study have something in common: **they make content more verifiable**. Adding quotations from relevant sources increased visibility the most; adding concrete statistics and citing sources followed. Improving text fluency also helped. What did not work was the classic low-quality SEO tactic: **repeating keywords**, which actually performed worse than doing nothing.",
+          "The logic makes sense if you think about how a generative engine works: it looks for sources, extracts what it can state with backing and builds an answer. **A text full of adjectives gives it nothing to cite. A text with figures, dates, sources and concrete claims does.**"
+        ],
+        bodyEs: [
+          "Las estrategias con mejores resultados en el estudio tienen algo en común: **hacen el contenido más verificable**. Agregar citas textuales de fuentes relevantes fue la que más aumentó la visibilidad; le siguieron agregar estadísticas concretas y citar fuentes. Mejorar la fluidez del texto también ayudó. La que no funcionó fue la táctica clásica del SEO de baja calidad: **repetir palabras clave**, que de hecho rindió peor que no hacer nada.",
+          "La lógica tiene sentido si piensas en cómo trabaja un motor generativo: busca fuentes, extrae lo que puede afirmar con respaldo y arma una respuesta. **Un texto lleno de adjetivos no le da nada que citar. Un texto con cifras, fechas, fuentes y afirmaciones concretas, sí.**"
+        ],
+        chart: {
+          title: "Visibility in generative engine answers by strategy",
+          titleEs: "Visibilidad en respuestas de un motor generativo según la estrategia",
+          source: "Aggarwal et al., \"GEO: Generative Engine Optimization\", KDD 2024. Position-adjusted word count metric on GEO-bench; the baseline is unoptimized content.",
+          sourceEs: "Aggarwal et al., \"GEO: Generative Engine Optimization\", KDD 2024. Métrica de conteo de palabras ajustado por posición en GEO-bench; la base es el contenido sin optimizar.",
+          bars: [
+            { label: "Quotation addition", labelEs: "Agregar citas textuales", value: 27.2, display: "27.2", displayEs: "27.2" },
+            { label: "Statistics addition", labelEs: "Agregar estadísticas", value: 25.2, display: "25.2", displayEs: "25.2" },
+            { label: "Fluency optimization", labelEs: "Mejorar la fluidez", value: 24.7, display: "24.7", displayEs: "24.7" },
+            { label: "Cite sources", labelEs: "Citar fuentes", value: 24.6, display: "24.6", displayEs: "24.6" },
+            { label: "Unoptimized", labelEs: "Sin optimizar", value: 19.3, display: "19.3", displayEs: "19.3" },
+            { label: "Keyword stuffing", labelEs: "Repetir palabras clave", value: 17.7, display: "17.7", displayEs: "17.7" },
+          ],
+        },
+      },
+      {
+        id: "geo-y-seo",
+        heading: "GEO and SEO: how they are alike and how they differ",
+        headingEs: "GEO y SEO: en qué se parecen y en qué no",
+        body: [
+          "GEO does not replace [[SEO|seo]]; it builds on it. Generative engines that query the web in real time first need to **find** your page, and for that your site has to be crawlable and indexable, fast and well structured, just as for Google. If your content does not appear in any search engine, it is hard for an AI to use it as a source.",
+          "The difference is the goal. SEO aims for your page to rank high in a list; GEO aims for **a fragment of your page to be part of the answer**. That favors things traditional SEO did not reward as much: direct answers at the start of each section, clear definitions, figures with their source, explicit comparisons and FAQs worded the way people ask. In [how ChatGPT chooses whom to mention](/blog/como-recomienda-chatgpt-a-tu-negocio) we explain the local business side, and in [how Google evaluates your business](/blog/como-evalua-google-a-tu-negocio) what Google checks."
+        ],
+        bodyEs: [
+          "GEO no reemplaza al [[SEO|seo]]; se apoya en él. Los motores generativos que consultan la web en tiempo real necesitan primero **encontrar** tu página, y para eso tu sitio tiene que ser rastreable e indexable, rápido y bien estructurado, igual que para Google. Si tu contenido no aparece en ningún buscador, es difícil que una IA lo use como fuente.",
+          "La diferencia está en el objetivo. El SEO busca que tu página salga arriba en una lista; GEO busca que **un fragmento de tu página sea parte de la respuesta**. Eso favorece cosas que el SEO tradicional no premiaba tanto: respuestas directas al inicio de cada sección, definiciones claras, cifras con su fuente, comparaciones explícitas y preguntas frecuentes redactadas como la gente pregunta. En [cómo elige ChatGPT a quién mencionar](/blog/como-recomienda-chatgpt-a-tu-negocio) explicamos el lado de los negocios locales, y en [cómo evalúa Google a tu negocio](/blog/como-evalua-google-a-tu-negocio) lo que Google revisa."
+        ],
+      },
+      {
+        id: "que-hacer",
+        heading: "What to do on your site",
+        headingEs: "Qué hacer en tu sitio",
+        body: [
+          "These changes follow directly from what worked in the study and from how generative engines work. None is a trick; all of them make your content more useful to a person too."
+        ],
+        bodyEs: [
+          "Estos cambios se derivan directamente de lo que funcionó en el estudio y de cómo trabajan los motores generativos. Ninguno es un truco; todos hacen tu contenido más útil para una persona también."
+        ],
+        diagram: {
+          kind: "table",
+          title: "Content changes with the greatest GEO effect",
+          titleEs: "Cambios de contenido con mayor efecto en GEO",
+          note: "Based on the strategies evaluated by Aggarwal et al. (KDD 2024) and good practices for verifiable content. Whatever you invent or cannot back up can damage your credibility, with people and with engines.",
+          noteEs: "Basado en las estrategias evaluadas por Aggarwal et al. (KDD 2024) y en buenas prácticas de contenido verificable. Lo que inventes o no puedas sostener puede dañar tu credibilidad, con personas y con motores.",
+          columns: [
+            {
+              label: "What to do",
+              labelEs: "Qué hacer",
+            },
+            {
+              label: "Example",
+              labelEs: "Ejemplo",
+            }
+          ],
+          rows: [
+            {
+              label: "Figures with source and date",
+              labelEs: "Cifras con fuente y fecha",
+              cells: [
+                {
+                  text: "Replace adjectives with verifiable data.",
+                  textEs: "Sustituye adjetivos por datos verificables.",
+                },
+                {
+                  text: "\"According to INEGI, as of October 2026...\" instead of \"a huge market\".",
+                  textEs: "\"Según el INEGI, a octubre de 2026...\" en lugar de \"un mercado enorme\".",
+                }
+              ],
+            },
+            {
+              label: "Quotes from relevant sources",
+              labelEs: "Citas de fuentes relevantes",
+              cells: [
+                {
+                  text: "Quote an authority, a law or a study verbatim where relevant.",
+                  textEs: "Cita textualmente a una autoridad, una ley o un estudio cuando aplique.",
+                },
+                {
+                  text: "The text of a legal article, a line from an official statement.",
+                  textEs: "El texto de un artículo de ley, la frase de un comunicado oficial.",
+                }
+              ],
+            },
+            {
+              label: "Direct answer first",
+              labelEs: "Respuesta directa primero",
+              cells: [
+                {
+                  text: "Answer the question in the first paragraph and expand afterwards.",
+                  textEs: "Responde la pregunta en el primer párrafo y desarrolla después.",
+                },
+                {
+                  text: "\"It costs between X and Y, and what moves the price is...\"",
+                  textEs: "\"Cuesta entre X y Y, y lo que mueve el precio es...\"",
+                }
+              ],
+            },
+            {
+              label: "Real FAQs",
+              labelEs: "Preguntas frecuentes reales",
+              cells: [
+                {
+                  text: "Word them the way your customer types them, with complete answers.",
+                  textEs: "Redáctalas como las escribe tu cliente, con respuestas completas.",
+                },
+                {
+                  text: "\"How long does it take...?\", \"Is X or Y better?\"",
+                  textEs: "\"¿Cuánto tarda...?\", \"¿Conviene X o Y?\"",
+                }
+              ],
+            },
+            {
+              label: "Consistent business data",
+              labelEs: "Datos del negocio consistentes",
+              cells: [
+                {
+                  text: "Same name, address, hours and services on your site, Google and directories.",
+                  textEs: "Mismo nombre, dirección, horario y servicios en tu sitio, Google y directorios.",
+                },
+                {
+                  text: "What AI reads in one place must match what it reads in another.",
+                  textEs: "Lo que la IA lee en un lugar debe coincidir con lo que lee en otro.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "como-medir",
+        heading: "How to know whether it is working",
+        headingEs: "Cómo saber si está funcionando",
+        body: [
+          "GEO does not yet have a dashboard as mature as Google Search Console, but you can measure the basics. **Ask yourself**: once a month, ask ChatGPT, Gemini and Perplexity the questions your customer would ask, in your city and language, and note whether you appear and which source they cite. **Check your analytics**: traffic arriving from chatgpt.com, perplexity.ai and other assistants shows up as referral traffic in Google Analytics. **And ask new customers how they found you**; more and more will answer \"I asked the AI\".",
+          "A warning: distrust anyone who guarantees you will appear in ChatGPT. Generative engines change, their answers vary from one query to the next, and nobody controls what they cite. What you can control is having **the clearest, most verifiable and most useful content on your topic in your area**. It is what always worked for people, and now it works for machines too."
+        ],
+        bodyEs: [
+          "GEO todavía no tiene un tablero tan maduro como el de Google Search Console, pero puedes medir lo básico. **Pregunta tú mismo**: haz a ChatGPT, Gemini y Perplexity las preguntas que haría tu cliente, en tu ciudad y en tu idioma, una vez al mes, y anota si apareces y qué fuente citan. **Revisa tu analítica**: el tráfico que llega desde chatgpt.com, perplexity.ai y otros asistentes aparece como referencia en Google Analytics. **Y pregunta a tus clientes nuevos cómo te encontraron**; cada vez más van a responder \"se lo pregunté a la IA\".",
+          "Una advertencia: desconfía de quien te garantice aparecer en ChatGPT. Los motores generativos cambian, sus respuestas varían entre una consulta y otra, y nadie controla qué citan. Lo que sí puedes controlar es tener **el contenido más claro, verificable y útil sobre tu tema en tu zona**. Es lo mismo que siempre funcionó para la gente, y ahora también funciona para las máquinas."
+        ],
+      }
+    ],
+    gradient: "from-neutral-700 to-stone-900",
+    faq: [
+      {
+        q: "¿Qué es GEO?",
+        qEn: "What is GEO?",
+        a: "GEO, Generative Engine Optimization, es el trabajo de que tu contenido sea usado y citado en las respuestas que generan motores de IA como ChatGPT, Gemini, Perplexity o los resúmenes con IA de Google. El término viene de un estudio de Princeton y el IIT de Delhi aceptado en KDD 2024.",
+        aEn: "GEO, Generative Engine Optimization, is the work of making your content used and cited in the answers generated by AI engines such as ChatGPT, Gemini, Perplexity or Google's AI summaries. The term comes from a Princeton and IIT Delhi study accepted at KDD 2024.",
+      },
+      {
+        q: "¿Qué hace que la IA cite una página?",
+        qEn: "What makes AI cite a page?",
+        a: "En el estudio que acuñó el término, las estrategias que más aumentaron la visibilidad fueron agregar citas textuales de fuentes relevantes, agregar estadísticas y citar fuentes. Repetir palabras clave rindió peor que no optimizar. En general, la IA cita lo que puede verificar.",
+        aEn: "In the study that coined the term, the strategies that most increased visibility were adding quotations from relevant sources, adding statistics and citing sources. Repeating keywords performed worse than not optimizing. In general, AI cites what it can verify.",
+      },
+      {
+        q: "¿GEO reemplaza al SEO?",
+        qEn: "Does GEO replace SEO?",
+        a: "No. Los motores generativos que consultan la web necesitan encontrar tu página primero, así que la base técnica del SEO sigue siendo necesaria. GEO agrega un objetivo distinto: que un fragmento de tu contenido forme parte de la respuesta, lo que favorece respuestas directas, cifras con fuente y preguntas frecuentes bien redactadas.",
+        aEn: "No. Generative engines that query the web need to find your page first, so SEO's technical foundation is still necessary. GEO adds a different goal: having a fragment of your content become part of the answer, which favors direct answers, sourced figures and well-written FAQs.",
+      },
+      {
+        q: "¿Alguien puede garantizar que aparezca en ChatGPT?",
+        qEn: "Can anyone guarantee I will appear in ChatGPT?",
+        a: "No. Las respuestas de los motores generativos varían entre consultas y cambian con el tiempo, y nadie controla qué citan. Lo que sí se puede hacer es tener el contenido más claro, verificable y útil sobre tu tema en tu zona.",
+        aEn: "No. Generative engine answers vary between queries and change over time, and nobody controls what they cite. What can be done is having the clearest, most verifiable and most useful content on your topic in your area.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "what is geo",
+        "generative engine optimization",
+        "appear in chatgpt answers",
+        "seo for ai search",
+        "ai answer visibility"
+      ],
+      keywordsEs: [
+        "qué es geo",
+        "generative engine optimization",
+        "aparecer en chatgpt",
+        "seo para inteligencia artificial",
+        "posicionamiento en respuestas de ia"
+      ],
+    },
+  },
+  {
+    slug: "agentes-ia-whatsapp-costos-reales-mexico",
+    title: "AI Agents on WhatsApp for Small Businesses: The Real Costs in 2027 and When They Pay Off",
+    titleEs: "Agentes de IA en WhatsApp para pymes: los costos reales en 2027 y cuándo sí convienen",
+    category: "Automation",
+    categoryEs: "Automatización",
+    excerpt: "An AI agent answering WhatsApp has four costs, not one: what Meta charges per message since October 2026, what the platform charges, what the AI model costs and the human time that does not go away. How to calculate them with your volume and how to tell whether they pay for themselves.",
+    excerptEs: "Un agente de IA que contesta WhatsApp tiene cuatro costos, no uno: lo que cobra Meta por mensaje desde octubre de 2026, lo que cobra la plataforma, lo que cuesta el modelo de IA y el tiempo humano que no desaparece. Cómo calcularlos con tu volumen y cómo saber si se pagan solos.",
+    readingTime: 6,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "Providers of AI agents for WhatsApp usually advertise a monthly price, and it is almost never the real cost. **An agent answering on WhatsApp has four cost layers**: Meta charges per message once you use the WhatsApp Business platform, and since October 2026 for service messages too; the platform connecting everything charges its subscription; the AI model charges by usage; and a person still handles whatever the agent does not resolve. This guide helps you calculate all four with your real volume, and decide with numbers whether it is worth it or whether the free app and some good quick replies are enough.",
+    ledeEs: "Los proveedores de agentes de IA para WhatsApp suelen anunciar un precio mensual, y casi nunca es el costo real. **Un agente que contesta por WhatsApp tiene cuatro capas de costo**: Meta cobra por mensaje desde que se usa la plataforma de WhatsApp Business, y desde octubre de 2026 también por los mensajes de servicio; la plataforma que conecta todo cobra su suscripción; el modelo de IA cobra por uso; y una persona sigue atendiendo lo que el agente no resuelve. Esta guía te ayuda a calcular las cuatro con tu volumen real, y a decidir con números si te conviene o si te basta con la app gratuita y unas buenas respuestas rápidas.",
+    sections: [
+      {
+        id: "app-o-api",
+        heading: "First: an agent needs the API, not the app",
+        headingEs: "Primero: un agente necesita la API, no la app",
+        body: [
+          "The free WhatsApp Business app allows quick replies, a welcome message, an away message and a catalog, but **it does not allow connecting an AI agent** that answers on its own. For that you need the WhatsApp Business platform, the [[API|whatsapp-api]], through a provider. It is the same requirement for having several people answer the same number from a shared inbox. We explain the difference between the two in [WhatsApp Business API](/blog/whatsapp-business-api)."
+        ],
+        bodyEs: [
+          "La app gratuita de WhatsApp Business permite respuestas rápidas, mensaje de bienvenida, mensaje de ausencia y catálogo, pero **no permite conectar un agente de IA** que conteste solo. Para eso se necesita la plataforma de WhatsApp Business, la [[API|whatsapp-api]], a través de un proveedor. Es el mismo requisito para tener a varias personas contestando el mismo número desde una bandeja compartida. La diferencia entre las dos la explicamos en [WhatsApp Business API](/blog/whatsapp-business-api)."
+        ],
+      },
+      {
+        id: "las-cuatro-capas",
+        heading: "The four cost layers",
+        headingEs: "Las cuatro capas de costo",
+        body: [
+          "**1. Meta.** With the API, Meta charges per message by category. Since October 2026 service messages, the replies to a customer who wrote to you, count too. According to rate tables cited by platform providers, in Mexico a service message costs around **US$0.0085**, the same as a utility template such as a confirmation or reminder, and marketing templates rose to about **US$0.0397**. These are Meta's list prices; your provider may add commission and taxes. The details are in [WhatsApp now charges for replies](/blog/whatsapp-cobra-mensajes-de-servicio).",
+          "**2. The platform.** This is the provider connecting WhatsApp to the agent, your calendar, your CRM and your team's inbox. It usually charges a monthly subscription that depends on users, conversations or features. **3. The AI model.** Every reply the agent generates consumes capacity from a language model, which is charged by usage. Some platforms include it in their price and others charge it separately; always ask which is your case and what happens if you exceed a limit.",
+          "**4. Human time.** This is the layer providers leave out of the quote. Someone has to write and maintain the information the agent uses, review conversations, handle what the agent hands off and correct it when it gets things wrong. A well-built agent cuts that time a lot, but **not to zero**, and if nobody maintains it, it goes out of date within weeks."
+        ],
+        bodyEs: [
+          "**1. Meta.** Con la API, Meta cobra por mensaje según su categoría. Desde octubre de 2026 los mensajes de servicio, las respuestas a un cliente que te escribió, también cuentan. Según las tablas de tarifas que citan proveedores de la plataforma, en México un mensaje de servicio cuesta alrededor de **US$0.0085**, igual que una plantilla de utilidad, como una confirmación o un recordatorio, y las plantillas de marketing subieron a cerca de **US$0.0397**. Son precios de lista de Meta; tu proveedor puede sumar comisión e impuestos. El detalle está en [WhatsApp ya cobra por responder](/blog/whatsapp-cobra-mensajes-de-servicio).",
+          "**2. La plataforma.** Es el proveedor que conecta WhatsApp con el agente, tu agenda, tu CRM y la bandeja de tu equipo. Normalmente cobra una suscripción mensual que depende de usuarios, conversaciones o funciones. **3. El modelo de IA.** Cada respuesta que genera el agente consume capacidad de un modelo de lenguaje, que se cobra por uso. Algunas plataformas lo incluyen en su precio y otras lo cobran aparte; pregunta siempre cuál es tu caso y qué pasa si excedes un límite.",
+          "**4. El tiempo humano.** Es la capa que los proveedores no ponen en la cotización. Alguien tiene que escribir y mantener la información que usa el agente, revisar conversaciones, atender lo que el agente deriva y corregir cuando se equivoca. Un agente bien hecho reduce mucho ese tiempo, pero **no lo lleva a cero**, y si nadie lo mantiene, se desactualiza en semanas."
+        ],
+      },
+      {
+        id: "calculalo",
+        heading: "Calculate it with your volume",
+        headingEs: "Calcúlalo con tu volumen",
+        body: [
+          "An example to see the mechanics, with assumptions you should replace with your own. Suppose a business receives **1,500 conversations a month**, averaging **6 business replies** per conversation, plus **1,000 appointment reminders**. That is 9,000 service messages and 1,000 utility templates: 10,000 messages at about US$0.0085, around **US$85 a month in Meta fees**, before the provider's commission and taxes.",
+          "Add the platform subscription and the model cost, which depend on the provider you choose, plus human time. Now compare it with what it solves: if the agent answers at night and on weekends, and that brings you even **a few appointments or sales a month you lose today**, for most clinics, professional services and businesses with a medium or high ticket, the number pays for itself. For a business with a low ticket and few messages, maybe not."
+        ],
+        bodyEs: [
+          "Un ejemplo para ver la mecánica, con supuestos que debes reemplazar por los tuyos. Supón un negocio que recibe **1,500 conversaciones al mes**, con un promedio de **6 respuestas del negocio** por conversación, más **1,000 recordatorios** de cita. Son 9,000 mensajes de servicio y 1,000 plantillas de utilidad: 10,000 mensajes a unos US$0.0085, alrededor de **US$85 al mes en tarifas de Meta**, antes de comisiones e impuestos del proveedor.",
+          "A eso súmale la suscripción de la plataforma y el costo del modelo, que dependen del proveedor que elijas, y el tiempo humano. Ahora compáralo con lo que resuelve: si el agente atiende de noche y en fin de semana, y eso te trae aunque sea **unas pocas citas o ventas al mes que hoy pierdes**, para la mayoría de las clínicas, servicios profesionales y negocios con ticket medio o alto, el número se paga solo. Para un negocio con ticket bajo y pocos mensajes, quizá no."
+        ],
+        diagram: {
+          kind: "table",
+          title: "Costs of an AI agent on WhatsApp",
+          titleEs: "Costos de un agente de IA en WhatsApp",
+          note: "Meta rates for Mexico according to tables cited by platform providers from October 2026; platform and model prices vary by provider. Check your invoice.",
+          noteEs: "Tarifas de Meta para México según las tablas citadas por proveedores de la plataforma a partir de octubre de 2026; los precios de plataforma y modelo varían por proveedor. Verifica tu factura.",
+          columns: [
+            {
+              label: "How it is charged",
+              labelEs: "Cómo se cobra",
+            },
+            {
+              label: "What to ask the provider",
+              labelEs: "Qué preguntar al proveedor",
+            }
+          ],
+          rows: [
+            {
+              label: "Meta",
+              labelEs: "Meta",
+              cells: [
+                {
+                  text: "Per message: service and utility ≈ US$0.0085, marketing ≈ US$0.0397.",
+                  textEs: "Por mensaje: servicio y utilidad ≈ US$0.0085, marketing ≈ US$0.0397.",
+                },
+                {
+                  text: "Do you pass Meta's fee through as is or with a commission?",
+                  textEs: "¿Me cobran la tarifa de Meta tal cual o con comisión?",
+                }
+              ],
+            },
+            {
+              label: "Platform",
+              labelEs: "Plataforma",
+              cells: [
+                {
+                  text: "Monthly subscription by users, conversations or features.",
+                  textEs: "Suscripción mensual por usuarios, conversaciones o funciones.",
+                },
+                {
+                  text: "What is included and what happens if my volume grows?",
+                  textEs: "¿Qué incluye y qué pasa si crece mi volumen?",
+                }
+              ],
+            },
+            {
+              label: "AI model",
+              labelEs: "Modelo de IA",
+              cells: [
+                {
+                  text: "By usage, included or separate.",
+                  textEs: "Por uso, incluido o aparte.",
+                },
+                {
+                  text: "Is it included? Is there a limit? What happens to my data?",
+                  textEs: "¿Está incluido? ¿Hay límite? ¿Qué pasa con mis datos?",
+                }
+              ],
+            },
+            {
+              label: "Human time",
+              labelEs: "Tiempo humano",
+              cells: [
+                {
+                  text: "Hours to maintain, review and handle handoffs.",
+                  textEs: "Horas para mantener, revisar y atender lo derivado.",
+                },
+                {
+                  text: "Who updates the agent's information and how often?",
+                  textEs: "¿Quién actualiza la información del agente y cada cuánto?",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "cuando-conviene",
+        heading: "When it pays off, and when it does not",
+        headingEs: "Cuándo sí conviene, y cuándo no",
+        body: [
+          "**It pays off** when you receive many messages with repetitive questions, when you lose customers because they write after hours, when each customer is worth enough that one extra sale a month pays for the system, and when you have clear information the agent can use: prices, hours, services, preparation, policies. Clinics, labs, professional services, real estate agencies and appointment-based businesses usually fall here; in [how to automate appointments at clinics and labs](/blog/automatizar-citas-ia-clinicas-laboratorios) we develop that case.",
+          "**It does not pay off yet** when you receive few messages and answer them well, when your information changes every day and nobody will maintain it, or when every conversation requires expert judgment. In those cases, the free app with good quick replies and a clear response rule gives you almost all the benefit without the cost. And in no case should an agent give diagnoses, legal advice or promise what your business cannot deliver; we explain it in [AI agents for business: where they fail](/blog/agentes-de-ia-para-negocios)."
+        ],
+        bodyEs: [
+          "**Conviene** cuando recibes muchos mensajes con preguntas repetitivas, cuando pierdes clientes porque escriben fuera de horario, cuando cada cliente vale lo suficiente para que una venta extra al mes pague el sistema, y cuando tienes información clara que el agente puede usar: precios, horarios, servicios, preparación, políticas. Clínicas, laboratorios, servicios profesionales, inmobiliarias y negocios con agenda suelen estar aquí; en [cómo automatizar citas en clínicas y laboratorios](/blog/automatizar-citas-ia-clinicas-laboratorios) desarrollamos ese caso.",
+          "**No conviene todavía** cuando recibes pocos mensajes y los contestas bien, cuando tu información cambia todos los días y nadie la va a mantener, o cuando cada conversación requiere criterio experto. En esos casos, la app gratuita con buenas respuestas rápidas y una regla de respuesta clara te da casi todo el beneficio sin el costo. Y en ningún caso un agente debe dar diagnósticos, asesoría legal o prometer lo que tu negocio no puede cumplir; lo explicamos en [agentes de IA para negocios: dónde fallan](/blog/agentes-de-ia-para-negocios)."
+        ],
+      },
+      {
+        id: "antes-de-contratar",
+        heading: "Before signing up",
+        headingEs: "Antes de contratar",
+        body: [
+          "Ask the provider for a **test with your real conversations**, not a demo script. Check how it hands off to a person and how fast. Ask **where conversations are stored**, who has access and what the model provider does with the data, especially if you handle sensitive customer information. And make sure **the WhatsApp number and the conversations are yours**: if you switch providers, you must be able to take both with you.",
+          "That last condition applies to any AI connection with your systems: it should not depend on a single provider. We explain it in [connecting AI to your business without being tied to one provider](/blog/conectar-ia-sin-amarrarte-a-un-proveedor)."
+        ],
+        bodyEs: [
+          "Pide al proveedor una **prueba con tus conversaciones reales**, no con un guion de demostración. Revisa cómo deriva a una persona y qué tan rápido. Pregunta **dónde se guardan las conversaciones**, quién tiene acceso y qué hace el proveedor del modelo con los datos, sobre todo si manejas información sensible de tus clientes. Y asegúrate de que **el número de WhatsApp y las conversaciones sean tuyos**: si cambias de proveedor, debes poder llevarte ambos.",
+          "Esa última condición aplica a cualquier conexión de IA con tus sistemas: que no dependa de un solo proveedor. Lo explicamos en [conectar la IA a tu negocio sin quedar amarrado a un proveedor](/blog/conectar-ia-sin-amarrarte-a-un-proveedor)."
+        ],
+      }
+    ],
+    gradient: "from-stone-800 to-neutral-950",
+    faq: [
+      {
+        q: "¿Cuánto cuesta un agente de IA en WhatsApp?",
+        qEn: "How much does an AI agent on WhatsApp cost?",
+        a: "Tiene cuatro capas: lo que cobra Meta por mensaje (en México, alrededor de US$0.0085 por mensaje de servicio o utilidad y cerca de US$0.0397 por plantilla de marketing, según las tablas que citan proveedores), la suscripción de la plataforma, el uso del modelo de IA y el tiempo humano para mantenerlo y atender lo que deriva. Calcúlalo con tu volumen real.",
+        aEn: "It has four layers: what Meta charges per message (in Mexico, around US$0.0085 per service or utility message and about US$0.0397 per marketing template, according to tables cited by providers), the platform subscription, AI model usage and the human time to maintain it and handle handoffs. Calculate it with your real volume.",
+      },
+      {
+        q: "¿Puedo poner un agente de IA en la app gratuita de WhatsApp Business?",
+        qEn: "Can I put an AI agent on the free WhatsApp Business app?",
+        a: "No. Para conectar un agente que conteste solo se necesita la plataforma de WhatsApp Business, la API, a través de un proveedor. La app gratuita permite respuestas rápidas, mensajes de bienvenida y ausencia, y catálogo.",
+        aEn: "No. To connect an agent that answers on its own you need the WhatsApp Business platform, the API, through a provider. The free app allows quick replies, welcome and away messages, and a catalog.",
+      },
+      {
+        q: "¿WhatsApp cobra por responder a un cliente?",
+        qEn: "Does WhatsApp charge for replying to a customer?",
+        a: "Con la API, sí: desde octubre de 2026 los mensajes de servicio también tienen costo. Con la app gratuita en un celular, no hay cobro por mensaje.",
+        aEn: "With the API, yes: since October 2026 service messages also have a cost. With the free app on a phone, there is no per-message charge.",
+      },
+      {
+        q: "¿Cuándo conviene un agente de IA para un negocio pequeño?",
+        qEn: "When does an AI agent make sense for a small business?",
+        a: "Cuando recibes muchos mensajes repetitivos, pierdes clientes que escriben fuera de horario, cada cliente vale lo suficiente para que una venta extra pague el sistema y tienes información clara y actualizada que el agente pueda usar. Si recibes pocos mensajes, la app gratuita con buenas respuestas rápidas suele bastar.",
+        aEn: "When you receive many repetitive messages, lose customers who write after hours, each customer is worth enough that one extra sale pays for the system and you have clear, up-to-date information the agent can use. If you receive few messages, the free app with good quick replies is usually enough.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "whatsapp ai agent cost",
+        "whatsapp chatbot price mexico",
+        "whatsapp business api pricing 2027",
+        "ai customer service small business",
+        "whatsapp per message cost mexico"
+      ],
+      keywordsEs: [
+        "agente de ia whatsapp costo",
+        "chatbot whatsapp precio méxico",
+        "whatsapp business api costo 2027",
+        "ia para atención a clientes pyme",
+        "cuánto cobra whatsapp por mensaje"
+      ],
+    },
+  },
+  {
+    slug: "calendario-contenido-negocios-locales",
+    title: "2027 Content Calendar for Local Businesses: What to Post Each Month Without Improvising",
+    titleEs: "Calendario de contenido 2027 para negocios locales: qué publicar cada mes sin improvisar",
+    category: "Marketing Strategy",
+    categoryEs: "Estrategia de Marketing",
+    excerpt: "Almost every business's problem on social media is not a lack of ideas, it is a lack of system. How to build a calendar you can actually keep: content pillars, a realistic rhythm, batch production, the 2027 dates that matter in Mexico and Baja California, and how to reuse each piece.",
+    excerptEs: "El problema de casi todos los negocios en redes no es la falta de ideas, es la falta de sistema. Cómo armar un calendario que se pueda cumplir: pilares de contenido, un ritmo realista, producción por lotes, las fechas de 2027 que sí importan en México y Baja California, y cómo reutilizar cada pieza.",
+    readingTime: 6,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "January starts with the urge to post every day, and by February the profile has not moved in three weeks. It is not a lack of discipline: it is that **posting without a system forces you to decide what to post every day**, and that daily decision is what gets abandoned. A content calendar is not a list of pretty dates; it is a system that answers in advance what you will post, when, in what format and who does it. This guide helps you build one that **a local business can keep all year**, with the 2027 dates that matter and a way of producing that does not eat your week.",
+    ledeEs: "Enero arranca con ganas de publicar todos los días, y para febrero el perfil lleva tres semanas sin moverse. No es falta de disciplina: es que **publicar sin sistema obliga a decidir qué publicar cada día**, y esa decisión diaria es la que se abandona. Un calendario de contenido no es una lista de fechas bonitas; es un sistema que responde de antemano qué vas a publicar, cuándo, en qué formato y quién lo hace. Esta guía te ayuda a armar uno que **un negocio local pueda cumplir todo el año**, con las fechas de 2027 que sí importan y una forma de producir que no te coma la semana.",
+    sections: [
+      {
+        id: "pilares",
+        heading: "Start with three or four pillars, not dates",
+        headingEs: "Empieza por tres o cuatro pilares, no por fechas",
+        body: [
+          "A content pillar is a type of post that repeats and has a commercial purpose. With three or four pillars, you never run out of things to post, because each week you only choose which piece from each pillar is up. For most local businesses these work: **showing real work** (products, projects, before and after, the team doing what it does), **answering questions** (the questions you get on WhatsApp, answered once for everyone), **social proof** (reviews, authorized testimonials, cases) and **offer and season** (what you sell this month and why now).",
+          "The proportion matters. If everything is an offer, the profile looks like a promotions catalog and people stop watching. If nothing is an offer, the content entertains but does not sell. A reasonable starting point is for **most content to show and solve, and a smaller part to sell directly**; adjust based on what you see generating messages."
+        ],
+        bodyEs: [
+          "Un pilar de contenido es un tipo de publicación que se repite y que tiene un propósito comercial. Con tres o cuatro pilares, nunca te quedas sin qué publicar, porque cada semana solo eliges qué pieza de cada pilar toca. Para la mayoría de los negocios locales funcionan estos: **mostrar el trabajo real** (productos, proyectos, antes y después, el equipo haciendo lo que hace), **resolver dudas** (las preguntas que te hacen por WhatsApp, respondidas una vez para todos), **prueba social** (reseñas, testimonios autorizados, casos) y **oferta y temporada** (lo que vendes este mes y por qué ahora).",
+          "La proporción importa. Si todo es oferta, el perfil parece un catálogo de promociones y la gente deja de verlo. Si nada es oferta, el contenido entretiene pero no vende. Un punto de partida razonable es que **la mayoría del contenido muestre y resuelva, y una parte menor venda directamente**; ajusta según lo que veas que genera mensajes."
+        ],
+      },
+      {
+        id: "ritmo",
+        heading: "A rhythm you can sustain",
+        headingEs: "Un ritmo que puedas sostener",
+        body: [
+          "**Three posts a week all year are worth more than ten a week for a month.** Consistency tells your customer, and the algorithm, that the business is alive. Set a rhythm based on your real capacity: who will film, who will edit, who will post and reply. If the answer to everything is \"me\", start with two or three pieces a week on a single network.",
+          "**Produce in batches.** Instead of filming something every day, set aside half a day every two weeks or once a month to film and photograph everything for the period. With a simple script for each pillar, one session gives you material for several weeks. What takes the most time is not filming, it is deciding what to film; the calendar settles that before the session. If you want to improve quality without hiring a team, in [how to edit social videos like a pro](/blog/editar-videos-para-redes-como-pro) we give the method."
+        ],
+        bodyEs: [
+          "**Tres publicaciones a la semana durante todo el año valen más que diez a la semana durante un mes.** La constancia le dice a tu cliente, y al algoritmo, que el negocio está vivo. Define un ritmo según tu capacidad real: quién va a grabar, quién va a editar, quién va a publicar y contestar. Si la respuesta a todo es \"yo\", empieza con dos o tres piezas a la semana en una sola red.",
+          "**Produce por lotes.** En lugar de grabar algo cada día, dedica medio día cada dos semanas o una vez al mes a grabar y fotografiar todo lo del periodo. Con un guion sencillo para cada pilar, en una sesión sacas material para varias semanas. Lo que más tiempo consume no es grabar, es decidir qué grabar; el calendario resuelve eso antes de la sesión. Si quieres mejorar la calidad sin contratar un equipo, en [cómo editar videos para redes como profesional](/blog/editar-videos-para-redes-como-pro) damos el método."
+        ],
+      },
+      {
+        id: "fechas-2027",
+        heading: "The 2027 dates that actually matter",
+        headingEs: "Las fechas de 2027 que sí importan",
+        body: [
+          "Not every date on the calendar works for every business. Posting for Lawyers' Day if you sell cakes adds nothing. Choose only the dates when **your customer buys differently**, and plan content weeks in advance, not on the day. These are the fixed or already known 2027 dates with the most commercial weight in Mexico and Baja California; dates for campaigns such as Hot Sale and Buen Fin are announced by their organizers during the year."
+        ],
+        bodyEs: [
+          "No todas las fechas del calendario le sirven a todos los negocios. Publicar por el Día del Abogado si vendes pasteles no aporta nada. Elige solo las fechas en que **tu cliente compra distinto**, y planea el contenido con semanas de anticipación, no el mismo día. Estas son las fechas fijas o ya conocidas de 2027 con más peso comercial en México y en Baja California; las fechas de campañas como el Hot Sale y el Buen Fin las anuncian sus organizadores durante el año."
+        ],
+        diagram: {
+          kind: "table",
+          title: "2027 commercial dates and who they matter for",
+          titleEs: "Fechas comerciales de 2027 y para quién pesan",
+          note: "Fixed calendar dates or calculated for 2027. Ensenada's Carnival, the Fiestas de la Vendimia and other regional events publish their exact dates each year; confirm them with the organizers.",
+          noteEs: "Fechas fijas del calendario o calculadas para 2027. El Carnaval de Ensenada, las Fiestas de la Vendimia y otros eventos regionales publican sus fechas exactas cada año; confírmalas con los organizadores.",
+          columns: [
+            {
+              label: "Date",
+              labelEs: "Fecha",
+            },
+            {
+              label: "Who it matters for",
+              labelEs: "Para quién pesa",
+            }
+          ],
+          rows: [
+            {
+              label: "New Year's resolutions",
+              labelEs: "Propósitos de año nuevo",
+              cells: [
+                {
+                  text: "January",
+                  textEs: "Enero",
+                },
+                {
+                  text: "Gyms, nutrition, clinics, courses, business services with new budgets.",
+                  textEs: "Gimnasios, nutrición, clínicas, cursos, servicios a empresas con presupuesto nuevo.",
+                }
+              ],
+            },
+            {
+              label: "Three Kings' Day",
+              labelEs: "Día de Reyes",
+              cells: [
+                {
+                  text: "January 6",
+                  textEs: "6 de enero",
+                },
+                {
+                  text: "Bakeries, toy stores, restaurants.",
+                  textEs: "Panaderías, jugueterías, restaurantes.",
+                }
+              ],
+            },
+            {
+              label: "Valentine's Day",
+              labelEs: "San Valentín",
+              cells: [
+                {
+                  text: "February 14 (Sunday)",
+                  textEs: "14 de febrero (domingo)",
+                },
+                {
+                  text: "Restaurants, florists, jewelers, hotels, experiences.",
+                  textEs: "Restaurantes, florerías, joyerías, hoteles, experiencias.",
+                }
+              ],
+            },
+            {
+              label: "Holy Week",
+              labelEs: "Semana Santa",
+              cells: [
+                {
+                  text: "March 21 to 28",
+                  textEs: "21 al 28 de marzo",
+                },
+                {
+                  text: "Tourism, hotels, beach restaurants, tours; office activity drops.",
+                  textEs: "Turismo, hoteles, restaurantes de playa, tours; baja la actividad de oficinas.",
+                }
+              ],
+            },
+            {
+              label: "Children's Day",
+              labelEs: "Día del Niño",
+              cells: [
+                {
+                  text: "April 30",
+                  textEs: "30 de abril",
+                },
+                {
+                  text: "Entertainment, family restaurants, toy stores.",
+                  textEs: "Entretenimiento, restaurantes familiares, jugueterías.",
+                }
+              ],
+            },
+            {
+              label: "Mother's Day",
+              labelEs: "Día de las Madres",
+              cells: [
+                {
+                  text: "May 10 (Monday)",
+                  textEs: "10 de mayo (lunes)",
+                },
+                {
+                  text: "Restaurants, beauty, florists, gifts.",
+                  textEs: "Restaurantes, belleza, florerías, regalos.",
+                }
+              ],
+            },
+            {
+              label: "Father's Day",
+              labelEs: "Día del Padre",
+              cells: [
+                {
+                  text: "June 20 (Sunday)",
+                  textEs: "20 de junio (domingo)",
+                },
+                {
+                  text: "Restaurants, gifts, experiences.",
+                  textEs: "Restaurantes, regalos, experiencias.",
+                }
+              ],
+            },
+            {
+              label: "Back to school",
+              labelEs: "Regreso a clases",
+              cells: [
+                {
+                  text: "Late August",
+                  textEs: "Finales de agosto",
+                },
+                {
+                  text: "Stationery, uniforms, schools, transport, food.",
+                  textEs: "Papelerías, uniformes, escuelas, transporte, comida.",
+                }
+              ],
+            },
+            {
+              label: "Independence Day",
+              labelEs: "Fiestas patrias",
+              cells: [
+                {
+                  text: "September 15 and 16",
+                  textEs: "15 y 16 de septiembre",
+                },
+                {
+                  text: "Restaurants, bars, events.",
+                  textEs: "Restaurantes, bares, eventos.",
+                }
+              ],
+            },
+            {
+              label: "Day of the Dead",
+              labelEs: "Día de Muertos",
+              cells: [
+                {
+                  text: "November 1 and 2",
+                  textEs: "1 y 2 de noviembre",
+                },
+                {
+                  text: "Bakeries, florists, cultural tourism.",
+                  textEs: "Panaderías, florerías, turismo cultural.",
+                }
+              ],
+            },
+            {
+              label: "Posadas and year-end",
+              labelEs: "Posadas y fin de año",
+              cells: [
+                {
+                  text: "December",
+                  textEs: "Diciembre",
+                },
+                {
+                  text: "Restaurants, events, corporate gifts, catering.",
+                  textEs: "Restaurantes, eventos, regalos corporativos, catering.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "reutilizar",
+        heading: "One piece, five uses",
+        headingEs: "Una pieza, cinco usos",
+        body: [
+          "The content that pays off most is produced once and used several times. A one-minute video explaining a common question can be: a reel for Instagram and Facebook, a short video for TikTok or YouTube, a quick reply you send on WhatsApp whenever someone asks the same thing, an FAQ on your website and the basis for a blog article. **Five uses, a single filming session.**",
+          "That last part matters more than it seems: what you post on social media disappears from the feed within days, but what lives on your website can appear on Google and in AI answers for years. If you answer the same questions on social media and on your site, with concrete data, you win on both sides; we explain it in [what GEO is](/blog/que-es-geo-aparecer-en-ia)."
+        ],
+        bodyEs: [
+          "El contenido que más rinde es el que se produce una vez y se usa varias. Un video de un minuto donde explicas una duda frecuente puede ser: un reel para Instagram y Facebook, un video corto para TikTok o YouTube, una respuesta rápida que mandas por WhatsApp cada vez que alguien pregunta lo mismo, una pregunta frecuente en tu página web y la base de un artículo para tu blog. **Cinco usos, una sola sesión de grabación.**",
+          "Esa última parte importa más de lo que parece: lo que publicas en redes desaparece del feed en días, pero lo que vive en tu página puede aparecer en Google y en las respuestas de la IA durante años. Si respondes las mismas dudas en redes y en tu sitio, con datos concretos, ganas en los dos lados; lo explicamos en [qué es GEO](/blog/que-es-geo-aparecer-en-ia)."
+        ],
+      },
+      {
+        id: "medir",
+        heading: "What to measure to adjust the calendar",
+        headingEs: "Qué medir para ajustar el calendario",
+        body: [
+          "Once a month, check which posts generated **messages, saves, shares and visits to your profile or website**, not just likes. Those are the topics and formats worth repeating. And ask new customers what they saw before writing to you: often the post that sells is not the most popular one.",
+          "This calendar is the execution part of a broader plan. If you have not yet defined whom you sell to, how much you will invest and which numbers you will review, start with the [2027 marketing plan](/blog/plan-de-marketing-2027). And if your business is just starting, the order of the first months is in [how to start your business's marketing in 90 days](/blog/como-empezar-marketing-negocio-90-dias)."
+        ],
+        bodyEs: [
+          "Revisa una vez al mes qué publicaciones generaron **mensajes, guardados, compartidos y visitas a tu perfil o a tu página**, no solo likes. Esos son los temas y formatos que conviene repetir. Y pregunta a tus clientes nuevos qué vieron antes de escribirte: muchas veces la publicación que vende no es la más popular.",
+          "Este calendario es la parte de ejecución de un plan más amplio. Si todavía no tienes definido a quién le vendes, cuánto vas a invertir y qué números vas a revisar, empieza por el [plan de marketing 2027](/blog/plan-de-marketing-2027). Y si tu negocio está arrancando, el orden de los primeros meses está en [cómo empezar el marketing de tu negocio en 90 días](/blog/como-empezar-marketing-negocio-90-dias)."
+        ],
+      }
+    ],
+    gradient: "from-neutral-800 to-zinc-950",
+    faq: [
+      {
+        q: "¿Cuántas veces a la semana debe publicar un negocio local?",
+        qEn: "How many times a week should a local business post?",
+        a: "Las que pueda sostener todo el año. Tres publicaciones a la semana constantes valen más que diez durante un mes. Si una sola persona hace todo, conviene empezar con dos o tres piezas a la semana en una sola red.",
+        aEn: "As many as it can sustain all year. Three consistent posts a week are worth more than ten for a month. If one person does everything, it is best to start with two or three pieces a week on a single network.",
+      },
+      {
+        q: "¿Qué publicar en redes si tengo un negocio local?",
+        qEn: "What should a local business post on social media?",
+        a: "Trabaja con tres o cuatro pilares que se repiten: mostrar el trabajo real, resolver las dudas que te hacen por WhatsApp, prueba social con reseñas y testimonios autorizados, y la oferta del mes con una razón para comprar ahora.",
+        aEn: "Work with three or four repeating pillars: showing real work, answering the questions you get on WhatsApp, social proof with reviews and authorized testimonials, and the month's offer with a reason to buy now.",
+      },
+      {
+        q: "¿Cuándo es Semana Santa en 2027?",
+        qEn: "When is Holy Week in 2027?",
+        a: "En 2027, el Domingo de Pascua cae el 28 de marzo, así que la Semana Santa va del 21 al 28 de marzo. Para turismo, hoteles y restaurantes de playa conviene planear el contenido y las campañas con varias semanas de anticipación.",
+        aEn: "In 2027, Easter Sunday falls on March 28, so Holy Week runs from March 21 to 28. For tourism, hotels and beach restaurants it is best to plan content and campaigns several weeks in advance.",
+      },
+      {
+        q: "¿Cómo ahorro tiempo al crear contenido?",
+        qEn: "How do I save time creating content?",
+        a: "Produce por lotes: dedica medio día cada dos semanas o una vez al mes a grabar todo lo del periodo con un guion por pilar, y reutiliza cada pieza en varias redes, en respuestas rápidas de WhatsApp y en tu página web.",
+        aEn: "Produce in batches: set aside half a day every two weeks or once a month to film everything for the period with a script per pillar, and reuse each piece across several networks, WhatsApp quick replies and your website.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "content calendar 2027",
+        "what to post business social media",
+        "commercial dates 2027 mexico",
+        "social media content plan",
+        "local business content"
+      ],
+      keywordsEs: [
+        "calendario de contenido 2027",
+        "qué publicar en redes negocio",
+        "fechas comerciales 2027 méxico",
+        "plan de contenido redes sociales",
+        "contenido para negocios locales"
+      ],
+    },
+  },
+  {
+    slug: "automatizacion-para-negocios-pequenos",
+    title: "Automation for Small Businesses: 7 Tasks You Should Stop Doing by Hand in 2027",
+    titleEs: "Automatización para negocios pequeños: 7 tareas que ya no deberías hacer a mano en 2027",
+    category: "Automation",
+    categoryEs: "Automatización",
+    excerpt: "You do not need an expensive system to stop losing hours on repetitive tasks. Seven concrete tasks almost any small business can automate, with which tool, how much effort it takes and in what order it makes sense.",
+    excerptEs: "No necesitas un sistema caro para dejar de perder horas en tareas repetitivas. Siete tareas concretas que casi cualquier negocio pequeño puede automatizar, con qué herramienta, cuánto esfuerzo toma y en qué orden conviene hacerlo.",
+    readingTime: 5,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "The word automation sounds like a big, expensive project, which is why many small businesses put it off. But most of the time lost in a small business goes to **small tasks repeated dozens of times a week**: answering the same question, reminding someone of an appointment, building a quote from scratch, asking for a review, chasing a lead who did not reply. Several of those tasks can be automated with tools you probably already have. This guide is concrete: **seven tasks, what to use and in what order**, starting with those that deliver the most with the least effort.",
+    ledeEs: "La palabra automatización suena a proyecto grande y caro, y por eso muchos negocios pequeños la posponen. Pero la mayor parte del tiempo que se pierde en un negocio chico se va en **tareas pequeñas que se repiten decenas de veces a la semana**: contestar la misma pregunta, recordar una cita, armar una cotización desde cero, pedir una reseña, perseguir a un prospecto que no contestó. Varias de esas tareas se automatizan con herramientas que probablemente ya tienes. Esta guía va a lo concreto: **siete tareas, con qué hacerlas y en qué orden**, empezando por las que dan más resultado con menos esfuerzo.",
+    sections: [
+      {
+        id: "antes-de-automatizar",
+        heading: "Before automating: one rule",
+        headingEs: "Antes de automatizar: una regla",
+        body: [
+          "**Automate only what you already do the same way every time.** If you build every quote differently, define a template first; if every customer gets a different follow-up, write the sequence first. Automating a messy process only makes it messy faster. In [what to automate first in your business](/blog/que-automatizar-en-mi-negocio) we give a three-question filter for deciding."
+        ],
+        bodyEs: [
+          "**Automatiza solo lo que ya haces igual cada vez.** Si cada cotización la armas distinto, primero define una plantilla; si cada cliente recibe un seguimiento diferente, primero escribe la secuencia. Automatizar un proceso desordenado solo lo hace desordenado más rápido. En [qué automatizar primero en tu negocio](/blog/que-automatizar-en-mi-negocio) damos un filtro de tres preguntas para decidir."
+        ],
+      },
+      {
+        id: "las-siete",
+        heading: "The seven tasks, in order",
+        headingEs: "Las siete tareas, en orden",
+        body: [
+          "**1. Answers to repeated questions.** If you answer \"how much is it?\", \"where are you?\" and \"what time do you open?\" several times a day, WhatsApp Business quick replies, welcome message and catalog solve it for free in an afternoon. It is the automation with the best effort-to-result ratio on the whole list.",
+          "**2. Appointment reminders.** If your business runs on appointments, an online booking system that sends a confirmation on booking and a reminder before the appointment reduces no-shows and confirmation calls. We explain it in [no-show appointments](/blog/citas-que-no-llegan-salon). **3. Quotes.** A template with your services, prices and terms, in a spreadsheet or a simple quoting tool, turns half an hour of work into five minutes and prevents pricing errors.",
+          "**4. Asking for reviews.** An automatic message a few days after the purchase or service, with a direct link to your Google profile, multiplies reviews without you having to remember. **5. Lead follow-up.** Automatic reminders to recontact people who asked for information and did not buy, on set days, so nobody gets lost; we detail it in [automating sales follow-up](/blog/automatizar-seguimiento-de-ventas).",
+          "**6. Invoicing from the sale.** If you invoice by re-entering what you already recorded in your point of sale, a connected POS or invoicing platform issues the invoice from the sale itself. It saves time and avoids gaps between what was sold and what was invoiced, which matters more under current tax rules. **7. The weekly report.** A dashboard that updates itself with your week's sales, appointments or leads, instead of gathering numbers by hand on Monday."
+        ],
+        bodyEs: [
+          "**1. Las respuestas a preguntas repetidas.** Si contestas \"¿cuánto cuesta?\", \"¿dónde están?\" y \"¿a qué hora abren?\" varias veces al día, las respuestas rápidas, el mensaje de bienvenida y el catálogo de WhatsApp Business lo resuelven gratis en una tarde. Es la automatización con mejor relación esfuerzo-resultado de toda la lista.",
+          "**2. Los recordatorios de cita.** Si tu negocio trabaja con citas, un sistema de agenda en línea que manda confirmación al agendar y recordatorio antes de la cita reduce las inasistencias y las llamadas para confirmar. Lo explicamos en [citas que no llegan](/blog/citas-que-no-llegan-salon). **3. Las cotizaciones.** Una plantilla con tus servicios, precios y condiciones, en una hoja de cálculo o en un cotizador sencillo, convierte media hora de trabajo en cinco minutos y evita errores de precio.",
+          "**4. Pedir reseñas.** Un mensaje automático unos días después de la compra o el servicio, con el enlace directo a tu perfil de Google, multiplica las reseñas sin que tengas que acordarte. **5. El seguimiento de prospectos.** Recordatorios automáticos para volver a contactar a quien pidió información y no compró, en días definidos, para que nadie se pierda; lo detallamos en [automatizar el seguimiento de ventas](/blog/automatizar-seguimiento-de-ventas).",
+          "**6. La factura desde la venta.** Si facturas capturando de nuevo lo que ya registraste en tu punto de venta, un punto de venta o una plataforma de facturación conectados emiten la factura desde la venta misma. Ahorra tiempo y evita diferencias entre lo vendido y lo facturado, algo que importa más con las reglas fiscales vigentes. **7. El reporte de la semana.** Un tablero que se actualiza solo con tus ventas, citas o prospectos de la semana, en lugar de juntar números a mano el lunes."
+        ],
+        diagram: {
+          kind: "table",
+          title: "Seven automations for a small business",
+          titleEs: "Siete automatizaciones para un negocio pequeño",
+          note: "Estimated effort for a small business that already has the process defined. The tools are category examples, not recommendations of a specific brand.",
+          noteEs: "Esfuerzo estimado para un negocio pequeño que ya tiene el proceso definido. Las herramientas son ejemplos de categoría, no recomendaciones de una marca específica.",
+          columns: [
+            {
+              label: "With what",
+              labelEs: "Con qué",
+            },
+            {
+              label: "Effort",
+              labelEs: "Esfuerzo",
+            }
+          ],
+          rows: [
+            {
+              label: "1. Repeated questions",
+              labelEs: "1. Preguntas repetidas",
+              cells: [
+                {
+                  text: "WhatsApp Business quick replies and catalog.",
+                  textEs: "Respuestas rápidas y catálogo de WhatsApp Business.",
+                },
+                {
+                  text: "One afternoon, free.",
+                  textEs: "Una tarde, gratis.",
+                }
+              ],
+            },
+            {
+              label: "2. Appointment reminders",
+              labelEs: "2. Recordatorios de cita",
+              cells: [
+                {
+                  text: "Online booking with confirmation and reminder.",
+                  textEs: "Agenda en línea con confirmación y recordatorio.",
+                },
+                {
+                  text: "Days; monthly subscription.",
+                  textEs: "Días; suscripción mensual.",
+                }
+              ],
+            },
+            {
+              label: "3. Quotes",
+              labelEs: "3. Cotizaciones",
+              cells: [
+                {
+                  text: "Template or simple quoting tool.",
+                  textEs: "Plantilla o cotizador sencillo.",
+                },
+                {
+                  text: "A day to build the template.",
+                  textEs: "Un día para armar la plantilla.",
+                }
+              ],
+            },
+            {
+              label: "4. Reviews",
+              labelEs: "4. Reseñas",
+              cells: [
+                {
+                  text: "Automatic message with a link to your Google profile.",
+                  textEs: "Mensaje automático con enlace a tu perfil de Google.",
+                },
+                {
+                  text: "Hours, if you already have booking or a CRM.",
+                  textEs: "Horas, si ya tienes agenda o CRM.",
+                }
+              ],
+            },
+            {
+              label: "5. Follow-up",
+              labelEs: "5. Seguimiento",
+              cells: [
+                {
+                  text: "CRM with reminders or sequences.",
+                  textEs: "CRM con recordatorios o secuencias.",
+                },
+                {
+                  text: "Days; define the sequence first.",
+                  textEs: "Días; definir la secuencia primero.",
+                }
+              ],
+            },
+            {
+              label: "6. Invoice from the sale",
+              labelEs: "6. Factura desde la venta",
+              cells: [
+                {
+                  text: "Connected POS or invoicing platform.",
+                  textEs: "Punto de venta o plataforma de facturación conectada.",
+                },
+                {
+                  text: "Days, depending on your current system.",
+                  textEs: "Días, según tu sistema actual.",
+                }
+              ],
+            },
+            {
+              label: "7. Weekly report",
+              labelEs: "7. Reporte semanal",
+              cells: [
+                {
+                  text: "Dashboard connected to your sales or CRM.",
+                  textEs: "Tablero conectado a tus ventas o CRM.",
+                },
+                {
+                  text: "Days to weeks, depending on your data sources.",
+                  textEs: "Días a semanas, según tus fuentes de datos.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "lo-que-no",
+        heading: "What is best not automated",
+        headingEs: "Lo que no conviene automatizar",
+        body: [
+          "**The conversation with an upset customer**, which needs a person. **Decisions that require judgment**, such as a special discount or a diagnosis. **Mass messages without permission**, which annoy people, damage your reputation and on WhatsApp can get your number restricted. And anything **you do not yet do the same way every time**.",
+          "If at some point you want an AI assistant to answer for you, first check what it really costs and when it pays for itself; we calculate it in [AI agents on WhatsApp: real costs](/blog/agentes-ia-whatsapp-costos-reales-mexico)."
+        ],
+        bodyEs: [
+          "**La conversación con un cliente molesto**, que necesita a una persona. **Las decisiones que requieren criterio**, como un descuento especial o un diagnóstico. **Los mensajes masivos sin permiso**, que molestan, dañan tu reputación y en WhatsApp pueden restringir tu número. Y cualquier cosa que **todavía no hagas igual cada vez**.",
+          "Si en algún momento quieres un asistente con IA que conteste por ti, revisa antes cuánto cuesta realmente y cuándo se paga solo; lo calculamos en [agentes de IA en WhatsApp: costos reales](/blog/agentes-ia-whatsapp-costos-reales-mexico)."
+        ],
+      },
+      {
+        id: "el-mantenimiento",
+        heading: "The hidden cost: maintaining what is automated",
+        headingEs: "El costo escondido: mantener lo automatizado",
+        body: [
+          "Every automation needs someone to check it now and then. Prices change, hours change, a tool updates and a connection stops working. An automatic reply with last year's price is worse than no reply. **Put a monthly review of all your automations on your calendar**: that messages say the right thing, that reminders are being sent and that data reaches where it should.",
+          "Once you have several of these tasks sorted and start feeling that the tools do not talk to each other, that is the time to think about something more integrated. In [when to replace spreadsheets and WhatsApp with a system](/blog/cuando-invertir-sistema-web-a-medida) we explain how to tell whether you have reached that point."
+        ],
+        bodyEs: [
+          "Toda automatización necesita que alguien la revise de vez en cuando. Los precios cambian, los horarios cambian, una herramienta se actualiza y una conexión deja de funcionar. Una respuesta automática con el precio del año pasado es peor que no tener respuesta. **Pon en tu calendario una revisión mensual** de todas tus automatizaciones: que los mensajes digan lo correcto, que los recordatorios se estén enviando y que los datos lleguen a donde deben.",
+          "Cuando ya tengas varias de estas tareas resueltas y empieces a sentir que las herramientas no hablan entre sí, ese es el momento de pensar en algo más integrado. En [cuándo reemplazar Excel y WhatsApp por un sistema](/blog/cuando-invertir-sistema-web-a-medida) explicamos cómo saber si ya llegaste ahí."
+        ],
+      }
+    ],
+    gradient: "from-zinc-700 to-neutral-950",
+    faq: [
+      {
+        q: "¿Qué puede automatizar un negocio pequeño?",
+        qEn: "What can a small business automate?",
+        a: "Las respuestas a preguntas repetidas, los recordatorios de cita, las cotizaciones con plantilla, la solicitud de reseñas, el seguimiento de prospectos, la factura desde la venta y el reporte semanal. Empieza por las respuestas de WhatsApp Business, que son gratis y se configuran en una tarde.",
+        aEn: "Answers to repeated questions, appointment reminders, template-based quotes, review requests, lead follow-up, invoicing from the sale and the weekly report. Start with WhatsApp Business replies, which are free and take an afternoon to set up.",
+      },
+      {
+        q: "¿Necesito un sistema caro para automatizar?",
+        qEn: "Do I need an expensive system to automate?",
+        a: "No para empezar. Varias tareas se resuelven con herramientas gratuitas o de bajo costo, como WhatsApp Business, una agenda en línea, una plantilla de cotización o un CRM sencillo. Un sistema más integrado tiene sentido cuando las herramientas ya no hablan entre sí y el costo del desorden es alto.",
+        aEn: "Not to start. Several tasks are solved with free or low-cost tools, such as WhatsApp Business, online booking, a quote template or a simple CRM. A more integrated system makes sense when the tools no longer talk to each other and the cost of the mess is high.",
+      },
+      {
+        q: "¿Qué no conviene automatizar?",
+        qEn: "What is best not automated?",
+        a: "La atención a clientes molestos, las decisiones que requieren criterio, los mensajes masivos sin permiso y cualquier proceso que todavía no hagas igual cada vez.",
+        aEn: "Handling upset customers, decisions that require judgment, mass messages without permission and any process you do not yet do the same way every time.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "small business automation",
+        "what to automate in my business",
+        "automate small business tasks",
+        "automation tools mexico",
+        "save time running a business"
+      ],
+      keywordsEs: [
+        "automatización para negocios pequeños",
+        "qué automatizar en mi negocio",
+        "automatizar tareas pyme",
+        "herramientas de automatización méxico",
+        "ahorrar tiempo en mi negocio"
+      ],
+    },
+  },
+  {
+    slug: "ritmo-de-ventas-desarrollo-inmobiliario",
+    title: "Real Estate Developments: How to Sustain Sales Pace After the Pre-Sale Launch",
+    titleEs: "Desarrollos inmobiliarios: cómo sostener el ritmo de ventas después del lanzamiento de la preventa",
+    category: "Real Estate Marketing",
+    categoryEs: "Marketing Inmobiliario",
+    excerpt: "The launch sells fast and then the plateau arrives: the good units are gone, the waiting list is exhausted and construction is not visible yet. How to measure absorption, step prices, manage the remaining inventory and reactivate sales mid-project.",
+    excerptEs: "El lanzamiento vende rápido y luego llega la meseta: las unidades buenas se fueron, la lista de espera se agotó y la obra todavía no se ve. Cómo medir la absorción, escalonar precios, manejar el inventario que queda y reactivar la venta a mitad del proyecto.",
+    readingTime: 6,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "Almost every developer knows the curve: **the launch sells 20% or 30% of inventory in a few weeks**, thanks to the waiting list, allied brokers and the pre-sale price. Then comes the plateau. The best units are sold, the hot leads have bought, construction is still a lot with machinery and the sales team starts asking for discounts. This is the stage that defines the project's profitability, because **every month of unsold inventory costs financing, maintenance and sales force**. This guide is for the developer who already launched and needs to sustain the pace until delivery.",
+    ledeEs: "Casi todos los desarrolladores conocen la curva: **el lanzamiento vende 20% o 30% del inventario en pocas semanas**, gracias a la lista de espera, los brokers aliados y el precio de preventa. Después viene la meseta. Las mejores unidades ya se vendieron, los prospectos calientes ya compraron, la obra todavía es un terreno con maquinaria y el equipo de ventas empieza a pedir descuentos. Es la etapa donde se define la rentabilidad del proyecto, porque **cada mes de inventario sin vender cuesta financiamiento, mantenimiento y fuerza de ventas**. Esta guía es para el desarrollador que ya lanzó y necesita sostener el ritmo hasta la entrega.",
+    sections: [
+      {
+        id: "mide-la-absorcion",
+        heading: "Measure absorption, not just sales",
+        headingEs: "Mide la absorción, no solo las ventas",
+        body: [
+          "The metric that governs a development is **absorption**: how many units you sell per month. With it you calculate how many months of inventory remain at the current pace (available units divided by monthly absorption) and compare it with the months left until delivery. If 60 units remain, you sell 4 a month and delivery is 12 months away, you will reach delivery with 12 units unsold. That number, calculated every month, tells you there is a problem long before cash flow does.",
+          "Beneath absorption, measure three things by source (campaign, broker, referral, walk-in): **qualified leads, showroom or site visits, and reservations**. If leads hold but visits drop, the problem is follow-up. If visits hold but reservations drop, it is the remaining product, the price or the close. Without that separation, the typical reaction is raising the ad budget, which only helps if the problem was volume."
+        ],
+        bodyEs: [
+          "La métrica que gobierna un desarrollo es la **absorción**: cuántas unidades vendes por mes. Con ella calculas cuántos meses de inventario te quedan al ritmo actual (unidades disponibles entre absorción mensual) y lo comparas con los meses que faltan para la entrega. Si te quedan 60 unidades, vendes 4 al mes y faltan 12 meses para entregar, vas a llegar a la entrega con 12 unidades sin vender. Ese número, calculado cada mes, te dice si tienes un problema mucho antes de que el flujo te lo diga.",
+          "Debajo de la absorción mide tres cosas por fuente (campaña, broker, referido, visita espontánea): **prospectos calificados, visitas al showroom o al terreno, y apartados**. Si los prospectos se mantienen pero las visitas bajan, el problema está en el seguimiento. Si las visitas se mantienen pero los apartados bajan, está en el producto que queda, el precio o el cierre. Sin esa separación, la reacción típica es subir el presupuesto de anuncios, que solo ayuda si el problema era de volumen."
+        ],
+      },
+      {
+        id: "el-inventario-que-queda",
+        heading: "The remaining inventory is not the one you launched",
+        headingEs: "El inventario que queda no es el que lanzaste",
+        body: [
+          "At launch, the units with the best view, orientation, location within the development or price-to-size ratio sell first. What remains mid-project is almost always **the hardest inventory**: ground floor next to the entrance, a view of the neighboring property, irregular lots, large or expensive layouts. Advertising the project the same way as at launch attracts buyers who wanted what is already sold.",
+          "The answer is **communicating what remains, and who it is for**. The ground floor next to the entrance is ideal for someone with elderly relatives or pets; the irregular lot may have more square meters for the same price; the large layout suits a family renting two places today. Every hard unit has a buyer; the job is finding its argument and its channel. An [interactive lot map](/blog/mapa-interactivo-de-lotes) with real-time availability helps a lot here, because buyers see what is available and compare without waiting for an agent to send floor plans over WhatsApp."
+        ],
+        bodyEs: [
+          "En el lanzamiento se venden primero las unidades con mejor vista, mejor orientación, mejor ubicación dentro del conjunto o mejor relación precio-tamaño. Lo que queda a mitad del proyecto es, casi siempre, **el inventario más difícil**: planta baja junto al acceso, vista a la colindancia, lotes irregulares, tipologías grandes o caras. Seguir anunciando el proyecto como en el lanzamiento atrae al comprador que quería lo que ya se vendió.",
+          "La respuesta es **comunicar lo que queda, para quién es**. La planta baja junto al acceso es ideal para quien tiene adultos mayores o mascotas; el lote irregular puede tener más metros por el mismo precio; la tipología grande sirve a la familia que hoy renta dos espacios. Cada unidad difícil tiene un comprador; el trabajo es encontrar su argumento y su canal. Un [mapa interactivo de lotes](/blog/mapa-interactivo-de-lotes) con disponibilidad en tiempo real ayuda mucho aquí, porque el comprador ve lo que hay y compara sin depender de que el asesor le mande planos por WhatsApp."
+        ],
+      },
+      {
+        id: "precios-por-etapa",
+        heading: "Step prices instead of giving discounts",
+        headingEs: "Escalonar precios en lugar de dar descuentos",
+        body: [
+          "A mid-project discount is the most used tool and the one that does the most damage: it teaches the market that waiting pays and punishes those who bought first. The alternative is a **price list by stage**, announced from launch: the price rises on defined dates or milestones (foundation start, first floor, structure completed). Each increase is a legitimate reason to decide now, and the pre-sale buyer sees their investment appreciate.",
+          "When a specific unit does not move, instead of lowering the list price consider **improving the terms**: a longer payment plan during construction, a smaller down payment, an included finish, an extra parking space. You keep the project's reference price and give the buyer a concrete motive. The payment plans that most ease the decision are reviewed in [how to launch a real estate pre-sale](/blog/como-lanzar-una-preventa-inmobiliaria)."
+        ],
+        bodyEs: [
+          "El descuento a mitad del proyecto es la herramienta más usada y la que más daño hace: le enseña al mercado que esperar paga y castiga a quien compró primero. La alternativa es una **lista de precios por etapa**, anunciada desde el lanzamiento: el precio sube en fechas o hitos definidos (inicio de cimentación, primer nivel, obra negra terminada). Cada aumento es una razón legítima para decidir ahora, y el comprador de preventa ve su inversión revalorizarse.",
+          "Cuando una unidad específica no se mueve, en lugar de bajar el precio de lista considera **mejorar las condiciones**: un esquema de pagos más largo durante la obra, un enganche menor, un acabado incluido, un cajón de estacionamiento adicional. Conservas el precio de referencia del proyecto y le das al comprador un motivo concreto. Los esquemas de pago que más facilitan la decisión los revisamos en [cómo lanzar una preventa inmobiliaria](/blog/como-lanzar-una-preventa-inmobiliaria)."
+        ],
+        diagram: {
+          kind: "table",
+          title: "What to do based on the mid-project symptom",
+          titleEs: "Qué hacer según el síntoma a mitad del proyecto",
+          note: "Suggested monthly diagnosis using leads, visits and reservations by source.",
+          noteEs: "Diagnóstico mensual sugerido con los datos de prospectos, visitas y apartados por fuente.",
+          columns: [
+            {
+              label: "Likely cause",
+              labelEs: "Causa probable",
+            },
+            {
+              label: "What to do",
+              labelEs: "Qué hacer",
+            }
+          ],
+          rows: [
+            {
+              label: "Leads drop",
+              labelEs: "Bajan los prospectos",
+              cells: [
+                {
+                  text: "The launch audience is exhausted.",
+                  textEs: "Se agotó la audiencia del lanzamiento.",
+                },
+                {
+                  text: "New audiences and areas, construction progress as content, reactivate the database.",
+                  textEs: "Nuevas audiencias y zonas, avance de obra como contenido, reactivar la base de datos.",
+                }
+              ],
+            },
+            {
+              label: "Stable leads, visits drop",
+              labelEs: "Prospectos estables, bajan las visitas",
+              cells: [
+                {
+                  text: "Slow follow-up or a message that does not match the inventory.",
+                  textEs: "Seguimiento lento o mensaje que no corresponde al inventario.",
+                },
+                {
+                  text: "Response time, follow-up sequence and communicating what remains.",
+                  textEs: "Tiempo de respuesta, secuencia de seguimiento y comunicar lo que queda.",
+                }
+              ],
+            },
+            {
+              label: "Stable visits, reservations drop",
+              labelEs: "Visitas estables, bajan los apartados",
+              cells: [
+                {
+                  text: "The remaining inventory, the price or the close.",
+                  textEs: "El inventario que queda, el precio o el cierre.",
+                },
+                {
+                  text: "An argument per unit, payment terms, closing training.",
+                  textEs: "Argumento por unidad, condiciones de pago, capacitación de cierre.",
+                }
+              ],
+            },
+            {
+              label: "Reservations that do not formalize",
+              labelEs: "Apartados que no se formalizan",
+              cells: [
+                {
+                  text: "Financing, paperwork or legal doubts.",
+                  textEs: "Crédito, documentación o dudas legales.",
+                },
+                {
+                  text: "Support with financing and the notary from the reservation onward.",
+                  textEs: "Acompañamiento con crédito y notaría desde el apartado.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "reactivar",
+        heading: "Reactivating sales mid-project",
+        headingEs: "Reactivar la venta a mitad del proyecto",
+        body: [
+          "**The database is your most underrated asset.** A development that has been on sale for a year has hundreds or thousands of leads who did not buy: they could not afford it, it was not the right time, they wanted another layout. Many of them can now. Segment them by reason and write to them with what changed: construction progress, a newly released layout, a new payment term, the next price increase.",
+          "**Construction progress is content.** The plateau coincides with the stage when construction is not yet convincing. Documenting progress every month, with video and aerial photos from the same angles, turns the site into proof: the project exists, advances and delivers. It works for new leads and for current buyers, who become your best referrers; we detail it in [what documenting a construction project with a drone costs](/blog/costo-documentar-obra-con-dron).",
+          "**Brokers need new reasons.** An allied broker sells whatever is easiest to sell. If your project is no longer new, give them updated material, real-time availability, clear commission and payment terms, and an argument per unit. Measure which broker brings reservations, not just visits."
+        ],
+        bodyEs: [
+          "**La base de datos es tu activo más subestimado.** Un desarrollo que lleva un año en venta tiene cientos o miles de prospectos que no compraron: no les alcanzaba, no era el momento, querían otra tipología. Muchos de ellos hoy sí pueden. Segméntalos por motivo y escríbeles con lo que cambió: avance de obra, una tipología que se liberó, una nueva condición de pago, el próximo aumento de precio.",
+          "**El avance de obra es contenido.** La meseta coincide con la etapa en que la obra todavía no convence. Documentar el avance cada mes, con video y fotos aéreas desde los mismos ángulos, convierte la obra en prueba: el proyecto existe, avanza y cumple. Funciona para nuevos prospectos y para los compradores actuales, que se vuelven tus mejores recomendadores; lo detallamos en [cuánto cuesta documentar una obra con dron](/blog/costo-documentar-obra-con-dron).",
+          "**Los brokers necesitan razones nuevas.** El broker aliado vende lo que le resulta más fácil vender. Si tu proyecto dejó de ser novedad, dale material actualizado, disponibilidad en tiempo real, condiciones claras de comisión y pago, y un argumento por unidad. Mide qué broker trae apartados, no solo visitas."
+        ],
+      },
+      {
+        id: "el-tablero",
+        heading: "The developer's monthly dashboard",
+        headingEs: "El tablero mensual del desarrollador",
+        body: [
+          "A sheet with six numbers reviewed every month at the board meeting avoids most surprises: **absorption for the month, remaining months of inventory versus months to delivery, qualified leads, visits and reservations by source, cost per reservation by channel and average price per square meter sold**. The last one matters: if absorption holds at the cost of lowering price per meter, you are selling, but you are losing margin.",
+          "To build that dashboard every lead must be recorded with its source and outcome in a [[CRM|crm]], and your team must use it every day. In [how to build a profitability dashboard](/blog/dashboard-rentabilidad-cac-ltv-directores) we explain how to calculate acquisition cost by channel, and in [how much to invest in real estate marketing](/blog/cuanto-invertir-en-marketing-inmobiliario) how the budget changes between pre-sale and finished inventory."
+        ],
+        bodyEs: [
+          "Una hoja con seis números revisada cada mes en junta directiva evita la mayoría de las sorpresas: **absorción del mes, meses de inventario restantes contra meses a la entrega, prospectos calificados, visitas y apartados por fuente, costo por apartado por canal y precio promedio por metro cuadrado vendido**. El último es importante: si la absorción se sostiene a costa de bajar el precio por metro, estás vendiendo, pero estás perdiendo margen.",
+          "Para armar ese tablero necesitas que cada prospecto quede registrado con su origen y su resultado en un [[CRM|crm]], y que tu equipo lo use todos los días. En [cómo armar un tablero de rentabilidad](/blog/dashboard-rentabilidad-cac-ltv-directores) explicamos cómo calcular el costo de adquisición por canal, y en [cuánto invertir en marketing inmobiliario](/blog/cuanto-invertir-en-marketing-inmobiliario) cómo cambia el presupuesto entre preventa e inventario terminado."
+        ],
+      }
+    ],
+    gradient: "from-slate-800 to-zinc-950",
+    vertical: "inmobiliarias",
+    faq: [
+      {
+        q: "¿Qué es la absorción en un desarrollo inmobiliario?",
+        qEn: "What is absorption in a real estate development?",
+        a: "Es el número de unidades que se venden por mes. Con ella se calcula cuántos meses de inventario quedan al ritmo actual, dividiendo las unidades disponibles entre la absorción mensual, y se compara con los meses que faltan para la entrega.",
+        aEn: "It is the number of units sold per month. With it you calculate how many months of inventory remain at the current pace, dividing available units by monthly absorption, and compare it with the months left until delivery.",
+      },
+      {
+        q: "¿Conviene dar descuentos para vender las últimas unidades?",
+        qEn: "Is it worth discounting to sell the last units?",
+        a: "Suele ser mejor escalonar precios por etapa desde el lanzamiento y, para unidades difíciles, mejorar las condiciones en lugar del precio de lista: plazos más largos, enganche menor, acabados o estacionamiento incluidos. El descuento enseña al mercado que esperar paga y castiga a los primeros compradores.",
+        aEn: "It is usually better to step prices by stage from launch and, for hard units, improve terms rather than the list price: longer payment plans, smaller down payments, included finishes or parking. Discounts teach the market that waiting pays and punish early buyers.",
+      },
+      {
+        q: "¿Por qué se frenan las ventas después del lanzamiento de una preventa?",
+        qEn: "Why do sales slow down after a pre-sale launch?",
+        a: "Porque la lista de espera y los prospectos calientes ya compraron, las mejores unidades se vendieron primero y la obra todavía no es visible. El inventario que queda necesita otro argumento, otro canal y prueba de avance.",
+        aEn: "Because the waiting list and hot leads have already bought, the best units sold first and construction is not yet visible. The remaining inventory needs a different argument, a different channel and proof of progress.",
+      },
+      {
+        q: "¿Qué números debe revisar un desarrollador cada mes?",
+        qEn: "Which numbers should a developer review every month?",
+        a: "Absorción del mes, meses de inventario restantes contra meses a la entrega, prospectos calificados, visitas y apartados por fuente, costo por apartado por canal y precio promedio por metro cuadrado vendido.",
+        aEn: "Monthly absorption, remaining months of inventory versus months to delivery, qualified leads, visits and reservations by source, cost per reservation by channel and average price per square meter sold.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "real estate development sales pace",
+        "real estate absorption rate",
+        "sell pre-sale inventory",
+        "pre-sale pricing strategy",
+        "marketing for real estate developers"
+      ],
+      keywordsEs: [
+        "ritmo de ventas desarrollo inmobiliario",
+        "absorción inmobiliaria",
+        "vender inventario preventa",
+        "estrategia de precios preventa",
+        "marketing para desarrolladores inmobiliarios"
+      ],
+    },
+  },
+  {
+    slug: "presencia-digital-licitaciones-b2b",
+    title: "Tenders and B2B Bids: How to Prepare Your Digital Presence So You Are Not Ruled Out",
+    titleEs: "Licitaciones y concursos B2B: cómo preparar tu presencia digital para que no te descarten",
+    category: "Marketing Strategy",
+    categoryEs: "Estrategia de Marketing",
+    excerpt: "In a public tender or a private bid, the committee reviews more than your proposal: it searches your company, checks your site and compares what you say with what it finds. What changed in public procurement under the new law, and what to have ready to pass the filter.",
+    excerptEs: "En una licitación pública o en un concurso privado, el comité revisa más que tu propuesta: busca tu empresa, revisa tu sitio y compara lo que dices con lo que encuentra. Qué cambió en las compras públicas con la nueva ley, y qué tener listo para pasar el filtro.",
+    readingTime: 5,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "If your company bids in government, state-owned company or private corporate tenders, you already know the technical and financial proposal is only part of it. **Before and after the bids are opened, someone looks your company up online**: for market research, to validate that you exist and have the capacity you claim, or to break a tie between two similar proposals. What they find can add or subtract. This guide covers what changed under Mexico's new 2025 procurement law and how to prepare your digital presence so it backs up what your proposal says.",
+    ledeEs: "Si tu empresa compite en licitaciones de gobierno, de paraestatales o en concursos privados de corporativos, ya sabes que la propuesta técnica y económica es solo una parte. **Antes y después de abrir sobres, alguien busca tu empresa en internet**: para la investigación de mercado, para validar que existes y tienes la capacidad que declaras, o para desempatar entre dos propuestas parecidas. Lo que encuentra puede sumar o restar. Esta guía cubre qué cambió con la nueva ley de adquisiciones de 2025 y cómo preparar tu presencia digital para que sostenga lo que dice tu propuesta.",
+    sections: [
+      {
+        id: "que-cambio",
+        heading: "What changed in federal public procurement",
+        headingEs: "Qué cambió en las compras públicas federales",
+        body: [
+          "On April 16, 2025, Mexico's Official Gazette published the new **Law on Acquisitions, Leases and Services of the Public Sector**, which took effect the next day. Among other changes, it replaced CompraNet with a **Digital Public Procurement Platform**, which the government presented as Compras MX, and expanded the catalog of procurement procedures. The law set deadlines of 18 months for the platform's modules to be fully operational and 30 months for the full platform, so in 2027 it is still worth checking which parts of the process are fully electronic at each agency.",
+          "The practical part for a supplier: **keep your registration on the platform up to date**, with a valid e.firma (electronic signature), and check the supplier registration requirements of each agency or state-owned company you want to work with, because several have their own registries or directories. This is not marketing, but if your registration is incomplete, nothing else matters."
+        ],
+        bodyEs: [
+          "El 16 de abril de 2025 se publicó en el Diario Oficial de la Federación la nueva **Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público**, que entró en vigor al día siguiente. Entre otros cambios, sustituyó a CompraNet por una **Plataforma Digital de Contrataciones Públicas**, que el gobierno presentó como Compras MX, y amplió el catálogo de procedimientos de contratación. La ley dio plazos de 18 meses para que los módulos de la plataforma operen por completo y de 30 meses para la plataforma entera, así que en 2027 todavía conviene revisar qué partes del proceso ya son totalmente electrónicas en cada dependencia.",
+          "Lo práctico para un proveedor: **mantén tu registro en la plataforma actualizado**, con tu e.firma vigente, y revisa los requisitos de registro de proveedores de cada dependencia o paraestatal con la que quieras trabajar, porque varias tienen padrones o directorios propios. Esto no es marketing, pero si tu registro está incompleto, nada de lo demás importa."
+        ],
+      },
+      {
+        id: "investigacion-de-mercado",
+        heading: "Market research: where they find you or not",
+        headingEs: "La investigación de mercado: donde te encuentran o no",
+        body: [
+          "Before launching a tender, the agency does market research to find out who can supply and at what price. In private bids the same thing happens under another name: procurement builds a short list of suppliers to invite. In both cases, **part of that search happens online**, and a company that does not show up, or shows up with outdated information, simply does not make the list.",
+          "To show up at that stage your site needs to state, in text Google can read, **exactly what you supply**, in the words a tender notice uses: not \"comprehensive solutions\", but \"preventive and corrective maintenance of medium-voltage electrical substations\" or \"supply and installation of grid-tied photovoltaic systems\". One page per service line, with scope, standards you meet, areas you serve and similar projects, does more than any ad."
+        ],
+        bodyEs: [
+          "Antes de lanzar una licitación, la dependencia hace una investigación de mercado para conocer quién puede proveer y a qué precio. En los concursos privados pasa lo mismo con otro nombre: compras arma una lista corta de proveedores a invitar. En los dos casos, **una parte de esa búsqueda se hace en internet**, y la empresa que no aparece o aparece con información vieja simplemente no queda en la lista.",
+          "Para aparecer en esa etapa necesitas que tu sitio diga, en texto que Google pueda leer, **exactamente lo que suministras**, con las palabras con que lo describe una convocatoria: no \"soluciones integrales\", sino \"mantenimiento preventivo y correctivo a subestaciones eléctricas en media tensión\" o \"suministro e instalación de sistemas fotovoltaicos interconectados\". Una página por línea de servicio, con alcance, normas que cumples, zonas que atiendes y proyectos similares, hace más que cualquier anuncio."
+        ],
+      },
+      {
+        id: "que-revisa-el-comite",
+        heading: "What the committee checks when it looks you up",
+        headingEs: "Qué revisa el comité cuando te busca",
+        body: [
+          "When a committee evaluates proposals, especially if there are doubts about a bidder's capacity, it checks that what the proposal says matches what can be seen outside. These are the inconsistencies that do the most damage."
+        ],
+        bodyEs: [
+          "Cuando un comité evalúa propuestas, sobre todo si hay dudas sobre la capacidad de un participante, revisa que lo que dice la propuesta coincida con lo que se ve afuera. Estas son las inconsistencias que más daño hacen."
+        ],
+        diagram: {
+          kind: "table",
+          title: "What your proposal says versus what the committee finds",
+          titleEs: "Lo que dice tu propuesta contra lo que encuentra el comité",
+          note: "Frequent examples in public and private bids. None disqualifies on its own, but all reduce trust when the evaluation is close.",
+          noteEs: "Ejemplos frecuentes en concursos públicos y privados. Ninguno descalifica por sí solo, pero todos restan confianza cuando la evaluación es cerrada.",
+          columns: [
+            {
+              label: "What it finds",
+              labelEs: "Lo que encuentra",
+            },
+            {
+              label: "How to avoid it",
+              labelEs: "Cómo evitarlo",
+            }
+          ],
+          rows: [
+            {
+              label: "\"15 years of experience\"",
+              labelEs: "\"Experiencia de 15 años\"",
+              cells: [
+                {
+                  text: "A one-page site with no projects.",
+                  textEs: "Un sitio de una página sin proyectos.",
+                },
+                {
+                  text: "Projects by year, sector and scope, with real photos.",
+                  textEs: "Proyectos por año, sector y alcance, con fotos reales.",
+                }
+              ],
+            },
+            {
+              label: "\"Own 3,000 m² plant\"",
+              labelEs: "\"Planta propia de 3,000 m²\"",
+              cells: [
+                {
+                  text: "No photos of the plant, or stock photos.",
+                  textEs: "Ninguna foto de la planta, o fotos de banco de imágenes.",
+                },
+                {
+                  text: "Real video and photos of facilities and equipment.",
+                  textEs: "Video y fotos reales de instalaciones y equipo.",
+                }
+              ],
+            },
+            {
+              label: "\"Current ISO certification\"",
+              labelEs: "\"Certificación ISO vigente\"",
+              cells: [
+                {
+                  text: "The certificate is not shown or has expired.",
+                  textEs: "El certificado no aparece o está vencido.",
+                },
+                {
+                  text: "A downloadable current certificate, with number and body.",
+                  textEs: "Certificado vigente descargable, con número y organismo.",
+                }
+              ],
+            },
+            {
+              label: "Address and contact details",
+              labelEs: "Domicilio y datos de contacto",
+              cells: [
+                {
+                  text: "A different address on the site, on Google Maps and in the proposal.",
+                  textEs: "Una dirección distinta en el sitio, en Google Maps y en la propuesta.",
+                },
+                {
+                  text: "The same details everywhere, reviewed before each bid.",
+                  textEs: "Los mismos datos en todas partes, revisados antes de cada concurso.",
+                }
+              ],
+            },
+            {
+              label: "Email and domain",
+              labelEs: "Correo y dominio",
+              cells: [
+                {
+                  text: "Free email and a site that is down or has no security certificate.",
+                  textEs: "Correo gratuito y un sitio caído o sin certificado de seguridad.",
+                },
+                {
+                  text: "Email on your domain and a working HTTPS site.",
+                  textEs: "Correo con tu dominio y sitio con HTTPS funcionando.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "expediente-digital",
+        heading: "A digital dossier ready for every bid",
+        headingEs: "Un expediente digital listo para cada concurso",
+        body: [
+          "Companies that win tenders often do not assemble the paperwork from scratch each time. They keep a **master dossier** they update every quarter: articles of incorporation and powers of attorney, tax status certificate, SAT, IMSS and INFONAVIT compliance opinions, financial statements, company résumé, key staff résumés, certifications, contracts and satisfaction letters from previous projects, photos and video of facilities.",
+          "The public part of that dossier, the non-confidential part, should also live on your site: the company résumé, the projects, the certifications and the video. That is what turns your site into an extension of the proposal instead of a business card. For companies with plants or shipyards, a video walkthrough helps especially; we explain it in [drone video for industrial plants](/blog/video-dron-plantas-industriales-b2b)."
+        ],
+        bodyEs: [
+          "Las empresas que ganan licitaciones con frecuencia no arman la documentación desde cero cada vez. Tienen un **expediente maestro** que actualizan cada trimestre: acta constitutiva y poderes, constancia de situación fiscal, opiniones de cumplimiento del SAT, IMSS e INFONAVIT, estados financieros, currículum de la empresa, currículos del personal clave, certificaciones, contratos y cartas de satisfacción de proyectos anteriores, fotografías y video de instalaciones.",
+          "La parte pública de ese expediente, la que no es confidencial, debe vivir también en tu sitio: el currículum de la empresa, los proyectos, las certificaciones y el video. Es lo que convierte a tu sitio en una extensión de la propuesta, en lugar de una tarjeta de presentación. Para empresas con plantas o astilleros, un recorrido en video ayuda especialmente; lo explicamos en [video con dron para plantas industriales](/blog/video-dron-plantas-industriales-b2b)."
+        ],
+      },
+      {
+        id: "privados",
+        heading: "Private bids: the supplier portal",
+        headingEs: "Concursos privados: el portal del proveedor",
+        body: [
+          "Corporations and many maquiladoras run their bids on purchasing portals such as SAP Ariba or Coupa. That is where requests for quote arrive and where suppliers are rated. Two things make the difference: **a complete profile**, with well-chosen supply categories so you get invited to the right events, and **replying on time with everything the format asks for**. A private bid is lost more often to an incomplete reply than to price.",
+          "What they ask for to onboard you on those portals, such as compliance opinions, REPSE and insurance, we detail in [how to become a maquiladora supplier](/blog/como-ser-proveedor-de-una-maquiladora). And if your company sells construction or installation services, in [why your construction company quotes a lot and closes little](/blog/constructora-cotiza-mucho-cierra-poco) we review how to stop wasting time on bids you will not win."
+        ],
+        bodyEs: [
+          "Los corporativos y muchas maquiladoras manejan sus concursos en portales de compras como SAP Ariba o Coupa. Ahí llegan las solicitudes de cotización y ahí se califica al proveedor. Dos cosas marcan la diferencia: **tener tu perfil completo**, con categorías de suministro bien elegidas para que te inviten a los eventos correctos, y **responder dentro del plazo con todo lo que pide el formato**. Un concurso privado se pierde más por una respuesta incompleta que por precio.",
+          "Lo que te piden para darte de alta en esos portales, como opiniones de cumplimiento, REPSE y seguros, lo detallamos en [cómo ser proveedor de una maquiladora](/blog/como-ser-proveedor-de-una-maquiladora). Y si tu empresa vende servicios de construcción o instalación, en [por qué tu constructora cotiza mucho y cierra poco](/blog/constructora-cotiza-mucho-cierra-poco) revisamos cómo dejar de perder tiempo en concursos que no vas a ganar."
+        ],
+      }
+    ],
+    gradient: "from-slate-700 to-neutral-900",
+    faq: [
+      {
+        q: "¿Qué reemplazó a CompraNet?",
+        qEn: "What replaced CompraNet?",
+        a: "La nueva Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público, publicada el 16 de abril de 2025, sustituyó a CompraNet por una Plataforma Digital de Contrataciones Públicas, presentada por el gobierno como Compras MX. La ley dio 18 meses para que operen sus módulos y 30 meses para la plataforma completa.",
+        aEn: "The new Law on Acquisitions, Leases and Services of the Public Sector, published on April 16, 2025, replaced CompraNet with a Digital Public Procurement Platform, presented by the government as Compras MX. The law gave 18 months for its modules to operate and 30 months for the full platform.",
+      },
+      {
+        q: "¿Por qué importa mi página web en una licitación?",
+        qEn: "Why does my website matter in a tender?",
+        a: "Porque la dependencia o el corporativo hace investigación de mercado antes de lanzar el concurso, y el comité puede revisar tu empresa en internet para validar la capacidad que declaras. Si tu sitio no describe lo que suministras o contradice tu propuesta, resta confianza.",
+        aEn: "Because the agency or corporation does market research before launching the bid, and the committee may check your company online to validate the capacity you claim. If your site does not describe what you supply or contradicts your proposal, it reduces trust.",
+      },
+      {
+        q: "¿Qué documentos conviene tener listos para concursar?",
+        qEn: "Which documents should be ready for bidding?",
+        a: "Un expediente maestro actualizado cada trimestre con acta constitutiva y poderes, constancia de situación fiscal, opiniones de cumplimiento del SAT, IMSS e INFONAVIT, estados financieros, currículum de la empresa y del personal clave, certificaciones, cartas de satisfacción de proyectos anteriores, y fotos y video de instalaciones.",
+        aEn: "A master dossier updated quarterly with articles of incorporation and powers of attorney, tax status certificate, SAT, IMSS and INFONAVIT compliance opinions, financial statements, company and key staff résumés, certifications, satisfaction letters from previous projects, and photos and video of facilities.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "mexico public tenders suppliers",
+        "compras mx",
+        "how to win tenders mexico",
+        "private bids suppliers",
+        "mexico procurement law 2025"
+      ],
+      keywordsEs: [
+        "licitaciones para empresas",
+        "compras mx proveedores",
+        "cómo ganar licitaciones",
+        "concursos privados proveedores",
+        "nueva ley de adquisiciones 2025"
+      ],
+    },
+  },
+  {
+    slug: "dashboard-rentabilidad-cac-ltv-directores",
+    title: "Acquisition Cost, Customer Value and Payback: The Marketing Dashboard a Director Can Actually Use",
+    titleEs: "Costo de adquisición, valor del cliente y recuperación: el tablero de marketing que sí le sirve a un director",
+    category: "Marketing Strategy",
+    categoryEs: "Estrategia de Marketing",
+    excerpt: "Marketing reports talk about clicks, reach and cost per lead; the director wants to know whether the money comes back. How to calculate acquisition cost by channel, customer value and payback time, with examples, and what data you need for the numbers to be reliable.",
+    excerptEs: "Los reportes de marketing hablan de clics, alcance y costo por prospecto; el director quiere saber si el dinero regresa. Cómo calcular el costo de adquisición por canal, el valor del cliente y el tiempo de recuperación, con ejemplos, y qué datos necesitas para que los números sean confiables.",
+    readingTime: 6,
+    date: "2026-12-29",
+    author: "Isaac",
+    authorRole: "Creative Director, Aphelion",
+    authorRoleEs: "Director Creativo, Aphelion",
+    lede: "If you invest in advertising every month and receive a report with impressions, clicks, reach and cost per lead, you have platform information, not business information. A director's question is different: **what does it cost me to get a customer, how much does that customer leave me and how long does it take to recover what I spent to get them?** Those are three numbers: acquisition cost, customer lifetime value and payback period. With them, by channel, you decide where to put the next peso. Without them, you decide on intuition or on the prettiest report.",
+    ledeEs: "Si inviertes cada mes en publicidad y recibes un reporte con impresiones, clics, alcance y costo por prospecto, tienes información de la plataforma, no del negocio. La pregunta de un director es otra: **¿cuánto me cuesta conseguir un cliente, cuánto me deja ese cliente y en cuánto tiempo recupero lo que gasté para conseguirlo?** Son tres números: el costo de adquisición, el valor del cliente en el tiempo y el periodo de recuperación. Con ellos, por canal, decides dónde poner el siguiente peso. Sin ellos, decides por intuición o por el reporte más bonito.",
+    sections: [
+      {
+        id: "tres-numeros",
+        heading: "The three numbers and how they are calculated",
+        headingEs: "Los tres números y cómo se calculan",
+        body: [
+          "These definitions are the ones in common use in finance and marketing. What matters is not the acronym, it is always calculating them the same way so you can compare months and channels."
+        ],
+        bodyEs: [
+          "Estas definiciones son las de uso común en finanzas y marketing. Lo importante no es la sigla, es calcularlas siempre igual para poder comparar meses y canales."
+        ],
+        diagram: {
+          kind: "table",
+          title: "Marketing profitability metrics",
+          titleEs: "Métricas de rentabilidad de marketing",
+          note: "Use gross margin, not revenue, for customer value: a customer who buys a lot at a low margin is worth less than it seems.",
+          noteEs: "Usa margen bruto, no ingresos, para el valor del cliente: un cliente que compra mucho con poco margen vale menos de lo que parece.",
+          columns: [
+            {
+              label: "How it is calculated",
+              labelEs: "Cómo se calcula",
+            },
+            {
+              label: "What it tells you",
+              labelEs: "Qué te dice",
+            }
+          ],
+          rows: [
+            {
+              label: "Customer acquisition cost (CAC)",
+              labelEs: "Costo de adquisición (CAC)",
+              cells: [
+                {
+                  text: "Marketing and sales spend for the period divided by new customers in the period.",
+                  textEs: "Inversión en marketing y ventas del periodo entre clientes nuevos del periodo.",
+                },
+                {
+                  text: "What each new customer costs you.",
+                  textEs: "Cuánto te cuesta cada cliente nuevo.",
+                }
+              ],
+            },
+            {
+              label: "Customer lifetime value (LTV)",
+              labelEs: "Valor del cliente (LTV)",
+              cells: [
+                {
+                  text: "Average gross margin per purchase × purchases per year × years retained.",
+                  textEs: "Margen bruto promedio por compra × compras por año × años que se queda.",
+                },
+                {
+                  text: "How much a customer leaves you over the whole relationship.",
+                  textEs: "Cuánto te deja un cliente en toda su relación contigo.",
+                }
+              ],
+            },
+            {
+              label: "LTV / CAC ratio",
+              labelEs: "Relación LTV / CAC",
+              cells: [
+                {
+                  text: "Customer value divided by acquisition cost.",
+                  textEs: "Valor del cliente entre costo de adquisición.",
+                },
+                {
+                  text: "How many times you recover what you invested.",
+                  textEs: "Cuántas veces recuperas lo que invertiste.",
+                }
+              ],
+            },
+            {
+              label: "Payback period",
+              labelEs: "Periodo de recuperación",
+              cells: [
+                {
+                  text: "Acquisition cost divided by the monthly gross margin the customer leaves.",
+                  textEs: "Costo de adquisición entre margen bruto mensual que deja el cliente.",
+                },
+                {
+                  text: "In how many months you recover the cost of acquiring them.",
+                  textEs: "En cuántos meses recuperas el costo de conseguirlo.",
+                }
+              ],
+            }
+          ],
+        },
+      },
+      {
+        id: "un-ejemplo",
+        heading: "A worked example",
+        headingEs: "Un ejemplo con números",
+        body: [
+          "An industrial maintenance company invests 60,000 pesos a month in marketing and sales attributable to winning new customers (ads, agency, part of the salesperson's salary) and gets 6 new customers. **Its acquisition cost is 10,000 pesos.** Each customer contracts 15,000 pesos a month on average at a 40% gross margin, that is, 6,000 pesos of monthly margin, and stays three years on average.",
+          "**Customer value is 6,000 × 12 × 3 = 216,000 pesos.** The value-to-cost ratio is 21.6 to 1, and **the cost is recovered in under two months** (10,000 divided by 6,000). With those numbers, that company is under-investing: every additional peso in marketing, as long as acquisition cost does not blow up, is very good business. The same calculation for an online store with one-time purchases and a 25% margin may yield a 1.5 to 1 ratio, and there the conclusion is the opposite.",
+          "A widely circulated reference, especially in subscription businesses, is that a 3 to 1 ratio is healthy. Treat it as convention, not law: a business with little capital needs fast payback even when the ratio is high, and one with very loyal customers can tolerate longer payback. **The payback period is usually more useful for deciding than the ratio**, because it speaks to cash flow."
+        ],
+        bodyEs: [
+          "Una empresa de mantenimiento industrial invierte $60,000 al mes en marketing y ventas atribuibles a captar clientes nuevos (anuncios, agencia, una parte del sueldo del vendedor) y consigue 6 clientes nuevos. **Su costo de adquisición es $10,000.** Cada cliente contrata en promedio $15,000 al mes con 40% de margen bruto, es decir, $6,000 de margen mensual, y se queda en promedio tres años.",
+          "**El valor del cliente es $6,000 × 12 × 3 = $216,000.** La relación entre valor y costo es de 21.6 a 1, y **el costo se recupera en menos de dos meses** ($10,000 entre $6,000). Con esos números, esa empresa está invirtiendo poco: cada peso adicional en marketing, mientras el costo de adquisición no se dispare, es muy buen negocio. La misma cuenta en una tienda en línea con compras de una sola vez y margen de 25% puede dar una relación de 1.5 a 1, y ahí la conclusión es la contraria.",
+          "Una referencia que circula mucho, sobre todo en empresas de suscripción, es que una relación de 3 a 1 es sana. Tómala como convención, no como ley: un negocio con poco capital necesita recuperar rápido aunque la relación sea alta, y uno con clientes muy leales puede tolerar recuperaciones más largas. **El periodo de recuperación suele ser más útil para decidir que la relación**, porque habla de flujo de caja."
+        ],
+      },
+      {
+        id: "por-canal",
+        heading: "The average hides what matters: calculate by channel",
+        headingEs: "El promedio esconde lo importante: calcula por canal",
+        body: [
+          "An average acquisition cost of 10,000 pesos can be Google Ads at 6,000, referrals at almost zero, Meta at 25,000 and a trade show at 40,000. If you only see the average, you do not know one channel is paying for the others. **Calculate the three numbers by channel**, assigning each its direct spend and the customers that came from it.",
+          "And also calculate customer value by channel, because not all customers are worth the same. It is common for customers who arrive via search, who had a concrete problem, to stay longer and buy more than those who arrive from a social ad. If the expensive channel brings customers worth three times as much, it stops being expensive. That analysis is what justifies, or not, [scaling your Google Ads budget](/blog/escalar-presupuesto-google-ads) or opening new channels."
+        ],
+        bodyEs: [
+          "Un costo de adquisición promedio de $10,000 puede ser Google Ads a $6,000, referidos a casi cero, Meta a $25,000 y una feria a $40,000. Si solo ves el promedio, no sabes que un canal está pagando por los otros. **Calcula los tres números por canal**, asignando a cada uno su inversión directa y los clientes que vinieron de ahí.",
+          "Y calcula también el valor del cliente por canal, porque no todos los clientes valen igual. Es común que los clientes que llegan por búsqueda, que tenían un problema concreto, se queden más y compren más que los que llegan por un anuncio en redes. Si el canal caro trae clientes que valen el triple, deja de ser caro. Ese análisis es el que justifica, o no, [escalar el presupuesto de Google Ads](/blog/escalar-presupuesto-google-ads) o abrir canales nuevos."
+        ],
+      },
+      {
+        id: "los-datos",
+        heading: "The data you need for the numbers to be reliable",
+        headingEs: "Los datos que necesitas para que los números sean confiables",
+        body: [
+          "The three numbers are simple; the hard part is having clean data. You need four things. **Each customer's source**: recorded in a [[CRM|crm]] from first contact, not reconstructed from memory at month end. **Spend by channel**: including agency, tools and the corresponding share of sales time. **Revenue and margin per customer**: from your invoicing or accounting system. **Each customer's start and end date**, to know how long they stay.",
+          "If that data lives in different places today, the first project is not the dashboard, it is connecting them. In [how to connect your forms to the CRM](/blog/conectar-formularios-a-crm) we explain how to secure the source from first contact, and in [when to replace spreadsheets with a system](/blog/cuando-invertir-sistema-web-a-medida) how to decide whether an off-the-shelf or custom tool fits."
+        ],
+        bodyEs: [
+          "Los tres números son simples; lo difícil es tener datos limpios. Necesitas cuatro cosas. **Origen de cada cliente**: registrado en un [[CRM|crm]] desde el primer contacto, no reconstruido de memoria al final del mes. **Inversión por canal**: incluyendo agencia, herramientas y la parte del tiempo de ventas que corresponde. **Ingresos y margen por cliente**: desde tu sistema de facturación o contabilidad. **Fecha de alta y de baja de cada cliente**, para saber cuánto tiempo se quedan.",
+          "Si hoy esos datos viven en lugares distintos, el primer proyecto no es el tablero, es conectarlos. En [cómo conectar tus formularios al CRM](/blog/conectar-formularios-a-crm) explicamos cómo asegurar el origen desde el primer contacto, y en [cuándo reemplazar Excel por un sistema](/blog/cuando-invertir-sistema-web-a-medida) cómo decidir si te conviene una herramienta comercial o una a medida."
+        ],
+      },
+      {
+        id: "el-tablero",
+        heading: "What the dashboard looks like, and how often to review it",
+        headingEs: "Cómo se ve el tablero, y cada cuánto revisarlo",
+        body: [
+          "A good leadership dashboard fits on one screen: **spend, new customers, acquisition cost, customer value and payback period**, by channel and in total, with the trend over the last six months. Below, only what is needed to explain changes: qualified leads, close rate and response time. Platform metrics, like clicks, impressions and reach, are for the team running the campaigns, not for the board.",
+          "Review it monthly, but decide by quarter: a month is noise, especially in B2B sales with long cycles. And when a number changes, the question is not \"what happened with the campaign?\" but \"what happened along the whole path, from ad to payment?\". Often acquisition cost rises not because of the ads, but because the sales team took longer to reply; we explain it in [why your team does not close marketing leads](/blog/equipo-ventas-no-cierra-leads)."
+        ],
+        bodyEs: [
+          "Un buen tablero de dirección cabe en una pantalla: **inversión, clientes nuevos, costo de adquisición, valor del cliente y periodo de recuperación**, por canal y en total, con la tendencia de los últimos seis meses. Debajo, solo lo necesario para explicar cambios: prospectos calificados, tasa de cierre y tiempo de respuesta. Las métricas de plataforma, como clics, impresiones y alcance, son para el equipo que opera las campañas, no para la junta.",
+          "Revísalo cada mes, pero decide con trimestres: un mes es ruido, sobre todo en ventas B2B con ciclos largos. Y cuando un número cambie, la pregunta no es \"¿qué pasó con la campaña?\" sino \"¿qué pasó en todo el camino, del anuncio al cobro?\". Muchas veces el costo de adquisición sube no por la pauta, sino porque el equipo de ventas tardó más en contestar; lo explicamos en [por qué tu equipo no cierra los leads de marketing](/blog/equipo-ventas-no-cierra-leads)."
+        ],
+      }
+    ],
+    gradient: "from-neutral-700 to-stone-900",
+    faq: [
+      {
+        q: "¿Cómo se calcula el costo de adquisición de clientes?",
+        qEn: "How is customer acquisition cost calculated?",
+        a: "Se divide la inversión en marketing y ventas de un periodo, incluyendo anuncios, agencia, herramientas y la parte correspondiente del tiempo de ventas, entre los clientes nuevos de ese mismo periodo. Conviene calcularlo por canal, no solo en promedio.",
+        aEn: "Divide the marketing and sales spend for a period, including ads, agency, tools and the corresponding share of sales time, by the new customers in that same period. It is best calculated by channel, not just on average.",
+      },
+      {
+        q: "¿Qué es el LTV o valor del cliente?",
+        qEn: "What is LTV or customer lifetime value?",
+        a: "Es el margen bruto que te deja un cliente durante toda su relación contigo: margen promedio por compra por compras al año por años que se queda. Usa margen y no ingresos, porque un cliente que compra mucho con poco margen vale menos de lo que parece.",
+        aEn: "It is the gross margin a customer leaves you over the whole relationship: average margin per purchase times purchases per year times years retained. Use margin, not revenue, because a customer who buys a lot at a low margin is worth less than it seems.",
+      },
+      {
+        q: "¿Cuál es una buena relación entre LTV y CAC?",
+        qEn: "What is a good LTV to CAC ratio?",
+        a: "Una convención muy citada, sobre todo en empresas de suscripción, es 3 a 1. Tómala como referencia, no como regla: depende de tu capital, tu margen y la lealtad de tus clientes. El periodo de recuperación suele ser más útil para decidir porque habla de flujo de caja.",
+        aEn: "A widely cited convention, especially in subscription businesses, is 3 to 1. Treat it as a reference, not a rule: it depends on your capital, your margin and your customers' loyalty. Payback period is usually more useful for decisions because it speaks to cash flow.",
+      },
+      {
+        q: "¿Qué métricas debe ver un director en un reporte de marketing?",
+        qEn: "Which metrics should a director see in a marketing report?",
+        a: "Inversión, clientes nuevos, costo de adquisición, valor del cliente y periodo de recuperación, por canal y en total, con tendencia. Como apoyo, prospectos calificados, tasa de cierre y tiempo de respuesta. Clics, impresiones y alcance son métricas operativas para el equipo de campañas.",
+        aEn: "Spend, new customers, acquisition cost, customer value and payback period, by channel and in total, with trends. As support, qualified leads, close rate and response time. Clicks, impressions and reach are operational metrics for the campaign team.",
+      }
+    ],
+    schema: {
+      keywords: [
+        "customer acquisition cost",
+        "ltv to cac ratio",
+        "customer lifetime value",
+        "marketing payback period",
+        "marketing dashboard for executives"
+      ],
+      keywordsEs: [
+        "costo de adquisición de clientes",
+        "ltv cac",
+        "valor del cliente",
+        "periodo de recuperación marketing",
+        "tablero de marketing para directores"
+      ],
+    },
+  },
+  {
     slug: "tap-to-pay-iphone-mexico",
     title: "Tap to Pay on iPhone in Mexico: Charging Cards With No Terminal",
     titleEs: "Tap to Pay en iPhone en México: cobrar con tarjeta sin terminal",
