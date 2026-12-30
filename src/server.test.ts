@@ -35,13 +35,23 @@ test("HEAD behaves like GET and POST is never redirected", () => {
   assert.equal(redirect("/contacto/?lang=es", "POST"), null);
 });
 
-test("English keeps its indexable URL and only loses a trailing slash when present", () => {
-  assert.equal(redirect("/blog/regulacion-de-drones-en-mexico?lang=en"), null);
-  assert.equal(redirect("/recursos/diagnostico/otros?lang=en&ref=email"), null);
+test("the old ?lang=en URLs move permanently to /en in one hop", () => {
+  assert.equal(redirect("/?lang=en")?.status, 301);
+  assert.equal(location("/?lang=en"), "https://aphelion.mx/en");
+  assert.equal(location("/blog/regulacion-de-drones-en-mexico?lang=en"), "https://aphelion.mx/en/blog/regulacion-de-drones-en-mexico");
+  assert.equal(location("/recursos/diagnostico/otros?lang=en&ref=email"), "https://aphelion.mx/en/recursos/diagnostico/otros?ref=email");
   assert.equal(
     location("/blog/regulacion-de-drones-en-mexico/?lang=en&utm_medium=social"),
-    "https://aphelion.mx/blog/regulacion-de-drones-en-mexico?lang=en&utm_medium=social",
+    "https://aphelion.mx/en/blog/regulacion-de-drones-en-mexico?utm_medium=social",
   );
+});
+
+test("/en is already canonical: only slashes and leftover lang parameters are cleaned", () => {
+  for (const path of ["/en", "/en/seo", "/en/contacto?servicio=web", "/ensenada"]) assert.equal(redirect(path), null, path);
+  assert.equal(location("/en/"), "https://aphelion.mx/en");
+  assert.equal(location("/en/seo/"), "https://aphelion.mx/en/seo");
+  assert.equal(location("/en/seo?lang=en"), "https://aphelion.mx/en/seo");
+  assert.equal(location("/en/seo/?lang=es&ref=x"), "https://aphelion.mx/en/seo?ref=x");
 });
 
 test("mixed or unsupported language values are not discarded", () => {
@@ -51,6 +61,8 @@ test("mixed or unsupported language values are not discarded", () => {
 
 test("RPC, API, assets, sitemap and robots stay outside document normalization", () => {
   for (const path of [
+    "/_serverFn/saveDiagnostic/?lang=en",
+    "/images/team/photo.jpg?lang=en",
     "/_serverFn/saveDiagnostic/?lang=es",
     "/_server/handler/?lang=es",
     "/api/public/webhook/?lang=es",

@@ -2,6 +2,7 @@ import "./lib/error-capture";
 
 import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
+import { localizedPath, splitLangPath } from "./lib/lang-url";
 
 type ServerEntry = {
   fetch: (request: Request, env: unknown, ctx: unknown) => Promise<Response> | Response;
@@ -49,9 +50,12 @@ function isDocumentPath(pathname: string): boolean {
 }
 
 /**
- * Spanish owns the clean URL; English keeps ?lang=en and its own canonical.
- * Normalize only document GET/HEAD requests and calculate both changes before
- * returning, so /page/?lang=es reaches /page in one permanent redirect.
+ * Spanish owns the clean URL and English lives under /en. ?lang=en was the
+ * English URL until December 2026 and is still indexed and linked, so it moves
+ * permanently to /en; ?lang=es drops to the clean URL. On a path that already
+ * has /en the path wins and any ?lang is discarded.
+ * Normalize only document GET/HEAD requests and calculate every change before
+ * returning, so /page/?lang=en reaches /en/page in one permanent redirect.
  * Query context survives; fragments never reach the server. Unknown paths
  * still continue to the router and return their real 404 after normalization.
  */
@@ -62,11 +66,16 @@ export function canonicalDocumentRedirect(request: Request): Response | null {
 
   const removeSlash = url.pathname.length > 1 && url.pathname.endsWith("/");
   const languages = url.searchParams.getAll("lang");
-  const removeSpanish = languages.length > 0 && languages.every((lang) => lang === "es");
-  if (!removeSlash && !removeSpanish) return null;
+  const { path, lang: pathLang } = splitLangPath(url.pathname);
+  const isUniform = (lang: string) =>
+    languages.length > 0 && languages.every((value) => value === lang);
+  const toEnglish = pathLang === "es" && isUniform("en");
+  const dropLang = languages.length > 0 && (pathLang === "en" || toEnglish || isUniform("es"));
+  if (!removeSlash && !dropLang) return null;
 
-  if (removeSlash) url.pathname = url.pathname.replace(/\/+$/, "") || "/";
-  if (removeSpanish) url.searchParams.delete("lang");
+  const cleanPath = path.replace(/\/+$/, "") || "/";
+  url.pathname = localizedPath(cleanPath, toEnglish ? "en" : pathLang);
+  if (dropLang) url.searchParams.delete("lang");
   return new Response(null, { status: 301, headers: { location: url.toString() } });
 }
 

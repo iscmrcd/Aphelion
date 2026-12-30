@@ -672,7 +672,7 @@ export const CHATGPT_ADS_SERVICE: ServicePage = {
   seoTitle: "ChatGPT Ads Agency in Mexico | Aphelion",
   seoTitleEs: "Agencia de ChatGPT Ads en México | Aphelion",
   seoDescription:
-    "ChatGPT Ads set up and managed in Mexico: advertiser account, conversion tracking, ads written for the question and reporting on cost per customer. Baja California.",
+    "ChatGPT Ads set up and managed in Mexico: advertiser account, conversion tracking, ads written for the question and reporting on cost per customer.",
   seoDescriptionEs:
     "Anuncios en ChatGPT en México: cuenta de anunciante, medición de conversiones, anuncios escritos para la pregunta y reporte de costo por cliente. Baja California.",
   serviceType: "ChatGPT Ads campaign management",

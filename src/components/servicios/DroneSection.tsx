@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "@tanstack/react-router";
 import { Check, ChevronDown } from "lucide-react";
 import type { DronePackage } from "@/lib/dron-data";
 import { useDroneData } from "@/lib/content";
@@ -217,12 +218,13 @@ function PackageCard({
             >
               {t("Book by WhatsApp", "Cotizar por WhatsApp")}
             </a>
-            <a
-              href="/contacto?servicio=dron"
+            <Link
+              to="/contacto"
+              search={{ servicio: "dron" }}
               className="inline-flex items-center justify-center rounded-full border border-neutral-200 px-5 py-2.5 text-sm font-medium text-neutral-950 transition hover:border-neutral-950"
             >
               {t("Talk to strategy", "Hablar con estrategia")}
-            </a>
+            </Link>
           </div>
         </div>
       )}

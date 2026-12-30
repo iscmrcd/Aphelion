@@ -1,3 +1,4 @@
+import { splitLangPath } from "./lang-url";
 import { hasAdvertisingOptOut, isMetaHost, regionAllowsMeta } from "./meta-permission";
 
 export const META_PIXEL_ID = "2813619889012734";
@@ -77,7 +78,8 @@ export function trackPageView(): void {
     const f = permittedPixel();
     const state = window.aphelionMeta;
     if (!f || !state) return;
-    const path = window.location.pathname;
+    // /en/seo and /seo are the same page: switching language is not a new view.
+    const path = splitLangPath(window.location.pathname).path;
     console.debug("[Aphelion Pixel] view", path, state.lastPagePath);
     if (state.lastPagePath === path) return;
     state.lastPagePath = path;

@@ -682,7 +682,7 @@ export const ENSENADA_HUB: LocalPage = {
   seoTitle: "Digital Marketing Agency in Ensenada | Aphelion",
   seoTitleEs: "Agencia de Marketing Digital en Ensenada | Aphelion",
   seoDescription:
-    "Digital marketing in Ensenada and Valle de Guadalupe: websites, Google and Meta ads, Google Maps, drone video and WhatsApp automation for tourism and local business.",
+    "Digital marketing in Ensenada and Valle de Guadalupe: websites, Google and Meta ads, Google Maps, drone video and WhatsApp automation for local business.",
   seoDescriptionEs:
     "Marketing digital en Ensenada y Valle de Guadalupe: páginas web, Google y Meta Ads, Google Maps, video con dron y WhatsApp para turismo y negocios locales.",
   serviceType: "Digital marketing agency services",
@@ -995,7 +995,7 @@ export const GOOGLE_ADS_ENSENADA: LocalPage = {
     "In Ensenada the most important Google Ads setting is not the bid. It is where your ads show: in Ensenada when you sell to locals, in California and Tijuana when you sell to visitors, and timed to the season either way.",
   introEs:
     "En Ensenada la configuración más importante de Google Ads no es la puja. Es dónde salen tus anuncios: en Ensenada cuando le vendes a locales, en California y Tijuana cuando le vendes a visitantes, y en los dos casos al ritmo de la temporada.",
-  seoTitle: "Google Ads in Ensenada: Local and Tourism Campaigns | Aphelion",
+  seoTitle: "Google Ads in Ensenada: Local & Tourism | Aphelion",
   seoTitleEs: "Google Ads en Ensenada: Campañas Locales y Turísticas | Aphelion",
   seoDescription:
     "Google Ads in Ensenada and Valle de Guadalupe: campaigns with deliberate geography, seasonal budgets and call tracking for local service and tourism businesses.",
@@ -1093,7 +1093,7 @@ export const META_ADS_ENSENADA: LocalPage = {
     "Ensenada sells on how it looks: the coast, the vineyards, the food. Meta is where that works best, because it puts the image in front of people before they were looking for anything.",
   introEs:
     "Ensenada se vende por cómo se ve: la costa, los viñedos, la comida. Meta es donde eso funciona mejor, porque pone la imagen frente a la gente antes de que estuviera buscando algo.",
-  seoTitle: "Meta Ads in Ensenada: Facebook and Instagram Campaigns | Aphelion",
+  seoTitle: "Meta Ads in Ensenada: Facebook & Instagram | Aphelion",
   seoTitleEs: "Meta Ads en Ensenada: Campañas en Facebook e Instagram | Aphelion",
   seoDescription:
     "Facebook and Instagram ads in Ensenada and Valle de Guadalupe: video and drone creative, audiences in California and Baja, and WhatsApp follow-up that books.",
@@ -1304,7 +1304,7 @@ export const ROSARITO_HUB: LocalPage = {
   seoTitle: "Digital Marketing Agency in Rosarito | Aphelion",
   seoTitleEs: "Agencia de Marketing Digital en Rosarito | Aphelion",
   seoDescription:
-    "Digital marketing in Rosarito: bilingual websites, Google and Meta ads aimed at Southern California, Google Maps and drone video for real estate, restaurants and hotels.",
+    "Digital marketing in Rosarito: bilingual websites, ads aimed at Southern California, Google Maps and drone video for real estate, restaurants and hotels.",
   seoDescriptionEs:
     "Marketing digital en Rosarito: páginas bilingües, Google y Meta Ads dirigidos al sur de California, Google Maps y video con dron para bienes raíces, restaurantes y hoteles.",
   serviceType: "Digital marketing agency services",
@@ -1409,10 +1409,10 @@ export const SAN_QUINTIN_HUB: LocalPage = {
     "Websites, campaigns and aerial video for growers, packers and local businesses in the San Quintín valley. We are three hours north, in Ensenada, and we plan every trip so a single visit covers everything that needs to be shot or reviewed on site.",
   introEs:
     "Páginas web, campañas y video aéreo para productores, empacadoras y negocios del valle de San Quintín. Estamos a tres horas, en Ensenada, y planeamos cada viaje para que una sola visita cubra todo lo que hay que grabar o revisar en sitio.",
-  seoTitle: "Digital Marketing Agency in San Quintín, Baja California | Aphelion",
+  seoTitle: "Digital Marketing Agency in San Quintín | Aphelion",
   seoTitleEs: "Agencia de Marketing Digital en San Quintín, B.C. | Aphelion",
   seoDescription:
-    "Digital marketing in San Quintín: English websites for produce exporters, hiring campaigns for the season, Google Maps for local businesses and drone video of fields and packing plants.",
+    "Digital marketing in San Quintín: English websites for produce exporters, seasonal hiring campaigns, Google Maps and drone video of fields.",
   seoDescriptionEs:
     "Marketing digital en San Quintín: páginas en inglés para exportadores, campañas de contratación para la temporada, Google Maps para negocios locales y video con dron de campos y empaques.",
   serviceType: "Digital marketing agency services",

@@ -19,6 +19,7 @@ import {
   postCoverSrcSet,
   postVertical,
   postOgImage,
+  postSeoEn,
   type BlogPost,
 } from "@/lib/blog-data";
 import { GlossaryTerm } from "@/components/blog/GlossaryTerm";
@@ -43,8 +44,7 @@ export const Route = createFileRoute("/blog/$slug")({
       path: `/blog/${post.slug}`,
       lang,
       en: {
-        title: `${post.title} | Aphelion`,
-        description: post.excerpt,
+        ...postSeoEn(post),
         ogTitle: post.title,
         ogDescription: post.excerpt,
       },

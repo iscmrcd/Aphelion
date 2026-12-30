@@ -19,7 +19,7 @@ export const Route = createFileRoute("/servicios/video-con-dron")({
       imageWidth: 1200,
       imageHeight: 630,
       en: {
-        title: "Drone Video in Ensenada | Aphelion",
+        title: "Drone Video & Aerial Photography Services | Aphelion",
         description:
           "Aerial drone content production for businesses, events, and projects in Ensenada and Valle de Guadalupe. Get a quote in minutes.",
         ogTitle: "Drone video and photography in Ensenada and Valle de Guadalupe",
@@ -48,7 +48,10 @@ export const Route = createFileRoute("/servicios/video-con-dron")({
             "San Quintín",
             "Mexicali",
           ],
-          name: "Video y Fotografía Aérea con Dron",
+          name:
+            loaderData?.lang === "en"
+              ? "Aerial Drone Video and Photography"
+              : "Video y Fotografía Aérea con Dron",
         },
         {
           "@type": "FAQPage",

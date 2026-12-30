@@ -51,9 +51,9 @@ export const Route = createFileRoute("/blog/")({
       path: "/blog",
       lang: loaderData?.lang ?? "es",
       en: {
-        title: "Blog — SEO, Ads & Marketing Guides | Aphelion",
+        title: "SEO, Ads & Marketing Guides for Mexico | Aphelion",
         description:
-          "Practical guides on SEO pricing, website costs, Google Ads, Meta Ads and real estate marketing in Mexico — written by the team that runs the campaigns.",
+          "Practical guides on SEO, website costs, Google Ads, Meta Ads, AI and real estate marketing in Mexico, written by the team that runs the campaigns.",
         ogTitle: "Blog — Aphelion",
         ogDescription:
           "SEO, Ads and marketing guides for Mexican businesses, written by the team that runs the campaigns.",
@@ -68,7 +68,7 @@ export const Route = createFileRoute("/blog/")({
       },
       jsonLd: {
         "@type": "CollectionPage",
-        name: "Blog de Aphelion",
+        name: loaderData?.lang === "en" ? "Aphelion Blog" : "Blog de Aphelion",
         url: `${SITE_URL}/blog`,
         mainEntity: {
           "@type": "ItemList",

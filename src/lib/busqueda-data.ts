@@ -26,7 +26,7 @@ export const BUSQUEDA_DRON: LocalPage = {
   seoTitle: "Drone Search Support in Baja California | Aphelion",
   seoTitleEs: "Búsqueda con Dron en Baja California | Aphelion",
   seoDescription:
-    "Drone search support for families on the Baja California coast: Ensenada, Rosarito, Tijuana and San Quintín. Search plan by zones, coordinated with local authorities. English spoken.",
+    "Drone search support for families on the Baja California coast. Search plan by zones, coordinated with local authorities. English spoken.",
   seoDescriptionEs:
     "Búsqueda con dron para familias en la costa de Baja California: Ensenada, Rosarito, Tijuana y San Quintín. Plan de búsqueda por zonas, coordinado con las autoridades.",
   serviceType: "Aerial search support",

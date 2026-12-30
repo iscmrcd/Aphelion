@@ -68,13 +68,13 @@ function readRoutes() {
 /**
  * Each page yields two <url> entries, one per language, carrying the same
  * reciprocal hreflang set (self included), as Google requires. The root is
- * normalized to "https://aphelion.mx/" ("…mx?lang=en" and "…mx/?lang=en" are
- * the same URL), and Spanish owns the bare URL while English adds ?lang=en,
- * matching the canonical tags in src/lib/seo.ts.
+ * normalized to "https://aphelion.mx/", and Spanish owns the bare URL while
+ * English lives under /en ("/" → "/en"), matching the canonical tags built from
+ * src/lib/lang-url.ts.
  */
 function entry(path, { priority, lastmod, changefreq }) {
   const es = `${SITE_URL}${path === "/" ? "/" : path}`;
-  const en = `${es}?lang=en`;
+  const en = `${SITE_URL}/en${path === "/" ? "" : path}`;
   const alternates = [
     `    <xhtml:link rel="alternate" hreflang="es-MX" href="${es}" />`,
     `    <xhtml:link rel="alternate" hreflang="en" href="${en}" />`,
@@ -109,10 +109,14 @@ export function validateSitemap(xml) {
     byLoc.set(loc, alts.sort().join("|"));
   }
   for (const [loc, set] of byLoc) {
-    if (/[?&]lang=es\b/.test(loc)) errors.push(`?lang=es loc ${loc}`);
+    if (loc.includes("?")) errors.push(`query string in loc ${loc}`);
     const hrefs = set.split("|").map((a) => a.slice(a.indexOf("=") + 1));
     if (!hrefs.includes(loc)) errors.push(`no self reference ${loc}`);
-    const pair = loc.endsWith("?lang=en") ? loc.slice(0, -"?lang=en".length) : `${loc}?lang=en`;
+    const path = loc.slice(SITE_URL.length);
+    const isEn = path === "/en" || path.startsWith("/en/");
+    const pair = isEn
+      ? `${SITE_URL}${path.slice("/en".length) || "/"}`
+      : `${SITE_URL}/en${path === "/" ? "" : path}`;
     if (!byLoc.has(pair)) errors.push(`missing language pair for ${loc}`);
     else if (byLoc.get(pair) !== set) errors.push(`non-reciprocal alternates ${loc}`);
     for (const h of hrefs) if (!byLoc.has(h)) errors.push(`alternate not in sitemap: ${h} (from ${loc})`);

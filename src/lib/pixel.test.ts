@@ -82,7 +82,8 @@ test("diagnostic keeps its attempt ID and deduplicates the same outcome", () => 
 });
 test("path transitions count once; language changes and repeated root effects do not inflate views", () => {
   trackPageView(); trackPageView();
-  for (const search of ["?lang=en", "?lang=es", "", "?lang=en&servicio=web&ref=diagnostico"]) {
+  for (const [pathname, search] of [["/en/contacto", ""], ["/contacto", ""], ["/en/contacto", "?servicio=web&ref=diagnostico"]] as const) {
+    window.location.pathname = pathname;
     window.location.search = search;
     trackPageView();
   }

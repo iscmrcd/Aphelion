@@ -1,3 +1,4 @@
+import { BLOG_SEO_EN } from "./blog-seo-en";
 import { WEBSITE_DELIVERY } from "./website-delivery";
 import type { Lang } from "./i18n";
 
@@ -32637,6 +32638,20 @@ export const postCoverSrcSet = (post: BlogPost) =>
 /** Share-preview image (1200x630, title baked in), or undefined. */
 export const postOgImage = (post: BlogPost) =>
   post.cover ? `/images/blog/${post.slug}-og.jpg` : undefined;
+
+/**
+ * English <title> and meta description. The brand suffix is added only while it
+ * fits in 60 characters: Google already shows the site name above the result.
+ */
+export function postSeoEn(post: BlogPost): { title: string; description: string } {
+  const seo = BLOG_SEO_EN[post.slug];
+  const title = seo?.title ?? post.title;
+  const branded = `${title} | Aphelion`;
+  return {
+    title: branded.length <= 60 ? branded : title,
+    description: seo?.description ?? post.excerpt,
+  };
+}
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
   return BLOG_POSTS.find((p) => p.slug === slug);

@@ -1183,10 +1183,10 @@ export const CONSTRUCCION: DiagnosticoVertical = {
   titleEn: "How ready is your company to turn quotes into projects?",
   intro: introNuevo("tu empresa"),
   introEn: introNuevoEn("your company"),
-  seoTitle: "Free digital diagnostic for construction companies | Aphelion",
+  seoTitle: "Free digital diagnostic for contractors | Aphelion",
   seoTitleEs: "Diagnóstico digital gratuito para constructoras y remodelación | Aphelion",
   seoDescription:
-    "Free three-minute diagnostic for builders and remodelling companies: presence, quotes, follow-up and project updates, with a prioritised result. No call required.",
+    "Free three-minute diagnostic for builders and remodelling companies: presence, quotes, follow-up and project updates. Prioritised result, no call required.",
   seoDescriptionEs:
     "Diagnóstico gratuito de tres minutos para constructoras y empresas de remodelación: presencia, cotizaciones, seguimiento y avances de obra, con un resultado priorizado. Sin llamada.",
   questions: [
@@ -1283,10 +1283,10 @@ export const INMOBILIARIAS: DiagnosticoVertical = {
   titleEn: "How ready is your real estate business to turn leads into sales?",
   intro: introNuevo("tu inmobiliaria"),
   introEn: introNuevoEn("your real estate business"),
-  seoTitle: "Free digital diagnostic for real estate businesses | Aphelion",
+  seoTitle: "Free digital diagnostic for real estate | Aphelion",
   seoTitleEs: "Diagnóstico digital gratuito para inmobiliarias | Aphelion",
   seoDescription:
-    "Free three-minute diagnostic for real estate agencies and developers: presence, inventory, lead assignment and pipeline, with a prioritised result. No call required.",
+    "Free three-minute diagnostic for real estate agencies and developers: presence, inventory, leads and pipeline. Prioritised result, no call required.",
   seoDescriptionEs:
     "Diagnóstico gratuito de tres minutos para inmobiliarias y desarrolladores: presencia, inventario, asignación de prospectos y embudo, con un resultado priorizado. Sin llamada.",
   questions: [
@@ -1494,10 +1494,10 @@ export const HOSPEDAJE: DiagnosticoVertical = {
   titleEn: "How ready is your property to get more direct bookings?",
   intro: introNuevo("tu hospedaje"),
   introEn: introNuevoEn("your property"),
-  seoTitle: "Free digital diagnostic for hotels and vacation rentals | Aphelion",
+  seoTitle: "Free digital diagnostic for hotels and rentals | Aphelion",
   seoTitleEs: "Diagnóstico digital gratuito para hoteles y rentas vacacionales | Aphelion",
   seoDescription:
-    "Free three-minute diagnostic for hotels, guesthouses and vacation rentals: presence, availability, direct bookings and guest communication, with a prioritised result. No call required.",
+    "Free three-minute diagnostic for hotels and vacation rentals: presence, availability, direct bookings and guest messages. Prioritised result, no call required.",
   seoDescriptionEs:
     "Diagnóstico gratuito de tres minutos para hoteles, casas de huéspedes y rentas vacacionales: presencia, disponibilidad, reservas directas y comunicación con huéspedes, con un resultado priorizado. Sin llamada.",
   questions: [
@@ -1614,7 +1614,7 @@ export const TURISMO: DiagnosticoVertical = {
   seoTitle: "Free digital diagnostic for tours and experiences | Aphelion",
   seoTitleEs: "Diagnóstico digital gratuito para tours y experiencias | Aphelion",
   seoDescription:
-    "Free three-minute diagnostic for tour operators and experience businesses: presence, capacity, deposits and guest communication, with a prioritised result. No call required.",
+    "Free three-minute diagnostic for tour operators: presence, capacity, deposits and guest communication. Prioritised result, no call required.",
   seoDescriptionEs:
     "Diagnóstico gratuito de tres minutos para tours y experiencias: presencia, cupos, anticipos y comunicación con clientes, con un resultado priorizado. Sin llamada.",
   questions: [

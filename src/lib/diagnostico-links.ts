@@ -1,7 +1,7 @@
 import type { Lang } from "@/lib/i18n";
 
 /**
- * Internal links carry ?lang explicitly. Spanish is the default, so only
+ * Internal links carry `lang` explicitly (the router turns it into /en). Spanish is the default, so only
  * English needs the parameter; without it an English visitor would land on
  * the Spanish version of the next page.
  */

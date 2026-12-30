@@ -1,4 +1,5 @@
 import type { Lang } from "./i18n";
+import { localizedPath } from "./lang-url";
 
 export const SITE_URL = "https://aphelion.mx";
 export const SITE_NAME = "Aphelion";
@@ -31,12 +32,16 @@ type BuildHeadArgs = {
 };
 
 export const localizedPageUrl = (path: string, lang: Lang = "es") => {
-  const base = `${SITE_URL}${path === "/" ? "" : path}` || SITE_URL;
-  // Spanish is the main language: it owns the bare URL and English adds ?lang=en.
-  return lang === "en" ? `${base || SITE_URL}?lang=en` : base || SITE_URL;
+  // Spanish is the main language: it owns the bare URL and English lives under /en.
+  const publicPath = localizedPath(path, lang);
+  return publicPath === "/" ? SITE_URL : `${SITE_URL}${publicPath}`;
 };
 
-/** Only page references are localized; business/media/external identities stay stable. */
+/**
+ * Only page references are localized; business/media/external identities stay
+ * stable. The one text swapped on the business node is its description, so the
+ * English pages do not describe the company in Spanish.
+ */
 export function localizePageGraph(graph: Record<string, unknown>, lang: Lang): Record<string, unknown> {
   const pageTypes = new Set(["Article", "WebPage", "ContactPage", "CollectionPage", "WebApplication", "WebSite", "FAQPage", "Service", "ListItem"]);
   const entityTypes = new Set(["Organization", "ProfessionalService", "LocalBusiness", "Person"]);
@@ -55,10 +60,13 @@ export function localizePageGraph(graph: Record<string, unknown>, lang: Lang): R
     if (!value || typeof value !== "object") return value;
     const node = value as Record<string, unknown>;
     const types = Array.isArray(node["@type"]) ? node["@type"] : [node["@type"]];
+    if (lang === "en" && node.description === ORGANIZATION_DESCRIPTION.es)
+      return { ...node, description: ORGANIZATION_DESCRIPTION.en };
     if (types.some((type) => entityTypes.has(String(type))) || node["@id"] === `${SITE_URL}/#business`) return value;
     const isPage = types.some((type) => pageTypes.has(String(type)));
     return Object.fromEntries(Object.entries(node).map(([key, entry]) => {
-      if (["provider", "publisher", "author", "image", "logo", "sameAs"].includes(key)) return [key, entry];
+      if (key === "publisher") return [key, walk(entry)];
+      if (["provider", "author", "image", "logo", "sameAs"].includes(key)) return [key, entry];
       if ((isPage && (key === "url" || key === "@id")) || key === "mainEntityOfPage" || (types.includes("ListItem") && key === "item")) return [key, pageReference(entry)];
       return [key, walk(entry)];
     }));
@@ -101,7 +109,7 @@ export function buildHead({
     { name: "twitter:description", content: copy.ogDescription ?? copy.description },
   ];
 
-  // Same preview image for every language variant of the URL (?lang=en included).
+  // Same preview image for every language variant of the URL (/en included).
   meta.push({ property: "og:image", content: ogImage });
   meta.push({ property: "og:image:secure_url", content: ogImage });
   meta.push({
@@ -157,13 +165,17 @@ export const AREAS_SERVED = [
   "Baja California",
 ] as const;
 
+const ORGANIZATION_DESCRIPTION = {
+  es: "Agencia de marketing digital y desarrollo web en Tijuana: sitios web, SEO, Google Ads, Meta Ads, video con dron y automatización con IA.",
+  en: "Digital marketing and web development agency in Tijuana: websites, SEO, Google Ads, Meta Ads, drone video and AI automation.",
+};
+
 export const ORGANIZATION_JSONLD = {
   "@type": "ProfessionalService",
   "@id": `${SITE_URL}/#business`,
   name: SITE_NAME,
   url: SITE_URL,
-  description:
-    "Agencia de marketing digital y desarrollo web en Tijuana: sitios web, SEO, Google Ads, Meta Ads, video con dron y automatización con IA.",
+  description: ORGANIZATION_DESCRIPTION.es,
   slogan: "Digital infrastructure for brands that refuse to settle.",
   priceRange: "$$",
   areaServed: AREAS_SERVED.map((name) => ({
@@ -197,7 +209,8 @@ export const ORGANIZATION_JSONLD = {
 };
 
 /**
- * Search-param validator shared by every route so ?lang=en|es is typed.
+ * Search-param validator shared by every route so the internal `lang` is typed.
+ * The router rewrite sets it from the /en prefix; it never reaches a public URL.
  * `servicio` and `ref` ride along so a service page or the diagnostic can hand
  * the contact form the context the visitor arrived with.
  */

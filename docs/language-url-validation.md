@@ -1,5 +1,7 @@
 # Validación de idioma y URLs — 2 diciembre 2026
 
+> **Actualización del 30 de diciembre de 2026:** el inglés se movió de `?lang=en` a `/en/`. La regla vigente está en `src/lib/lang-url.ts` y en `AGENTS.md`; las URLs `?lang=en` responden 301 a su equivalente en `/en/`. Lo que sigue es el registro de la validación anterior.
+
 ## Alcance
 
 - ES conserva las URLs limpias; EN conserva `?lang=en`. No se crean rutas `/en/`.

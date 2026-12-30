@@ -8,22 +8,23 @@ import {
   type ReactNode,
 } from "react";
 
+import { localizedPath, splitLangPath } from "./lang-url";
+
 export type Lang = "en" | "es";
 
 /**
- * Spanish is the site's main language: a URL without ?lang renders in Spanish
- * and English lives at ?lang=en. Most clients are in Baja California, and link
+ * Spanish is the site's main language: it owns the clean URL and English lives
+ * under /en (see lang-url.ts). Most clients are in Baja California, and link
  * previews (WhatsApp, Facebook) and Google read the bare URL, so the bare URL
  * has to be the Spanish page.
  */
 export const DEFAULT_LANG: Lang = "es";
 const STORAGE_KEY = "aphelion.lang";
 
-/** Reads ?lang=es|en from the current URL (client only). */
+/** Reads the language from the current public URL (client only). */
 function langFromUrl(): Lang | null {
   if (typeof window === "undefined") return null;
-  const v = new URLSearchParams(window.location.search).get("lang");
-  return v === "es" || v === "en" ? v : null;
+  return splitLangPath(window.location.pathname).lang;
 }
 
 /**
@@ -38,13 +39,16 @@ export function detectLang(): Lang {
   return langFromUrl() ?? DEFAULT_LANG;
 }
 
-/** Crawlable language destination, preserving the current query context and hash. */
+/**
+ * Crawlable language destination, preserving the current query context and hash.
+ * Accepts the router's internal pathname or the public one with /en.
+ */
 export function languageHref(pathname: string, search: string, hash: string, lang: Lang): string {
   const params = new URLSearchParams(search);
   params.delete("lang");
-  if (lang === "en") params.set("lang", "en");
+  const path = localizedPath(splitLangPath(pathname).path, lang);
   const query = params.toString();
-  return `${pathname}${query ? `?${query}` : ""}${hash ? `#${hash.replace(/^#/, "")}` : ""}`;
+  return `${path}${query ? `?${query}` : ""}${hash ? `#${hash.replace(/^#/, "")}` : ""}`;
 }
 
 type Ctx = { lang: Lang; setLang: (l: Lang) => void; ready: boolean };
@@ -63,7 +67,7 @@ export function LangProvider({
   initialLang?: Lang;
 }) {
   /*
-   * initialLang comes from ?lang in the URL, which the server already knows.
+   * initialLang comes from the URL (/en), which the server already knows.
    *
    * This provider used to hardcode English on the server and only detect the
    * language after hydration. The head() of every route did read ?lang, so a
@@ -98,9 +102,10 @@ export function LangProvider({
       const href = languageHref(pathname, search, hash, l);
       if (href !== `${pathname}${search}${hash}`) {
         void router.navigate({
-          // Same page, new ?lang. `to` is required here: without it the router
+          // Same route, new language. `to` is the unprefixed route path (the
+          // router adds /en) and is required here: without it the router
           // cannot resolve the target route's search type and rejects the reducer.
-          to: pathname,
+          to: splitLangPath(pathname).path,
           // Explicit undefined removes English instead of letting retainSearchParams restore it.
           search: (previous) => ({ ...previous, lang: l === "en" ? "en" : undefined }),
           hash: hash.replace(/^#/, ""),
