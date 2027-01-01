@@ -14,12 +14,12 @@ export const Route = createFileRoute("/trabajo")({
       en: {
         title: "Selected Websites & Digital Projects | Aphelion",
         description:
-          "Explore the websites and custom business apps Aphelion built for HAIMA, Velport and Buena Mano in Tijuana and Ensenada.",
+          "Explore websites, B2B catalogues, online stores and custom CRM systems built by Aphelion for businesses in Tijuana and Ensenada.",
       },
       es: {
         title: "Proyectos de Diseño Web y Sistemas | Aphelion",
         description:
-          "Conoce los sitios web y las aplicaciones a medida que Aphelion creó para HAIMA, Velport y Buena Mano en Tijuana y Ensenada.",
+          "Conoce los sitios web, catálogos B2B, tiendas en línea y sistemas CRM que Aphelion desarrolló para negocios de Tijuana y Ensenada.",
       },
     }),
   component: WorkPage,

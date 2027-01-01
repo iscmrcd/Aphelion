@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import useEmblaCarousel from "embla-carousel-react";
-import { ArrowLeft, ArrowRight, Expand, FileText } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight, Expand, FileText } from "lucide-react";
 import { useT } from "@/lib/i18n";
 import type { ProjectSlide } from "@/lib/portfolio-data";
 
@@ -25,6 +25,7 @@ export function ProjectGallery({ slides }: { slides: ProjectSlide[] }) {
   const current = slides[index];
   const caption = t(current.en, current.es);
   const pdf = current.pdf && t(current.pdf.en, current.pdf.es);
+  const resource = pdf ?? current.link?.url;
   const button =
     "grid size-11 shrink-0 place-items-center rounded-full border border-neutral-300 transition-colors hover:bg-neutral-100";
   return (
@@ -74,15 +75,24 @@ export function ProjectGallery({ slides }: { slides: ProjectSlide[] }) {
             <span className="tabular-nums text-neutral-500">
               {index + 1} / {slides.length}
             </span>
-            {pdf && (
+            {resource && (
               <a
                 className="relative inline-flex items-center gap-1 font-medium underline underline-offset-4 after:absolute after:-inset-y-2.5 after:inset-x-0"
-                href={pdf}
+                href={resource}
                 target="_blank"
                 rel="noopener noreferrer nofollow"
               >
-                <FileText className="size-3.5" aria-hidden="true" />
-                {t("View sample PDF", "Ver PDF de ejemplo")}
+                {current.link ? (
+                  <>
+                    <ArrowUpRight className="size-3.5" aria-hidden="true" />
+                    {t(current.link.en, current.link.es)}
+                  </>
+                ) : (
+                  <>
+                    <FileText className="size-3.5" aria-hidden="true" />
+                    {t("View sample PDF", "Ver PDF de ejemplo")}
+                  </>
+                )}
               </a>
             )}
           </div>

@@ -59,10 +59,10 @@ export function PortfolioSection({
           </Reveal>
         )}
         <div
-          className={`grid gap-8 ${projects.length === 3 ? "md:grid-cols-3" : projects.length > 1 ? "md:grid-cols-2" : "max-w-3xl"}`}
+          className={`grid gap-8 ${projects.length >= 3 && projects.length % 3 === 0 ? "md:grid-cols-2 lg:grid-cols-3" : projects.length > 1 ? "md:grid-cols-2" : "max-w-3xl"}`}
         >
           {projects.map((project, index) => (
-            <Reveal key={project.id} delay={index * 90}>
+            <Reveal key={project.id} delay={(index % 3) * 90}>
               <ProjectCard project={project} />
             </Reveal>
           ))}

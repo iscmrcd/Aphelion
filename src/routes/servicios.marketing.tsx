@@ -77,12 +77,12 @@ function MarketingPage() {
         />
       </ParallaxBanner>
       <PortfolioSection
-        projectIds={["velport-shipyard"]}
-        eyebrow={t("Website and CRM", "Sitio web y CRM")}
+        projectIds={["bravabarra", "sunset-coffee-roasters", "velport-shipyard"]}
+        eyebrow={t("Campaigns and websites", "Campañas y sitios web")}
         title={t("From enquiry to quote.", "De la consulta a la cotización.")}
         description={t(
-          "Vessel owners can review the shipyard’s services and request a quote online. Velport’s team can see where each enquiry came from in the CRM and schedule the next conversation.",
-          "El propietario consulta los servicios del astillero y pide una cotización en la web. En el CRM, el equipo de Velport ve de dónde llegó la solicitud y programa el siguiente contacto.",
+          "A wedding, a wholesale coffee order and a boat refit each call for different details. We design each form around what the team needs to prepare a quote.",
+          "Una boda, un pedido de café y la reparación de un barco se cotizan de forma distinta. Cada formulario pide los datos que el equipo necesita para preparar su propuesta.",
         )}
       />
       <ServiceBenefits
