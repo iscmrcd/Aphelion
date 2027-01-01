@@ -10,6 +10,7 @@ export type ProjectSlide = {
   src: string;
   es: string;
   en: string;
+  link?: { url: string; es: string; en: string };
   pdf?: { es: string; en: string };
 };
 
@@ -147,6 +148,147 @@ export type PortfolioProject = {
 };
 
 export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
+  {
+    id: "bravabarra",
+    name: "BravaBarra",
+    type: "Campañas + cotizaciones",
+    typeEn: "Landing page + quote requests",
+    client: "BravaBarra",
+    location: "Ensenada",
+    summary:
+      "Quien llega desde un anuncio puede elegir la barra y pedir una cotización para su evento desde el celular.",
+    summaryEn:
+      "Visitors coming from an ad can choose a bar service and request a quote for their event on their phone.",
+    diagnosis:
+      "Para cotizar una boda o un evento de empresa, BravaBarra necesita saber dónde será, para qué fecha y cuántos invitados habrá. La página tenía que reunir esos datos desde el primer contacto.",
+    diagnosisEn:
+      "To quote a wedding or corporate event, BravaBarra needs the venue, date and guest count. The page needed to collect all three details on the first enquiry.",
+    solution:
+      "Diseñamos una página para las campañas de la barra móvil. El visitante explora la carta, elige el servicio y comparte los datos del evento. A través de Resend, el equipo recibe un correo con el diseño de BravaBarra, la fecha y los invitados a primera vista, y un botón para responder al cliente.",
+    solutionEn:
+      "We built a landing page for the mobile bar’s campaigns. Visitors browse the drinks, pick a service and share their event details. Resend delivers a branded email to the team with the date and guest count front and centre and a button to reply to the customer.",
+    cover: "/images/portfolio/bravabarra/portada.webp",
+    slides: [
+      {
+        src: "/images/portfolio/bravabarra/web.webp",
+        es: "Página de campaña para la barra móvil de coctelería",
+        en: "Campaign landing page for the mobile cocktail bar",
+      },
+      {
+        src: "/images/portfolio/bravabarra/evento.webp",
+        es: "Solicitud de cotización para una boda de 120 invitados",
+        en: "Mobile quote request for a wedding with 120 guests",
+      },
+      {
+        src: "/images/portfolio/bravabarra/correo.webp",
+        es: "Correo que recibe el equipo con los datos del evento y el contacto",
+        en: "The email the team receives with the event details and contact information",
+      },
+    ],
+    url: "https://bravabarra.com/",
+  },
+  {
+    id: "sunset-coffee-roasters",
+    name: "Sunset Coffee Roasters",
+    type: "Mayoreo + menú digital",
+    typeEn: "Wholesale + digital menu",
+    client: "Sunset Coffee Roasters",
+    location: "Ensenada",
+    summary:
+      "Café al mayoreo para negocios y un menú por QR para quienes visitan las dos barras de Sunset.",
+    summaryEn:
+      "Cafés can request a wholesale coffee quote. At Sunset’s tables, customers scan a QR code to choose a drink.",
+    diagnosis:
+      "Sunset quería abrir su línea de mayoreo a cafeterías, hoteles y restaurantes. Al mismo tiempo, necesitaba un menú fácil de consultar en sus dos sucursales y una forma de distinguir esas visitas del tráfico de mayoreo.",
+    diagnosisEn:
+      "Sunset wanted to launch a wholesale coffee line for cafés, hotels and restaurants. Its two locations also needed an easy way to share the menu and distinguish local visits from wholesale enquiries.",
+    solution:
+      "Creamos un cotizador que pregunta por el tueste, la molienda y el consumo mensual. En Centro y Obrera, el QR de cada mesa abre el menú con precios y bebidas de temporada. Con una URL exclusiva para el menú, el píxel de Meta puede distinguir esas visitas de las consultas de mayoreo.",
+    solutionEn:
+      "We built a quote form that asks about roast, grind and monthly volume. At Centro and Obrera, table QR codes open a menu with prices and seasonal drinks. A dedicated menu URL lets the Meta pixel distinguish those visits from wholesale enquiries.",
+    cover: "/images/portfolio/sunset/portada.webp",
+    slides: [
+      {
+        src: "/images/portfolio/sunset/web.webp",
+        es: "La tostadora de Ensenada y su oferta para negocios y hogares",
+        en: "The Ensenada roastery and its range for businesses and homes",
+      },
+      {
+        src: "/images/portfolio/sunset/mayoreo.webp",
+        es: "Cotización por tueste, presentación y consumo mensual",
+        en: "Wholesale enquiry by roast, format and monthly volume",
+        link: {
+          url: "https://sunsetcoffeeroasters.mx/mayoreo/cotizar",
+          es: "Ver cotizador",
+          en: "View quote form",
+        },
+      },
+      {
+        src: "/images/portfolio/sunset/menu.webp",
+        es: "Menú de Centro y Obrera desde el QR de la mesa",
+        en: "The menu at Centro and Obrera, opened from a table QR code",
+        link: {
+          url: "https://sunsetcoffeeroasters.mx/menu",
+          es: "Ver menú",
+          en: "View menu",
+        },
+      },
+    ],
+    url: "https://sunsetcoffeeroasters.mx/",
+  },
+  {
+    id: "bluesea",
+    name: "Bluesea",
+    type: "Catálogo B2B + CRM",
+    typeEn: "B2B catalogue + CRM",
+    client: "Bluesea",
+    location: "Ensenada",
+    summary:
+      "Del corte de atún a la cotización. Un catálogo gourmet para chefs y un CRM para el equipo de ventas.",
+    summaryEn:
+      "From a cut of bluefin tuna to a quote. A gourmet seafood catalogue for chefs and a CRM for the sales team.",
+    diagnosis:
+      "Bluesea está preparando una línea gourmet de pescados y mariscos para restaurantes y compradores profesionales. El chef necesita ver el corte y su presentación. Ventas necesita saber qué le cotizó a cada cliente y hasta cuándo es válido el precio.",
+    diagnosisEn:
+      "Bluesea is developing a gourmet seafood range for restaurants and trade buyers. Chefs need to see the cut and how it is sold. Sales staff need to know what they quoted each customer and when the price expires.",
+    solution:
+      "Diseñamos un catálogo bilingüe con fotografías de los cortes, fichas de producto y una selección para solicitar precios. En el CRM, el equipo gestiona clientes y listas de precios, consulta versiones anteriores y genera cotizaciones en PDF con cantidades, envío y vigencia.",
+    solutionEn:
+      "We designed a bilingual catalogue with close-up photography, product details and a shortlist for price enquiries. In the CRM, the team manages customers and price lists, reviews previous versions and generates PDF quotes with quantities, shipping and expiry dates.",
+    cover: "/images/portfolio/bluesea/portada.webp",
+    slides: [
+      {
+        src: "/images/portfolio/bluesea/web.webp",
+        es: "Catálogo de pescados y mariscos del mar de Baja",
+        en: "Bluesea’s catalogue of fish and shellfish from Baja",
+      },
+      {
+        src: "/images/portfolio/bluesea/producto.webp",
+        es: "Ficha del lomo de atún aleta azul con descripción en audio",
+        en: "Bluefin tuna loin with an audio description",
+        link: {
+          url: "https://bluesea.mx/productos/atun-aleta-azul",
+          es: "Ver producto",
+          en: "View product",
+        },
+      },
+      {
+        src: "/images/portfolio/bluesea/crm.webp",
+        es: "Historial del cotizador por cliente, folio y vigencia",
+        en: "Quote history by customer, reference number and expiry date",
+      },
+      {
+        src: "/images/portfolio/bluesea/cotizacion.webp",
+        es: "Cotización de ejemplo con precios por kilo, envío y total",
+        en: "Sample quote with prices per kilogram, shipping and total",
+        pdf: {
+          es: "/images/portfolio/bluesea/cotizacion.pdf",
+          en: "/images/portfolio/bluesea/cotizacion.pdf",
+        },
+      },
+    ],
+    url: "https://bluesea.mx/",
+  },
   {
     id: "haima-banco-de-sangre",
     name: "HAIMA Banco de Sangre",
