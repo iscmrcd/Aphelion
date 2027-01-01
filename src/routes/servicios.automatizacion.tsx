@@ -62,7 +62,7 @@ function AutomationPage() {
         />
       </ScrollDrivenBanner>
       <PortfolioSection
-        projectIds={["haima-banco-de-sangre", "velport-shipyard", "buena-mano"]}
+        projectIds={["haima-banco-de-sangre", "velport-shipyard", "buena-mano", "bluesea"]}
         title={t("Automation already in operation.", "Automatización en operación.")}
       />
       <ServiceBenefits
