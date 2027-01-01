@@ -78,11 +78,11 @@ function MarketingPage() {
       </ParallaxBanner>
       <PortfolioSection
         projectIds={["velport-shipyard"]}
-        eyebrow={t("Website content & presentation", "Contenido y presentación web")}
-        title={t("Content applied to a real project.", "Contenido aplicado a un proyecto real.")}
+        eyebrow={t("Website and CRM", "Sitio web y CRM")}
+        title={t("From enquiry to quote.", "De la consulta a la cotización.")}
         description={t(
-          "For Velport, we organised its services, website copy and contact journey. A look at how we structure information and present specialist services through content and visual direction.",
-          "En Velport organizamos los servicios, los textos del sitio y el recorrido de contacto. Una muestra de cómo ordenamos la información y presentamos servicios especializados con contenido y dirección visual.",
+          "Vessel owners can review the shipyard’s services and request a quote online. Velport’s team can see where each enquiry came from in the CRM and schedule the next conversation.",
+          "El propietario consulta los servicios del astillero y pide una cotización en la web. En el CRM, el equipo de Velport ve de dónde llegó la solicitud y programa el siguiente contacto.",
         )}
       />
       <ServiceBenefits
