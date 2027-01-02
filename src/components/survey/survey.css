@@ -1,0 +1,786 @@
+/*
+ * Estilos de la encuesta (/encuesta y /survey). Todo va dentro de .svy para no
+ * tocar el resto del sitio. Es oscura siempre, sin importar el modo día/noche.
+ */
+.svy {
+  --bg: #0b0c0f;
+  --s1: #131519;
+  --s2: #1c1f25;
+  --ln: #2a2e36;
+  --ln2: #4a505c;
+  --ink: #f4f5f8;
+  --mut: #a5aab5;
+  --g: #62e6a7;
+  --y: #ffd166;
+  --r: #ff8f86;
+  --ez: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.svy * {
+  box-sizing: border-box;
+  min-width: 0;
+}
+.svy [hidden] {
+  display: none !important;
+}
+html:has(.svy) {
+  background: #0b0c0f;
+  color-scheme: dark;
+  scroll-padding: 90px 0 130px;
+}
+body:has(.svy) {
+  background: transparent;
+}
+.svy {
+  color: var(--ink);
+  font:
+    400 17px/1.5 ui-sans-serif,
+    -apple-system,
+    BlinkMacSystemFont,
+    Inter,
+    system-ui,
+    sans-serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+.svy-field {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+.svy h1,
+.svy h2,
+.svy h3,
+.svy p {
+  margin: 0;
+}
+.svy h1,
+.svy h2,
+.svy h3 {
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 1.02;
+  text-wrap: balance;
+}
+.svy button,
+.svy input,
+.svy select,
+.svy textarea {
+  font: inherit;
+  color: inherit;
+}
+.svy button {
+  cursor: pointer;
+}
+.svy :focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+.svy .ic {
+  width: 22px;
+  height: 22px;
+  flex: none;
+}
+.svy .logo {
+  display: block;
+  height: 27px;
+  width: auto;
+  filter: invert(1);
+}
+.svy .btn {
+  min-height: 52px;
+  padding: 0 24px;
+  border-radius: 99px;
+  border: 1px solid var(--ln2);
+  background: var(--s1);
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--ink);
+  transition:
+    transform 0.25s var(--ez),
+    background 0.2s,
+    border-color 0.2s;
+}
+.svy .btn:hover {
+  border-color: #fff;
+}
+.svy .btn:active {
+  transform: scale(0.97);
+}
+.svy .btn .ic {
+  width: 18px;
+  height: 18px;
+}
+.svy .btn.p {
+  background: #f4f5f8;
+  color: #0b0c0f;
+  border-color: #f4f5f8;
+}
+.svy .btn.p:hover {
+  background: #fff;
+}
+.svy .btn:disabled {
+  opacity: 0.5;
+}
+.svy .btn.q {
+  background: none;
+  border-color: transparent;
+  color: var(--mut);
+}
+.svy .btn.q:hover {
+  color: #fff;
+}
+.svy .rd {
+  width: 52px;
+  padding: 0;
+  flex: none;
+}
+.svy .lg {
+  display: inline-flex;
+  border: 1px solid var(--ln);
+  border-radius: 99px;
+  padding: 3px;
+  background: var(--s1);
+}
+.svy .lg a {
+  border: 0;
+  background: none;
+  border-radius: 99px;
+  min-width: 44px;
+  height: 38px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--mut);
+}
+.svy .lg a[aria-current="true"] {
+  background: #f4f5f8;
+  color: #0b0c0f;
+}
+.svy input[type="text"],
+.svy input[type="search"],
+.svy textarea,
+.svy select {
+  width: 100%;
+  min-height: 56px;
+  border: 1px solid var(--ln);
+  border-radius: 16px;
+  padding: 12px 18px;
+  background: var(--s1);
+  transition:
+    border-color 0.2s,
+    background 0.2s;
+}
+.svy select {
+  appearance: none;
+  padding-right: 44px;
+  background: var(--s1)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none' stroke='%23a5aab5' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='m7 10 5 5 5-5'/%3E%3C/svg%3E")
+    right 12px center no-repeat;
+}
+.svy input:focus,
+.svy textarea:focus,
+.svy select:focus {
+  border-color: #fff;
+  outline: 0;
+  background-color: var(--s2);
+}
+.svy ::placeholder {
+  color: #8b909b;
+  opacity: 1;
+}
+.svy textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+.svy .fm {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+.svy .fh {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 3vw, 40px);
+  padding: 18px clamp(20px, 4vw, 48px);
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background: linear-gradient(var(--bg) 60%, transparent);
+}
+.svy .sg {
+  flex: 1;
+  display: flex;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.svy .sg li {
+  flex: 1;
+}
+.svy .sg button {
+  all: unset;
+  display: block;
+  width: 100%;
+  cursor: pointer;
+  padding: 12px 0;
+  font-size: 13px;
+  color: #8b909b;
+  white-space: nowrap;
+}
+.svy .sg button:disabled {
+  cursor: default;
+}
+.svy .sg button:focus-visible {
+  outline: 2px solid #fff;
+  border-radius: 6px;
+}
+.svy .sg i {
+  display: block;
+  height: 3px;
+  border-radius: 9px;
+  background: var(--ln);
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+.svy .sg i::before {
+  content: "";
+  display: block;
+  height: 100%;
+  width: var(--p);
+  background: #fff;
+  border-radius: 9px;
+  transition: width 0.6s var(--ez);
+}
+.svy .sg [aria-current] button {
+  color: #fff;
+}
+.svy .sc {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 24px clamp(20px, 4vw, 48px) 40px;
+}
+.svy .sc > * {
+  animation: svy-in 0.5s var(--ez);
+}
+.svy .sc.b > * {
+  --x: -36px;
+}
+.svy .sc > :nth-child(2) {
+  animation-duration: 0.62s;
+}
+.svy .sc > :nth-child(n + 3) {
+  animation-duration: 0.74s;
+}
+@keyframes svy-in {
+  from {
+    opacity: 0;
+    transform: translateX(var(--x, 36px));
+  }
+}
+@keyframes svy-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+.svy .sc h1 {
+  font-size: clamp(34px, 5.4vw, 64px);
+  max-width: 17em;
+  outline: 0;
+}
+.svy .sc .hp {
+  color: var(--mut);
+  margin-top: 14px;
+  max-width: 58ch;
+  font-size: 18px;
+}
+.svy .bk {
+  margin-top: clamp(24px, 4vh, 44px);
+}
+.svy .bk + .bk {
+  margin-top: 32px;
+}
+.svy .bk.nw {
+  animation: svy-up 0.45s var(--ez);
+}
+.svy fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.svy legend,
+.svy .lb {
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  padding: 0;
+  margin-bottom: 12px;
+  display: block;
+}
+.svy .bk .hp {
+  margin: -6px 0 14px;
+  font-size: 16px;
+}
+.svy .vh {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.svy .er {
+  color: var(--r);
+  margin-top: 12px;
+  font-weight: 500;
+}
+.svy .sc input.xl {
+  font-size: clamp(28px, 4.4vw, 48px);
+  letter-spacing: -0.035em;
+  font-weight: 500;
+  min-height: 88px;
+  border: 0;
+  border-bottom: 2px solid var(--ln2);
+  border-radius: 0;
+  background: none;
+  padding: 8px 0;
+}
+.svy .sc input.xl:focus {
+  border-color: #fff;
+}
+.svy .op {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+}
+.svy .op label {
+  position: relative;
+  display: block;
+}
+.svy .op input {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  margin: 0;
+  cursor: pointer;
+}
+.svy .op span {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 100%;
+  min-height: 64px;
+  padding: 12px 18px;
+  border: 1px solid var(--ln);
+  border-radius: 18px;
+  background: var(--s1);
+  font-weight: 500;
+  line-height: 1.25;
+  transition:
+    transform 0.3s var(--ez),
+    background 0.18s,
+    border-color 0.18s,
+    color 0.18s;
+}
+.svy .op span::after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-left: auto;
+  flex: none;
+  background: var(--ln2);
+  transition: 0.25s var(--ez);
+}
+.svy .op input:hover + span {
+  border-color: var(--ln2);
+  background: var(--s2);
+}
+.svy .op input:active + span {
+  transform: scale(0.975);
+}
+.svy .op input:checked + span {
+  background: #f4f5f8;
+  border-color: #f4f5f8;
+  color: #0b0c0f;
+}
+.svy .op input:checked + span::after {
+  width: 22px;
+  height: 22px;
+  background: #0b0c0f
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 12.5 3.5 3.5L17 9'/%3E%3C/svg%3E")
+    center/18px no-repeat;
+}
+.svy .op input:focus-visible + span {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+.svy .op.big {
+  grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+}
+.svy .op.big span {
+  min-height: 132px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  font-size: 21px;
+  letter-spacing: -0.02em;
+  padding: 20px;
+}
+.svy .op.big span::after {
+  order: -1;
+  margin: 0 0 0 auto;
+}
+.svy .op.big input:checked + span::after {
+  margin: -6px -6px 0 auto;
+}
+.svy .op.ics {
+  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+}
+.svy .op.ics span {
+  min-height: 112px;
+  flex-wrap: wrap;
+  align-content: space-between;
+  padding: 16px;
+  font-size: 16px;
+}
+.svy .op.ics .ic {
+  width: 26px;
+  height: 26px;
+}
+.svy .op.ics em {
+  font-style: normal;
+  order: 3;
+  flex-basis: 100%;
+}
+.svy .dt {
+  display: grid;
+  gap: 10px;
+}
+.svy .dt:not(:empty) {
+  margin-top: 20px;
+}
+.svy .dr {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+}
+.svy .dr b {
+  font-weight: 500;
+}
+.svy .dr > div {
+  display: flex;
+  gap: 8px;
+}
+.svy .dr > div > * {
+  flex: 1;
+}
+.svy .two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.svy .cp output {
+  display: flex;
+  align-items: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+.svy .cp output b {
+  font-size: clamp(84px, 14vw, 176px);
+  font-weight: 500;
+  line-height: 0.82;
+  letter-spacing: -0.07em;
+  font-variant-numeric: tabular-nums;
+}
+.svy .cp output b small {
+  font-size: 0.5em;
+  letter-spacing: -0.02em;
+  color: var(--mut);
+  margin-left: 0.06em;
+}
+.svy .cp output span {
+  font-size: 20px;
+  color: var(--mut);
+  padding-bottom: 4px;
+}
+.svy .cp.no output b {
+  color: var(--ln2);
+}
+.svy .mx {
+  position: relative;
+  aspect-ratio: 4/1;
+  cursor: ew-resize;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.svy .mx::before,
+.svy .mx u {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle closest-side, #fff 62%, transparent 66%) 0 0/5% 20%;
+}
+.svy .mx::before {
+  opacity: 0.16;
+}
+.svy .mx u {
+  clip-path: inset(0 calc(100% - var(--v) * 1%) 0 0);
+  transition: clip-path 0.28s var(--ez);
+}
+.svy .mx input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  margin: 0;
+  pointer-events: none;
+}
+.svy .mx:has(:focus-visible) {
+  outline: 2px solid #fff;
+  outline-offset: 8px;
+  border-radius: 8px;
+}
+.svy .brs {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+.svy .brs .cp {
+  background: var(--s1);
+  border: 1px solid var(--ln);
+  border-radius: 24px;
+  padding: 18px;
+}
+.svy .brs .cp output {
+  margin: 18px 0 14px;
+  gap: 12px;
+}
+.svy .brs .cp output b {
+  font-size: 64px;
+}
+.svy .brs .cp output span {
+  font-size: 16px;
+  padding: 0;
+}
+.svy .brs > .btn {
+  border-radius: 24px;
+  border-style: dashed;
+  background: none;
+}
+.svy .brs .cp output span {
+  flex-basis: 100%;
+}
+.svy .brs .hd {
+  display: flex;
+  gap: 8px;
+}
+.svy .brs .hd .btn {
+  background: none;
+  border-color: transparent;
+}
+.svy .mn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+.svy .mn input {
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1.5px solid var(--ln2);
+  margin: 0;
+}
+.svy .mn input:checked {
+  border: 7px solid #fff;
+}
+.svy .fn {
+  position: sticky;
+  bottom: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px clamp(20px, 4vw, 48px) max(20px, env(safe-area-inset-bottom));
+  background: linear-gradient(transparent, var(--bg) 45%);
+}
+.svy .fn .ky {
+  margin-left: auto;
+  color: #8b909b;
+  font-size: 14px;
+}
+.svy .fn .p {
+  min-width: 150px;
+}
+.svy .fn .ky + .btn {
+  margin-left: 0;
+}
+@media (hover: none) {
+  .svy .fn .ky {
+    visibility: hidden;
+  }
+}
+.svy .hero {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 22px clamp(20px, 4vw, 48px) clamp(28px, 5vw, 56px);
+}
+.svy .hero header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+}
+.svy .hero h1 {
+  font-size: clamp(44px, 7.4vw, 96px);
+  max-width: 9.5em;
+}
+.svy .hero .tx {
+  display: grid;
+  gap: 22px;
+  animation: svy-up 0.8s var(--ez);
+}
+.svy .hero .tx p {
+  color: #c3c7d0;
+  font-size: 19px;
+  max-width: 44ch;
+}
+.svy .a {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+@media (max-width: 900px) {
+  .svy .sg button span {
+    display: none;
+  }
+  .svy .sg {
+    order: 5;
+  }
+  .svy .fh {
+    flex-wrap: wrap;
+    row-gap: 0;
+  }
+  .svy .sg {
+    flex-basis: 100%;
+  }
+  .svy .sg button {
+    padding: 10px 0 4px;
+  }
+  .svy .sg i {
+    margin: 0;
+  }
+  .svy .fh .lg {
+    margin-left: auto;
+  }
+}
+@media (max-width: 640px) {
+  .svy .sc {
+    justify-content: flex-start;
+    padding-top: 12px;
+  }
+  .svy .op,
+  .svy .op.big {
+    grid-template-columns: 1fr;
+  }
+  .svy .op.big span {
+    min-height: 66px;
+    flex-direction: row;
+    align-items: center;
+    font-size: 18px;
+    padding: 12px 18px;
+  }
+  .svy .op.big span::after {
+    order: 3;
+    margin-left: auto;
+  }
+  .svy .op.big input:checked + span::after {
+    margin: 0 0 0 auto;
+  }
+  .svy .op.ics,
+  .svy .op.mn2 {
+    grid-template-columns: 1fr 1fr;
+  }
+  .svy .op.ics span {
+    min-height: 104px;
+    padding: 14px;
+    font-size: 15px;
+  }
+  .svy .op.mn2 span {
+    padding: 10px 14px;
+    font-size: 16px;
+  }
+  .svy .dr {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+  .svy .fn .p {
+    flex: 1;
+  }
+  .svy .fn .ky {
+    display: none;
+  }
+  .svy .brs {
+    grid-template-columns: 1fr;
+  }
+  .svy .hero .tx .btn.p {
+    width: 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .svy *,
+  .svy *::before,
+  .svy *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+.svy .lg a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+.svy .nt {
+  margin-top: 24px;
+  color: var(--mut);
+  font-size: 15px;
+  max-width: 58ch;
+}
+.svy .nt a {
+  color: #fff;
+  text-underline-offset: 4px;
+  text-decoration: underline;
+}
+.svy .op em {
+  font-style: normal;
+}

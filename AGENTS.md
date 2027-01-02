@@ -17,3 +17,4 @@
 - Treat route search as the language source of truth and emit language-switch hrefs preserving query/hash; this keeps SSR, history and no-JavaScript navigation consistent.
 - Localize JSON-LD page references centrally in buildHead with the canonical URL helper, preserving organization/provider/publisher/media identities; this prevents canonical and graph drift across routes.
 - Every blog post ships with cover art: add it to scripts/blog-covers/covers.json, run scripts/blog-covers/generate.py (and again with --english), then set `cover: true`.
+- The client survey is /encuesta in Spanish and /survey in English (EN_ALIASES in src/lib/lang-url.ts, never /en/encuesta). Its questions, order and conditions live only in src/lib/survey-data.ts; read docs/encuesta-flujo.md first, keep field and option ids stable, and run node scripts/survey-flow.mjs after changing them.

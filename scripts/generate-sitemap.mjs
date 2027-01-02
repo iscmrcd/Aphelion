@@ -46,6 +46,7 @@ function readRoutes() {
     "servicios", // layout wrapper
     "servicios.whatsapp-ia", // 301 redirect stub, must stay out of the sitemap
     "privacidad",
+    "encuesta", // survey sent to prospects by link (/encuesta, /survey); noindex
     "gracias", // confirmation page; noindex and never a conversion by URL
     "recursos.diagnostico.$industria", // emitted per vertical below
   ]);
