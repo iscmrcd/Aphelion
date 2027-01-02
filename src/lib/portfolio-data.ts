@@ -10,7 +10,7 @@ export type ProjectSlide = {
   src: string;
   es: string;
   en: string;
-  link?: { url: string; es: string; en: string };
+  link?: { url: string; urlEn?: string; es: string; en: string };
   pdf?: { es: string; en: string };
 };
 
@@ -135,6 +135,7 @@ export type PortfolioProject = {
   slides?: ProjectSlide[];
   /** Live site URL, if public. */
   url?: string;
+  urlEn?: string;
   /** Project metadata fields */
   client?: string;
   location?: string;
@@ -148,6 +149,69 @@ export type PortfolioProject = {
 };
 
 export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
+  {
+    id: "envolt",
+    name: "ENVOLT",
+    type: "Web bilingüe + catálogo solar",
+    typeEn: "Bilingual site + solar catalogue",
+    client: "ENVOLT",
+    location: "Ensenada",
+    summary:
+      "¿Paneles para una casa o para un velero? La web de ENVOLT explica qué cambia en cada instalación y qué datos reunir para cotizarla.",
+    summaryEn:
+      "Solar panels for a house or a sailboat? ENVOLT’s website explains how each installation differs and what to have ready for a quote.",
+    diagnosis:
+      "En una casa, el punto de partida es el recibo de luz. En un velero, importan el espacio en cubierta y los equipos que se usan al fondear. ENVOLT necesitaba orientar a ambos clientes en español e inglés.",
+    diagnosisEn:
+      "Homeowners start with an electricity bill. Boat owners need to consider deck space and the equipment they run at anchor. ENVOLT needed to guide both audiences in Spanish and English.",
+    solution:
+      "Organizamos el sitio por tipo de proyecto y creamos un catálogo ilustrado de paneles, inversores, baterías y estructuras. Cada ciudad tiene su propia página. El formulario adapta las preguntas al proyecto y prepara un resumen que el cliente puede descargar para pedir una cotización.",
+    solutionEn:
+      "We organised the site by project type and illustrated the solar panels, inverters, batteries and mounting systems in the catalogue. Each city has its own page. The form adapts to the project and prepares a downloadable brief that customers can share when requesting a quote.",
+    cover: "/images/portfolio/envolt/portada.webp",
+    url: "https://envolt.lovable.app/es/",
+    urlEn: "https://envolt.lovable.app/en/",
+    slides: [
+      {
+        src: "/images/portfolio/envolt/inicio.webp",
+        es: "Inicio de ENVOLT con una vivienda solar en la costa de Baja California",
+        en: "ENVOLT’s homepage featuring a solar home on the Baja California coast",
+      },
+      {
+        src: "/images/portfolio/envolt/movil.webp",
+        es: "En el celular, una casa en español y un velero en inglés",
+        en: "Mobile pages for homes in Spanish and boats in English",
+        link: {
+          url: "https://envolt.lovable.app/es/soluciones/paneles-solares-para-embarcaciones/",
+          urlEn: "https://envolt.lovable.app/en/solutions/solar-panels-for-boats/",
+          es: "Ver embarcaciones",
+          en: "Explore boats",
+        },
+      },
+      {
+        src: "/images/portfolio/envolt/equipos.webp",
+        es: "Catálogo ilustrado de los cuatro componentes del sistema solar",
+        en: "Illustrated catalogue of four solar system components",
+        link: {
+          url: "https://envolt.lovable.app/es/equipos-solares/",
+          urlEn: "https://envolt.lovable.app/en/solar-equipment/",
+          es: "Ver equipos",
+          en: "View equipment",
+        },
+      },
+      {
+        src: "/images/portfolio/envolt/ensenada.webp",
+        es: "Página de Ensenada, base de operaciones de ENVOLT",
+        en: "Local page for Ensenada, ENVOLT’s home base",
+        link: {
+          url: "https://envolt.lovable.app/es/cobertura/ensenada/",
+          urlEn: "https://envolt.lovable.app/en/service-areas/ensenada/",
+          es: "Ver Ensenada",
+          en: "View Ensenada",
+        },
+      },
+    ],
+  },
   {
     id: "bravabarra",
     name: "BravaBarra",
