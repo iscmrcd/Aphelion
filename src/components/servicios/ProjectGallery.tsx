@@ -25,7 +25,7 @@ export function ProjectGallery({ slides }: { slides: ProjectSlide[] }) {
   const current = slides[index];
   const caption = t(current.en, current.es);
   const pdf = current.pdf && t(current.pdf.en, current.pdf.es);
-  const resource = pdf ?? current.link?.url;
+  const resource = pdf ?? t(current.link?.urlEn ?? current.link?.url, current.link?.url);
   const button =
     "grid size-11 shrink-0 place-items-center rounded-full border border-neutral-300 transition-colors hover:bg-neutral-100";
   return (
