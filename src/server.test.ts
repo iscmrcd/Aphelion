@@ -86,3 +86,14 @@ test("a fragment on a synthetic request survives normalization; real HTTP fragme
 test("unknown documents normalize without becoming a home redirect", () => {
   assert.equal(location("/ruta-inexistente/?lang=es"), "https://aphelion.mx/ruta-inexistente");
 });
+
+test("every spelling of the English survey ends at /survey in one redirect", () => {
+  const url = "https://aphelion.mx/survey";
+  for (const path of ["/en/encuesta", "/en/survey", "/survey/", "/en/encuesta/", "/encuesta?lang=en", "/survey/?lang=en", "/survey?lang=es"])
+    assert.equal(location(path), url, path);
+  assert.equal(location("/en/encuesta?utm_source=ipad"), `${url}?utm_source=ipad`);
+  assert.equal(redirect("/survey"), null);
+  assert.equal(redirect("/encuesta"), null);
+  assert.equal(location("/en/contacto/"), "https://aphelion.mx/en/contacto");
+  assert.equal(redirect("/en/contacto"), null);
+});

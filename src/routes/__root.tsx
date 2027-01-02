@@ -138,6 +138,8 @@ function RootComponent() {
   // Known on the server, so the first paint is already in the right language.
   const { lang } = Route.useSearch();
   const router = useRouter();
+  // The survey fills the screen: no header, footer or chat over its questions.
+  const fullScreen = useRouterState({ select: (s) => s.location.pathname === "/encuesta" });
 
   // First touch, before the first client-side navigation drops utm_* from the
   // URL. Initialization and route views use the same path deduplication guard.
@@ -160,15 +162,21 @@ function RootComponent() {
     <QueryClientProvider client={queryClient}>
       <ThemeProvider>
         <LangProvider initialLang={lang}>
-          <div className="flex min-h-screen flex-col bg-neutral-50">
-            <SiteHeader />
-            <div className="flex-1">
-              {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-              <Outlet />
-            </div>
-            <SiteFooter />
-          </div>
-          <AphelionChatWidget />
+          {fullScreen ? (
+            <Outlet />
+          ) : (
+            <>
+              <div className="flex min-h-screen flex-col bg-neutral-50">
+                <SiteHeader />
+                <div className="flex-1">
+                  {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
+                  <Outlet />
+                </div>
+                <SiteFooter />
+              </div>
+              <AphelionChatWidget />
+            </>
+          )}
         </LangProvider>
       </ThemeProvider>
     </QueryClientProvider>

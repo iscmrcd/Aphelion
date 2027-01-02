@@ -66,14 +66,17 @@ export function canonicalDocumentRedirect(request: Request): Response | null {
 
   const removeSlash = url.pathname.length > 1 && url.pathname.endsWith("/");
   const languages = url.searchParams.getAll("lang");
-  const { path, lang: pathLang } = splitLangPath(url.pathname);
+  const { path: cleanPath, lang: pathLang } = splitLangPath(
+    url.pathname.replace(/\/+$/, "") || "/",
+  );
   const isUniform = (lang: string) =>
     languages.length > 0 && languages.every((value) => value === lang);
   const toEnglish = pathLang === "es" && isUniform("en");
   const dropLang = languages.length > 0 && (pathLang === "en" || toEnglish || isUniform("es"));
-  if (!removeSlash && !dropLang) return null;
+  // /en/encuesta and /en/survey are the same page as /survey.
+  const toAlias = pathLang === "en" && localizedPath(cleanPath, "en") !== url.pathname;
+  if (!removeSlash && !dropLang && !toAlias) return null;
 
-  const cleanPath = path.replace(/\/+$/, "") || "/";
   url.pathname = localizedPath(cleanPath, toEnglish ? "en" : pathLang);
   if (dropLang) url.searchParams.delete("lang");
   return new Response(null, { status: 301, headers: { location: url.toString() } });

@@ -21,6 +21,7 @@ import { Route as ContactoRouteImport } from './routes/contacto'
 import { Route as DisenoWebEnsenadaRouteImport } from './routes/diseno-web-ensenada'
 import { Route as DisenoWebTijuanaRouteImport } from './routes/diseno-web-tijuana'
 import { Route as EcommerceRouteImport } from './routes/ecommerce'
+import { Route as EncuestaRouteImport } from './routes/encuesta'
 import { Route as GoogleAdsRouteImport } from './routes/google-ads'
 import { Route as GoogleAdsEnsenadaRouteImport } from './routes/google-ads-ensenada'
 import { Route as GoogleAdsTijuanaRouteImport } from './routes/google-ads-tijuana'
@@ -112,6 +113,11 @@ const DisenoWebTijuanaRoute = DisenoWebTijuanaRouteImport.update({
 const EcommerceRoute = EcommerceRouteImport.update({
   id: '/ecommerce',
   path: '/ecommerce',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EncuestaRoute = EncuestaRouteImport.update({
+  id: '/encuesta',
+  path: '/encuesta',
   getParentRoute: () => rootRouteImport,
 } as any)
 const GoogleAdsRoute = GoogleAdsRouteImport.update({
@@ -270,6 +276,7 @@ export interface FileRoutesByFullPath {
   '/diseno-web-ensenada': typeof DisenoWebEnsenadaRoute
   '/diseno-web-tijuana': typeof DisenoWebTijuanaRoute
   '/ecommerce': typeof EcommerceRoute
+  '/encuesta': typeof EncuestaRoute
   '/google-ads': typeof GoogleAdsRoute
   '/google-ads-ensenada': typeof GoogleAdsEnsenadaRoute
   '/google-ads-tijuana': typeof GoogleAdsTijuanaRoute
@@ -312,6 +319,7 @@ export interface FileRoutesByTo {
   '/diseno-web-ensenada': typeof DisenoWebEnsenadaRoute
   '/diseno-web-tijuana': typeof DisenoWebTijuanaRoute
   '/ecommerce': typeof EcommerceRoute
+  '/encuesta': typeof EncuestaRoute
   '/google-ads': typeof GoogleAdsRoute
   '/google-ads-ensenada': typeof GoogleAdsEnsenadaRoute
   '/google-ads-tijuana': typeof GoogleAdsTijuanaRoute
@@ -354,6 +362,7 @@ export interface FileRoutesById {
   '/diseno-web-ensenada': typeof DisenoWebEnsenadaRoute
   '/diseno-web-tijuana': typeof DisenoWebTijuanaRoute
   '/ecommerce': typeof EcommerceRoute
+  '/encuesta': typeof EncuestaRoute
   '/google-ads': typeof GoogleAdsRoute
   '/google-ads-ensenada': typeof GoogleAdsEnsenadaRoute
   '/google-ads-tijuana': typeof GoogleAdsTijuanaRoute
@@ -398,6 +407,7 @@ export interface FileRouteTypes {
     | '/diseno-web-ensenada'
     | '/diseno-web-tijuana'
     | '/ecommerce'
+    | '/encuesta'
     | '/google-ads'
     | '/google-ads-ensenada'
     | '/google-ads-tijuana'
@@ -440,6 +450,7 @@ export interface FileRouteTypes {
     | '/diseno-web-ensenada'
     | '/diseno-web-tijuana'
     | '/ecommerce'
+    | '/encuesta'
     | '/google-ads'
     | '/google-ads-ensenada'
     | '/google-ads-tijuana'
@@ -481,6 +492,7 @@ export interface FileRouteTypes {
     | '/diseno-web-ensenada'
     | '/diseno-web-tijuana'
     | '/ecommerce'
+    | '/encuesta'
     | '/google-ads'
     | '/google-ads-ensenada'
     | '/google-ads-tijuana'
@@ -524,6 +536,7 @@ export interface RootRouteChildren {
   DisenoWebEnsenadaRoute: typeof DisenoWebEnsenadaRoute
   DisenoWebTijuanaRoute: typeof DisenoWebTijuanaRoute
   EcommerceRoute: typeof EcommerceRoute
+  EncuestaRoute: typeof EncuestaRoute
   GoogleAdsRoute: typeof GoogleAdsRoute
   GoogleAdsEnsenadaRoute: typeof GoogleAdsEnsenadaRoute
   GoogleAdsTijuanaRoute: typeof GoogleAdsTijuanaRoute
@@ -630,6 +643,13 @@ declare module '@tanstack/react-router' {
       path: '/ecommerce'
       fullPath: '/ecommerce'
       preLoaderRoute: typeof EcommerceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/encuesta': {
+      id: '/encuesta'
+      path: '/encuesta'
+      fullPath: '/encuesta'
+      preLoaderRoute: typeof EncuestaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/google-ads': {
@@ -871,6 +891,7 @@ const rootRouteChildren: RootRouteChildren = {
   DisenoWebEnsenadaRoute: DisenoWebEnsenadaRoute,
   DisenoWebTijuanaRoute: DisenoWebTijuanaRoute,
   EcommerceRoute: EcommerceRoute,
+  EncuestaRoute: EncuestaRoute,
   GoogleAdsRoute: GoogleAdsRoute,
   GoogleAdsEnsenadaRoute: GoogleAdsEnsenadaRoute,
   GoogleAdsTijuanaRoute: GoogleAdsTijuanaRoute,
