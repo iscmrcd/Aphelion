@@ -12,13 +12,20 @@ import {
   Hammer,
   Laptop,
   Leaf,
+  CalendarCheck,
+  CarFront,
+  Beer,
+  Coffee,
   MessageCircle,
   PartyPopper,
+  Plane,
   Plus,
   Scissors,
   Send,
   Shapes,
   ShoppingBag,
+  ShoppingBasket,
+  SprayCan,
   Stethoscope,
   Truck,
   Utensils,
@@ -33,19 +40,22 @@ import { submitLead } from "@/lib/notify-server";
 import {
   answersText,
   answerText,
-  capacityWord,
   cleanAnswers,
   encodeAnswers,
   FIELDS,
   hasAnswer,
+  hintOf,
   industryOf,
   isVisible,
+  loadNote,
   optionLabel,
   optionsOf,
   pick,
+  placeholderOf,
   questionOf,
   SECTIONS,
   visibleScenes,
+  withIndustry,
   type Answers,
   type AnswerValue,
   type DetailMap,
@@ -55,13 +65,16 @@ import {
   type Scene,
   type Txt,
 } from "@/lib/survey-data";
+import { findingsFor, goalLabels } from "@/lib/survey-findings";
+import { searchIndustries } from "@/lib/survey-industries";
 import { createDotField, type DotField } from "./dot-field";
 import "./survey.css";
 
 /**
  * Encuesta de una pregunta por pantalla para /encuesta y /survey.
  *
- * Las preguntas, su orden y sus condiciones viven en src/lib/survey-data.ts.
+ * Las preguntas, su orden y sus condiciones viven en src/lib/survey-data.ts; lo
+ * que cambia por giro, en survey-industries.ts; el resultado, en survey-findings.ts.
  * Aquí solo se dibujan, se guarda el borrador en el navegador y se envían por
  * el mismo camino que el formulario de contacto (submitLead).
  */
@@ -72,21 +85,40 @@ const ADVANCE_MS = 340;
 /** Un cambio cuenta como toque si hubo pointerdown hace menos de esto; con teclado no avanza solo. */
 const TAP_MS = 900;
 /** Lo que se ve primero en el correo; las respuestas completas van después. */
-const SUMMARY_IDS = ["cap", "br", "push", "web", "ads", "goal", "pace", "start", "extra"];
+const SUMMARY_IDS = [
+  "goal",
+  "push",
+  "cap",
+  "br",
+  "origin",
+  "web",
+  "mkt",
+  "ads",
+  "start",
+  "pace",
+  "via",
+  "hour",
+];
 
 const ICONS: Record<string, LucideIcon> = {
   food: Utensils,
+  cafe: Coffee,
+  bar: Beer,
+  grocery: ShoppingBasket,
   truck: Truck,
   dispensary: Leaf,
   health: Stethoscope,
   beauty: Scissors,
   fitness: Dumbbell,
   contractor: Hammer,
+  home: SprayCan,
   realestate: Building2,
   tech: Laptop,
   retail: ShoppingBag,
   auto: Car,
+  dealer: CarFront,
   hotel: BedDouble,
+  tours: Plane,
   events: PartyPopper,
   pro: Briefcase,
   industry: Factory,
@@ -115,6 +147,8 @@ export function Survey() {
   const [phase, setPhase] = useState<Phase>("form");
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [reached, setReached] = useState(0);
+  /** Lo que escribe en el buscador de giro. */
+  const [query, setQuery] = useState("");
 
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const fieldRef = useRef<DotField | null>(null);
@@ -150,10 +184,11 @@ export function Survey() {
   }, []);
 
   useEffect(() => {
-    fieldRef.current?.orbit(onCover);
-    const quiet = at === "cap" || at === "br";
-    fieldRef.current?.glow(onCover ? 0.5 : quiet ? -0.6 : index / scenes.length);
-  }, [onCover, at, index, scenes.length]);
+    // La órbita es de la portada; en el resultado quedaría detrás del texto.
+    const quiet = at === "cap" || at === "br" || phase === "done";
+    fieldRef.current?.orbit(onCover && phase !== "done");
+    fieldRef.current?.glow(quiet ? -0.5 : onCover ? 0.5 : index / scenes.length);
+  }, [onCover, phase, at, index, scenes.length]);
 
   const section = scene?.section ?? 0;
   useEffect(() => {
@@ -179,6 +214,7 @@ export function Survey() {
   function goTo(id: string, answers: Answers, backwards = false) {
     setBack(backwards);
     setErrors({});
+    setQuery("");
     setPhase("form");
     setAt(id);
     save(answers, id);
@@ -191,7 +227,9 @@ export function Survey() {
       if (!hasAnswer(f, answers))
         found[f.id] =
           f.type === "one"
-            ? t("Elige una opción para continuar.", "Choose an option to continue.")
+            ? f.id === "ind" && !query.trim()
+              ? t("Escribe tu giro para continuar.", "Type your industry to continue.")
+              : t("Elige una opción para continuar.", "Choose an option to continue.")
             : t("Escribe este dato para continuar.", "Fill this in to continue.");
       else if (f.id === "reach" && !validReach(String(answers.reach)))
         found[f.id] = t("Revisa el teléfono o correo.", "Check the phone number or email.");
@@ -199,7 +237,18 @@ export function Survey() {
     return found;
   }
 
-  function next(answers = a) {
+  /** Lo escrito en el buscador cuenta como respuesta aunque no se toque ninguna tarjeta. */
+  function settleIndustry(answers: Answers): Answers {
+    const typed = query.trim();
+    if (!typed) return answers;
+    const found = searchIndustries(typed);
+    if (!found.length) return withIndustry(answers, "other", typed);
+    if (found.length === 1) return withIndustry(answers, found[0]);
+    return found.includes(String(answers.ind)) ? answers : { ...answers, ind: undefined };
+  }
+
+  function next(given = a) {
+    const answers = atRef.current === "name" ? given : settleIndustry(given);
     const list = visibleScenes(answers, true);
     const i = list.findIndex((s) => sceneId(s) === atRef.current);
     const found = findErrors(list[i], answers);
@@ -225,7 +274,7 @@ export function Survey() {
   }
 
   function choose(f: Field, value: AnswerValue) {
-    const answers = { ...a, [f.id]: value };
+    const answers = f.id === "ind" ? withIndustry(a, String(value)) : { ...a, [f.id]: value };
     save(answers);
     setErrors(({ [f.id]: _, ...rest }) => rest);
     if (f.type !== "one" || last || performance.now() - tap.current > TAP_MS) return;
@@ -262,7 +311,13 @@ export function Survey() {
           message: FIELDS.filter((f) => SUMMARY_IDS.includes(f.id) && hasAnswer(f, final))
             .map((f) => `${pick(questionOf(f, final), "es")} ${answerText(f, final, "es")}`)
             .join("\n"),
-          transcript: `${answersText(final, "es")}\n\nCódigo para el panel:\n${encodeAnswers(final, lang)}`,
+          transcript: [
+            `Lo que vio al terminar:\n${findingsFor(final)
+              .map((x) => `- ${x.title[0]}`)
+              .join("\n")}`,
+            answersText(final, "es"),
+            `Código para el panel:\n${encodeAnswers(final, lang)}`,
+          ].join("\n\n"),
           channel: source.channel,
           channelDetail: source.detail,
           path: window.location.pathname,
@@ -287,8 +342,8 @@ export function Survey() {
     encodeURIComponent(
       phase === "done"
         ? t(
-            `Hola Aphelion, soy ${a.who} de ${a.name}. Acabo de contestar la encuesta.`,
-            `Hi Aphelion, I'm ${a.who} from ${a.name}. I just completed the survey.`,
+            `Hola Aphelion, soy ${a.who} de ${a.name}. Acabo de contestar la encuesta y quiero agendar mi llamada.`,
+            `Hi Aphelion, I'm ${a.who} from ${a.name}. I just completed the survey and want to schedule my call.`,
           )
         : `${answersText(cleanAnswers(a), lang)}\n\n${encodeAnswers(cleanAnswers(a), lang)}`,
     );
@@ -304,7 +359,7 @@ export function Survey() {
     >
       <canvas ref={canvasRef} className="svy-field" aria-hidden="true" />
       {onCover ? (
-        <main className="hero">
+        <main className={phase === "done" ? "hero res" : "hero"}>
           <header>
             <Link to="/" search={{ lang }} aria-label={t("Ir al inicio", "Go to the home page")}>
               <AphelionLogo className="logo" />
@@ -312,27 +367,7 @@ export function Survey() {
             <LanguageSwitch />
           </header>
           {phase === "done" ? (
-            <div className="tx" role="status">
-              <h1>
-                {t("Gracias", "Thank you")}, {String(a.who).split(" ")[0]}.
-              </h1>
-              <p>
-                {t(
-                  "Ya recibimos tus respuestas. Vamos a preparar tu diagnóstico y te buscamos en",
-                  "We have your answers. We'll prepare your review and reach you at",
-                )}{" "}
-                {String(a.reach)}.
-              </p>
-              <div className="a">
-                <a className="btn p" href={whatsapp} target="_blank" rel="noopener noreferrer">
-                  {t("Escríbenos por WhatsApp", "Message us on WhatsApp")}
-                  <MessageCircle className="ic" />
-                </a>
-                <Link className="btn" to="/trabajo" search={{ lang }}>
-                  {t("Ver nuestro trabajo", "See our work")}
-                </Link>
-              </div>
-            </div>
+            <Result answers={a} whatsapp={whatsapp} />
           ) : (
             <div className="tx">
               <h1>
@@ -384,8 +419,8 @@ export function Survey() {
               <h1 ref={titleRef} tabIndex={-1}>
                 {pick(scene.title ?? questionOf(scene.fields[0], a), lang)}
               </h1>
-              {!scene.title && scene.fields[0].hint && (
-                <p className="hp">{pick(scene.fields[0].hint, lang)}</p>
+              {!scene.title && hintOf(scene.fields[0], a) && (
+                <p className="hp">{pick(hintOf(scene.fields[0], a)!, lang)}</p>
               )}
             </div>
             {scene.fields
@@ -399,6 +434,16 @@ export function Survey() {
                   error={errors[f.id]}
                   onChange={(value) => choose(f, value)}
                   onDetails={(value) => save({ ...a, [`${f.id}D`]: value })}
+                  query={query}
+                  onQuery={(text) => {
+                    setQuery(text);
+                    setErrors({});
+                  }}
+                  onOwn={() => {
+                    const own = withIndustry(a, "other", query.trim());
+                    const after = visibleScenes(own, true);
+                    goTo(sceneId(after[index + 1]), own);
+                  }}
                 />
               ))}
             {last && (
@@ -528,6 +573,9 @@ function FieldBlock({
   error,
   onChange,
   onDetails,
+  query,
+  onQuery,
+  onOwn,
 }: {
   field: Field;
   /** La primera pregunta ya es el título de la pantalla; aquí solo se repite para lectores. */
@@ -536,10 +584,16 @@ function FieldBlock({
   error?: string;
   onChange: (value: AnswerValue) => void;
   onDetails: (value: DetailMap) => void;
+  query: string;
+  onQuery: (text: string) => void;
+  onOwn: () => void;
 }) {
   const { lang } = useLang();
   const t = (es: string, en: string) => (lang === "es" ? es : en);
   const id = `q-${f.id}`;
+  const hint = hintOf(f, a);
+  const placeholder = placeholderOf(f, a);
+  const note = f.note?.(a);
   const question = pick(questionOf(f, a), lang);
   const value = a[f.id];
   const errorId = error ? `${id}-error` : undefined;
@@ -554,7 +608,7 @@ function FieldBlock({
           className={lead ? "xl" : undefined}
           value={String(value ?? "")}
           onChange={(e) => onChange(e.target.value)}
-          placeholder={f.placeholder ? pick(f.placeholder, lang) : f.id === "url" ? "www." : ""}
+          placeholder={placeholder ? pick(placeholder, lang) : f.id === "url" ? "www." : ""}
           aria-label={lead ? question : undefined}
           aria-invalid={!!error}
           aria-describedby={errorId}
@@ -576,11 +630,23 @@ function FieldBlock({
     if (f.type === "cap")
       return (
         <div className={value == null ? "cp no" : "cp"}>
-          <Gauge id={id} label={question} value={(value as number) ?? null} onChange={onChange} />
+          <Gauge
+            id={id}
+            label={question}
+            value={(value as number) ?? null}
+            answers={a}
+            onChange={onChange}
+          />
         </div>
       );
     if (f.type === "br")
-      return <Locations value={(value as Location[]) ?? newLocations()} onChange={onChange} />;
+      return (
+        <Locations
+          value={(value as Location[]) ?? newLocations()}
+          answers={a}
+          onChange={onChange}
+        />
+      );
     if (f.type === "pair") {
       const rating = (value as Rating) ?? {};
       const names = {
@@ -608,19 +674,31 @@ function FieldBlock({
     const options = optionsOf(f, a);
     const one = f.type === "one";
     const selected = one ? [String(value ?? "")] : ((value as string[]) ?? []);
-    const layout =
-      f.id === "ind" ? "ics" : one && options.length <= 4 ? "big" : options.length > 5 ? "mn2" : "";
+    if (f.id === "ind")
+      return (
+        <IndustryFinder
+          selected={String(value ?? "")}
+          query={query}
+          onQuery={onQuery}
+          onPick={onChange}
+          onOwn={onOwn}
+        />
+      );
+    // Dos columnas en celular solo si todas las opciones son cortas (redes, apps).
+    const compact = options.length > 5 && options.every((o) => optionLabel(o, lang).length <= 18);
+    const layout = one && options.length <= 4 ? "big" : compact ? "mn2" : "";
     const toggle = (option: string, on: boolean) => {
       if (one) return onChange(option);
-      // "Ninguno" no convive con las demás opciones.
-      const rest = selected.filter((x) => x !== option && x !== "none");
-      onChange(!on ? rest : option === "none" ? ["none"] : [...rest, option]);
+      // "Ninguno" y "No sé" no conviven con las demás opciones.
+      const alone = ["none", "unsure"];
+      const rest = selected.filter((x) => x !== option && !alone.includes(x));
+      if (!on) return onChange(rest);
+      onChange(alone.includes(option) ? [option] : [...rest, option].slice(-(f.max ?? 99)));
     };
     return (
       <>
         <div className={`op ${layout}`} style={{ "--n": options.length } as CSSProperties}>
           {options.map((o) => {
-            const Icon = f.id === "ind" ? ICONS[o[0]] : undefined;
             return (
               <label key={o[0]}>
                 <input
@@ -631,7 +709,6 @@ function FieldBlock({
                   onChange={(e) => toggle(o[0], e.target.checked)}
                 />
                 <span>
-                  {Icon && <Icon className="ic" strokeWidth={1.6} aria-hidden="true" />}
                   <em>{optionLabel(o, lang)}</em>
                 </span>
               </label>
@@ -658,15 +735,20 @@ function FieldBlock({
               {question}
             </label>
           )}
-          {!lead && f.hint && <p className="hp">{pick(f.hint, lang)}</p>}
+          {!lead && hint && <p className="hp">{pick(hint, lang)}</p>}
           {control()}
         </>
       ) : (
         <fieldset aria-describedby={errorId}>
           <legend className={lead ? "vh" : undefined}>{question}</legend>
-          {!lead && f.hint && <p className="hp">{pick(f.hint, lang)}</p>}
+          {!lead && hint && <p className="hp">{pick(hint, lang)}</p>}
           {control()}
         </fieldset>
+      )}
+      {note && (
+        <p className="nb" role="status">
+          {pick(note, lang)}
+        </p>
       )}
       {error && (
         <p className="er" id={errorId} role="alert">
@@ -732,18 +814,20 @@ function Gauge({
   id,
   label,
   value,
+  answers,
   onChange,
 }: {
   id: string;
   label: string;
   value: number | null;
+  answers: Answers;
   onChange: (value: number) => void;
 }) {
   const { lang } = useLang();
   const word: Txt =
     value == null
       ? ["Arrastra sobre los puntos. Cada uno es 1%.", "Drag across the dots. Each one is 1%."]
-      : capacityWord(value);
+      : loadNote(value, answers);
   const drag = (e: PointerEvent<HTMLDivElement>) => {
     const box = e.currentTarget.getBoundingClientRect();
     const columns = Math.ceil(((e.clientX - box.left) / box.width) * 20);
@@ -791,9 +875,11 @@ function Gauge({
 
 function Locations({
   value,
+  answers,
   onChange,
 }: {
   value: Location[];
+  answers: Answers;
   onChange: (value: Location[]) => void;
 }) {
   const { lang } = useLang();
@@ -815,7 +901,7 @@ function Locations({
               value={l.n}
               onChange={(e) => update(i, { n: e.target.value })}
               placeholder={t("Nombre o zona", "Name or area")}
-              aria-label={`${t("Nombre o zona de la sucursal", "Location name or area")} ${i + 1}`}
+              aria-label={`${t("Nombre o zona de la ubicación", "Location name or area")} ${i + 1}`}
               maxLength={80}
             />
             {value.length > 1 && (
@@ -823,7 +909,7 @@ function Locations({
                 type="button"
                 className="btn rd"
                 onClick={() => remove(i)}
-                aria-label={`${t("Quitar sucursal", "Remove location")} ${i + 1}`}
+                aria-label={`${t("Quitar ubicación", "Remove location")} ${i + 1}`}
               >
                 <X className="ic" />
               </button>
@@ -831,8 +917,9 @@ function Locations({
           </div>
           <Gauge
             id={`location-${i}`}
-            label={`${t("Capacidad de la sucursal", "Location capacity")} ${i + 1}`}
+            label={`${t("Qué tan llena está la ubicación", "How full is location")} ${i + 1}`}
             value={l.c}
+            answers={answers}
             onChange={(c) => update(i, { c })}
           />
           <label className="mn">
@@ -853,9 +940,153 @@ function Locations({
           onClick={() => onChange([...value, { n: "", c: null, m: false }])}
         >
           <Plus className="ic" />
-          {t("Agregar sucursal", "Add location")}
+          {t("Agregar otra", "Add another")}
         </button>
       )}
+    </div>
+  );
+}
+
+/**
+ * Buscador de giro: las tarjetas salen al escribir. Si nada coincide, se usa lo
+ * que la persona escribió. Es el mismo del panel interno.
+ */
+function IndustryFinder({
+  selected,
+  query,
+  onQuery,
+  onPick,
+  onOwn,
+}: {
+  selected: string;
+  query: string;
+  onQuery: (text: string) => void;
+  onPick: (id: string) => void;
+  onOwn: () => void;
+}) {
+  const { lang } = useLang();
+  const t = (es: string, en: string) => (lang === "es" ? es : en);
+  const typed = query.trim();
+  const found = typed ? searchIndustries(typed) : selected ? [selected] : [];
+  const field = FIELDS.find((f) => f.id === "ind")!;
+  const options = optionsOf(field, {});
+  return (
+    <>
+      <input
+        type="search"
+        className="fi"
+        value={query}
+        onChange={(e) => onQuery(e.target.value)}
+        autoComplete="off"
+        enterKeyHint="next"
+        aria-label={t("Escribe tu giro", "Type your industry")}
+        placeholder={t("Escribe tu giro, ej. taquería", "Type your industry, e.g. bakery")}
+        maxLength={80}
+      />
+      <div className="op ics">
+        {found.map((id) => {
+          const option = options.find((o) => o[0] === id)!;
+          const Icon = ICONS[id] ?? Shapes;
+          return (
+            <label key={id}>
+              <input
+                type="radio"
+                id={`q-ind-${id}`}
+                name="q-ind"
+                checked={selected === id}
+                onChange={() => onPick(id)}
+              />
+              <span>
+                <Icon className="ic" strokeWidth={1.6} aria-hidden="true" />
+                <em>{optionLabel(option, lang)}</em>
+              </span>
+            </label>
+          );
+        })}
+      </div>
+      {typed && (
+        <div className="own">
+          {!found.length && (
+            <p className="hp" role="status">
+              {t(
+                "No está en la lista, pero puedes usar lo que escribiste.",
+                "It's not on the list, but you can use what you typed.",
+              )}
+            </p>
+          )}
+          <button type="button" className="btn" onClick={onOwn}>
+            <span>
+              {found.length ? t("No es ninguno, usar", "None of these, use") : t("Usar", "Use")} “
+              {typed}”
+            </span>
+            <ArrowRight className="ic" />
+          </button>
+        </div>
+      )}
+    </>
+  );
+}
+
+/** Lo que recibe la persona al terminar: su meta y tres puntos sacados de sus respuestas. */
+function Result({ answers: a, whatsapp }: { answers: Answers; whatsapp: string }) {
+  const { lang } = useLang();
+  const t = (es: string, en: string) => (lang === "es" ? es : en);
+  const findings = findingsFor(a);
+  const goals = goalLabels(a).map((g) => pick(g, lang));
+  // Solo se promete revisar lo que esta persona sí tiene.
+  const hasSocial = Array.isArray(a.social) && a.social.length > 0;
+  const hasSite = a.web === "yes";
+  const review: Txt = [
+    `${hasSocial ? "tus redes, " : ""}${hasSite ? "tu página " : ""}${hasSocial || hasSite ? "y " : ""}cómo apareces en internet`.replace(
+      ", y",
+      " y",
+    ),
+    `${hasSocial ? "your social media" : ""}${hasSocial && hasSite ? ", " : ""}${hasSite ? "your website" : ""}${hasSocial || hasSite ? " and " : ""}how you show up online`,
+  ];
+  const how = {
+    whatsapp: t("por WhatsApp", "on WhatsApp"),
+    call: t("por teléfono", "by phone"),
+    email: t("por correo", "by email"),
+  }[String(a.via)];
+  return (
+    <div className="tx" role="status">
+      <h1>
+        {String(a.who).split(" ")[0]},{" "}
+        {findings.length
+          ? t("esto es lo que vemos.", "here's what we see.")
+          : t("ya tenemos tus respuestas.", "we have your answers.")}
+      </h1>
+      {goals.length > 0 && (
+        <p>
+          {t("Su meta:", "Your goal:")} {goals.join(" + ")}.
+        </p>
+      )}
+      {findings.length > 0 && (
+        <ol className="fd">
+          {findings.map((f) => (
+            <li key={f.id}>
+              <h2>{pick(f.title, lang)}</h2>
+              <p>{pick(f.text, lang)}</p>
+            </li>
+          ))}
+        </ol>
+      )}
+      <p>
+        {t(
+          `Es un primer vistazo con lo que contestaste. Ahora revisamos ${review[0]} y te buscamos`,
+          `This is a first look based on your answers. Next we'll review ${review[1]} and reach you`,
+        )}{" "}
+        {how ?? t("en", "at")} {how ? `(${String(a.reach)})` : String(a.reach)}.
+      </p>
+      <div className="a">
+        <a className="btn p" href={whatsapp} target="_blank" rel="noopener noreferrer">
+          {t("Agendar mi llamada", "Schedule my call")}
+          <CalendarCheck className="ic" />
+        </a>
+        <Link className="btn" to="/trabajo" search={{ lang }}>
+          {t("Ver nuestro trabajo", "See our work")}
+        </Link>
+      </div>
     </div>
   );
 }

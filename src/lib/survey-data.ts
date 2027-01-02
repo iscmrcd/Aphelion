@@ -2,8 +2,10 @@
  * Encuesta para clientes: aphelion.mx/encuesta (español) y aphelion.mx/survey (inglés).
  *
  * Este archivo es la única fuente de las preguntas, su orden y cuándo aparece
- * cada una. La interfaz (src/components/survey/Survey.tsx) solo lo dibuja.
- * Después de cambiarlo, regenera la guía de lectura: node scripts/survey-flow.mjs
+ * cada una. Lo que cambia de un giro a otro está en survey-industries.ts y el
+ * resultado que se muestra al final, en survey-findings.ts. La interfaz
+ * (src/components/survey/Survey.tsx) solo lo dibuja.
+ * Después de cambiarlo, regenera la guía de lectura: bun scripts/survey-flow.mjs
  *
  * Reglas para editar:
  * - Todo texto va como [español, inglés].
@@ -14,11 +16,21 @@
  * - No se pregunta dinero. Se pregunta a qué capacidad está vendiendo el negocio.
  */
 
-export type Lang = "es" | "en";
-export type Txt = readonly [es: string, en: string];
-export type Option = readonly [id: string, es: string, en: string];
+import {
+  BEST_MONTH,
+  INDUSTRIES,
+  LISTING_NAMES,
+  SOCIAL_NAMES,
+  SOURCE_NAMES,
+  type Industry,
+  type Option,
+  type Txt,
+} from "./survey-industries";
 
-/** n = nombre o zona, c = capacidad 0-100 (null = sin contestar), m = es la principal. */
+export type { Industry, Option, Txt } from "./survey-industries";
+export type Lang = "es" | "en";
+
+/** n = nombre o zona, c = qué tan llena está, 0-100 (null = sin contestar), m = es la principal. */
 export type Location = { n: string; c: number | null; m: boolean };
 export type Rating = { r?: string; n?: string };
 export type DetailMap = Record<string, Record<string, string>>;
@@ -38,214 +50,30 @@ export type Detail = {
 
 /**
  * one = una opción · many = varias · text / area = texto · cap = barra de 0 a 100%
- * br = lista de sucursales con su capacidad · pair = calificación y número de reseñas
+ * br = lista de ubicaciones, cada una con su barra · pair = calificación y número de reseñas
  */
 export type FieldType = "one" | "many" | "text" | "area" | "cap" | "br" | "pair";
+
+/** Texto fijo, o uno que depende de lo que ya contestó. */
+type Text = Txt | ((a: Answers) => Txt);
 
 export type Field = {
   id: string;
   type: FieldType;
   short?: boolean;
   required?: boolean;
-  question: Txt | ((a: Answers) => Txt);
-  hint?: Txt;
-  placeholder?: Txt;
+  question: Text;
+  hint?: Text;
+  placeholder?: Text;
   options?: readonly Option[] | ((a: Answers) => readonly Option[]);
+  /** En `many`, cuántas se pueden elegir. Al pasarse se quita la primera. */
+  max?: number;
+  /** Comentario corto que aparece al contestar. */
+  note?: (a: Answers) => Txt | undefined;
   /** Datos extra por cada opción marcada (usuario, calificación…). */
   details?: readonly Detail[];
   when?: Condition;
   unless?: Condition;
-};
-
-type Industry = {
-  name: Txt;
-  /** Redes que se muestran primero. */
-  social: readonly string[];
-  /** Plataformas y directorios que sí le sirven a este giro. */
-  listings: readonly string[];
-  /** Qué se cuenta al preguntar volumen: comensales, pacientes, proyectos… */
-  unit: Txt;
-  /** Pocos clientes de ticket alto: el volumen se pregunta por mes y con rangos chicos. */
-  highTicket?: boolean;
-};
-
-export const INDUSTRIES: Record<string, Industry> = {
-  food: {
-    name: ["Restaurante, café o bar", "Restaurant, café or bar"],
-    social: ["instagram", "tiktok", "facebook"],
-    listings: ["yelp", "tripadvisor", "opentable", "doordash", "ubereats", "grubhub"],
-    unit: ["comensales", "guests"],
-  },
-  truck: {
-    name: ["Food truck o catering", "Food truck or catering"],
-    social: ["instagram", "tiktok", "facebook"],
-    listings: ["yelp", "roaminghunger", "doordash", "ubereats", "ezcater"],
-    unit: ["clientes", "customers"],
-  },
-  dispensary: {
-    name: ["Dispensario", "Dispensary"],
-    social: ["instagram", "x", "facebook"],
-    listings: ["weedmaps", "leafly", "yelp"],
-    unit: ["clientes", "customers"],
-  },
-  health: {
-    name: ["Salud, dental o clínica", "Health, dental or clinic"],
-    social: ["instagram", "facebook", "youtube"],
-    listings: ["healthgrades", "zocdoc", "webmd", "realself", "yelp"],
-    unit: ["pacientes", "patients"],
-  },
-  beauty: {
-    name: ["Belleza, barbería o spa", "Beauty, barbershop or spa"],
-    social: ["instagram", "tiktok", "facebook"],
-    listings: ["booksy", "fresha", "vagaro", "styleseat", "yelp"],
-    unit: ["clientes", "clients"],
-  },
-  fitness: {
-    name: ["Gimnasio o deporte", "Gym or fitness"],
-    social: ["instagram", "tiktok", "youtube"],
-    listings: ["classpass", "mindbody", "yelp"],
-    unit: ["asistentes", "visitors"],
-  },
-  contractor: {
-    name: ["Construcción, remodelación u oficios", "Construction, remodeling or trades"],
-    social: ["facebook", "instagram", "nextdoor"],
-    listings: ["angi", "houzz", "thumbtack", "bbb", "yelp"],
-    unit: ["proyectos", "projects"],
-    highTicket: true,
-  },
-  realestate: {
-    name: ["Bienes raíces", "Real estate"],
-    social: ["instagram", "facebook", "youtube"],
-    listings: ["zillow", "realtor", "homes", "redfin"],
-    unit: ["operaciones", "deals"],
-    highTicket: true,
-  },
-  tech: {
-    name: ["Computadoras, celulares o electrónica", "Computers, phones or electronics"],
-    social: ["facebook", "instagram", "youtube"],
-    listings: ["merchant", "amazon", "ebay", "walmart", "backmarket", "yelp"],
-    unit: ["clientes", "customers"],
-  },
-  retail: {
-    name: ["Tienda o comercio", "Store or retail"],
-    social: ["instagram", "facebook", "tiktok"],
-    listings: ["merchant", "amazon", "etsy", "ebay", "walmart", "yelp"],
-    unit: ["clientes", "customers"],
-  },
-  auto: {
-    name: ["Autos, taller o refacciones", "Auto, repair or parts"],
-    social: ["facebook", "instagram", "youtube"],
-    listings: ["yelp", "carfax", "repairpal", "cargurus", "carscom"],
-    unit: ["vehículos", "vehicles"],
-  },
-  hotel: {
-    name: ["Hotel, turismo o renta vacacional", "Hotel, travel or vacation rental"],
-    social: ["instagram", "facebook", "tiktok"],
-    listings: ["tripadvisor", "booking", "expedia", "airbnb", "vrbo"],
-    unit: ["reservaciones", "bookings"],
-  },
-  events: {
-    name: ["Eventos o bodas", "Events or weddings"],
-    social: ["instagram", "pinterest", "tiktok"],
-    listings: ["theknot", "weddingwire", "eventbrite", "thumbtack", "yelp"],
-    unit: ["eventos", "events"],
-    highTicket: true,
-  },
-  pro: {
-    name: ["Servicios profesionales", "Professional services"],
-    social: ["linkedin", "facebook", "instagram"],
-    listings: ["bbb", "clutch", "avvo", "yelp"],
-    unit: ["clientes nuevos", "new clients"],
-    highTicket: true,
-  },
-  industry: {
-    name: ["Industria, mayoreo o distribución", "Industry, wholesale or distribution"],
-    social: ["linkedin", "youtube", "facebook"],
-    listings: ["thomasnet", "alibaba", "bbb"],
-    unit: ["pedidos", "orders"],
-    highTicket: true,
-  },
-  edu: {
-    name: ["Educación o cursos", "Education or courses"],
-    social: ["instagram", "facebook", "youtube"],
-    listings: ["yelp", "niche", "eventbrite"],
-    unit: ["alumnos", "students"],
-  },
-  other: {
-    name: ["Otro", "Other"],
-    social: [],
-    listings: ["yelp", "bbb", "tripadvisor"],
-    unit: ["clientes", "customers"],
-  },
-};
-
-export const LISTING_NAMES: Record<string, string> = {
-  apple: "Apple Maps",
-  bing: "Bing Places",
-  yelp: "Yelp",
-  tripadvisor: "Tripadvisor",
-  opentable: "OpenTable",
-  doordash: "DoorDash",
-  ubereats: "Uber Eats",
-  grubhub: "Grubhub",
-  roaminghunger: "Roaming Hunger",
-  ezcater: "ezCater",
-  weedmaps: "Weedmaps",
-  leafly: "Leafly",
-  healthgrades: "Healthgrades",
-  zocdoc: "Zocdoc",
-  webmd: "WebMD",
-  realself: "RealSelf",
-  booksy: "Booksy",
-  fresha: "Fresha",
-  vagaro: "Vagaro",
-  styleseat: "StyleSeat",
-  classpass: "ClassPass",
-  mindbody: "Mindbody",
-  angi: "Angi",
-  houzz: "Houzz",
-  thumbtack: "Thumbtack",
-  bbb: "BBB",
-  zillow: "Zillow",
-  realtor: "Realtor.com",
-  homes: "Homes.com",
-  redfin: "Redfin",
-  merchant: "Google Shopping",
-  amazon: "Amazon",
-  ebay: "eBay",
-  walmart: "Walmart",
-  backmarket: "Back Market",
-  etsy: "Etsy",
-  carfax: "CARFAX",
-  repairpal: "RepairPal",
-  cargurus: "CarGurus",
-  carscom: "Cars.com",
-  booking: "Booking.com",
-  expedia: "Expedia",
-  airbnb: "Airbnb",
-  vrbo: "Vrbo",
-  theknot: "The Knot",
-  weddingwire: "WeddingWire",
-  eventbrite: "Eventbrite",
-  clutch: "Clutch",
-  avvo: "Avvo",
-  thomasnet: "Thomasnet",
-  alibaba: "Alibaba",
-  niche: "Niche",
-};
-
-export const SOCIAL_NAMES: Record<string, string> = {
-  instagram: "Instagram",
-  facebook: "Facebook",
-  tiktok: "TikTok",
-  youtube: "YouTube",
-  linkedin: "LinkedIn",
-  pinterest: "Pinterest",
-  x: "X",
-  threads: "Threads",
-  snapchat: "Snapchat",
-  reddit: "Reddit",
-  nextdoor: "Nextdoor",
 };
 
 const YES_NO: readonly Option[] = [
@@ -273,18 +101,39 @@ const AD_CHANNELS: readonly Option[] = [
 
 export const industryOf = (a: Answers): Industry => INDUSTRIES[String(a.ind)] ?? INDUSTRIES.other;
 
+const UNSURE: Option = ["unsure", "No sé", "Not sure"];
+
+/** Nombre del negocio para usarlo dentro de una pregunta. */
+const business = (a: Answers): Txt => {
+  const name = String(a.name ?? "").trim();
+  return name && name.length <= 26 ? [name, name] : ["el negocio", "business"];
+};
+
+const named = (names: Record<string, string>, ids: readonly string[]): Option[] =>
+  ids.map((id) => [id, names[id], names[id]]);
+
 const socialOptions = (a: Answers): Option[] => {
   const first = industryOf(a).social;
-  const rest = Object.keys(SOCIAL_NAMES).filter((k) => !first.includes(k));
-  return [...first, ...rest].map((k) => [k, SOCIAL_NAMES[k], SOCIAL_NAMES[k]]);
+  return named(SOCIAL_NAMES, [...new Set([...first, ...Object.keys(SOCIAL_NAMES)])]);
 };
 
 const listingOptions = (a: Answers): Option[] =>
-  [...new Set([...industryOf(a).listings, "apple", "bing"])].map((k) => [
-    k,
-    LISTING_NAMES[k],
-    LISTING_NAMES[k],
-  ]);
+  named(LISTING_NAMES, [...industryOf(a).listings, "apple", "bing"]);
+
+const goalOptions = (a: Answers): Option[] => [
+  ...industryOf(a).goals,
+  ["unsure", "No sé, quiero su opinión", "Not sure, I want your opinion"],
+];
+
+const sourceOptions = (a: Answers): Option[] => [
+  ...industryOf(a).sources.map((id): Option => [id, ...SOURCE_NAMES[id]]),
+  UNSURE,
+];
+
+const sourceNote = (a: Answers): Txt | undefined =>
+  Array.isArray(a.origin) && a.origin.length === 1 && a.origin[0] === "ref"
+    ? ["Buena señal: la gente los recomienda.", "Good sign: people recommend you."]
+    : undefined;
 
 const volumeQuestion = (a: Answers): Txt => {
   const { unit, highTicket } = industryOf(a);
@@ -311,15 +160,41 @@ const volumeOptions = (a: Answers): Option[] =>
         ["3", "Más de 1,000", "Over 1,000"],
       ];
 
+/** Giros que venden inventario; a los demás no se les pregunta por él. */
+const HAS_STOCK = ["tech", "retail", "grocery", "dealer", "dispensary", "industry", "auto"];
+
+const limitOptions = (a: Answers): Option[] => [
+  ["demand", "Faltan clientes", "Not enough customers"],
+  ["staff", "Falta personal", "Not enough staff"],
+  ["space", "Falta espacio", "Not enough space"],
+  ...(HAS_STOCK.includes(String(a.ind))
+    ? [["stock", "Falta inventario", "Not enough inventory"] as const]
+    : []),
+  ["hours", "Hay días u horas flojas", "Slow days or hours"],
+  ["follow", "Se pierden interesados sin seguimiento", "Leads lost without follow-up"],
+  ["price", "Compiten por precio", "Competing on price"],
+];
+
+/** Giros donde casi siempre preguntan antes de comprar. */
+const ASKS_FIRST = [
+  "contractor",
+  "home",
+  "realestate",
+  "dealer",
+  "tours",
+  "events",
+  "pro",
+  "industry",
+  "edu",
+];
+
 /** Secciones en el orden en que se recorren. Su nombre sale en la barra de avance. */
 export const SECTIONS: readonly Txt[] = [
-  ["Empresa", "Business"],
-  ["Operación", "Operation"],
-  ["Presencia", "Presence"],
-  ["Web", "Web"],
-  ["Atención", "Service"],
-  ["Metas", "Goals"],
-  ["Tus datos", "Your details"],
+  ["Tu negocio", "Your business"],
+  ["Hoy", "Today"],
+  ["En línea", "Online"],
+  ["Clientes", "Customers"],
+  ["Lo que sigue", "What's next"],
 ];
 
 export type Scene = { section: number; title?: Txt; fields: readonly Field[] };
@@ -330,7 +205,7 @@ export type Scene = { section: number; title?: Txt; fields: readonly Field[] };
  * visibles son de una opción, la pantalla avanza sola al contestar con un toque.
  */
 export const SCENES: readonly Scene[] = [
-  // Empresa
+  // Tu negocio
   {
     section: 0,
     fields: [
@@ -352,11 +227,8 @@ export const SCENES: readonly Scene[] = [
         type: "one",
         short: true,
         required: true,
-        question: ["¿A qué se dedican?", "What do you do?"],
-        hint: [
-          "Según tu giro, ajustamos las siguientes preguntas.",
-          "We tailor the next questions to your industry.",
-        ],
+        question: ["¿Qué tipo de negocio es?", "What kind of business is it?"],
+        hint: ["Las preguntas que siguen dependen de esto.", "The next questions depend on this."],
         options: () => Object.entries(INDUSTRIES).map(([id, i]) => [id, ...i.name] as const),
       },
       {
@@ -372,17 +244,13 @@ export const SCENES: readonly Scene[] = [
     section: 0,
     fields: [
       {
-        id: "years",
-        type: "one",
+        id: "goal",
+        type: "many",
         short: true,
-        question: ["¿Cuánto tiempo llevan operando?", "How long have you been operating?"],
-        options: [
-          ["0", "Menos de 1 año", "Under 1 year"],
-          ["1", "1 a 2 años", "1 to 2 years"],
-          ["2", "3 a 5 años", "3 to 5 years"],
-          ["3", "6 a 10 años", "6 to 10 years"],
-          ["4", "Más de 10 años", "Over 10 years"],
-        ],
+        max: 2,
+        question: ["¿Qué les gustaría lograr primero?", "What would you like to achieve first?"],
+        hint: ["Elige hasta dos.", "Choose up to two."],
+        options: goalOptions,
       },
     ],
   },
@@ -390,14 +258,15 @@ export const SCENES: readonly Scene[] = [
     section: 0,
     fields: [
       {
-        id: "area",
+        id: "push",
         type: "text",
-        question: ["¿En qué ciudad y zona atienden?", "Which city and area do you serve?"],
-        placeholder: ["Ciudad o zona", "City or area"],
+        short: true,
+        question: ["¿Qué les conviene vender más?", "What do you want to sell more of?"],
+        placeholder: (a) => industryOf(a).example,
       },
     ],
   },
-  // Operación
+  // Hoy
   {
     section: 1,
     fields: [
@@ -405,7 +274,7 @@ export const SCENES: readonly Scene[] = [
         id: "multi",
         type: "one",
         short: true,
-        question: ["¿Tienen más de una sucursal?", "Do you have more than one location?"],
+        question: (a) => industryOf(a).places,
         options: YES_NO,
       },
     ],
@@ -417,14 +286,8 @@ export const SCENES: readonly Scene[] = [
         id: "cap",
         type: "cap",
         short: true,
-        question: [
-          "¿A qué porcentaje de su capacidad están vendiendo hoy?",
-          "At what percentage of capacity are you selling today?",
-        ],
-        hint: [
-          "100% significa que ya no podrían atender a nadie más.",
-          "100% means you couldn't serve anyone else.",
-        ],
+        question: (a) => industryOf(a).load.question,
+        hint: (a) => industryOf(a).load.hint,
         unless: { multi: ["yes"] },
       },
     ],
@@ -436,14 +299,8 @@ export const SCENES: readonly Scene[] = [
         id: "br",
         type: "br",
         short: true,
-        question: [
-          "¿A qué capacidad está vendiendo cada sucursal?",
-          "At what capacity is each location selling?",
-        ],
-        hint: [
-          "Marca cuál es la principal. 100% significa que ya no podría atender a nadie más.",
-          "Mark the main one. 100% means it couldn't serve anyone else.",
-        ],
+        question: (a) => industryOf(a).load.each,
+        hint: (a) => industryOf(a).load.hint,
         when: { multi: ["yes"] },
       },
     ],
@@ -452,45 +309,18 @@ export const SCENES: readonly Scene[] = [
     section: 1,
     fields: [
       {
-        id: "limit",
+        id: "origin",
         type: "many",
-        question: ["¿Qué les impide vender más hoy?", "What keeps you from selling more today?"],
-        options: [
-          ["demand", "Faltan clientes", "Not enough customers"],
-          ["staff", "Falta personal", "Not enough staff"],
-          ["space", "Falta espacio", "Not enough space"],
-          ["stock", "Falta inventario", "Not enough inventory"],
-          ["hours", "Horarios flojos", "Slow hours or days"],
-          ["follow", "Se pierden contactos sin seguimiento", "Leads lost without follow-up"],
-          ["price", "Compiten por precio", "Competing on price"],
-        ],
-      },
-    ],
-  },
-  {
-    section: 1,
-    fields: [
-      {
-        id: "team",
-        type: "one",
         short: true,
+        max: 3,
         question: [
-          "¿Cuántas personas trabajan en la empresa?",
-          "How many people work in the business?",
+          "¿Cómo los encuentra la mayoría de sus clientes?",
+          "How do most of your customers find you?",
         ],
-        options: [
-          ["0", "1 a 4", "1 to 4"],
-          ["1", "5 a 14", "5 to 14"],
-          ["2", "15 a 49", "15 to 49"],
-          ["3", "50 o más", "50 or more"],
-        ],
+        hint: ["Elige hasta tres.", "Choose up to three."],
+        options: sourceOptions,
+        note: sourceNote,
       },
-    ],
-  },
-  {
-    section: 1,
-    fields: [
-      { id: "vol", type: "one", short: true, question: volumeQuestion, options: volumeOptions },
     ],
   },
   {
@@ -500,10 +330,13 @@ export const SCENES: readonly Scene[] = [
         id: "trend",
         type: "one",
         short: true,
-        question: [
-          "Comparado con el año pasado, el negocio va…",
-          "Compared with last year, business is…",
-        ],
+        question: (a) => {
+          const [es, en] = business(a);
+          return [
+            `¿Cómo va ${es} comparado con el año pasado?`,
+            `How is ${en} doing compared with last year?`,
+          ];
+        },
         options: [
           ["up", "Mejor", "Better"],
           ["same", "Igual", "About the same"],
@@ -516,18 +349,49 @@ export const SCENES: readonly Scene[] = [
     section: 1,
     fields: [
       {
-        id: "push",
-        type: "text",
-        short: true,
-        question: [
-          "¿Qué producto o servicio quieren vender más?",
-          "Which product or service do you want to sell more of?",
-        ],
-        placeholder: ["Producto o servicio", "Product or service"],
+        id: "limit",
+        type: "many",
+        question: ["¿Qué les impide vender más hoy?", "What keeps you from selling more today?"],
+        options: limitOptions,
       },
     ],
   },
-  // Presencia
+  {
+    section: 1,
+    fields: [{ id: "vol", type: "one", question: volumeQuestion, options: volumeOptions }],
+  },
+  {
+    section: 1,
+    fields: [
+      {
+        id: "freq",
+        type: "one",
+        question: ["¿Cada cuánto regresa un cliente?", "How often does a customer come back?"],
+        options: [
+          ["week", "Cada semana", "Every week"],
+          ["month", "Cada mes", "Every month"],
+          ["year", "Unas veces al año", "A few times a year"],
+          ["once", "Casi siempre es una sola vez", "Usually just once"],
+        ],
+        unless: { ind: ["contractor", "realestate", "dealer", "events"] },
+      },
+    ],
+  },
+  {
+    section: 1,
+    fields: [
+      {
+        id: "why",
+        type: "text",
+        question: [
+          "¿Por qué los eligen a ustedes y no a otro?",
+          "Why do people choose you over others?",
+        ],
+        placeholder: ["En sus palabras", "In your own words"],
+      },
+    ],
+  },
+  // En línea
   {
     section: 2,
     fields: [
@@ -549,6 +413,7 @@ export const SCENES: readonly Scene[] = [
   },
   {
     section: 2,
+    title: ["¿Dónde los pueden encontrar?", "Where can people find you?"],
     fields: [
       {
         id: "gbp",
@@ -557,6 +422,13 @@ export const SCENES: readonly Scene[] = [
         question: ["¿Tienen ficha de Google Business?", "Do you have a Google Business Profile?"],
         hint: ["Es la que aparece en Google Maps.", "It's the one that shows up on Google Maps."],
         options: YES_NO_UNSURE,
+        note: (a) =>
+          a.gbp === "no"
+            ? [
+                "Es gratis y de lo más rápido de arreglar.",
+                "It's free and one of the quickest things to fix.",
+              ]
+            : undefined,
       },
       {
         id: "gr",
@@ -564,11 +436,6 @@ export const SCENES: readonly Scene[] = [
         question: ["Calificación y reseñas en Google", "Google rating and reviews"],
         when: { gbp: ["yes"] },
       },
-    ],
-  },
-  {
-    section: 2,
-    fields: [
       {
         id: "list",
         type: "many",
@@ -577,10 +444,7 @@ export const SCENES: readonly Scene[] = [
           "¿En cuáles de estas plataformas aparecen?",
           "Which of these platforms are you on?",
         ],
-        hint: [
-          "Estas son las que importan para tu giro.",
-          "These are the ones that matter in your industry.",
-        ],
+        hint: ["Son las que más se usan en su giro.", "The ones people use most in your industry."],
         options: listingOptions,
         details: [
           { k: "r", numeric: true, placeholder: ["Calificación", "Rating"] },
@@ -600,7 +464,6 @@ export const SCENES: readonly Scene[] = [
       {
         id: "ai",
         type: "one",
-        short: true,
         question: [
           "Si alguien le pide una recomendación a ChatGPT, ¿aparecen ustedes?",
           "If someone asks ChatGPT for a recommendation, do you show up?",
@@ -613,9 +476,8 @@ export const SCENES: readonly Scene[] = [
       },
     ],
   },
-  // Web
   {
-    section: 3,
+    section: 2,
     fields: [
       {
         id: "web",
@@ -645,7 +507,7 @@ export const SCENES: readonly Scene[] = [
     ],
   },
   {
-    section: 3,
+    section: 2,
     fields: [
       {
         id: "wtype",
@@ -676,7 +538,7 @@ export const SCENES: readonly Scene[] = [
     ],
   },
   {
-    section: 3,
+    section: 2,
     fields: [
       {
         id: "upd",
@@ -693,7 +555,6 @@ export const SCENES: readonly Scene[] = [
       {
         id: "wleads",
         type: "one",
-        short: true,
         question: ["¿La página les trae clientes?", "Does the website bring you customers?"],
         options: [
           ["yes", "Sí, seguido", "Yes, often"],
@@ -706,7 +567,7 @@ export const SCENES: readonly Scene[] = [
     ],
   },
   {
-    section: 3,
+    section: 2,
     fields: [
       {
         id: "wl",
@@ -738,7 +599,7 @@ export const SCENES: readonly Scene[] = [
     ],
   },
   {
-    section: 3,
+    section: 2,
     fields: [
       {
         id: "menu",
@@ -750,7 +611,7 @@ export const SCENES: readonly Scene[] = [
           ["old", "Está desactualizado", "It's outdated"],
           ["no", "No", "No"],
         ],
-        when: { ind: ["food", "truck", "dispensary"] },
+        when: { ind: ["food", "cafe", "bar", "truck", "dispensary"] },
       },
       {
         id: "orders",
@@ -762,12 +623,12 @@ export const SCENES: readonly Scene[] = [
           ["msg", "Por mensaje", "By message"],
           ["none", "No recibimos", "We don't"],
         ],
-        when: { ind: ["food", "truck", "dispensary"] },
+        when: { ind: ["food", "cafe", "truck", "dispensary", "grocery"] },
       },
     ],
   },
   {
-    section: 3,
+    section: 2,
     fields: [
       {
         id: "book",
@@ -775,12 +636,12 @@ export const SCENES: readonly Scene[] = [
         short: true,
         question: ["¿Se puede reservar o agendar en línea?", "Can people book online?"],
         options: YES_NO,
-        when: { ind: ["food", "health", "beauty", "fitness", "hotel", "auto"] },
+        when: { ind: ["food", "bar", "health", "beauty", "fitness", "hotel", "tours", "auto"] },
       },
     ],
   },
   {
-    section: 3,
+    section: 2,
     fields: [
       {
         id: "ecom",
@@ -809,45 +670,54 @@ export const SCENES: readonly Scene[] = [
     ],
   },
   {
-    section: 3,
+    section: 2,
     fields: [
       {
         id: "inv",
         type: "one",
         short: true,
-        question: [
-          "¿Sus propiedades aparecen en su propia página?",
-          "Are your listings on your own website?",
-        ],
+        question: (a) =>
+          a.ind === "dealer"
+            ? [
+                "¿Sus autos aparecen en su propia página?",
+                "Are your cars listed on your own website?",
+              ]
+            : [
+                "¿Sus propiedades aparecen en su propia página?",
+                "Are your listings on your own website?",
+              ],
         options: [
-          ["yes", "Sí, actualizadas", "Yes, up to date"],
-          ["some", "Algunas", "Some"],
+          ["yes", "Sí, al día", "Yes, up to date"],
+          ["some", "Algunos", "Some"],
           ["no", "No", "No"],
         ],
-        when: { ind: ["realestate"] },
+        when: { ind: ["realestate", "dealer"], web: ["yes"] },
       },
     ],
   },
   {
-    section: 3,
+    section: 2,
     fields: [
       {
         id: "quote",
         type: "many",
         short: true,
-        question: ["¿Cómo les piden una cotización?", "How do people request a quote?"],
+        question: [
+          "¿Cómo les piden informes o una cotización?",
+          "How do people ask for information or a quote?",
+        ],
         options: [
           ["form", "Formulario", "Web form"],
           ["call", "Llamada", "Phone call"],
           ["msg", "Mensaje", "Message"],
           ["ref", "Solo por recomendación", "Referrals only"],
         ],
-        when: { ind: ["contractor", "industry", "pro", "events"] },
+        when: { ind: ["contractor", "home", "industry", "pro", "events"] },
       },
     ],
   },
   {
-    section: 3,
+    section: 2,
     fields: [
       {
         id: "port",
@@ -861,12 +731,12 @@ export const SCENES: readonly Scene[] = [
           ["some", "Sí, pero sueltas", "Yes, but scattered"],
           ["no", "No", "No"],
         ],
-        when: { ind: ["contractor", "events", "beauty", "realestate"] },
+        when: { ind: ["contractor", "events", "home", "beauty", "realestate"] },
       },
     ],
   },
   {
-    section: 3,
+    section: 2,
     fields: [
       {
         id: "b2b",
@@ -882,9 +752,9 @@ export const SCENES: readonly Scene[] = [
       },
     ],
   },
-  // Atención
+  // Clientes
   {
-    section: 4,
+    section: 3,
     fields: [
       {
         id: "ch",
@@ -907,12 +777,11 @@ export const SCENES: readonly Scene[] = [
     ],
   },
   {
-    section: 4,
+    section: 3,
     fields: [
       {
         id: "bot",
         type: "one",
-        short: true,
         question: ["¿Su WhatsApp responde solo?", "Does your WhatsApp reply automatically?"],
         options: [
           ["no", "No, contesta una persona", "No, a person replies"],
@@ -924,27 +793,54 @@ export const SCENES: readonly Scene[] = [
     ],
   },
   {
-    section: 4,
+    section: 3,
     fields: [
       {
         id: "reply",
         type: "one",
         short: true,
-        question: [
-          "¿Cuánto tardan en contestar un mensaje?",
-          "How long do you take to answer a message?",
-        ],
+        question: (a) =>
+          ASKS_FIRST.includes(String(a.ind))
+            ? [
+                "Cuando alguien pide informes, ¿cuánto tardan en contestar?",
+                "When someone asks for information, how long do you take to reply?",
+              ]
+            : [
+                "Cuando alguien les escribe, ¿cuánto tardan en contestar?",
+                "When someone messages you, how long do you take to reply?",
+              ],
         options: [
           ["a", "Minutos", "Minutes"],
           ["b", "Un par de horas", "A couple of hours"],
           ["c", "El mismo día", "Same day"],
           ["d", "Un día o más", "A day or more"],
+          ["few", "Casi nadie nos escribe", "We rarely get messages"],
         ],
       },
     ],
   },
   {
-    section: 4,
+    section: 3,
+    fields: [
+      {
+        id: "clang",
+        type: "one",
+        short: true,
+        question: [
+          "¿En qué idioma atienden a sus clientes?",
+          "What language do you serve customers in?",
+        ],
+        options: [
+          ["en", "Inglés", "English"],
+          ["es", "Español", "Spanish"],
+          ["both", "En los dos", "Both"],
+          ["other", "También en otros", "Others too"],
+        ],
+      },
+    ],
+  },
+  {
+    section: 3,
     fields: [
       {
         id: "same",
@@ -958,7 +854,7 @@ export const SCENES: readonly Scene[] = [
     ],
   },
   {
-    section: 4,
+    section: 3,
     fields: [
       {
         id: "fol",
@@ -984,10 +880,23 @@ export const SCENES: readonly Scene[] = [
       },
     ],
   },
-  // Metas
+  // Lo que sigue
   {
-    section: 5,
+    section: 4,
+    title: ["¿Cómo hacen hoy su marketing?", "How do you do your marketing today?"],
     fields: [
+      {
+        id: "mkt",
+        type: "one",
+        short: true,
+        question: ["¿Quién se encarga del marketing?", "Who handles your marketing?"],
+        options: [
+          ["owner", "El dueño", "The owner"],
+          ["staff", "Alguien del equipo", "Someone on the team"],
+          ["agency", "Agencia o freelancer", "Agency or freelancer"],
+          ["none", "Nadie por ahora", "Nobody for now"],
+        ],
+      },
       {
         id: "ads",
         type: "one",
@@ -1021,7 +930,7 @@ export const SCENES: readonly Scene[] = [
     ],
   },
   {
-    section: 5,
+    section: 4,
     fields: [
       {
         id: "agency",
@@ -1032,6 +941,7 @@ export const SCENES: readonly Scene[] = [
           ["past", "Sí, antes", "Yes, before"],
           ["no", "No", "No"],
         ],
+        unless: { mkt: ["agency"] },
       },
       {
         id: "agw",
@@ -1045,72 +955,21 @@ export const SCENES: readonly Scene[] = [
     ],
   },
   {
-    section: 5,
-    fields: [
-      {
-        id: "goal",
-        type: "many",
-        short: true,
-        question: [
-          "¿Qué quieren lograr en los próximos 6 meses?",
-          "What do you want to achieve in the next 6 months?",
-        ],
-        options: [
-          ["more", "Más clientes", "More customers"],
-          ["ticket", "Vender más caro o mejor", "Higher-value sales"],
-          ["open", "Abrir otra sucursal", "Open another location"],
-          ["brand", "Que la marca se conozca", "Build brand awareness"],
-          ["slow", "Llenar días u horas flojas", "Fill slow days or hours"],
-          ["back", "Que los clientes regresen", "Get customers to come back"],
-          ["auto", "Ahorrar tiempo y automatizar", "Save time and automate"],
-        ],
-      },
-    ],
-  },
-  {
-    section: 5,
+    section: 4,
     fields: [
       {
         id: "capto",
         type: "cap",
-        question: ["¿A qué capacidad quieren llegar?", "What capacity do you want to reach?"],
-      },
-    ],
-  },
-  {
-    section: 5,
-    fields: [
-      {
-        id: "pace",
-        type: "one",
-        short: true,
-        question: ["¿A qué ritmo quieren crecer?", "How fast do you want to grow?"],
-        options: [
-          ["test", "Empezar poco a poco", "Start small"],
-          ["steady", "A paso constante", "Steady pace"],
-          ["fast", "Lo más rápido posible", "As fast as possible"],
+        question: [
+          "¿Qué tan llenos quieren estar en 6 meses?",
+          "How full do you want to be in 6 months?",
         ],
+        unless: { ind: BEST_MONTH },
       },
     ],
   },
   {
-    section: 5,
-    fields: [
-      {
-        id: "start",
-        type: "one",
-        short: true,
-        question: ["¿Cuándo quieren empezar?", "When do you want to start?"],
-        options: [
-          ["now", "Este mes", "This month"],
-          ["soon", "En 1 a 3 meses", "In 1 to 3 months"],
-          ["later", "Solo estoy explorando", "Just exploring"],
-        ],
-      },
-    ],
-  },
-  {
-    section: 5,
+    section: 4,
     fields: [
       {
         id: "comp",
@@ -1124,19 +983,90 @@ export const SCENES: readonly Scene[] = [
     ],
   },
   {
-    section: 5,
+    section: 4,
+    title: ["Cuéntanos de tu equipo", "Tell us about your team"],
+    fields: [
+      {
+        id: "team",
+        type: "one",
+        short: true,
+        question: [
+          "¿Cuántas personas trabajan en la empresa?",
+          "How many people work in the business?",
+        ],
+        options: [
+          ["0", "1 a 4", "1 to 4"],
+          ["1", "5 a 14", "5 to 14"],
+          ["2", "15 a 49", "15 to 49"],
+          ["3", "50 o más", "50 or more"],
+        ],
+      },
+      {
+        id: "years",
+        type: "one",
+        short: true,
+        question: ["¿Cuánto tiempo llevan operando?", "How long have you been operating?"],
+        options: [
+          ["0", "Menos de 1 año", "Under 1 year"],
+          ["1", "1 a 2 años", "1 to 2 years"],
+          ["2", "3 a 5 años", "3 to 5 years"],
+          ["3", "6 a 10 años", "6 to 10 years"],
+          ["4", "Más de 10 años", "Over 10 years"],
+        ],
+      },
+    ],
+  },
+  {
+    section: 4,
+    fields: [
+      {
+        id: "area",
+        type: "text",
+        question: ["¿En qué ciudad y zona atienden?", "Which city and area do you serve?"],
+        placeholder: ["Ciudad o zona", "City or area"],
+      },
+    ],
+  },
+  {
+    section: 4,
+    title: ["Hablemos de tiempos", "Let's talk timing"],
+    fields: [
+      {
+        id: "start",
+        type: "one",
+        short: true,
+        question: ["¿Cuándo quieren empezar?", "When do you want to start?"],
+        options: [
+          ["now", "Este mes", "This month"],
+          ["soon", "En 1 a 3 meses", "In 1 to 3 months"],
+          ["later", "Solo estoy viendo", "Just looking"],
+        ],
+      },
+      {
+        id: "pace",
+        type: "one",
+        short: true,
+        question: ["¿A qué ritmo?", "At what pace?"],
+        options: [
+          ["test", "Empezar poco a poco", "Start small"],
+          ["steady", "A paso constante", "Steady pace"],
+          ["fast", "Lo más rápido posible", "As fast as possible"],
+        ],
+      },
+    ],
+  },
+  {
+    section: 4,
     fields: [
       {
         id: "extra",
         type: "area",
-        short: true,
         question: ["¿Algo más que debamos saber?", "Anything else we should know?"],
       },
     ],
   },
-  // Tus datos
   {
-    section: 6,
+    section: 4,
     fields: [
       {
         id: "decide",
@@ -1155,8 +1085,8 @@ export const SCENES: readonly Scene[] = [
     ],
   },
   {
-    section: 6,
-    title: ["¿A quién le mandamos el diagnóstico?", "Who should we send the review to?"],
+    section: 4,
+    title: ["¿A quién le mandamos el resultado?", "Who should we send the results to?"],
     fields: [
       {
         id: "who",
@@ -1174,6 +1104,29 @@ export const SCENES: readonly Scene[] = [
         question: ["Tu teléfono o correo", "Your phone or email"],
         hint: ["Para mandarte tu diagnóstico.", "So we can send you your review."],
       },
+      {
+        id: "via",
+        type: "one",
+        short: true,
+        question: ["¿Cómo prefieres que te busquemos?", "How should we contact you?"],
+        options: [
+          ["whatsapp", "WhatsApp", "WhatsApp"],
+          ["call", "Llamada", "Phone call"],
+          ["email", "Correo", "Email"],
+        ],
+      },
+      {
+        id: "hour",
+        type: "one",
+        short: true,
+        question: ["¿A qué hora te queda mejor?", "What time works best?"],
+        options: [
+          ["am", "En la mañana", "Morning"],
+          ["pm", "En la tarde", "Afternoon"],
+          ["any", "A cualquier hora", "Any time"],
+        ],
+        when: { via: ["whatsapp", "call"] },
+      },
     ],
   },
 ];
@@ -1182,8 +1135,11 @@ export const FIELDS: readonly Field[] = SCENES.flatMap((s) => s.fields);
 
 export const pick = (text: Txt, lang: Lang): string => text[lang === "es" ? 0 : 1];
 export const optionLabel = (o: Option, lang: Lang): string => o[lang === "es" ? 1 : 2];
-export const questionOf = (f: Field, a: Answers): Txt =>
-  typeof f.question === "function" ? f.question(a) : f.question;
+const resolve = (text: Text, a: Answers): Txt => (typeof text === "function" ? text(a) : text);
+export const questionOf = (f: Field, a: Answers): Txt => resolve(f.question, a);
+export const hintOf = (f: Field, a: Answers): Txt | undefined => f.hint && resolve(f.hint, a);
+export const placeholderOf = (f: Field, a: Answers): Txt | undefined =>
+  f.placeholder && resolve(f.placeholder, a);
 export const optionsOf = (f: Field, a: Answers): readonly Option[] =>
   typeof f.options === "function" ? f.options(a) : (f.options ?? []);
 
@@ -1210,12 +1166,58 @@ export const hasAnswer = (f: Field, a: Answers): boolean => {
 export const visibleScenes = (a: Answers, short = false): Scene[] =>
   SCENES.filter((s) => s.fields.some((f) => isVisible(f, a, short)));
 
-export const capacityWord = (v: number): Txt => {
-  if (v >= 90) return ["A tope", "Full"];
-  if (v >= 70) return ["Casi lleno", "Almost full"];
-  if (v >= 40) return ["Va bien, pero cabe más", "Doing well, with room for more"];
-  return ["Hay mucho espacio para crecer", "Plenty of room to grow"];
-};
+/** Comentario junto a la barra, según si se mide contra su capacidad o su mejor mes. */
+export function loadNote(value: number, a: Answers): Txt {
+  const free = 100 - value;
+  if (industryOf(a).load.best) {
+    if (value >= 90) return ["Como en su mejor mes.", "Right at your best month."];
+    if (value >= 70) return ["Cerca de su mejor mes.", "Close to your best month."];
+    if (value >= 50)
+      return [
+        "Ya vendieron más que esto. Se puede repetir.",
+        "You've sold more before. It can happen again.",
+      ];
+    return [
+      "Su mejor mes fue más del doble. Se puede repetir.",
+      "Your best month was over double. It can happen again.",
+    ];
+  }
+  if (value >= 90) return ["Están a tope.", "You're at full capacity."];
+  if (value >= 70)
+    return [`Casi llenos. Queda ${free}% libre.`, `Almost full. ${free}% still open.`];
+  if (value >= 50)
+    return [
+      `Queda ${free}% libre: ahí está su crecimiento.`,
+      `${free}% still open: that's your room to grow.`,
+    ];
+  return [
+    "Más de la mitad libre. Hay mucho por ganar.",
+    "More than half still open. Plenty to gain.",
+  ];
+}
+
+/** Al cambiar de giro, quita las respuestas que ya no están entre sus opciones. */
+export function dropInvalidOptions(a: Answers): Answers {
+  const out = { ...a };
+  for (const f of FIELDS) {
+    if (typeof f.options !== "function" || f.id === "ind") continue;
+    const valid = f.options(a).map((o) => o[0]);
+    const v = out[f.id];
+    if (Array.isArray(v)) out[f.id] = (v as string[]).filter((x) => valid.includes(x));
+    else if (v != null && !valid.includes(String(v))) delete out[f.id];
+  }
+  return out;
+}
+
+/**
+ * Cambia el giro. La meta se vuelve a preguntar, porque el mismo id se dice
+ * distinto en cada giro; lo demás se conserva si sigue entre las opciones.
+ */
+export function withIndustry(a: Answers, ind: string, indx?: string): Answers {
+  const next: Answers = { ...a, ind, ...(indx ? { indx } : {}) };
+  if (a.ind !== ind) delete next.goal;
+  return dropInvalidOptions(next);
+}
 
 /** Quita lo que ya no aplica: si cambió de giro, se van las respuestas del anterior. */
 export function cleanAnswers(a: Answers): Answers {
@@ -1258,7 +1260,7 @@ export function answerText(f: Field, a: Answers, lang: Lang): string {
   if (f.type === "br")
     return (v as Location[])
       .map((b, i) => {
-        const name = b.n || `${pick(["Sucursal", "Location"], lang)} ${i + 1}`;
+        const name = b.n || `${pick(["Ubicación", "Location"], lang)} ${i + 1}`;
         const value = b.c != null ? `${b.c}%` : pick(["sin dato", "not given"], lang);
         return `${name}: ${value}${b.m ? ` (${pick(["principal", "main"], lang)})` : ""}`;
       })
